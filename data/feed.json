@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T02:33:26.392455+00:00",
- "new_this_run": 1209,
+ "updated": "2026-11-29T02:41:27.407304+00:00",
+ "new_this_run": 1170,
  "count": 900,
  "items": [
   {
@@ -472,6 +472,25 @@
    "query": "certamen de belleza",
    "who": [],
    "first_seen": "2026-11-28T21:21:16.850303+00:00"
+  },
+  {
+   "id": "ea1e72b72522f2",
+   "type": "news",
+   "title": "“We can do great things”: Paco López explains how the Miss Universe stage in Puerto Rico became a reality",
+   "summary": "The stage stood out for its integration of more than 1,000 LED screens and over 800 moving lights installed both on the stage and on the venue floor ...",
+   "link": "https://www.elnuevodia.com/english/entertainment/story/we-can-do-great-things-paco-lopez-explains-how-the-miss-universe-stage-in-puerto-rico-became-a-reality/",
+   "direct": true,
+   "source": "El Nuevo Día",
+   "published": "2026-11-28T18:42:00+00:00",
+   "lang": "es",
+   "contests": [
+    "mu"
+   ],
+   "tags": [],
+   "thumb": "http://www.bing.com/th?id=ONUT.YhmWCtWEM5Sf054PHyPMFA&pid=News",
+   "query": "Miss Universe 2026",
+   "who": [],
+   "first_seen": "2026-11-29T02:41:27.407304+00:00"
   },
   {
    "id": "6049fd75a058d6",
@@ -2304,8 +2323,18 @@
    "who": [
     {
      "contest": "mu",
+     "country": "Cuba",
+     "name": "Mia Dio"
+    },
+    {
+     "contest": "mu",
      "country": "Philippines",
      "name": "Bea Millan-Windorski"
+    },
+    {
+     "contest": "mu",
+     "country": "Bangladesh",
+     "name": "Samira Khan Mahi"
     }
    ],
    "first_seen": "2026-11-28T04:32:47.436933+00:00"
@@ -19261,6 +19290,31 @@
    "first_seen": "2026-11-26T00:07:15.719708+00:00"
   },
   {
+   "id": "8779961e010264",
+   "type": "news",
+   "title": "El Colombiano criticó el look de gala de Dominga López en Miss Universo: \"Le faltó protagonismo\"",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2ZrRzhJcFdRZTRJUDZZOS0zMEFjLWI1VzBLVk81bXNvTzZfdTJNM0Vvb1BaOFpfbHhaNVljYU5CU3RweC1haWg2TVNscVR2Q1VDbDRNTUlXZGpMR2NOTFRlSkJLcU5YZGxyTmV1dS1yZmJOVHRfbks1ZDF0QnRaZDZlZXQxZm1rd3B4WG4xVVJWOUwySVB5NlRHbUdFSWRpQVNKMzFZdDlWa2tTTjVuWTlR?oc=5",
+   "source": "Canal 13",
+   "published": "2026-11-25T21:27:30+00:00",
+   "lang": "es",
+   "contests": [
+    "mu"
+   ],
+   "tags": [
+    "looks",
+    "polemica"
+   ],
+   "query": "certamen de belleza",
+   "who": [
+    {
+     "contest": "mu",
+     "country": "Chile",
+     "name": "Dominga López"
+    }
+   ],
+   "first_seen": "2026-11-29T02:41:27.407304+00:00"
+  },
+  {
    "id": "0d2201b426d51f",
    "type": "news",
    "title": "Representante de Moldavia se coronó como Miss Internacional 2026",
@@ -19536,54 +19590,6 @@
    "query": "\"Miss Universe 2026\"",
    "who": [],
    "first_seen": "2026-11-25T22:39:15.744878+00:00"
-  },
-  {
-   "id": "911e187062b1e0",
-   "type": "news",
-   "title": "Miss Universe Finalist Walked Show After ‘Serious’ Car Crash",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX25uTlBCbFVDT2VURHUtSUJhRGtHLU5KN2ExQ0lEVHo2S1J0aWlONmNfNVN3dzRyckFYdFNQZXlISGdIVGdEV3hsQ1Bmc3BRX3VxSldGWmZzOWk1VV84WFdJeldkNnR4ZTNMaW5QcU1UWGphRzlWVVF5SFpWYWxkZWpQRi1KeHBnRE12VGxvMjFsTU52NHBBa004aS1vdTFxODQ5OQ?oc=5",
-   "source": "The Daily Beast",
-   "published": "2026-11-25T20:56:56+00:00",
-   "lang": "en",
-   "contests": [
-    "mu"
-   ],
-   "tags": [
-    "resultados"
-   ],
-   "query": "\"Miss Universe 2026\"",
-   "who": [],
-   "first_seen": "2026-11-25T23:11:15.954245+00:00"
-  },
-  {
-   "id": "d0538d18c891b1",
-   "type": "news",
-   "title": "Miss Universe 2026 TOP 12 en Traje de Gala: Miss República Dominicana, Miss Puerto Rico y más",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeEtQcmQ5eS1CQnpLYW1IMkpEVnhWclZvTUg1bjdsT2pCLXBPc25XVk40MXJRcjl5YmlITHNzRkVNelVmWF9TQ3UtRnRBMmhRZ2FBOEMzbXF0Q1pKRFBzYUFNRGxLNW51ZXd5cmJYT29NQWhnRU83YVZ5aXJ2QlNvWkJibVRnLTJwTU9PbHJSREVJSXFWbHJ0cmN5Vk1Oemx6V0dBY3hCR0RJZERIek9ZUURSS1hkNUJoRFNSLXpvOGlmeFBYdWw3bVNFQUJORi0zZE9pTEhOb2c4U0JzdWQtRjJlVHNRYUlxNWs1Rw?oc=5",
-   "source": "Telemundo",
-   "published": "2026-11-25T20:53:00+00:00",
-   "lang": "es",
-   "contests": [
-    "mu"
-   ],
-   "tags": [
-    "looks",
-    "resultados"
-   ],
-   "query": "\"Miss Universo 2026\"",
-   "who": [
-    {
-     "contest": "mu",
-     "country": "Dominican Republic",
-     "name": "Melissa Núñez"
-    },
-    {
-     "contest": "mu",
-     "country": "Puerto Rico",
-     "name": "Jennifer Barreto"
-    }
-   ],
-   "first_seen": "2026-11-26T00:07:15.719708+00:00"
   }
  ]
 }
