@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T00:09:26.512563+00:00",
- "new_this_run": 1257,
+ "updated": "2026-11-29T00:17:26.550828+00:00",
+ "new_this_run": 1275,
  "count": 900,
  "items": [
   {
@@ -442,7 +442,13 @@
     "resultados"
    ],
    "query": "\"Miss Earth 2026\"",
-   "who": [],
+   "who": [
+    {
+     "contest": "me",
+     "country": "Slovakia",
+     "name": "Martina Bugáňová"
+    }
+   ],
    "first_seen": "2026-11-28T18:33:17.172908+00:00"
   },
   {
@@ -522,7 +528,13 @@
    ],
    "tags": [],
    "query": "\"Miss Earth 2026\"",
-   "who": [],
+   "who": [
+    {
+     "contest": "me",
+     "country": "Mexico",
+     "name": "Alexia Briviesca"
+    }
+   ],
    "first_seen": "2026-11-28T17:13:16.259766+00:00"
   },
   {
@@ -538,7 +550,13 @@
    ],
    "tags": [],
    "query": "\"Miss Earth 2026\"",
-   "who": [],
+   "who": [
+    {
+     "contest": "me",
+     "country": "Puerto Rico",
+     "name": "Cristina Rios"
+    }
+   ],
    "first_seen": "2026-11-28T17:05:16.630621+00:00"
   },
   {
@@ -1048,7 +1066,13 @@
    ],
    "tags": [],
    "query": "\"Miss Earth 2026\"",
-   "who": [],
+   "who": [
+    {
+     "contest": "me",
+     "country": "France",
+     "name": "Pauline Mouchard"
+    }
+   ],
    "first_seen": "2026-11-28T12:57:07.233817+00:00"
   },
   {
@@ -1309,7 +1333,13 @@
    ],
    "tags": [],
    "query": "\"Miss Earth 2026\"",
-   "who": [],
+   "who": [
+    {
+     "contest": "me",
+     "country": "Serbia",
+     "name": "Lana Mandić"
+    }
+   ],
    "first_seen": "2026-11-28T10:32:57.756939+00:00"
   },
   {
@@ -1651,7 +1681,9 @@
    "contests": [
     "mu"
    ],
-   "tags": [],
+   "tags": [
+    "looks"
+   ],
    "thumb": "http://www.bing.com/th?id=ONUT.lShAdCD7Y4XP50txMJswwg&pid=News",
    "query": "Miss Universe 2026",
    "who": [
@@ -4071,6 +4103,7 @@
    "published": "2026-11-27T15:00:04+00:00",
    "lang": "en",
    "contests": [
+    "mi",
     "mu"
    ],
    "tags": [
