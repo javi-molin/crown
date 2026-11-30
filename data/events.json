@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:10:45.035226+00:00",
+ "updated": "2026-11-30T22:18:45.134961+00:00",
  "count": 24,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-11-30T22:10:45.035226+00:00",
+   "first_seen": "2026-11-30T22:18:45.134961+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-11-30T22:10:45.035226+00:00",
+   "first_seen": "2026-11-30T22:18:45.134961+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-11-30T22:10:45.035226+00:00",
+   "first_seen": "2026-11-30T22:18:45.134961+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -417,9 +417,25 @@
    ],
    "n_items": 4,
    "n_sources": 3,
-   "videos": [],
-   "views_total": 0,
+   "videos": [
+    {
+     "vid": "XCtbtzp-L9Y",
+     "title": "Top 15 MOST VOTED National Costumes | Miss Universe 2026  VOTE NOW!",
+     "channel": "The Filmy Folk",
+     "views": 3347,
+     "ago": "hace 6 días",
+     "official": false
+    }
+   ],
+   "views_total": 3347,
    "images": [
+    {
+     "url": "https://i.ytimg.com/vi/XCtbtzp-L9Y/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/XCtbtzp-L9Y/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=XCtbtzp-L9Y",
+     "via": "YouTube (miniatura)",
+     "credit": "The Filmy Folk"
+    },
     {
      "url": "https://www.metroecuador.com.ec/resizer/v2/MPRA2RRAHRA55NYVMLMWIZGDUA.png?smart=true&auth=527cecb491b4bf498a632486f58219f47ebc72419534a3c0b1ba24f4b1397ca6&width=1200&height=630",
      "page": "https://www.metroecuador.com.ec/entretenimiento/2026/11/29/mara-topic-avanza-al-top-30-de-un-nuevo-desafio-del-miss-grand-all-stars-2026/",
@@ -845,12 +861,12 @@
    "extra_at": "2026-11-30T21:14:45.265113+00:00",
    "social": [
     {
-     "fetched": "2026-11-30T21:14:45.265113+00:00",
+     "fetched": "2026-11-30T22:18:45.134961+00:00",
      "url": "https://www.instagram.com/p/DfpKBcWG9r1",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-11-30T21:14:45.265113+00:00",
+     "fetched": "2026-11-30T22:18:45.134961+00:00",
      "url": "https://www.instagram.com/p/DgAmiU4m9cu",
      "platform": "Instagram"
     }
@@ -899,13 +915,13 @@
      "vid": "2QjBQtun9L0",
      "title": "𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐀𝐥𝐥 𝐓𝐡𝐞 𝐒𝐭𝐚𝐫𝐬 & 𝐒𝐚𝐬𝐡𝐢𝐧𝐠 𝐂𝐞𝐫𝐞𝐦𝐨𝐧𝐲 - MGI All Stars (2nd Edition)",
      "channel": "GrandTV",
-     "views": 715443,
-     "likes": 8866,
+     "views": 715733,
+     "likes": 8869,
      "published": "2026-11-29T14:38:22+00:00",
      "official": true
     }
    ],
-   "views_total": 715443,
+   "views_total": 715733,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/2QjBQtun9L0/maxresdefault.jpg",
@@ -1888,6 +1904,7 @@
     "51cd3d8caf7831",
     "ce330c2ad61909",
     "1fe3015277b42a",
+    "b0f6351af03967",
     "23621bcae8cc59",
     "0b6f1dd4d8a327",
     "15ce93749deb48",
@@ -1895,6 +1912,7 @@
     "b6191011c3a386"
    ],
    "sources": [
+    "Artículo 66",
     "Cebu Daily News",
     "DZRH",
     "Daily Observer",
@@ -1907,8 +1925,8 @@
     "Primera Hora",
     "YouTube · Miss Universe"
    ],
-   "n_items": 15,
-   "n_sources": 11,
+   "n_items": 16,
+   "n_sources": 12,
    "videos": [
     {
      "vid": "Y_EZUBQ_iDA",
@@ -2024,7 +2042,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 39
+   "score": 42
   },
   {
    "key": "t:mu:Desfile de moda:2026-11-27",
@@ -2902,23 +2920,21 @@
    "desc": null,
    "refs": [],
    "first_seen": "2026-11-25T16:39:06.733095+00:00",
-   "start": "2026-11-26T13:11:00+00:00",
+   "start": "2026-11-26T14:15:32+00:00",
    "last_activity": "2026-11-26T20:03:26+00:00",
    "item_ids": [
     "b24a5904924dab",
     "94505b8ab00004",
     "c9056835b6f09e",
-    "f318ee160ca184",
-    "d404a31703605e"
+    "f318ee160ca184"
    ],
    "sources": [
     "Diario Primicia",
-    "Infobae",
     "Instagram",
     "Publimetro"
    ],
-   "n_items": 5,
-   "n_sources": 4,
+   "n_items": 4,
+   "n_sources": 3,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -2933,66 +2949,6 @@
      "page": "https://www.publimetro.co/entretenimiento/2026/11/26/quienes-son-el-esposo-y-la-hija-de-jennifer-barreto-la-nueva-miss-universe-2026/",
      "via": "Publimetro",
      "credit": "Publimetro"
-    },
-    {
-     "url": "https://cdn.jwplayer.com/v2/media/keYWxj90/poster.jpg?width=1280",
-     "page": "https://www.infobae.com/video/entretenimiento/alicia-machado-critica-el-diseno-de-angel-sanchez-para-miss-universo/keYWxj90/",
-     "via": "Infobae",
-     "credit": "Infobae"
-    },
-    {
-     "url": "https://cdn.jwplayer.com/v2/media/V00GWGmc/poster.jpg?width=720",
-     "page": "https://www.infobae.com/video/entretenimiento/alicia-machado-critica-el-diseno-de-angel-sanchez-para-miss-universo/keYWxj90/",
-     "via": "Infobae",
-     "credit": "Infobae"
-    },
-    {
-     "url": "https://cdn.jwplayer.com/v2/media/bPdfBaNI/poster.jpg?width=720",
-     "page": "https://www.infobae.com/video/entretenimiento/alicia-machado-critica-el-diseno-de-angel-sanchez-para-miss-universo/keYWxj90/",
-     "via": "Infobae",
-     "credit": "Infobae"
-    },
-    {
-     "url": "https://cdn.jwplayer.com/v2/media/z6qsLEam/poster.jpg?width=720",
-     "page": "https://www.infobae.com/video/entretenimiento/alicia-machado-critica-el-diseno-de-angel-sanchez-para-miss-universo/keYWxj90/",
-     "via": "Infobae",
-     "credit": "Infobae"
-    },
-    {
-     "url": "https://cdn.jwplayer.com/v2/media/fayDopGu/poster.jpg?width=720",
-     "page": "https://www.infobae.com/video/entretenimiento/alicia-machado-critica-el-diseno-de-angel-sanchez-para-miss-universo/keYWxj90/",
-     "via": "Infobae",
-     "credit": "Infobae"
-    },
-    {
-     "url": "https://cdn.jwplayer.com/v2/media/j2VMYY62/poster.jpg?width=720",
-     "page": "https://www.infobae.com/video/entretenimiento/alicia-machado-critica-el-diseno-de-angel-sanchez-para-miss-universo/keYWxj90/",
-     "via": "Infobae",
-     "credit": "Infobae"
-    },
-    {
-     "url": "https://cdn.jwplayer.com/v2/media/Fkrqkd9V/poster.jpg?width=720",
-     "page": "https://www.infobae.com/video/entretenimiento/alicia-machado-critica-el-diseno-de-angel-sanchez-para-miss-universo/keYWxj90/",
-     "via": "Infobae",
-     "credit": "Infobae"
-    },
-    {
-     "url": "https://cdn.jwplayer.com/v2/media/DqpY5xFl/poster.jpg?width=720",
-     "page": "https://www.infobae.com/video/entretenimiento/alicia-machado-critica-el-diseno-de-angel-sanchez-para-miss-universo/keYWxj90/",
-     "via": "Infobae",
-     "credit": "Infobae"
-    },
-    {
-     "url": "https://cdn.jwplayer.com/v2/media/9DaVv7fx/poster.jpg?width=720",
-     "page": "https://www.infobae.com/video/entretenimiento/alicia-machado-critica-el-diseno-de-angel-sanchez-para-miss-universo/keYWxj90/",
-     "via": "Infobae",
-     "credit": "Infobae"
-    },
-    {
-     "url": "https://cdn.jwplayer.com/v2/media/RKOUYA2B/poster.jpg?width=720",
-     "page": "https://www.infobae.com/video/entretenimiento/alicia-machado-critica-el-diseno-de-angel-sanchez-para-miss-universo/keYWxj90/",
-     "via": "Infobae",
-     "credit": "Infobae"
     },
     {
      "url": "https://www.universoformulas.com/imagenes/matematicas/trigonometria/tabla-razones-trigonometricas-angulos-caracteristicos.jpg",
@@ -3211,7 +3167,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 13
+   "score": 10
   },
   {
    "key": "t:mu:Campaña / marca:2026-11-24",
@@ -3250,7 +3206,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 campaign",
    "extra_images": [],
-   "extra_at": "2026-11-30T22:10:45.035226+00:00",
+   "extra_at": "2026-11-30T22:18:45.134961+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3269,7 +3225,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-11-30T22:10:45.035226+00:00",
+   "first_seen": "2026-11-30T22:18:45.134961+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3364,7 +3320,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-11-30T22:10:45.035226+00:00",
+   "first_seen": "2026-11-30T22:18:45.134961+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -3416,8 +3372,7 @@
     "791935d24f4066",
     "332475651f8247",
     "7c3718d502cb20",
-    "f318ee160ca184",
-    "495030300eb61b"
+    "f318ee160ca184"
    ],
    "sources": [
     "ABC News",
@@ -3440,7 +3395,6 @@
     "La Nación",
     "La Prensa Gráfica",
     "La República",
-    "Milenio",
     "PRIMETIMER",
     "Radio Agricultura",
     "Romántica",
@@ -3459,8 +3413,8 @@
     "YouTube · Telemundo Entretenimiento",
     "재경일보"
    ],
-   "n_items": 50,
-   "n_sources": 38,
+   "n_items": 49,
+   "n_sources": 37,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -3492,7 +3446,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 129
+   "score": 126
   },
   {
    "key": "agenda:mu:competencia-preliminar",
@@ -3503,7 +3457,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-11-30T22:10:45.035226+00:00",
+   "first_seen": "2026-11-30T22:18:45.134961+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -3738,7 +3692,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-11-30T22:10:45.035226+00:00",
+   "first_seen": "2026-11-30T22:18:45.134961+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -3809,7 +3763,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-11-30T22:10:45.035226+00:00",
+   "first_seen": "2026-11-30T22:18:45.134961+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4040,7 +3994,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-11-30T22:10:45.035226+00:00",
+   "first_seen": "2026-11-30T22:18:45.134961+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4089,7 +4043,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-11-30T22:10:45.035226+00:00",
+   "first_seen": "2026-11-30T22:18:45.134961+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4264,7 +4218,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-11-30T22:10:45.035226+00:00",
+   "first_seen": "2026-11-30T22:18:45.134961+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
@@ -4273,11 +4227,27 @@
    "n_sources": 0,
    "videos": [],
    "views_total": 0,
-   "images": [],
+   "images": [
+    {
+     "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/46fb8c164036203.63efa92103633.png",
+     "page": "https://www.behance.net/gallery/164036203/A-pvp-thumbnail",
+     "via": "Bing Imágenes",
+     "credit": "behance.net",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.s8Zp7cQzNut8tr3DM8hoMgHaEK&pid=15.1"
+    }
+   ],
    "social_urls": [],
    "image_query": "Miss Universe 2026 Llegada de candidatas",
-   "extra_images": [],
-   "extra_at": "2026-11-30T22:10:45.035226+00:00",
+   "extra_images": [
+    {
+     "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/46fb8c164036203.63efa92103633.png",
+     "page": "https://www.behance.net/gallery/164036203/A-pvp-thumbnail",
+     "via": "Bing Imágenes",
+     "credit": "behance.net",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.s8Zp7cQzNut8tr3DM8hoMgHaEK&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-11-30T22:18:45.134961+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
