@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-01T05:54:53.312575+00:00",
+ "run_at": "2026-12-01T06:02:53.661711+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · Miss Universo looks traje típico",
    "ok": true,
-   "items": 76,
+   "items": 35,
    "error": null
   },
   {
@@ -52,7 +52,7 @@
   {
    "source": "Google News · Miss Universo favoritas",
    "ok": true,
-   "items": 100,
+   "items": 97,
    "error": null
   },
   {
@@ -70,31 +70,31 @@
   {
    "source": "Google News · \"Miss Internacional 2026\"",
    "ok": true,
-   "items": 67,
+   "items": 100,
    "error": null
   },
   {
    "source": "Google News · \"Miss Earth 2026\"",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Google News · Miss Earth Philippines December",
-   "ok": true,
-   "items": 75,
-   "error": null
-  },
-  {
-   "source": "Google News · \"Miss World\" Joheirry Mola",
    "ok": true,
    "items": 100,
    "error": null
   },
   {
+   "source": "Google News · Miss Earth Philippines December",
+   "ok": true,
+   "items": 34,
+   "error": null
+  },
+  {
+   "source": "Google News · \"Miss World\" Joheirry Mola",
+   "ok": true,
+   "items": 46,
+   "error": null
+  },
+  {
    "source": "Google News · \"Miss Grand International\" 2026",
    "ok": true,
-   "items": 68,
+   "items": 100,
    "error": null
   },
   {
@@ -111,9 +111,9 @@
   },
   {
    "source": "Google News · beauty pageant",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "YouTube oficial search:Miss Universe official|miss universe",
@@ -172,7 +172,7 @@
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 13,
+   "items": 14,
    "error": null
   },
   {
@@ -184,7 +184,7 @@
   {
    "source": "YouTube búsqueda · Miss Universe 2026 national costume",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null
   },
   {
@@ -274,7 +274,7 @@
   {
    "source": "Imágenes por evento (Bing Imágenes / Commons)",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "error": null
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1188,
+ "new_items": 1309,
  "total_items": 900
 }
