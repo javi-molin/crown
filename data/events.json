@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T01:06:44.455510+00:00",
- "count": 26,
+ "updated": "2026-12-01T01:14:45.229525+00:00",
+ "count": 28,
  "events": [
   {
    "key": "agenda:me:final-hora-por-confirmar",
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-01T01:06:44.455510+00:00",
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-01T01:06:44.455510+00:00",
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-01T01:06:44.455510+00:00",
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -348,6 +348,97 @@
    "score": 9
   },
   {
+   "key": "t:mu:Gala / cena:2026-11-30",
+   "id": "t-mu-gala-cena-2026-11-30-9be8f",
+   "name": "Gala / cena · 30–2 nov",
+   "contest": "mu",
+   "kind": "detectado",
+   "labels": [
+    "Gala / cena"
+   ],
+   "desc": null,
+   "refs": [],
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
+   "start": "2026-11-30T01:00:00+00:00",
+   "last_activity": "2026-11-30T22:00:57+00:00",
+   "item_ids": [
+    "e256c33b5af509",
+    "341167f9b3f684",
+    "445d87739c19ba"
+   ],
+   "sources": [
+    "Diario Primicia",
+    "El Universo",
+    "Los Tiempos"
+   ],
+   "n_items": 3,
+   "n_sources": 3,
+   "videos": [],
+   "views_total": 0,
+   "images": [
+    {
+     "url": "http://www.bing.com/th?id=ONUT.b9xknI5hvGTb0jTCEJl4DQ&pid=News",
+     "page": "https://primicia.com.ve/placeres/clara-vegas-sera-homenajeada-durante-la-gala-del-miss-venezuela/",
+     "via": "Bing (miniatura)",
+     "credit": "Diario Primicia"
+    }
+   ],
+   "social_urls": [],
+   "image_query": "Miss Universe 2026 gala dinner",
+   "extra_images": [],
+   "extra_at": "2026-12-01T01:14:45.229525+00:00",
+   "social": [],
+   "social_totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "score": 9
+  },
+  {
+   "key": "t:mu:Talento / reto:2026-11-30",
+   "id": "t-mu-talento-reto-2026-11-30-c2f45",
+   "name": "Talento / reto · 30–2 nov",
+   "contest": "mu",
+   "kind": "detectado",
+   "labels": [
+    "Talento / reto"
+   ],
+   "desc": null,
+   "refs": [],
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
+   "start": "2026-11-30T12:58:44+00:00",
+   "last_activity": "2026-11-30T22:00:57+00:00",
+   "item_ids": [
+    "e256c33b5af509",
+    "9abc78ecf91a81",
+    "571b2b0e7a92f1"
+   ],
+   "sources": [
+    "Ecuavisa",
+    "Los Tiempos",
+    "When In Manila"
+   ],
+   "n_items": 3,
+   "n_sources": 3,
+   "videos": [],
+   "views_total": 0,
+   "images": [],
+   "social_urls": [],
+   "image_query": "Miss Universe 2026 challenge",
+   "extra_images": [],
+   "extra_at": "2026-12-01T01:14:45.229525+00:00",
+   "social": [],
+   "social_totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "score": 9
+  },
+  {
    "key": "seed:mi-natcos",
    "id": "mi-natcos",
    "name": "Miss International · Trajes típicos",
@@ -379,7 +470,7 @@
      "vid": "9rcigVd-bBQ",
      "title": "LONG VERSION: The National Costume Show | Miss International 2026 in Yamanashi",
      "channel": "Miss International",
-     "views": 519,
+     "views": 533,
      "likes": 11,
      "published": "2026-11-30T21:01:50+00:00",
      "official": true
@@ -394,7 +485,7 @@
      "official": true
     }
    ],
-   "views_total": 577,
+   "views_total": 591,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/9rcigVd-bBQ/maxresdefault.jpg",
@@ -1071,9 +1162,25 @@
    ],
    "n_items": 4,
    "n_sources": 3,
-   "videos": [],
-   "views_total": 0,
+   "videos": [
+    {
+     "vid": "XCtbtzp-L9Y",
+     "title": "Top 15 MOST VOTED National Costumes | Miss Universe 2026  VOTE NOW!",
+     "channel": "The Filmy Folk",
+     "views": 3347,
+     "ago": "hace 6 días",
+     "official": false
+    }
+   ],
+   "views_total": 3347,
    "images": [
+    {
+     "url": "https://i.ytimg.com/vi/XCtbtzp-L9Y/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/XCtbtzp-L9Y/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=XCtbtzp-L9Y",
+     "via": "YouTube (miniatura)",
+     "credit": "The Filmy Folk"
+    },
     {
      "url": "https://www.metroecuador.com.ec/resizer/v2/MPRA2RRAHRA55NYVMLMWIZGDUA.png?smart=true&auth=527cecb491b4bf498a632486f58219f47ebc72419534a3c0b1ba24f4b1397ca6&width=1200&height=630",
      "page": "https://www.metroecuador.com.ec/entretenimiento/2026/11/29/mara-topic-avanza-al-top-30-de-un-nuevo-desafio-del-miss-grand-all-stars-2026/",
@@ -1371,13 +1478,13 @@
      "vid": "2QjBQtun9L0",
      "title": "𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐀𝐥𝐥 𝐓𝐡𝐞 𝐒𝐭𝐚𝐫𝐬 & 𝐒𝐚𝐬𝐡𝐢𝐧𝐠 𝐂𝐞𝐫𝐞𝐦𝐨𝐧𝐲 - MGI All Stars (2nd Edition)",
      "channel": "GrandTV",
-     "views": 718945,
-     "likes": 8900,
+     "views": 719073,
+     "likes": 8902,
      "published": "2026-11-29T14:38:22+00:00",
      "official": true
     }
    ],
-   "views_total": 718945,
+   "views_total": 719073,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/2QjBQtun9L0/maxresdefault.jpg",
@@ -1825,13 +1932,13 @@
      "vid": "Y_EZUBQ_iDA",
      "title": "SWIMSUIT COMPETITION | Miss Universe 2026",
      "channel": "Miss Universe",
-     "views": 44271,
+     "views": 44287,
      "likes": 0,
      "published": "2026-11-27T05:38:55+00:00",
      "official": true
     }
    ],
-   "views_total": 44271,
+   "views_total": 44287,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/Y_EZUBQ_iDA/maxresdefault.jpg",
@@ -2234,13 +2341,13 @@
      "vid": "Y_EZUBQ_iDA",
      "title": "SWIMSUIT COMPETITION | Miss Universe 2026",
      "channel": "Miss Universe",
-     "views": 44271,
+     "views": 44287,
      "likes": 0,
      "published": "2026-11-27T05:38:55+00:00",
      "official": true
     }
    ],
-   "views_total": 44271,
+   "views_total": 44287,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/Y_EZUBQ_iDA/maxresdefault.jpg",
@@ -3040,20 +3147,19 @@
    "desc": null,
    "refs": [],
    "first_seen": "2026-11-25T16:39:06.733095+00:00",
-   "start": "2026-11-26T14:15:32+00:00",
+   "start": "2026-11-26T14:23:00+00:00",
    "last_activity": "2026-11-26T20:03:26+00:00",
    "item_ids": [
     "b24a5904924dab",
     "94505b8ab00004",
-    "c9056835b6f09e",
-    "f318ee160ca184"
+    "c9056835b6f09e"
    ],
    "sources": [
     "Diario Primicia",
     "Instagram",
     "Publimetro"
    ],
-   "n_items": 4,
+   "n_items": 3,
    "n_sources": 3,
    "videos": [],
    "views_total": 0,
@@ -3287,7 +3393,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 10
+   "score": 9
   },
   {
    "key": "t:mu:Campaña / marca:2026-11-24",
@@ -3308,8 +3414,7 @@
     "66aefb8bebb37e",
     "f0f09f5f34fe4b",
     "c89dc56f8cddbf",
-    "d6a8a29bb1055d",
-    "4607b8692225cb"
+    "d6a8a29bb1055d"
    ],
    "sources": [
     "El Dínamo",
@@ -3318,7 +3423,7 @@
     "Meganoticias",
     "TV Más"
    ],
-   "n_items": 6,
+   "n_items": 5,
    "n_sources": 5,
    "videos": [],
    "views_total": 0,
@@ -3350,7 +3455,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 16
+   "score": 15
   },
   {
    "key": "agenda:mi:final-final-gala-hora-por-confirmar",
@@ -3361,7 +3466,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-01T01:06:44.455510+00:00",
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3636,12 +3741,13 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-01T01:06:44.455510+00:00",
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
     "8dcd5c8a5e1e44",
     "289d0a9ef3a35b",
+    "e256c33b5af509",
     "65f386589529d6",
     "278dbebbbe1bf5",
     "321876b6a28446",
@@ -3689,8 +3795,7 @@
     "e1f353456d7a09",
     "791935d24f4066",
     "332475651f8247",
-    "7c3718d502cb20",
-    "f318ee160ca184"
+    "7c3718d502cb20"
    ],
    "sources": [
     "ABC News",
@@ -3713,6 +3818,7 @@
     "La Nación",
     "La Prensa Gráfica",
     "La República",
+    "Los Tiempos",
     "PRIMETIMER",
     "Radio Agricultura",
     "Revista Semana",
@@ -3733,7 +3839,7 @@
     "재경일보"
    ],
    "n_items": 51,
-   "n_sources": 38,
+   "n_sources": 39,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -3947,7 +4053,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 130
+   "score": 132
   },
   {
    "key": "agenda:mu:competencia-preliminar",
@@ -3958,7 +4064,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-01T01:06:44.455510+00:00",
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -4011,7 +4117,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-01T01:06:44.455510+00:00",
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -4264,7 +4370,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-01T01:06:44.455510+00:00",
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4495,7 +4601,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-01T01:06:44.455510+00:00",
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4544,7 +4650,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-01T01:06:44.455510+00:00",
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4593,7 +4699,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-01T01:06:44.455510+00:00",
+   "first_seen": "2026-12-01T01:14:45.229525+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
