@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T12:27:01.558585+00:00",
- "new_this_run": 1297,
+ "updated": "2026-12-01T12:35:02.157281+00:00",
+ "new_this_run": 1242,
  "count": 900,
  "items": [
   {
@@ -401,6 +401,7 @@
    "lang": "es",
    "contests": [
     "mgi",
+    "mi",
     "mu"
    ],
    "tags": [
@@ -440,6 +441,25 @@
    "query": "\"Miss Grand International\" 2026",
    "who": [],
    "first_seen": "2026-12-01T04:02:54.097578+00:00"
+  },
+  {
+   "id": "11dcf8a5d4751e",
+   "type": "news",
+   "title": "The Best New Restaurants of 2026, Ranked",
+   "summary": "This was not a year of wild culinary swings or restaurants designed to nudge diners out of their comfort zones (with one notable exception on the fringe of Williamsburg, as you’ ...",
+   "link": "https://www.grubstreet.com/article/best-new-restaurants-nyc-2026.html",
+   "direct": true,
+   "source": "Grub Street",
+   "published": "2026-12-01T04:00:00+00:00",
+   "lang": "en",
+   "contests": [
+    "me"
+   ],
+   "tags": [],
+   "thumb": "http://www.bing.com/th?id=ONUT.yFxh3IujjoXUqBEzyyg-4Q&pid=News",
+   "query": "Miss Earth 2026",
+   "who": [],
+   "first_seen": "2026-12-01T12:35:02.157281+00:00"
   },
   {
    "id": "e60153d5289743",
@@ -11064,8 +11084,18 @@
    "who": [
     {
      "contest": "mu",
+     "country": "Cuba",
+     "name": "Mia Dio"
+    },
+    {
+     "contest": "mu",
      "country": "Philippines",
      "name": "Bea Millan-Windorski"
+    },
+    {
+     "contest": "mu",
+     "country": "Bangladesh",
+     "name": "Samira Khan Mahi"
     }
    ],
    "first_seen": "2026-11-28T04:32:47.436933+00:00"
@@ -18619,6 +18649,33 @@
    "first_seen": "2026-11-29T07:37:36.142795+00:00"
   },
   {
+   "id": "368c3846970191",
+   "type": "news",
+   "title": "María Vargas habla de las indirectas que supuestamente lanzó tras su participación en Miss Universo 2026",
+   "summary": "La representante mexicana aclaró en sus redes sociales que no emitió declaraciones ni mensajes velados luego de que Puerto Rico se coronara ganadora en la edición 75 del certamen ...",
+   "link": "https://www.infobae.com/mexico/2026/11/27/maria-vargas-habla-de-las-indirectas-que-supuestamente-lanzo-tras-su-participacion-en-miss-universo-2026/",
+   "direct": true,
+   "source": "Infobae",
+   "published": "2026-11-26T17:00:00+00:00",
+   "lang": "es",
+   "contests": [
+    "mu"
+   ],
+   "tags": [
+    "resultados"
+   ],
+   "thumb": "http://www.bing.com/th?id=ONUT.ygfWaRawLIFszIa9oUdn8A&pid=News",
+   "query": "Miss Universe 2026",
+   "who": [
+    {
+     "contest": "mu",
+     "country": "Mexico",
+     "name": "María Vargas"
+    }
+   ],
+   "first_seen": "2026-12-01T12:35:02.157281+00:00"
+  },
+  {
    "id": "2a4e341019a74b",
    "type": "news",
    "title": "Khánh Như y Tuấn Ngọc, tras anunciar públicamente su relación: se animan mutuamente en Japón, radiantes tras ganar el título de cuartos finalistas.",
@@ -18659,44 +18716,6 @@
    "query": "Miss Universo favoritas",
    "who": [],
    "first_seen": "2026-11-26T16:55:41.882231+00:00"
-  },
-  {
-   "id": "b931bed536ebc2",
-   "type": "news",
-   "title": "Dominga López Miss Universo 2026",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kWWZFaXFxeTktdlVHRU9Wd3lvMnBhdDNiVUI1bS1haFBRdTdxaXowN0phWVppV2tHMnA0RHZzZUtmTEczbER1Yi1vMXR4cVdpNmZpQV9tNW1nV0RhYk1XVjBTYXMtVVczWjhKOTVjLUNPQXN3TDRFdw?oc=5",
-   "source": "Radio Agricultura",
-   "published": "2026-11-26T16:50:00+00:00",
-   "lang": "es",
-   "contests": [
-    "mu"
-   ],
-   "tags": [],
-   "query": "\"Dominga López\" Miss Universo",
-   "who": [
-    {
-     "contest": "mu",
-     "country": "Chile",
-     "name": "Dominga López"
-    }
-   ],
-   "first_seen": "2026-11-26T19:03:49.930658+00:00"
-  },
-  {
-   "id": "0ec0d5e483adf7",
-   "type": "news",
-   "title": "Miss Universo: una ex participante contó cómo es la preparación detrás del certamen",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHZ1OTBMRXlRX192TFlucXB0MDdyWUZmT3RJVjh1ek9lTU9SSklYc0FtLVFENk9SRy05eWhxVGdPS2t6TTVBcjNtQ215aWluQW01QlJIbXBPNi0zRHg0eUYzZE0zb1JJcUthRFpVX3UzRndsVFoyWW9ZS21xc3BZQVpjaXpaVUc5a0QwaVluS1NSdVRBdG5QMGNiUUxzelZsVkVRbVYxcndXUDdO?oc=5",
-   "source": "RTS Medios",
-   "published": "2026-11-26T16:45:00+00:00",
-   "lang": "es",
-   "contests": [
-    "mu"
-   ],
-   "tags": [],
-   "query": "certamen de belleza",
-   "who": [],
-   "first_seen": "2026-11-29T22:02:08.231094+00:00"
   }
  ]
 }
