@@ -1,8 +1,32 @@
 {
- "updated": "2026-12-02T17:39:51.553484+00:00",
- "new_this_run": 1149,
+ "updated": "2026-12-02T17:47:51.492605+00:00",
+ "new_this_run": 1397,
  "count": 900,
  "items": [
+  {
+   "id": "b8da4df33f0165",
+   "type": "news",
+   "title": "Del bullying a recuperar su esencia: La íntima confesión de Dominga López tras el Miss Universo",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWGxRbVFpQmFLVnF6ZGloN1p6OXlVSkdiMTNWWjFFT1hLanN0Y0ZIcXdpTTlPb21YU0xFdXR6YTROa0NNcC1zODh3MEpXMjBya1lDTFVYU3VJQnY4ZjdZMWZ0NWtYUFBHOFBQN2JQTi1XM1k3eXBQSkx2ZnZSVzRTdW1LeURLbW9MeE1WQXV0cWF0VVZ3Nng0NElpN05Za1p1b09oT0JHMDh3QnduX0FTdENCQWxzNGZ4UlZIUWlWTVVZNlppTXlMempVTURIanduNk1F?oc=5",
+   "source": "Atacama Noticias",
+   "published": "2026-12-02T17:37:20+00:00",
+   "lang": "es",
+   "contests": [
+    "mu"
+   ],
+   "tags": [
+    "polemica"
+   ],
+   "query": "\"Dominga López\" Miss Universo",
+   "who": [
+    {
+     "contest": "mu",
+     "country": "Chile",
+     "name": "Dominga López"
+    }
+   ],
+   "first_seen": "2026-12-02T17:47:51.492605+00:00"
+  },
   {
    "id": "0da456a1752e9b",
    "type": "news",
@@ -348,6 +372,35 @@
     }
    ],
    "first_seen": "2026-12-02T14:03:51.806631+00:00"
+  },
+  {
+   "id": "dfafcd8b2cec94",
+   "type": "news",
+   "title": "¿Qué dijo Miss Chile sobre Jennifer Barreto tras las críticas de un presentador?",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMVJ6S3RZaEVOaTF4bEZGUnNHLVhFeHlxZEdEaS03X0M2MTJPWGRwc01ZNl81NTJDYUVHN0NfYjdWcEVvQkRETGh2Vm8ybU16a3Nrb3oyOGpsZERUS2YyeFJrTktBU0ZWbjNBMXBNR1dGNnU0SS1WMzhqX0FidUdDRjZLckw4bTd0Qms4YVNndXdwR215TktxSEVXZ283V2JrTHFSaUZGdlZmbndHMnVPeG9Ta0N2LXgxenJWeDE5RnAwR21PQ0RaV1Nid2NfY2pJd1UzWkhLRGlZOXZlMVAwcGZUVkRKRE1zYVQxT2xwOGRLSGgy?oc=5",
+   "source": "El Vocero de Puerto Rico",
+   "published": "2026-12-02T13:43:00+00:00",
+   "lang": "es",
+   "contests": [
+    "mu"
+   ],
+   "tags": [
+    "polemica"
+   ],
+   "query": "\"Dominga López\" Miss Universo",
+   "who": [
+    {
+     "contest": "mu",
+     "country": "Chile",
+     "name": "Dominga López"
+    },
+    {
+     "contest": "mu",
+     "country": "Puerto Rico",
+     "name": "Jennifer Barreto"
+    }
+   ],
+   "first_seen": "2026-12-02T17:47:51.492605+00:00"
   },
   {
    "id": "496d8f24f50bc9",
@@ -857,6 +910,25 @@
    "query": "\"Miss Grand International\" 2026",
    "who": [],
    "first_seen": "2026-12-02T06:43:42.320058+00:00"
+  },
+  {
+   "id": "5069873b64f3cc",
+   "type": "news",
+   "title": "World remembers Warren Buffett after his death at 96",
+   "summary": "Warren Buffett’s death is drawing reaction from the business and philanthropy worlds, as well as friends and family from the Berkshire Hathaway legend’s Nebraska hometown. He died Tuesday at age 96.",
+   "link": "https://www.news-herald.com/2026/12/02/warren-buffett-tributes/",
+   "direct": true,
+   "source": "The News-Herald",
+   "published": "2026-12-02T06:06:00+00:00",
+   "lang": "en",
+   "contests": [
+    "me"
+   ],
+   "tags": [],
+   "thumb": "http://www.bing.com/th?id=ONUT.Qfb14HO8z8DKQBUJDZL7Ow&pid=News",
+   "query": "Miss Earth 2026",
+   "who": [],
+   "first_seen": "2026-12-02T17:47:51.492605+00:00"
   },
   {
    "id": "b822f51aadd23e",
@@ -18137,63 +18209,6 @@
     }
    ],
    "first_seen": "2026-11-27T20:40:38.317956+00:00"
-  },
-  {
-   "id": "2e672d5f9970ac",
-   "type": "news",
-   "title": "El mensaje de Miss Venezuela, Clara Vegas Goetz, a Jennifer Barreto tras su victoria",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ2pNUzFEdGpRRTBtVlpmWHkwQ0NpZlZGU2t2T3NDWjJaV0RsZkwzOGFJckdmOVkzRXNLY2RicFlyLVk3M1RFTnpweG93djVRX0VsM3BjTXlQOVhSZm1qTGhVYWpwY25LQWozVThQZlZSb3F3RkZfTjhHN3BxU1FuX1YycE9XSVRLWEpRb1NjQTBHVFR2cU0yYTk3SVFlbHRjTnpaS0ljV0ZwYVJ5NkpOLTNfMFpTZ2VFU1VEb3hrUHB2bzNMNmNYbmJYX2N3Wi0wZ3dibElibXVMdw?oc=5",
-   "source": "El Nuevo Día",
-   "published": "2026-11-27T20:37:00+00:00",
-   "lang": "es",
-   "contests": [],
-   "tags": [],
-   "query": "certamen de belleza",
-   "who": [
-    {
-     "contest": "mu",
-     "country": "Puerto Rico",
-     "name": "Jennifer Barreto"
-    },
-    {
-     "contest": "mu",
-     "country": "Venezuela",
-     "name": "Clara Vegas"
-    }
-   ],
-   "first_seen": "2026-11-27T20:48:37.971388+00:00"
-  },
-  {
-   "id": "6c159ad6870c74",
-   "type": "news",
-   "title": "Presentadora chilena asegura que la representante de su país al Miss Universo pudo haber llegado más lejos de no ser por Venezuela: \"Nos quitó la oportunidad\"",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPWHJnY05lZ2h6MFM5NHdIY3ExbWx0b3M4VkNaQzgwRE9FUGt2V2xlNzR0WUllVlE1NHFzcHNoVlZjQWpNa3FYb21XSDgwem84WnZkMUY1NWxkNlEwTUZwQXR1eVhESTZMODVvTllaWWc4cER1REdDRzRLZ2V6TGpuSVMxY3c4VmVOanVEd1NxSk80VWpEekt2b2NSOGlBcVBrY1ZGRkQzV3FFWWt1QUlRSEwtOHNKcXI0Wkk4NGNEaW51NnJ3SXdkdHVjcUVTeGdRQ2stYjljcnRrS1I3bG8wMzNNMHlmd3VqS3Z0a0k1WlBwbGVib0YzRGx6Q0tYV0ZuX0x6MTRQdWlkRnh6THhWWmtsQ3JwTVRZZDMzRWdpeklWYWx4YXpGZ3g5QkQtb1lRU2dz0gGzAkFVX3lxTE80UHQ2cWtHcGpyWHdibDY5RnBrNWl1TTZ5Z2VGcmFoWEdVWEFUWjlfT08xOFVoMVFVMDJ0Y0VpVVRWa3RBNldzM2x0V3VwOUlZVzdJYm9obTJQZFhGNGR1Wk9WdEVKVWU0ZnpPUEpfaDFUX21SVWxnMmJfX3A3TWcyT20xdk5kOXR6anZ4bHg0RkFmRlZmblNhZTM3VDFRd1paYTdscU1FamNsREI3ZGZVUFdqRHZLZXBlekRHc3lGckRCV0JHNE1JVkUxV0wyaE4tMGZEV21mbXBPeHJ3Y0gzRzFpZWJYb2xiSW14N0doVlVMZ295ZFFJYXEyYzlfRlZnMUgzMk1zTlZrUXVTYVVxSFhqQXhUTkF5Qko5RHkzNXFzVUVNMjZmamsxNjA4STc5ZjQ?oc=5",
-   "source": "NTN24",
-   "published": "2026-11-27T20:22:39+00:00",
-   "lang": "es",
-   "contests": [
-    "mu"
-   ],
-   "tags": [],
-   "query": "\"Miss Universo 2026\"",
-   "who": [],
-   "first_seen": "2026-11-27T20:32:37.438120+00:00"
-  },
-  {
-   "id": "62f6bf0586f4a1",
-   "type": "news",
-   "title": "Presentadora chilena asegura que la representante de su país al Miss Universo pudo haber llegado más lejos de no ser por Venezuela: \"Nos quitó la oportunidad\"",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPWHJnY05lZ2h6MFM5NHdIY3ExbWx0b3M4VkNaQzgwRE9FUGt2V2xlNzR0WUllVlE1NHFzcHNoVlZjQWpNa3FYb21XSDgwem84WnZkMUY1NWxkNlEwTUZwQXR1eVhESTZMODVvTllaWWc4cER1REdDRzRLZ2V6TGpuSVMxY3c4VmVOanVEd1NxSk80VWpEekt2b2NSOGlBcVBrY1ZGRkQzV3FFWWt1QUlRSEwtOHNKcXI0Wkk4NGNEaW51NnJ3SXdkdHVjcUVTeGdRQ2stYjljcnRrS1I3bG8wMzNNMHlmd3VqS3Z0a0k1WlBwbGVib0YzRGx6Q0tYV0ZuX0x6MTRQdWlkRnh6THhWWmtsQ3JwTVRZZDMzRWdpeklWYWx4YXpGZ3g5QkQtb1lRU2dz?oc=5",
-   "source": "NTN24",
-   "published": "2026-11-27T20:22:39+00:00",
-   "lang": "es",
-   "contests": [
-    "mu"
-   ],
-   "tags": [],
-   "query": "\"Miss Universo 2026\"",
-   "who": [],
-   "first_seen": "2026-11-28T10:57:06.552422+00:00"
   }
  ]
 }
