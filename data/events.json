@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:15:52.245008+00:00",
+ "updated": "2026-12-02T17:23:52.160296+00:00",
  "count": 33,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-02T17:15:52.245008+00:00",
+   "first_seen": "2026-12-02T17:23:52.160296+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-02T17:15:52.245008+00:00",
+   "first_seen": "2026-12-02T17:23:52.160296+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-02T17:15:52.245008+00:00",
+   "first_seen": "2026-12-02T17:23:52.160296+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -118,12 +118,14 @@
    "item_ids": [
     "e00d1190c2b5fd",
     "4040475ff028c8",
+    "adc4e651d3f998",
     "e256c33b5af509",
     "60819fd3af3a53",
     "341167f9b3f684",
     "445d87739c19ba"
    ],
    "sources": [
+    "Debate",
     "Diario Primicia",
     "El Universo",
     "Instagram",
@@ -131,16 +133,16 @@
     "NTN24",
     "lanoticiadebarinas"
    ],
-   "n_items": 6,
-   "n_sources": 6,
+   "n_items": 7,
+   "n_sources": 7,
    "videos": [],
    "views_total": 0,
    "images": [
     {
-     "url": "http://www.bing.com/th?id=ONUT.huAgbUqaTTaoj4402ads6A&pid=News",
-     "page": "https://lanoticiadebarinas.com/2026/11/clara-vegas-sera-homenajeada-en-la-gala-del-miss-universe-venezuela-2026/",
+     "url": "http://www.bing.com/th?id=ONUT.7uwyhzzYvMA-PEt-J8vwXQ&pid=News",
+     "page": "https://www.debate.com.mx/tendencias/maribel-guardia-conmueve-en-el-senado-con-su-mensaje-al-recibir-el-successful-people-awards-2026-20261202-0078.html",
      "via": "Bing (miniatura)",
-     "credit": "lanoticiadebarinas"
+     "credit": "Debate"
     },
     {
      "url": "https://coloringlib.com/es/images/imgcolor/dibujar-jonas-y-la-ballena-para-ninos-para-colorear.jpg",
@@ -351,7 +353,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 18
+   "score": 21
   },
   {
    "key": "t:me:Llegada / bienvenida:2026-11-30",
@@ -547,6 +549,110 @@
     "shares": 0
    },
    "score": 25
+  },
+  {
+   "key": "t:mu:Llegada / bienvenida:2026-11-30",
+   "id": "t-mu-llegada-bienvenida-2026-11-30-7fe09",
+   "name": "Llegada / bienvenida · 30–2 nov",
+   "contest": "mu",
+   "kind": "detectado",
+   "labels": [
+    "Llegada / bienvenida"
+   ],
+   "desc": null,
+   "refs": [],
+   "first_seen": "2026-11-30T23:30:45.101002+00:00",
+   "start": "2026-11-30T01:45:36+00:00",
+   "last_activity": "2026-12-02T08:40:00+00:00",
+   "item_ids": [
+    "adc4e651d3f998",
+    "c640f3ca862258",
+    "9cee4a1470e382",
+    "d2c8e65b572367",
+    "d0ccc832beb279"
+   ],
+   "sources": [
+    "Acento",
+    "Debate",
+    "El Nuevo Día",
+    "HOLA",
+    "Marie Claire Australia"
+   ],
+   "n_items": 5,
+   "n_sources": 5,
+   "videos": [],
+   "views_total": 0,
+   "images": [
+    {
+     "url": "http://www.bing.com/th?id=ONUT.7uwyhzzYvMA-PEt-J8vwXQ&pid=News",
+     "page": "https://www.debate.com.mx/tendencias/maribel-guardia-conmueve-en-el-senado-con-su-mensaje-al-recibir-el-successful-people-awards-2026-20261202-0078.html",
+     "via": "Bing (miniatura)",
+     "credit": "Debate"
+    },
+    {
+     "url": "https://www.elnuevodia.com/resizer/v2/4OJYL2YSXFBIBERNSIFXQVFNUQ.png?auth=48eab9aa87c60139cf91db5836df752fdac0642e3803707002be51263b412e1a&quality=75&width=1200&height=717&focal=363%2C268",
+     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
+     "via": "El Nuevo Día",
+     "credit": "El Nuevo Día"
+    },
+    {
+     "url": "https://www.elnuevodia.com/resizer/v2/https%3A%2F%2Fwww.elnuevodia.com%2Fresizer%2FTjNENgrw1thF2N_Hupijcwkd7mg%3D%2F64x64%2Fsmart%2Ffilters%3Aformat(png)%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fgfrmedia%2FU5QUXWC3F5GQDHO52UEGMBRCLU.png?auth=612970aebccaddfde29323853948a775c18b93fdc017e3b6b756c10ce3d9e1f6&quality=75&width=64&height=64&smart=true",
+     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
+     "via": "El Nuevo Día",
+     "credit": "El Nuevo Día"
+    },
+    {
+     "url": "https://www.elnuevodia.com/resizer/v2/https%3A%2F%2Fwww.elnuevodia.com%2Fresizer%2F4mXbLTlJv-irAMWRpUrH2ej66lg%3D%2F64x64%2Fsmart%2Ffilters%3Aformat(png)%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fgfrmedia%2FBG2GHDTR7FGE5IKBCZF7E76QIY.png?auth=66b804e6bebd0db39b15c761da085ecf249e8ea06ab88091e74165f94cf56b7f&quality=75&width=64&height=64&smart=true",
+     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
+     "via": "El Nuevo Día",
+     "credit": "El Nuevo Día"
+    },
+    {
+     "url": "https://www.elnuevodia.com/resizer/v2/https%3A%2F%2Fwww.elnuevodia.com%2Fresizer%2F5KPRj6kGs0ascsjCbjDAt4DSB1g%3D%2F64x64%2Fsmart%2Ffilters%3Aformat(png)%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fgfrmedia%2FXUI2FWFQK5DPXNPT6V276WHNXQ.png?auth=94eac7e8b922e5a79b71e17f170d9ab270d4ba9e200e4d55f2bd5bd126bcc8c6&quality=75&width=64&height=64&smart=true",
+     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
+     "via": "El Nuevo Día",
+     "credit": "El Nuevo Día"
+    },
+    {
+     "url": "https://www.elnuevodia.com/resizer/v2/https%3A%2F%2Fwww.elnuevodia.com%2Fresizer%2F5BXqqeN_TGhctybcV-GOrww7fZU%3D%2F64x64%2Fsmart%2Ffilters%3Aformat(png)%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fgfrmedia%2FSVA5Y6Z5CFCLDHGVHMWTLQ262Q.png?auth=652b25ed8819b7a890ee2eee9498853e3cd613c6e6f080d9bcdce2321db129cd&quality=75&width=64&height=64&smart=true",
+     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
+     "via": "El Nuevo Día",
+     "credit": "El Nuevo Día"
+    },
+    {
+     "url": "https://www.elnuevodia.com/resizer/v2/https%3A%2F%2Fwww.elnuevodia.com%2Fresizer%2FSJe-eJAn71Wngi3Y-My1JUdfpZ4%3D%2F64x64%2Fsmart%2Ffilters%3Aformat(png)%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fgfrmedia%2FXJHYFGMTXZG2XBEPXGC2KF2MFM.png?auth=c252e7a419c55b996209bd06829dcfeca5a3dbd9bc71cc8d8f5fbe6a4aa74f0f&quality=75&width=64&height=64&smart=true",
+     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
+     "via": "El Nuevo Día",
+     "credit": "El Nuevo Día"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/d0/a1/6c/d0a16c0d3c7cdb32168e600cd4f92170.jpg",
+     "page": "https://www.pinterest.com/pin/dilbert-cartoon-changes--104216178853602392/",
+     "via": "Bing Imágenes",
+     "credit": "pinterest.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.KVIW_1jugW1Qx46qL8eJNQHaFj&pid=15.1"
+    }
+   ],
+   "social_urls": [],
+   "image_query": "Miss Universe 2026 arrival welcome",
+   "extra_images": [
+    {
+     "url": "https://i.pinimg.com/736x/d0/a1/6c/d0a16c0d3c7cdb32168e600cd4f92170.jpg",
+     "page": "https://www.pinterest.com/pin/dilbert-cartoon-changes--104216178853602392/",
+     "via": "Bing Imágenes",
+     "credit": "pinterest.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.KVIW_1jugW1Qx46qL8eJNQHaFj&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-02T14:35:52.019100+00:00",
+   "social": [],
+   "social_totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "score": 15
   },
   {
    "key": "t:mgi:Talento / reto:2026-11-30",
@@ -1363,108 +1469,6 @@
    "score": 10
   },
   {
-   "key": "t:mu:Llegada / bienvenida:2026-11-30",
-   "id": "t-mu-llegada-bienvenida-2026-11-30-7fe09",
-   "name": "Llegada / bienvenida · 30–2 nov",
-   "contest": "mu",
-   "kind": "detectado",
-   "labels": [
-    "Llegada / bienvenida"
-   ],
-   "desc": null,
-   "refs": [],
-   "first_seen": "2026-11-30T23:30:45.101002+00:00",
-   "start": "2026-11-30T01:45:36+00:00",
-   "last_activity": "2026-12-01T12:04:00+00:00",
-   "item_ids": [
-    "c640f3ca862258",
-    "9cee4a1470e382",
-    "d2c8e65b572367",
-    "d0ccc832beb279"
-   ],
-   "sources": [
-    "Acento",
-    "El Nuevo Día",
-    "HOLA",
-    "Marie Claire Australia"
-   ],
-   "n_items": 4,
-   "n_sources": 4,
-   "videos": [],
-   "views_total": 0,
-   "images": [
-    {
-     "url": "https://www.elnuevodia.com/resizer/v2/4OJYL2YSXFBIBERNSIFXQVFNUQ.png?auth=48eab9aa87c60139cf91db5836df752fdac0642e3803707002be51263b412e1a&quality=75&width=1200&height=717&focal=363%2C268",
-     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
-     "via": "El Nuevo Día",
-     "credit": "El Nuevo Día"
-    },
-    {
-     "url": "https://www.elnuevodia.com/resizer/v2/https%3A%2F%2Fwww.elnuevodia.com%2Fresizer%2FTjNENgrw1thF2N_Hupijcwkd7mg%3D%2F64x64%2Fsmart%2Ffilters%3Aformat(png)%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fgfrmedia%2FU5QUXWC3F5GQDHO52UEGMBRCLU.png?auth=612970aebccaddfde29323853948a775c18b93fdc017e3b6b756c10ce3d9e1f6&quality=75&width=64&height=64&smart=true",
-     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
-     "via": "El Nuevo Día",
-     "credit": "El Nuevo Día"
-    },
-    {
-     "url": "https://www.elnuevodia.com/resizer/v2/https%3A%2F%2Fwww.elnuevodia.com%2Fresizer%2F4mXbLTlJv-irAMWRpUrH2ej66lg%3D%2F64x64%2Fsmart%2Ffilters%3Aformat(png)%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fgfrmedia%2FBG2GHDTR7FGE5IKBCZF7E76QIY.png?auth=66b804e6bebd0db39b15c761da085ecf249e8ea06ab88091e74165f94cf56b7f&quality=75&width=64&height=64&smart=true",
-     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
-     "via": "El Nuevo Día",
-     "credit": "El Nuevo Día"
-    },
-    {
-     "url": "https://www.elnuevodia.com/resizer/v2/https%3A%2F%2Fwww.elnuevodia.com%2Fresizer%2F5KPRj6kGs0ascsjCbjDAt4DSB1g%3D%2F64x64%2Fsmart%2Ffilters%3Aformat(png)%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fgfrmedia%2FXUI2FWFQK5DPXNPT6V276WHNXQ.png?auth=94eac7e8b922e5a79b71e17f170d9ab270d4ba9e200e4d55f2bd5bd126bcc8c6&quality=75&width=64&height=64&smart=true",
-     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
-     "via": "El Nuevo Día",
-     "credit": "El Nuevo Día"
-    },
-    {
-     "url": "https://www.elnuevodia.com/resizer/v2/https%3A%2F%2Fwww.elnuevodia.com%2Fresizer%2F5BXqqeN_TGhctybcV-GOrww7fZU%3D%2F64x64%2Fsmart%2Ffilters%3Aformat(png)%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fgfrmedia%2FSVA5Y6Z5CFCLDHGVHMWTLQ262Q.png?auth=652b25ed8819b7a890ee2eee9498853e3cd613c6e6f080d9bcdce2321db129cd&quality=75&width=64&height=64&smart=true",
-     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
-     "via": "El Nuevo Día",
-     "credit": "El Nuevo Día"
-    },
-    {
-     "url": "https://www.elnuevodia.com/resizer/v2/https%3A%2F%2Fwww.elnuevodia.com%2Fresizer%2FSJe-eJAn71Wngi3Y-My1JUdfpZ4%3D%2F64x64%2Fsmart%2Ffilters%3Aformat(png)%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fgfrmedia%2FXJHYFGMTXZG2XBEPXGC2KF2MFM.png?auth=c252e7a419c55b996209bd06829dcfeca5a3dbd9bc71cc8d8f5fbe6a4aa74f0f&quality=75&width=64&height=64&smart=true",
-     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
-     "via": "El Nuevo Día",
-     "credit": "El Nuevo Día"
-    },
-    {
-     "url": "http://www.bing.com/th?id=ONUT.IBf4gLZ3g54DoOB7H5LutQ&pid=News",
-     "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
-     "via": "Bing (miniatura)",
-     "credit": "El Nuevo Día"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/d0/a1/6c/d0a16c0d3c7cdb32168e600cd4f92170.jpg",
-     "page": "https://www.pinterest.com/pin/dilbert-cartoon-changes--104216178853602392/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.KVIW_1jugW1Qx46qL8eJNQHaFj&pid=15.1"
-    }
-   ],
-   "social_urls": [],
-   "image_query": "Miss Universe 2026 arrival welcome",
-   "extra_images": [
-    {
-     "url": "https://i.pinimg.com/736x/d0/a1/6c/d0a16c0d3c7cdb32168e600cd4f92170.jpg",
-     "page": "https://www.pinterest.com/pin/dilbert-cartoon-changes--104216178853602392/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.KVIW_1jugW1Qx46qL8eJNQHaFj&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-02T14:35:52.019100+00:00",
-   "social": [],
-   "social_totals": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   "score": 12
-  },
-  {
    "key": "p:hero world challenge",
    "id": "p-hero-world-challenge-24f2a",
    "name": "Hero World Challenge",
@@ -1760,13 +1764,13 @@
      "vid": "B26P7BLr87I",
      "title": "Miss Universe 2026 Jennifer Barreto continues her Tour around New York City ✨",
      "channel": "Miss Universe",
-     "views": 34161,
+     "views": 34217,
      "likes": 0,
      "published": "2026-11-30T22:24:55+00:00",
      "official": true
     }
    ],
-   "views_total": 34161,
+   "views_total": 34217,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/B26P7BLr87I/maxresdefault.jpg",
@@ -2441,7 +2445,7 @@
      "vid": "UMAkC2Bf1Rs",
      "title": "I  NATIONAL COSTUME FULL HIGHLIGHTS",
      "channel": "Miss International",
-     "views": 2794,
+     "views": 2817,
      "likes": 10,
      "published": "2026-11-30T21:04:04+00:00",
      "official": true
@@ -2456,7 +2460,7 @@
      "official": true
     }
    ],
-   "views_total": 35291,
+   "views_total": 35314,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/9rcigVd-bBQ/maxresdefault.jpg",
@@ -2848,13 +2852,13 @@
      "vid": "UMAkC2Bf1Rs",
      "title": "I  NATIONAL COSTUME FULL HIGHLIGHTS",
      "channel": "Miss International",
-     "views": 2794,
+     "views": 2817,
      "likes": 10,
      "published": "2026-11-30T21:04:04+00:00",
      "official": true
     }
    ],
-   "views_total": 2794,
+   "views_total": 2817,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/UMAkC2Bf1Rs/maxresdefault.jpg",
@@ -3718,13 +3722,13 @@
      "vid": "2QjBQtun9L0",
      "title": "𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐀𝐥𝐥 𝐓𝐡𝐞 𝐒𝐭𝐚𝐫𝐬 & 𝐒𝐚𝐬𝐡𝐢𝐧𝐠 𝐂𝐞𝐫𝐞𝐦𝐨𝐧𝐲 - MGI All Stars (2nd Edition)",
      "channel": "GrandTV",
-     "views": 771003,
+     "views": 771153,
      "likes": 9299,
      "published": "2026-11-29T14:38:22+00:00",
      "official": true
     }
    ],
-   "views_total": 771003,
+   "views_total": 771153,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/2QjBQtun9L0/maxresdefault.jpg",
@@ -4243,7 +4247,7 @@
    "desc": null,
    "refs": [],
    "first_seen": "2026-11-29T03:53:26.995200+00:00",
-   "start": "2026-11-27T20:00:00+00:00",
+   "start": "2026-11-28T00:28:54+00:00",
    "last_activity": "2026-11-29T18:06:56+00:00",
    "item_ids": [
     "e78961d76c5515",
@@ -4257,7 +4261,6 @@
     "9d8107622c1a4c",
     "51cd3d8caf7831",
     "ce330c2ad61909",
-    "1fe3015277b42a",
     "05ff2d34b08bc8"
    ],
    "sources": [
@@ -4265,15 +4268,14 @@
     "DZRH",
     "Daily Observer",
     "Diario Primicia",
-    "El Universo",
     "Facebook",
     "GMA Network",
     "Inquirer.net",
     "Mi Diario",
     "PhilNews"
    ],
-   "n_items": 13,
-   "n_sources": 10,
+   "n_items": 12,
+   "n_sources": 9,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -4486,7 +4488,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 33
+   "score": 30
   },
   {
    "key": "t:mu:Gala / cena:2026-11-27",
@@ -4500,23 +4502,20 @@
    "desc": null,
    "refs": [],
    "first_seen": "2026-12-02T00:59:32.479048+00:00",
-   "start": "2026-11-27T20:00:00+00:00",
+   "start": "2026-11-27T20:40:25+00:00",
    "last_activity": "2026-11-29T17:00:00+00:00",
    "item_ids": [
     "7c66c0ad600456",
     "292ab1702503b7",
-    "7ad5e70c05c547",
-    "401c0c09f324ca",
-    "1fe3015277b42a"
+    "7ad5e70c05c547"
    ],
    "sources": [
     "El Nacional",
     "El Universo",
-    "Instagram",
-    "La Verdad - La Verdad"
+    "Instagram"
    ],
-   "n_items": 5,
-   "n_sources": 4,
+   "n_items": 3,
+   "n_sources": 3,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -4798,7 +4797,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 13
+   "score": 9
   },
   {
    "key": "t:mu:Desfile de moda:2026-11-27",
@@ -5153,7 +5152,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-02T17:15:52.245008+00:00",
+   "first_seen": "2026-12-02T17:23:52.160296+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -5231,7 +5230,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-02T17:15:52.245008+00:00",
+   "first_seen": "2026-12-02T17:23:52.160296+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -5520,7 +5519,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-02T17:15:52.245008+00:00",
+   "first_seen": "2026-12-02T17:23:52.160296+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [],
@@ -5569,7 +5568,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-02T17:15:52.245008+00:00",
+   "first_seen": "2026-12-02T17:23:52.160296+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -5582,226 +5581,26 @@
     "f2d198bf52c265",
     "51cd3d8caf7831",
     "ce330c2ad61909",
-    "e1765bb1daef50",
-    "1fe3015277b42a"
+    "e1765bb1daef50"
    ],
    "sources": [
     "Cebu Daily News",
     "DZRH",
     "Diario Primicia",
-    "El Universo",
     "Facebook",
     "GMA Network",
     "Inquirer.net",
     "PhilNews"
    ],
-   "n_items": 11,
-   "n_sources": 8,
+   "n_items": 10,
+   "n_sources": 7,
    "videos": [],
    "views_total": 0,
-   "images": [
-    {
-     "url": "https://descargarmapas.net/mapamundi/mapamundi-continentes.png",
-     "page": "https://descargarmapas.net/mapamundi/mapamundi-continentes",
-     "via": "Bing Imágenes",
-     "credit": "descargarmapas.net",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.1DJgzGVvDyIEf6JcdJlMbQHaFu&pid=15.1"
-    },
-    {
-     "url": "https://static.vecteezy.com/system/resources/previews/002/046/888/non_2x/world-map-with-continents-names-and-oceans-free-vector.jpg",
-     "page": "https://es.vecteezy.com/arte-vectorial/2046888-mapa-del-mundo-con-continentes-nombres-y-oceanos",
-     "via": "Bing Imágenes",
-     "credit": "es.vecteezy.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.zwFFX7YUY4ijoMXFHIDxYgHaDr&pid=15.1"
-    },
-    {
-     "url": "https://images.mapsofworld.com/espanol/grandes-continentes-mapa.jpg",
-     "page": "https://snipstart.de/mapas-de-los-continentes-del-mundo-descubre-la-diversidad/",
-     "via": "Bing Imágenes",
-     "credit": "snipstart.de",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.TsqrYgCv3HCNTFwdfVFbcwHaFj&pid=15.1"
-    },
-    {
-     "url": "https://images.vexels.com/media/users/3/71348/raw/bd9e68d11a591a9a61eac5f8d07f0385-conjunto-de-mapa-del-mundo-de-5-continentes.jpg",
-     "page": "https://eds-estrich.de/mapa-mundi-continentes-mapamundi-continentes-paises-e-oceanos/",
-     "via": "Bing Imágenes",
-     "credit": "eds-estrich.de",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.r1sJiQ7rdbMXwYrdhQrURwHaEo&pid=15.1"
-    },
-    {
-     "url": "https://thumbs.dreamstime.com/z/mapa-del-mundo-de-siete-continentes-73323703.jpg",
-     "page": "https://wqvu.flashthereadies.com/mapa-separado-por-continentes-mapamundi-100-mapas-del-mundo-para-imprimir-y-descargar-gratis/",
-     "via": "Bing Imágenes",
-     "credit": "wqvu.flashthereadies.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.9vKpTdP9K0ou3TF_SuvUrwHaEN&pid=15.1"
-    },
-    {
-     "url": "https://dbdzm869oupei.cloudfront.net/img/photomural/preview/75116.png",
-     "page": "https://run.wiltonmanorsmainstreet.org/mapas-con-los-continentes-mapamundis-con-los-continentes/",
-     "via": "Bing Imágenes",
-     "credit": "run.wiltonmanorsmainstreet.org",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.nLR3gkm3sJrpWLnJkqzQyQHaFM&pid=15.1"
-    },
-    {
-     "url": "https://thumbs.dreamstime.com/z/mapa-del-mundo-dividido-en-seis-continentes-diferentes-colores-aislados-material-vectorial-211489038.jpg",
-     "page": "https://picstank.com/explore/nacionalidades-continentes-y-mapa-mundial",
-     "via": "Bing Imágenes",
-     "credit": "picstank.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.aTdknML08dJBdiJi_l2MFAHaE0&pid=15.1"
-    },
-    {
-     "url": "https://thumbs.dreamstime.com/z/continentes-del-mapa-mundo-107874533.jpg",
-     "page": "https://bethlehemforpeace.org/mapa-esquematico-del-mundo-mapa-del-mundo/",
-     "via": "Bing Imágenes",
-     "credit": "bethlehemforpeace.org",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.oSqiVsf6eoA450pprqYyLQHaEV&pid=15.1"
-    },
-    {
-     "url": "https://s1.significados.com/foto/mapamundi-continentes.jpg?class=article",
-     "page": "https://www.significados.com/mapamundi/",
-     "via": "Bing Imágenes",
-     "credit": "significados.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.ZjdyM4tdXDCrVlFgO9O6GgHaFq&pid=15.1"
-    },
-    {
-     "url": "https://s1.significados.com/foto/asia-9c.png",
-     "page": "https://socialcreeps.com/mapa-del-mundo-continentes-mapa-del-mundo-continentes-y-oceanos/",
-     "via": "Bing Imágenes",
-     "credit": "socialcreeps.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.0eFG2v2ciEyCS62ajiHTfQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://www.shutterstock.com/shutterstock/photos/2480610395/display_1500/stock-vector-map-of-the-world-with-individual-colors-for-each-continent-isolated-on-white-background-detailed-2480610395.jpg",
-     "page": "https://www.shutterstock.com/search/アジア大陸-地図",
-     "via": "Bing Imágenes",
-     "credit": "shutterstock.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.WMmE9n7Ep9PMA7YC_a2auAHaEf&pid=15.1"
-    },
-    {
-     "url": "https://2.bp.blogspot.com/-ckmD5mCkOlI/XImX4kGHk_I/AAAAAAAAD3A/Ova5kqxhUssDHLRS3gMclMTsvH929_b9wCLcBGAs/s1600/mapamundi.jpg",
-     "page": "https://fdp.aau.edu.et/ipa/mapa-mundi-dos-continentes.html",
-     "via": "Bing Imágenes",
-     "credit": "fdp.aau.edu.et",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.kSZRg5AlMH399q1s4n68LgHaEG&pid=15.1"
-    },
-    {
-     "url": "https://st2.depositphotos.com/8357330/11124/v/950/depositphotos_111242818-stock-illustration-detailed-vector-world-map-with.jpg",
-     "page": "https://utpaqp.edu.pe/search/mapa-del-mundo-por-continentes/",
-     "via": "Bing Imágenes",
-     "credit": "utpaqp.edu.pe",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.6peX0-2tI9GQlbQdytih0AHaGE&pid=15.1"
-    },
-    {
-     "url": "https://thumbs.dreamstime.com/z/mapa-mundial-dividido-en-seis-continentes-cada-continente-con-diferentes-colores-ilustración-vectorial-plana-simple-163410710.jpg",
-     "page": "https://es.dreamstime.com/mapa-mundial-dividido-en-seis-continentes-cada-continente-con-diferentes-colores-ilustración-vectorial-plana-simple-image163410710",
-     "via": "Bing Imágenes",
-     "credit": "es.dreamstime.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.Xq1Sb8yZdHmJ4_-ITsXmhwHaF_&pid=15.1"
-    }
-   ],
+   "images": [],
    "social_urls": [],
    "image_query": "Miss Universe 2026 Desfile de Trajes Típicos (National Costume)",
-   "extra_images": [
-    {
-     "url": "https://descargarmapas.net/mapamundi/mapamundi-continentes.png",
-     "page": "https://descargarmapas.net/mapamundi/mapamundi-continentes",
-     "via": "Bing Imágenes",
-     "credit": "descargarmapas.net",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.1DJgzGVvDyIEf6JcdJlMbQHaFu&pid=15.1"
-    },
-    {
-     "url": "https://static.vecteezy.com/system/resources/previews/002/046/888/non_2x/world-map-with-continents-names-and-oceans-free-vector.jpg",
-     "page": "https://es.vecteezy.com/arte-vectorial/2046888-mapa-del-mundo-con-continentes-nombres-y-oceanos",
-     "via": "Bing Imágenes",
-     "credit": "es.vecteezy.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.zwFFX7YUY4ijoMXFHIDxYgHaDr&pid=15.1"
-    },
-    {
-     "url": "https://images.mapsofworld.com/espanol/grandes-continentes-mapa.jpg",
-     "page": "https://snipstart.de/mapas-de-los-continentes-del-mundo-descubre-la-diversidad/",
-     "via": "Bing Imágenes",
-     "credit": "snipstart.de",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.TsqrYgCv3HCNTFwdfVFbcwHaFj&pid=15.1"
-    },
-    {
-     "url": "https://images.vexels.com/media/users/3/71348/raw/bd9e68d11a591a9a61eac5f8d07f0385-conjunto-de-mapa-del-mundo-de-5-continentes.jpg",
-     "page": "https://eds-estrich.de/mapa-mundi-continentes-mapamundi-continentes-paises-e-oceanos/",
-     "via": "Bing Imágenes",
-     "credit": "eds-estrich.de",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.r1sJiQ7rdbMXwYrdhQrURwHaEo&pid=15.1"
-    },
-    {
-     "url": "https://thumbs.dreamstime.com/z/mapa-del-mundo-de-siete-continentes-73323703.jpg",
-     "page": "https://wqvu.flashthereadies.com/mapa-separado-por-continentes-mapamundi-100-mapas-del-mundo-para-imprimir-y-descargar-gratis/",
-     "via": "Bing Imágenes",
-     "credit": "wqvu.flashthereadies.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.9vKpTdP9K0ou3TF_SuvUrwHaEN&pid=15.1"
-    },
-    {
-     "url": "https://dbdzm869oupei.cloudfront.net/img/photomural/preview/75116.png",
-     "page": "https://run.wiltonmanorsmainstreet.org/mapas-con-los-continentes-mapamundis-con-los-continentes/",
-     "via": "Bing Imágenes",
-     "credit": "run.wiltonmanorsmainstreet.org",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.nLR3gkm3sJrpWLnJkqzQyQHaFM&pid=15.1"
-    },
-    {
-     "url": "https://thumbs.dreamstime.com/z/mapa-del-mundo-dividido-en-seis-continentes-diferentes-colores-aislados-material-vectorial-211489038.jpg",
-     "page": "https://picstank.com/explore/nacionalidades-continentes-y-mapa-mundial",
-     "via": "Bing Imágenes",
-     "credit": "picstank.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.aTdknML08dJBdiJi_l2MFAHaE0&pid=15.1"
-    },
-    {
-     "url": "https://thumbs.dreamstime.com/z/continentes-del-mapa-mundo-107874533.jpg",
-     "page": "https://bethlehemforpeace.org/mapa-esquematico-del-mundo-mapa-del-mundo/",
-     "via": "Bing Imágenes",
-     "credit": "bethlehemforpeace.org",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.oSqiVsf6eoA450pprqYyLQHaEV&pid=15.1"
-    },
-    {
-     "url": "https://s1.significados.com/foto/mapamundi-continentes.jpg?class=article",
-     "page": "https://www.significados.com/mapamundi/",
-     "via": "Bing Imágenes",
-     "credit": "significados.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.ZjdyM4tdXDCrVlFgO9O6GgHaFq&pid=15.1"
-    },
-    {
-     "url": "https://s1.significados.com/foto/asia-9c.png",
-     "page": "https://socialcreeps.com/mapa-del-mundo-continentes-mapa-del-mundo-continentes-y-oceanos/",
-     "via": "Bing Imágenes",
-     "credit": "socialcreeps.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.0eFG2v2ciEyCS62ajiHTfQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://www.shutterstock.com/shutterstock/photos/2480610395/display_1500/stock-vector-map-of-the-world-with-individual-colors-for-each-continent-isolated-on-white-background-detailed-2480610395.jpg",
-     "page": "https://www.shutterstock.com/search/アジア大陸-地図",
-     "via": "Bing Imágenes",
-     "credit": "shutterstock.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.WMmE9n7Ep9PMA7YC_a2auAHaEf&pid=15.1"
-    },
-    {
-     "url": "https://2.bp.blogspot.com/-ckmD5mCkOlI/XImX4kGHk_I/AAAAAAAAD3A/Ova5kqxhUssDHLRS3gMclMTsvH929_b9wCLcBGAs/s1600/mapamundi.jpg",
-     "page": "https://fdp.aau.edu.et/ipa/mapa-mundi-dos-continentes.html",
-     "via": "Bing Imágenes",
-     "credit": "fdp.aau.edu.et",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.kSZRg5AlMH399q1s4n68LgHaEG&pid=15.1"
-    },
-    {
-     "url": "https://st2.depositphotos.com/8357330/11124/v/950/depositphotos_111242818-stock-illustration-detailed-vector-world-map-with.jpg",
-     "page": "https://utpaqp.edu.pe/search/mapa-del-mundo-por-continentes/",
-     "via": "Bing Imágenes",
-     "credit": "utpaqp.edu.pe",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.6peX0-2tI9GQlbQdytih0AHaGE&pid=15.1"
-    },
-    {
-     "url": "https://thumbs.dreamstime.com/z/mapa-mundial-dividido-en-seis-continentes-cada-continente-con-diferentes-colores-ilustración-vectorial-plana-simple-163410710.jpg",
-     "page": "https://es.dreamstime.com/mapa-mundial-dividido-en-seis-continentes-cada-continente-con-diferentes-colores-ilustración-vectorial-plana-simple-image163410710",
-     "via": "Bing Imágenes",
-     "credit": "es.dreamstime.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.Xq1Sb8yZdHmJ4_-ITsXmhwHaF_&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-02T14:19:51.751446+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-02T17:23:52.160296+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -5810,7 +5609,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 30
+   "score": 27
   },
   {
    "key": "agenda:mi:ceremonia-de-apertura",
@@ -5821,7 +5620,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-02T17:15:52.245008+00:00",
+   "first_seen": "2026-12-02T17:23:52.160296+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -6024,7 +5823,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-02T17:15:52.245008+00:00",
+   "first_seen": "2026-12-02T17:23:52.160296+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -6073,7 +5872,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-02T17:15:52.245008+00:00",
+   "first_seen": "2026-12-02T17:23:52.160296+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -6136,7 +5935,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-02T17:15:52.245008+00:00",
+   "first_seen": "2026-12-02T17:23:52.160296+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
@@ -6149,7 +5948,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Llegada de candidatas",
    "extra_images": [],
-   "extra_at": "2026-12-02T17:15:52.245008+00:00",
+   "extra_at": "2026-12-02T17:23:52.160296+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
