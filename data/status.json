@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-03T07:00:24.965087+00:00",
+ "run_at": "2026-12-03T07:08:24.925959+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -9,32 +9,32 @@
   },
   {
    "source": "Google News · \"Miss Universe 2026\"",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Google News · Miss Universo polémica",
    "ok": true,
    "items": 100,
    "error": null
   },
   {
+   "source": "Google News · Miss Universo polémica",
+   "ok": true,
+   "items": 80,
+   "error": null
+  },
+  {
    "source": "Google News · Miss Universe controversy",
    "ok": true,
-   "items": 70,
+   "items": 100,
    "error": null
   },
   {
    "source": "Google News · Miss Universo looks traje típico",
    "ok": true,
-   "items": 35,
+   "items": 77,
    "error": null
   },
   {
    "source": "Google News · Miss Universe national costume gown",
    "ok": true,
-   "items": 46,
+   "items": 100,
    "error": null
   },
   {
@@ -52,19 +52,19 @@
   {
    "source": "Google News · Miss Universo favoritas",
    "ok": true,
-   "items": 100,
+   "items": 77,
    "error": null
   },
   {
    "source": "Google News · Miss Universe hot picks",
    "ok": true,
-   "items": 86,
+   "items": 52,
    "error": null
   },
   {
    "source": "Google News · \"Miss International 2026\"",
    "ok": true,
-   "items": 77,
+   "items": 78,
    "error": null
   },
   {
@@ -88,7 +88,7 @@
   {
    "source": "Google News · \"Miss World\" Joheirry Mola",
    "ok": true,
-   "items": 100,
+   "items": 48,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "source": "Google News · \"Miss Supranational\" 2027",
    "ok": true,
-   "items": 38,
+   "items": 15,
    "error": null
   },
   {
@@ -112,7 +112,7 @@
   {
    "source": "Google News · beauty pageant",
    "ok": true,
-   "items": 99,
+   "items": 100,
    "error": null
   },
   {
@@ -159,26 +159,26 @@
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026",
-   "ok": false,
-   "items": 0,
-   "error": "sin ytInitialData"
+   "ok": true,
+   "items": 20,
+   "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Universo 2026",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null
   },
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 18,
+   "items": 19,
    "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 17,
+   "items": 16,
    "error": null
   },
   {
@@ -189,9 +189,9 @@
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026 preliminary",
-   "ok": true,
-   "items": 20,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "sin ytInitialData"
   },
   {
    "source": "Bing Noticias · Miss Universe 2026 · es-CL",
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 20,
+   "items": 21,
    "error": "76 cuentas sincronizadas en total · 44 candidatas · 90 organizaciones"
   },
   {
@@ -327,9 +327,9 @@
   },
   {
    "source": "Galería · Bing por candidata (26/711 celdas)",
-   "ok": false,
+   "ok": true,
    "items": 4,
-   "error": "Bing no entrega resultados de imágenes por candidata a los servidores de GitHub; se usan prensa, YouTube e Instagram"
+   "error": null
   },
   {
    "source": "Galería · biblioteca oficial missuniverse.com",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1098,
+ "new_items": 1161,
  "total_items": 900
 }
