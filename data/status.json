@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-03T00:44:12.013067+00:00",
+ "run_at": "2026-12-03T00:52:11.405427+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -22,19 +22,19 @@
   {
    "source": "Google News · Miss Universe controversy",
    "ok": true,
-   "items": 100,
+   "items": 80,
    "error": null
   },
   {
    "source": "Google News · Miss Universo looks traje típico",
    "ok": true,
-   "items": 76,
+   "items": 35,
    "error": null
   },
   {
    "source": "Google News · Miss Universe national costume gown",
    "ok": true,
-   "items": 100,
+   "items": 49,
    "error": null
   },
   {
@@ -58,7 +58,7 @@
   {
    "source": "Google News · Miss Universe hot picks",
    "ok": true,
-   "items": 85,
+   "items": 53,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
   {
    "source": "Google News · \"Miss Internacional 2026\"",
    "ok": true,
-   "items": 56,
+   "items": 87,
    "error": null
   },
   {
@@ -88,7 +88,7 @@
   {
    "source": "Google News · \"Miss World\" Joheirry Mola",
    "ok": true,
-   "items": 100,
+   "items": 48,
    "error": null
   },
   {
@@ -166,19 +166,19 @@
   {
    "source": "YouTube búsqueda · Miss Universo 2026",
    "ok": true,
-   "items": 20,
+   "items": 18,
    "error": null
   },
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 15,
+   "items": 20,
    "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 17,
+   "items": 14,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
   {
    "source": "YouTube búsqueda · Miss Universe 2026 preliminary",
    "ok": true,
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -231,9 +231,9 @@
   },
   {
    "source": "Wikipedia · Miss_Universe_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+   "ok": true,
+   "items": 150,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_International_2026",
@@ -274,7 +274,7 @@
   {
    "source": "Imágenes por evento (Bing Imágenes / Commons)",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "error": null
   },
   {
@@ -326,7 +326,7 @@
    "error": "0 menciones revisadas en esta vuelta; 90 organizaciones nacionales"
   },
   {
-   "source": "Galería · Bing por candidata (26/834 celdas)",
+   "source": "Galería · Bing por candidata (26/711 celdas)",
    "ok": false,
    "items": 4,
    "error": "Bing no entrega resultados de imágenes por candidata a los servidores de GitHub; se usan prensa, YouTube e Instagram"
@@ -358,14 +358,14 @@
   {
    "source": "Instagram · fotos y looks por candidata (filtradas)",
    "ok": true,
-   "items": 1131,
-   "error": "93 candidatas · descartadas: 947 fuera de fecha, 42 no habla de ella ni del concurso, 0 hashtag / no oficial, 39 promoción / votación / afiche"
+   "items": 1046,
+   "error": "54 candidatas · descartadas: 946 fuera de fecha, 42 no habla de ella ni del concurso, 0 hashtag / no oficial, 39 promoción / votación / afiche"
   },
   {
    "source": "Espejo de imágenes (copias propias para mostrar y descargar)",
    "ok": true,
-   "items": 6,
-   "error": "4221 imágenes en el espejo"
+   "items": 1,
+   "error": "4222 imágenes en el espejo"
   },
   {
    "source": "Retratos oficiales (fondo neutro claro, verificados por color)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1416,
+ "new_items": 1208,
  "total_items": 900
 }
