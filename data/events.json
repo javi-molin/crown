@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T20:20:52.888899+00:00",
- "count": 30,
+ "updated": "2026-12-03T20:28:52.373766+00:00",
+ "count": 29,
  "events": [
   {
    "key": "agenda:me:final-hora-por-confirmar",
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
+   "first_seen": "2026-12-03T20:28:52.373766+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
+   "first_seen": "2026-12-03T20:28:52.373766+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
+   "first_seen": "2026-12-03T20:28:52.373766+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -342,220 +342,148 @@
    "score": 8
   },
   {
-   "key": "t:me:Talento / reto:2026-12-03",
-   "id": "t-me-talento-reto-2026-12-03-d6ccd",
-   "name": "Talento / reto · 3–5 dic",
+   "key": "p:hero world challenge",
+   "id": "p-hero-world-challenge-24f2a",
+   "name": "Hero World Challenge",
    "contest": "me",
    "kind": "detectado",
    "labels": [
+    "Causa / caridad",
     "Talento / reto"
    ],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
-   "start": "2026-12-03T01:00:00+00:00",
-   "last_activity": "2026-12-03T11:30:00+00:00",
+   "first_seen": "2026-12-01T08:03:01.707106+00:00",
+   "start": "2026-11-30T10:00:00+00:00",
+   "last_activity": "2026-12-03T12:22:00+00:00",
    "item_ids": [
-    "9db3263a60f3d0",
+    "4d8aa3cc848d37",
     "87f574ab97542d",
-    "8efa28cd3f4710"
+    "747bd7ebf7ab7d",
+    "06a81b2785c8a4",
+    "bb5ab96e0772b8",
+    "9dbe155a2c6be0",
+    "68de2638fce4e9",
+    "9db3263a60f3d0",
+    "8efa28cd3f4710",
+    "7105a0ccfe98f1"
    ],
    "sources": [
+    "AOL",
+    "Cappers Picks",
+    "SportsLine",
+    "USA TODAY",
+    "UzDaily.uz",
     "Yahoo Sports",
     "Yahoo! Sports",
     "mlive"
    ],
-   "n_items": 3,
-   "n_sources": 3,
+   "n_items": 10,
+   "n_sources": 8,
    "videos": [],
    "views_total": 0,
    "images": [
     {
      "url": "https://s.yimg.com/lo/mysterio/api/011d6823f12458eb0281ba63be75af834e3d3594bbf5a72c3019992844c2e98c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcbce8f3e-6eec-4773-9f87-9c9c52ba0f71",
-     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-makes-his-return-to-the-course-after-865-day-absence-151938186.html",
-     "via": "Yahoo! Sports",
-     "credit": "Yahoo! Sports"
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
     },
     {
-     "url": "http://www.bing.com/th?id=ONUT.e3IDaazlOc9Fb3dYE9EyIQ&pid=News",
-     "page": "https://www.mlive.com/tv/2026/12/where-to-watch-tiger-woods-at-the-hero-world-challenge-for-free-today.html",
+     "url": "https://s.yimg.com/lo/mysterio/api/c47d285d54539bf8bab1f15a292cba09b8d2885fea9fe301d19a1ed4e238776c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcf946dc8-0982-4ea6-ab0d-db9971bacf35",
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/ddff9f68a73fb12e043af27a7053a01dbbd5f21232ec6079e969c56a4085d4b8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7b8f9481-7559-4ab2-9086-1d266638ec59",
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/336da6eeb4e227df58d2a3607f44999c404f995538ee7510c6687fea8c6a6dea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fbdae82bb-7449-4292-899c-21f1c4e1bc95",
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/432c50ffae0507b4724bfb4c0ccbd8fc05749d5226f94cc44581c90dacae3108/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F396df537-8f47-4723-9940-3619ed94589d",
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/634b38c5683d5749ccd22ccb5b5720592e153ca6eb01c0c6785442e4ec6001c6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-03-at-10357-pm_8128.png",
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/22f6f7f449747b579b913a2c0801ec8cceee4725503757ab87ec17f9f42ef043/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F98fd3180-fdc4-4cb1-9131-529719fea787",
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/eb1fbe93462d80085799be2e2df546adf40e7b63ea9d2137485f3569a170802f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F771d1d1a-ad5a-4539-9a4e-85bc8cccb112",
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/83b974377b898cd44b5a0a8213d8a533bcdebfe5dc6066ec50916bc1f9404846/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F18a21ee3-597a-48ed-8ff2-9eab594a266e",
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "http://www.bing.com/th?id=ONUT.KJfjCj9FTdlNwATcHzOv_A&pid=News",
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
      "via": "Bing (miniatura)",
-     "credit": "mlive"
+     "credit": "Yahoo Sports"
     },
     {
-     "url": "https://mobiletrans.wondershare.com/images/images2023/set-up-voicemail-05.png",
-     "page": "https://mobiletrans.wondershare.com/es/iphone-tips/set-up-voicemail.html",
-     "via": "Bing Imágenes",
-     "credit": "mobiletrans.wondershare.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.kxCjk8rJiX3yvNqyyn9xswAAAA&pid=15.1"
+     "url": "https://splnhub.cbsistatic.com/i/2026/11/30/e00caae1-de6d-4fc4-8105-b67c40728315/tiger-woods-golf-imagn-images.jpg",
+     "page": "https://www.sportsline.com/golf/news/2026-hero-world-challenge-odds-picks-proven-golf-model-reveals-projected-leaderboard-tiger-woods-predictions/",
+     "via": "SportsLine",
+     "credit": "SportsLine"
     },
     {
-     "url": "https://www.clarin.com/img/2025/03/26/di3n6Yi6c_720x0__1.jpg",
-     "page": "https://www.clarin.com/tecnologia/adios-buzon-voz-podes-desactivarlo-celulares-android-iphone_0_P5JS76KUVh.html",
-     "via": "Bing Imágenes",
-     "credit": "clarin.com",
-     "alt": "https://ts4.explicit.bing.net/th?id=OIP.J__2Ckoorny4ZdgLoFIZxgHaE2&pid=15.1"
+     "url": "https://hermes.media.static.aol.com/media/2026/11/30/7ba533b7-710f-31fd-9f31-85e36b8b275d/0a73400d-25bb-4905-afc2-444c93da7965.jpg",
+     "page": "https://www.aol.com/articles/watch-2026-hero-world-challenge-180039000.html",
+     "via": "AOL",
+     "credit": "AOL"
     },
     {
-     "url": "https://www.camb.ai/_next/image?url=%2Fassets%2Ftranscription%2Fuse-podcast.jpg&w=828&q=75",
-     "page": "https://www.camb.ai/es/solutions/transcription/speech-to-text-word",
-     "via": "Bing Imágenes",
-     "credit": "camb.ai",
-     "alt": "https://ts1.mm.bing.net/th?id=OIF.RiM78HTBDzkzt1bwpnc1vg&pid=15.1"
+     "url": "https://www.uzdaily.uz/media/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp",
+     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
+     "via": "UzDaily.uz",
+     "credit": "UzDaily.uz"
     },
     {
-     "url": "https://i.ytimg.com/vi/mie_EXdalAM/maxres2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQSBQKHIwDw==&rs=AOn4CLADI5VQnHGsMU3QX3r_hM7aiWGzFA",
-     "page": "https://www.youtube.com/watch?v=mie_EXdalAM",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.np6odLtaYsPhALj56vyTIA&pid=15.1"
+     "url": "https://www.uzdaily.uz/media/filer_public_thumbnails/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp__760x507_crop_subsampling-2.webp",
+     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
+     "via": "UzDaily.uz",
+     "credit": "UzDaily.uz"
     },
     {
-     "url": "https://img.ltwebstatic.com/v4/j/spmp/2025/09/03/1d/17569143363ab4fe5a46d38f9ae4d4c31dc5ce7ee4_thumbnail_900x.webp",
-     "page": "https://es.shein.com/Outdoor-Mailbox-p-89455834.html",
-     "via": "Bing Imágenes",
-     "credit": "es.shein.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.bwo0ynQvTK8y1I4sIXDRoQ&pid=15.1"
+     "url": "https://images.media-outreach.com/release.php/Thumb/1600x1067/848283/848283-2-JPG-1600x1067.jpeg",
+     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
+     "via": "UzDaily.uz",
+     "credit": "UzDaily.uz"
     },
     {
-     "url": "https://i.ytimg.com/vi/DB5knwGMl1E/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=DB5knwGMl1E",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIF.N%2bAA1fwT3tPrB0WwoCC1Pg&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/qiJJJ109Oz8/maxres2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYNCBlKC4wDw==&rs=AOn4CLC7Bl8rJqWKcg2isLsi-eidS_LG4g",
-     "page": "https://www.youtube.com/watch?v=qiJJJ109Oz8",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.%2fAAyj3Az1R42YG0i25HFDQ&pid=15.1"
-    },
-    {
-     "url": "https://www.elconfidencialdigital.com/asset/zoomcrop,1280,720,center,center/media/elconfidencialdigital/images/2026/11/29/2026112910192662467.jpg",
-     "page": "https://www.elconfidencialdigital.com/opinion/la-voz-del-lector/servido/",
-     "via": "Bing Imágenes",
-     "credit": "elconfidencialdigital.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIF.FHgWNun7ru64r%2bYbQqzakg&pid=15.1"
-    },
-    {
-     "url": "https://www.tiktok.com/api/img/?itemId=7712249166944161076&location=0&aid=1988",
-     "page": "https://www.tiktok.com/@quepasoahi_dibujado/video/7712249166944161076",
-     "via": "Bing Imágenes",
-     "credit": "tiktok.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIF.gQMVZAiU6x5oIIJEL5S1ZQ&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/GVBs-o4QpJs/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=GVBs-o4QpJs",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIF.89VUgfLkVnEwLPWQmGRVPg&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/I719fYXy9Q8/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCAore5KIA7t8S087mh7rA8FQ1xVg",
-     "page": "https://www.youtube.com/shorts/I719fYXy9Q8",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIF.09Cd2b8HLUveEJHVhCGPww&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/QA6E5iSvBVc/maxres2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBNKE8wDw==&rs=AOn4CLDj1_hqEIq0M7lhG2De1_JeOuQ6mQ",
-     "page": "https://www.youtube.com/watch?v=QA6E5iSvBVc",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIF.6kOkxy4h6RpyQeEiNpvBQA&pid=15.1"
+     "url": "https://www.uzdaily.uz/media/filer_public_thumbnails/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp__1200x800_crop_subsampling-2.webp",
+     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
+     "via": "UzDaily.uz",
+     "credit": "UzDaily.uz"
     }
    ],
    "social_urls": [],
-   "image_query": "Miss Earth 2026 challenge",
-   "extra_images": [
-    {
-     "url": "https://mobiletrans.wondershare.com/images/images2023/set-up-voicemail-05.png",
-     "page": "https://mobiletrans.wondershare.com/es/iphone-tips/set-up-voicemail.html",
-     "via": "Bing Imágenes",
-     "credit": "mobiletrans.wondershare.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.kxCjk8rJiX3yvNqyyn9xswAAAA&pid=15.1"
-    },
-    {
-     "url": "https://www.clarin.com/img/2025/03/26/di3n6Yi6c_720x0__1.jpg",
-     "page": "https://www.clarin.com/tecnologia/adios-buzon-voz-podes-desactivarlo-celulares-android-iphone_0_P5JS76KUVh.html",
-     "via": "Bing Imágenes",
-     "credit": "clarin.com",
-     "alt": "https://ts4.explicit.bing.net/th?id=OIP.J__2Ckoorny4ZdgLoFIZxgHaE2&pid=15.1"
-    },
-    {
-     "url": "https://www.camb.ai/_next/image?url=%2Fassets%2Ftranscription%2Fuse-podcast.jpg&w=828&q=75",
-     "page": "https://www.camb.ai/es/solutions/transcription/speech-to-text-word",
-     "via": "Bing Imágenes",
-     "credit": "camb.ai",
-     "alt": "https://ts1.mm.bing.net/th?id=OIF.RiM78HTBDzkzt1bwpnc1vg&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/mie_EXdalAM/maxres2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQSBQKHIwDw==&rs=AOn4CLADI5VQnHGsMU3QX3r_hM7aiWGzFA",
-     "page": "https://www.youtube.com/watch?v=mie_EXdalAM",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.np6odLtaYsPhALj56vyTIA&pid=15.1"
-    },
-    {
-     "url": "https://img.ltwebstatic.com/v4/j/spmp/2025/09/03/1d/17569143363ab4fe5a46d38f9ae4d4c31dc5ce7ee4_thumbnail_900x.webp",
-     "page": "https://es.shein.com/Outdoor-Mailbox-p-89455834.html",
-     "via": "Bing Imágenes",
-     "credit": "es.shein.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.bwo0ynQvTK8y1I4sIXDRoQ&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/DB5knwGMl1E/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=DB5knwGMl1E",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIF.N%2bAA1fwT3tPrB0WwoCC1Pg&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/qiJJJ109Oz8/maxres2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYNCBlKC4wDw==&rs=AOn4CLC7Bl8rJqWKcg2isLsi-eidS_LG4g",
-     "page": "https://www.youtube.com/watch?v=qiJJJ109Oz8",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.%2fAAyj3Az1R42YG0i25HFDQ&pid=15.1"
-    },
-    {
-     "url": "https://www.elconfidencialdigital.com/asset/zoomcrop,1280,720,center,center/media/elconfidencialdigital/images/2026/11/29/2026112910192662467.jpg",
-     "page": "https://www.elconfidencialdigital.com/opinion/la-voz-del-lector/servido/",
-     "via": "Bing Imágenes",
-     "credit": "elconfidencialdigital.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIF.FHgWNun7ru64r%2bYbQqzakg&pid=15.1"
-    },
-    {
-     "url": "https://www.tiktok.com/api/img/?itemId=7712249166944161076&location=0&aid=1988",
-     "page": "https://www.tiktok.com/@quepasoahi_dibujado/video/7712249166944161076",
-     "via": "Bing Imágenes",
-     "credit": "tiktok.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIF.gQMVZAiU6x5oIIJEL5S1ZQ&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/GVBs-o4QpJs/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=GVBs-o4QpJs",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIF.89VUgfLkVnEwLPWQmGRVPg&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/I719fYXy9Q8/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCAore5KIA7t8S087mh7rA8FQ1xVg",
-     "page": "https://www.youtube.com/shorts/I719fYXy9Q8",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIF.09Cd2b8HLUveEJHVhCGPww&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/QA6E5iSvBVc/maxres2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBNKE8wDw==&rs=AOn4CLDj1_hqEIq0M7lhG2De1_JeOuQ6mQ",
-     "page": "https://www.youtube.com/watch?v=QA6E5iSvBVc",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIF.6kOkxy4h6RpyQeEiNpvBQA&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-03T20:20:52.888899+00:00",
+   "image_query": "Miss Earth 2026 Hero World Challenge",
+   "extra_images": [],
+   "extra_at": "2026-12-03T20:28:52.373766+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -563,7 +491,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 9
+   "score": 26
   },
   {
    "key": "t:mu:Llegada / bienvenida:2026-12-03",
@@ -637,120 +565,6 @@
    "score": 28
   },
   {
-   "key": "p:hero world challenge",
-   "id": "p-hero-world-challenge-24f2a",
-   "name": "Hero World Challenge",
-   "contest": "me",
-   "kind": "detectado",
-   "labels": [
-    "Causa / caridad",
-    "Talento / reto"
-   ],
-   "desc": null,
-   "refs": [],
-   "first_seen": "2026-12-01T08:03:01.707106+00:00",
-   "start": "2026-11-30T10:00:00+00:00",
-   "last_activity": "2026-12-03T07:38:00+00:00",
-   "item_ids": [
-    "87f574ab97542d",
-    "747bd7ebf7ab7d",
-    "06a81b2785c8a4",
-    "bb5ab96e0772b8",
-    "9dbe155a2c6be0",
-    "68de2638fce4e9",
-    "7105a0ccfe98f1"
-   ],
-   "sources": [
-    "AOL",
-    "Cappers Picks",
-    "SportsLine",
-    "USA TODAY",
-    "UzDaily.uz",
-    "Yahoo! Sports"
-   ],
-   "n_items": 7,
-   "n_sources": 6,
-   "videos": [],
-   "views_total": 0,
-   "images": [
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/011d6823f12458eb0281ba63be75af834e3d3594bbf5a72c3019992844c2e98c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcbce8f3e-6eec-4773-9f87-9c9c52ba0f71",
-     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-makes-his-return-to-the-course-after-865-day-absence-151938186.html",
-     "via": "Yahoo! Sports",
-     "credit": "Yahoo! Sports"
-    },
-    {
-     "url": "http://www.bing.com/th?id=ONUT.UGpCaBSRVJJ8hdsxYlRM7g&pid=News",
-     "page": "https://www.usatoday.com/story/sports/golf/2026/12/01/tiger-woods-hero-world-challenge-injury-update/93024012007/",
-     "via": "Bing (miniatura)",
-     "credit": "USA TODAY"
-    },
-    {
-     "url": "https://splnhub.cbsistatic.com/i/2026/11/30/e00caae1-de6d-4fc4-8105-b67c40728315/tiger-woods-golf-imagn-images.jpg",
-     "page": "https://www.sportsline.com/golf/news/2026-hero-world-challenge-odds-picks-proven-golf-model-reveals-projected-leaderboard-tiger-woods-predictions/",
-     "via": "SportsLine",
-     "credit": "SportsLine"
-    },
-    {
-     "url": "https://hermes.media.static.aol.com/media/2026/11/30/7ba533b7-710f-31fd-9f31-85e36b8b275d/0a73400d-25bb-4905-afc2-444c93da7965.jpg",
-     "page": "https://www.aol.com/articles/watch-2026-hero-world-challenge-180039000.html",
-     "via": "AOL",
-     "credit": "AOL"
-    },
-    {
-     "url": "https://www.uzdaily.uz/media/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp",
-     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
-     "via": "UzDaily.uz",
-     "credit": "UzDaily.uz"
-    },
-    {
-     "url": "https://www.uzdaily.uz/media/filer_public_thumbnails/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp__760x507_crop_subsampling-2.webp",
-     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
-     "via": "UzDaily.uz",
-     "credit": "UzDaily.uz"
-    },
-    {
-     "url": "https://images.media-outreach.com/release.php/Thumb/1600x1067/848283/848283-2-JPG-1600x1067.jpeg",
-     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
-     "via": "UzDaily.uz",
-     "credit": "UzDaily.uz"
-    },
-    {
-     "url": "https://www.uzdaily.uz/media/filer_public_thumbnails/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp__1200x800_crop_subsampling-2.webp",
-     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
-     "via": "UzDaily.uz",
-     "credit": "UzDaily.uz"
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E03AQEOHBygQ3DJ6g/profile-displayphoto-scale_200_200/B4EZsjFMP1JgAY-/0/1765820122477?e=2147483647&v=beta&t=3nEVs8HGR3IvJQLYSL5fbz7gzImQShLuFKCxVxJyXEo",
-     "page": "https://www.linkedin.com/in/ryan-downing-mba-607863183",
-     "via": "Bing Imágenes",
-     "credit": "linkedin.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.iVLvcdNJN5BSk6DmwtUPnAAAAA&pid=15.1"
-    }
-   ],
-   "social_urls": [],
-   "image_query": "Miss Earth 2026 Hero World Challenge",
-   "extra_images": [
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E03AQEOHBygQ3DJ6g/profile-displayphoto-scale_200_200/B4EZsjFMP1JgAY-/0/1765820122477?e=2147483647&v=beta&t=3nEVs8HGR3IvJQLYSL5fbz7gzImQShLuFKCxVxJyXEo",
-     "page": "https://www.linkedin.com/in/ryan-downing-mba-607863183",
-     "via": "Bing Imágenes",
-     "credit": "linkedin.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.iVLvcdNJN5BSk6DmwtUPnAAAAA&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-03T17:24:52.691108+00:00",
-   "social": [],
-   "social_totals": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   "score": 19
-  },
-  {
    "key": "t:mu:Tour / visita:2026-11-30",
    "id": "t-mu-tour-visita-2026-11-30-a5f1b",
    "name": "Tour / visita · 30–2 nov",
@@ -791,13 +605,13 @@
      "vid": "B26P7BLr87I",
      "title": "Miss Universe 2026 Jennifer Barreto continues her Tour around New York City ✨",
      "channel": "Miss Universe",
-     "views": 40176,
+     "views": 40164,
      "likes": 0,
      "published": "2026-11-30T22:24:55+00:00",
      "official": true
     }
    ],
-   "views_total": 40176,
+   "views_total": 40164,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/B26P7BLr87I/maxresdefault.jpg",
@@ -1027,13 +841,13 @@
      "vid": "LScVbxLbZWs",
      "title": "LIVE: Miss Universe’s Welcome Home Caravan in Puerto Rico 👑🇵🇷 (Spanish Audio)",
      "channel": "Miss Universe",
-     "views": 7698,
+     "views": 7690,
      "likes": 0,
      "published": "2026-12-02T21:38:02+00:00",
      "official": true
     }
    ],
-   "views_total": 27823,
+   "views_total": 27815,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/LScVbxLbZWs/maxresdefault.jpg",
@@ -1180,12 +994,209 @@
      "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
      "via": "El Nuevo Día",
      "credit": "El Nuevo Día"
+    },
+    {
+     "url": "https://i.pcmag.com/imagery/articles/02oPHs6dzNDeXsnOrRSEOag-7.png",
+     "page": "https://renosbestrock.com/bing-フィルター-セーフティサーチ設定-bing/",
+     "via": "Bing Imágenes",
+     "credit": "renosbestrock.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.5qKzwXN5CjzTDv3zyl-zqgHaEa&pid=15.1"
+    },
+    {
+     "url": "https://image.moge.ai/screen/impossible-images.jpg",
+     "page": "https://moge.ai/product/impossible-images",
+     "via": "Bing Imágenes",
+     "credit": "moge.ai",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.DqTHvgNdFaQKka6gjSRiagHaEK&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/236047/pexels-photo-236047.jpeg?cs=srgb&dl=landscape-nature-sky-236047.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/natural/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.G37tgeQqSNt7v2oPfj9ltQHaE7&pid=15.1"
+    },
+    {
+     "url": "https://toolerific.ai/screenshots/hidden-images.vercel.app.jpg",
+     "page": "https://toolerific.ai/ai-tools/sites/hidden-images-vercel-app",
+     "via": "Bing Imágenes",
+     "credit": "toolerific.ai",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.q5WiMbdYHfsx5WLabPx2swHaEK&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/247478/pexels-photo-247478.jpeg?cs=srgb&dl=clouds-cloudy-conifers-247478.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/landscape/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.MInViflWTn0CIsOU3esbLwHaE5&pid=15.1"
+    },
+    {
+     "url": "https://statics.topai.tools/img/tools/impossible-images.webp",
+     "page": "https://topai.tools/t/impossible-images",
+     "via": "Bing Imágenes",
+     "credit": "topai.tools",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.ZtyZZyPOVk06wIpDbhqWdQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/6348018/pexels-photo-6348018.jpeg?cs=srgb&dl=pexels-quang-nguyen-vinh-222549-6348018.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/waterfall high resolution/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.0JbZkj5mDd4eiI6qAkUebQHaE8&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/30994370/pexels-photo-30994370.jpeg?cs=srgb&dl=pexels-optical-chemist-340351297-30994370.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/nature background images/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.hXWwNOQw15ZVWKlMs-xv0wAAAA&pid=15.1"
+    },
+    {
+     "url": "https://assets.website-files.com/604fd3a255d3156be192bdbd/6438e04d9958789c337177a9_How to Use Bing AI Image Creator on the Web, Android and iOS Devices for Free  Guide.jpg",
+     "page": "https://bc.classicjapcycles.com/bing-ai-photos-online-ai-photo-enhancer/",
+     "via": "Bing Imágenes",
+     "credit": "bc.classicjapcycles.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.3oHXA_yO4Xv5ugapMGnaTgHaE_&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg?cs=srgb&dl=cascade-clouds-cool-wallpaper-210186.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/nature%20wallpaper/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.JPogPMSOOv8g9WJdtLUluAHaEe&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/31256342/pexels-photo-31256342.jpeg?cs=srgb&dl=pexels-optical-chemist-340351297-31256342.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/free jpeg images/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.VdDc3iT3PCrJnnsiThNzGgHaF_&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/31284696/pexels-photo-31284696.jpeg?cs=srgb&dl=pexels-optical-chemist-340351297-31284696.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/free images no copyright/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.ayACpdslq2Oq9hSUQnfMWQHaF1&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/2059466/pexels-photo-2059466.jpeg?cs=srgb&dl=-2059466.jpg&fm=jpg",
+     "page": "https://www.pexels.com/ja-jp/royalty-free-images/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.PikUdeXdPP5f3FAwKZYtlQHaJQ&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/459225/pexels-photo-459225.jpeg?cs=srgb&dl=daylight-environment-forest-459225.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/scenery/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.7cRYFyLoDEDh4sRtM73vvwHaDg&pid=15.1"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Universe 2026 arrival welcome",
-   "extra_images": [],
-   "extra_at": "2026-12-03T20:20:52.888899+00:00",
+   "extra_images": [
+    {
+     "url": "https://i.pcmag.com/imagery/articles/02oPHs6dzNDeXsnOrRSEOag-7.png",
+     "page": "https://renosbestrock.com/bing-フィルター-セーフティサーチ設定-bing/",
+     "via": "Bing Imágenes",
+     "credit": "renosbestrock.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.5qKzwXN5CjzTDv3zyl-zqgHaEa&pid=15.1"
+    },
+    {
+     "url": "https://image.moge.ai/screen/impossible-images.jpg",
+     "page": "https://moge.ai/product/impossible-images",
+     "via": "Bing Imágenes",
+     "credit": "moge.ai",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.DqTHvgNdFaQKka6gjSRiagHaEK&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/236047/pexels-photo-236047.jpeg?cs=srgb&dl=landscape-nature-sky-236047.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/natural/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.G37tgeQqSNt7v2oPfj9ltQHaE7&pid=15.1"
+    },
+    {
+     "url": "https://toolerific.ai/screenshots/hidden-images.vercel.app.jpg",
+     "page": "https://toolerific.ai/ai-tools/sites/hidden-images-vercel-app",
+     "via": "Bing Imágenes",
+     "credit": "toolerific.ai",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.q5WiMbdYHfsx5WLabPx2swHaEK&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/247478/pexels-photo-247478.jpeg?cs=srgb&dl=clouds-cloudy-conifers-247478.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/landscape/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.MInViflWTn0CIsOU3esbLwHaE5&pid=15.1"
+    },
+    {
+     "url": "https://statics.topai.tools/img/tools/impossible-images.webp",
+     "page": "https://topai.tools/t/impossible-images",
+     "via": "Bing Imágenes",
+     "credit": "topai.tools",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.ZtyZZyPOVk06wIpDbhqWdQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/6348018/pexels-photo-6348018.jpeg?cs=srgb&dl=pexels-quang-nguyen-vinh-222549-6348018.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/waterfall high resolution/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.0JbZkj5mDd4eiI6qAkUebQHaE8&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/30994370/pexels-photo-30994370.jpeg?cs=srgb&dl=pexels-optical-chemist-340351297-30994370.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/nature background images/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.hXWwNOQw15ZVWKlMs-xv0wAAAA&pid=15.1"
+    },
+    {
+     "url": "https://assets.website-files.com/604fd3a255d3156be192bdbd/6438e04d9958789c337177a9_How to Use Bing AI Image Creator on the Web, Android and iOS Devices for Free  Guide.jpg",
+     "page": "https://bc.classicjapcycles.com/bing-ai-photos-online-ai-photo-enhancer/",
+     "via": "Bing Imágenes",
+     "credit": "bc.classicjapcycles.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.3oHXA_yO4Xv5ugapMGnaTgHaE_&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg?cs=srgb&dl=cascade-clouds-cool-wallpaper-210186.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/nature%20wallpaper/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.JPogPMSOOv8g9WJdtLUluAHaEe&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/31256342/pexels-photo-31256342.jpeg?cs=srgb&dl=pexels-optical-chemist-340351297-31256342.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/free jpeg images/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.VdDc3iT3PCrJnnsiThNzGgHaF_&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/31284696/pexels-photo-31284696.jpeg?cs=srgb&dl=pexels-optical-chemist-340351297-31284696.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/free images no copyright/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.ayACpdslq2Oq9hSUQnfMWQHaF1&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/2059466/pexels-photo-2059466.jpeg?cs=srgb&dl=-2059466.jpg&fm=jpg",
+     "page": "https://www.pexels.com/ja-jp/royalty-free-images/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.PikUdeXdPP5f3FAwKZYtlQHaJQ&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/459225/pexels-photo-459225.jpeg?cs=srgb&dl=daylight-environment-forest-459225.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/scenery/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.7cRYFyLoDEDh4sRtM73vvwHaDg&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-03T20:28:52.373766+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1841,7 +1852,7 @@
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-03T19:24:52.645716+00:00",
+     "fetched": "2026-12-03T20:28:52.373766+00:00",
      "url": "https://www.instagram.com/p/DgcCU0jlW0O",
      "platform": "Instagram"
     }
@@ -2293,207 +2304,207 @@
      "credit": "TVN"
     },
     {
-     "url": "https://www.underratedclub.com/cdn/shop/articles/Mid_Rise_vs_High_Rise_Jeans.webp?v=1779106784",
-     "page": "https://www.underratedclub.com/blogs/our-blogs/mid-rise-vs-high-rise-jeans-what-s-the-difference",
+     "url": "https://u-mercari-images.mercdn.net/photos/m58041733575_1.jpg?width=1280&quality=75&_=1795964193",
+     "page": "https://www.mercari.com/us/item/m58041733575/",
      "via": "Bing Imágenes",
-     "credit": "underratedclub.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.apWdCVh_xZ-CC5oOwKLA7gHaEK&pid=15.1"
+     "credit": "mercari.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIF.6BNp4WSr9jpfTXEJIWIetQ&pid=15.1"
     },
     {
-     "url": "https://i.ytimg.com/vi/rwQK_r6MDvs/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=rwQK_r6MDvs",
+     "url": "https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/N/NARCISO_RODRIGUEZ/P1000211915/115545-media_1-0.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit",
+     "page": "https://www.sephora.pl/p/pure-musc-blanc---eau-de-parfum-intense-801554.html?sv1=affiliate&sv_campaign_id=479991&awc=10176_1795510409_f802423e5e1623ebfebe4f586fd0c6fc",
      "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.fgrM6kLEAlMN6-aeH8pXIwHaEK&pid=15.1"
+     "credit": "sephora.pl",
+     "alt": "https://ts1.mm.bing.net/th?id=OIF.5MxnhgcN6vQvPuzLQnQFrw&pid=15.1"
     },
     {
-     "url": "https://i.pinimg.com/736x/db/9f/01/db9f01fc33bb6c764428f3e83afb41c2.jpg",
-     "page": "https://www.pinterest.com/pin/high-rise-vs-mid-rise-jeans-which-is-best-for-your-curves-curvy-ladies-lets-talk-denim-fit-choosing-be-in-2025--1090363759785005649/",
+     "url": "https://www.narcisorodriguezparfums.com/dw/image/v2/BCMQ_PRD/on/demandware.static/-/Library-Sites-narcisorodriguez-shared-library/default/dwb445590a/collection/for-her/Ingredient-pure-musc.jpg",
+     "page": "https://www.narcisorodriguezparfums.com/en/narciso-rodriguez-for-her-pure-musc/for-her-PURE-MUSC.html",
      "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.NUsnG8VzN709XzHqgiF6cwHaHa&pid=15.1"
+     "credit": "narcisorodriguezparfums.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.HGIf_tM0-8QWoPqGnIOLeQHaEK&pid=15.1"
     },
     {
-     "url": "https://www.tiktok.com/api/img/?itemId=7530811246375881992&location=0&aid=1988",
-     "page": "https://www.tiktok.com/@meshki/video/7530811246375881992",
+     "url": "https://cdn.idealo.com/folder/Product/215539/4/215539413/s2_produktbild_max_1/narciso-rodriguez-for-her-pure-musc-geschenkset-damen.jpg",
+     "page": "https://www.idealo.at/preisvergleich/OffersOfProduct/215539413_-for-her-pure-musc-geschenkset-damen-narciso-rodriguez.html",
      "via": "Bing Imágenes",
-     "credit": "tiktok.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.JkDCJixHo3YJ4R2A2gIY2AHaNK&pid=15.1"
+     "credit": "idealo.at",
+     "alt": "https://ts1.mm.bing.net/th?id=OIF.mWTNs7SaBJnX6mql8weAig&pid=15.1"
     },
     {
-     "url": "https://www.instyle.com/thmb/Th5IDuVB-QXnU-BOKrDRq7QLLo8=/fit-in/1500x1000/filters:no_upscale():max_bytes(150000):strip_icc()/old-navy-mid-rise-twisted-seam-flare-jeans-d6082565b5384392ad2c3a0e50a70298.jpg",
-     "page": "https://www.instyle.com/jennifer-lawrence-michelle-obama-flare-jeans-12240848",
+     "url": "https://www.dpharmacy.ie/image/catalog/product/3423222163983-4-Narciso-Rodriguez-Pure-Musc-EDP-30ml-Gift-Set-_2-Piece_-dpharmacy.jpg",
+     "page": "https://www.dpharmacy.ie/narciso-rodriguez-pure-musc-edp-30ml-gift-set-2-piece",
      "via": "Bing Imágenes",
-     "credit": "instyle.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.5HPTinsX4dfC%2fPBDdXUw2A&pid=15.1"
+     "credit": "dpharmacy.ie",
+     "alt": "https://ts3.mm.bing.net/th?id=OIF.4Jt4jix08R1hzw5EWgyT%2fA&pid=15.1"
     },
     {
-     "url": "https://i.pinimg.com/originals/de/80/82/de8082a58da10f45684bd505d4c6d84a.jpg",
-     "page": "https://www.pinterest.com/pin/the-fall-denim-guide--311803974214335028/",
+     "url": "https://cdn.idealo.com/folder/Product/6451/2/6451209/s3_produktbild_gross/narciso-rodriguez-for-her-pure-musc-eau-de-parfum-100ml.jpg",
+     "page": "https://www.idealo.co.uk/list/124553567/narciso-rodriguez-musc.html",
      "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.WgIJGTQWggvA23aNgxLtbwHaDV&pid=15.1"
+     "credit": "idealo.co.uk",
+     "alt": "https://ts2.mm.bing.net/th?id=OIF.r%2fsl%2bdkslIdg%2fT0sznx4AQ&pid=15.1"
     },
     {
-     "url": "https://cdn.shopify.com/s/files/1/0332/0132/4077/files/WAISTMATCH_1_1085_FINAL.jpg?v=1770751573",
-     "page": "https://nydj.com/blogs/nydj-blog/high-rise-vs-mid-rise-jeans-finding-your-perfect-fit",
+     "url": "https://cdn.shopify.com/s/files/1/0259/7733/products/narciso-pure-musc-100ml_1024x1024.png?v=1561088246",
+     "page": "https://www.perfumenz.co.nz/products/pure-musc-by-narciso-rodriguez-100ml-edp",
      "via": "Bing Imágenes",
-     "credit": "nydj.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.s-TULmyZQaGPQIfcqZbrHQHaJi&pid=15.1"
+     "credit": "perfumenz.co.nz",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.OJ4nKLwtDOth_FJLl_BdlQHaHa&pid=15.1"
     },
     {
-     "url": "https://shunvogue.com/images/resources/what-is-difference-between-high-rise-and-mid-rise-jeans_20251227115457.webp",
-     "page": "https://shunvogue.com/article/what-is-difference-between-high-rise-and-mid-rise-jeans",
+     "url": "https://u-mercari-images.mercdn.net/photos/m58041733575_2.jpg?width=1280&quality=75&_=1795964193",
+     "page": "https://www.mercari.com/us/item/m58041733575/",
      "via": "Bing Imágenes",
-     "credit": "shunvogue.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.7M9BVFWN-M7r1iPQF_vI6AHaE6&pid=15.1"
+     "credit": "mercari.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIF.6yRPOK%2b6EKcASeuLXfYZcg&pid=15.1"
     },
     {
-     "url": "https://thumbs.dreamstime.com/b/types-jeans-waist-rise-low-mid-high-comparison-infographic-illustrates-three-main-women-ideal-tailors-fashion-387684704.jpg",
-     "page": "https://www.dreamstime.com/types-jeans-waist-rise-low-mid-high-comparison-infographic-illustrates-three-main-women-ideal-tailors-fashion-image387684704",
+     "url": "https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/N/NARCISO_RODRIGUEZ/P1000211915/115545-media_3-0.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit",
+     "page": "https://www.sephora.pl/p/pure-musc-blanc---eau-de-parfum-intense-801554.html?sv1=affiliate&sv_campaign_id=479991&awc=10176_1795510409_f802423e5e1623ebfebe4f586fd0c6fc",
      "via": "Bing Imágenes",
-     "credit": "dreamstime.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.Qp1Tsm0cf6B51ilGhNuRGwHaE2&pid=15.1"
+     "credit": "sephora.pl",
+     "alt": "https://ts1.mm.bing.net/th?id=OIF.FSEPZSB6GGuG1hUavkjz2Q&pid=15.1"
     },
     {
-     "url": "https://oldnavy.gapcanada.ca/webcontent/0052/497/552/cn52497552.jpg",
-     "page": "https://oldnavy.gapcanada.ca/browse/product.do?pid=549051003",
+     "url": "https://www.narcisorodriguezparfums.com/dw/image/v2/BCMQ_PRD/on/demandware.static/-/Sites-itemmaster_narcisorodriguez/default/dw4c2ea50b/for-her-pure-musc/narciso-rodriguez-for-her-pure-musc-eau-de-parfum-perfume-5.jpg?sw=800&sh=900&sm=fit&q=100",
+     "page": "https://www.narcisorodriguezparfums.com/en/narciso-rodriguez-for-her-pure-musc/for-her-PURE-MUSC.html",
      "via": "Bing Imágenes",
-     "credit": "oldnavy.gapcanada.ca",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.AcY8yRU9CnpCHFmEoJWsngHaJ4&pid=15.1"
+     "credit": "narcisorodriguezparfums.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.SwxDNlTCQkdJjejYyYnoUQHaGl&pid=15.1"
     },
     {
-     "url": "https://shunvogue.com/images/resources/whats-the-difference-between-highrise-and-mid-rise-jeans_20251222090816.webp",
-     "page": "https://shunvogue.com/article/what-the-difference-between-highrise-and-mid-rise-jeans",
+     "url": "https://www.dpharmacy.ie/image/catalog/product/3423222163983-1-Narciso-Rodriguez-Pure-Musc-EDP-30ml-Gift-Set-(2-Piece)-dpharmacy.jpg",
+     "page": "https://www.dpharmacy.ie/narciso-rodriguez-pure-musc-edp-30ml-gift-set-2-piece",
      "via": "Bing Imágenes",
-     "credit": "shunvogue.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.MWe_RHIMtN4uhfU13uoLKwAAAA&pid=15.1"
+     "credit": "dpharmacy.ie",
+     "alt": "https://ts2.mm.bing.net/th?id=OIF.jkZS7mbsRje5IsVZjcKFUw&pid=15.1"
     },
     {
-     "url": "https://www.wtfwardrobe.com/cdn/shop/articles/High_Waist_vs_Mid_Rise_Jeans_Which_One_Is_Better.webp?v=1776490503&width=1100",
-     "page": "https://www.wtfwardrobe.com/blogs/news/ultimate-guide-to-denim-jeans-fabric-and-quality",
+     "url": "https://cdn.idealo.com/folder/Product/215539/4/215539413/s2_produktbild_max_2/narciso-rodriguez-for-her-pure-musc-geschenkset-damen.jpg",
+     "page": "https://www.idealo.at/preisvergleich/OffersOfProduct/215539413_-for-her-pure-musc-geschenkset-damen-narciso-rodriguez.html",
      "via": "Bing Imágenes",
-     "credit": "wtfwardrobe.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.5XvjeKAKvVikWQih5CipQAHaE7&pid=15.1"
+     "credit": "idealo.at",
+     "alt": "https://ts4.mm.bing.net/th?id=OIF.m1ehfSmM0mhhstX6alEaAQ&pid=15.1"
     },
     {
-     "url": "https://shunvogue.com/images/resources/which-is-better-mid-rise-or-high-rise-jeans_20251215164908.webp",
-     "page": "https://shunvogue.com/article/which-is-better-mid-rise-or-high-rise-jeans",
+     "url": "https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/N/NARCISO_RODRIGUEZ/P1000211915/115545-media_2-0.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit",
+     "page": "https://www.sephora.pl/p/pure-musc-blanc---eau-de-parfum-intense-801554.html?sv1=affiliate&sv_campaign_id=479991&awc=10176_1795510409_f802423e5e1623ebfebe4f586fd0c6fc",
      "via": "Bing Imágenes",
-     "credit": "shunvogue.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.t9D8H32KfZNniCqWL88p8gHaE6&pid=15.1"
+     "credit": "sephora.pl",
+     "alt": "https://ts1.mm.bing.net/th?id=OIF.lJRftyEszWfPl9OFYAW1Rw&pid=15.1"
     },
     {
-     "url": "https://cdn.shopify.com/s/files/1/0523/6310/0335/files/Screenshot_2023-10-26_153613_480x480.png?v=1698314803",
-     "page": "https://www.krausjeans.com/blogs/fashion-trends/what-are-high-rise-mid-rise-jeans-get-styling-tips",
+     "url": "https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/N/NARCISO_RODRIGUEZ/P1000211915/115545-media_principal-1.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit",
+     "page": "https://www.sephora.pl/p/pure-musc-blanc---eau-de-parfum-intense-801554.html?sv1=affiliate&sv_campaign_id=479991&awc=10176_1795510409_f802423e5e1623ebfebe4f586fd0c6fc",
      "via": "Bing Imágenes",
-     "credit": "krausjeans.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.KeRlXEUCSAdJ9sZ-9ny-YAAAAA&pid=15.1"
+     "credit": "sephora.pl",
+     "alt": "https://ts4.mm.bing.net/th?id=OIF.1gSEFpJ9YItzVfo5WzyeyQ&pid=15.1"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Universe 2026 charity visit",
    "extra_images": [
     {
-     "url": "https://www.underratedclub.com/cdn/shop/articles/Mid_Rise_vs_High_Rise_Jeans.webp?v=1779106784",
-     "page": "https://www.underratedclub.com/blogs/our-blogs/mid-rise-vs-high-rise-jeans-what-s-the-difference",
+     "url": "https://u-mercari-images.mercdn.net/photos/m58041733575_1.jpg?width=1280&quality=75&_=1795964193",
+     "page": "https://www.mercari.com/us/item/m58041733575/",
      "via": "Bing Imágenes",
-     "credit": "underratedclub.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.apWdCVh_xZ-CC5oOwKLA7gHaEK&pid=15.1"
+     "credit": "mercari.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIF.6BNp4WSr9jpfTXEJIWIetQ&pid=15.1"
     },
     {
-     "url": "https://i.ytimg.com/vi/rwQK_r6MDvs/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=rwQK_r6MDvs",
+     "url": "https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/N/NARCISO_RODRIGUEZ/P1000211915/115545-media_1-0.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit",
+     "page": "https://www.sephora.pl/p/pure-musc-blanc---eau-de-parfum-intense-801554.html?sv1=affiliate&sv_campaign_id=479991&awc=10176_1795510409_f802423e5e1623ebfebe4f586fd0c6fc",
      "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.fgrM6kLEAlMN6-aeH8pXIwHaEK&pid=15.1"
+     "credit": "sephora.pl",
+     "alt": "https://ts1.mm.bing.net/th?id=OIF.5MxnhgcN6vQvPuzLQnQFrw&pid=15.1"
     },
     {
-     "url": "https://i.pinimg.com/736x/db/9f/01/db9f01fc33bb6c764428f3e83afb41c2.jpg",
-     "page": "https://www.pinterest.com/pin/high-rise-vs-mid-rise-jeans-which-is-best-for-your-curves-curvy-ladies-lets-talk-denim-fit-choosing-be-in-2025--1090363759785005649/",
+     "url": "https://www.narcisorodriguezparfums.com/dw/image/v2/BCMQ_PRD/on/demandware.static/-/Library-Sites-narcisorodriguez-shared-library/default/dwb445590a/collection/for-her/Ingredient-pure-musc.jpg",
+     "page": "https://www.narcisorodriguezparfums.com/en/narciso-rodriguez-for-her-pure-musc/for-her-PURE-MUSC.html",
      "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.NUsnG8VzN709XzHqgiF6cwHaHa&pid=15.1"
+     "credit": "narcisorodriguezparfums.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.HGIf_tM0-8QWoPqGnIOLeQHaEK&pid=15.1"
     },
     {
-     "url": "https://www.tiktok.com/api/img/?itemId=7530811246375881992&location=0&aid=1988",
-     "page": "https://www.tiktok.com/@meshki/video/7530811246375881992",
+     "url": "https://cdn.idealo.com/folder/Product/215539/4/215539413/s2_produktbild_max_1/narciso-rodriguez-for-her-pure-musc-geschenkset-damen.jpg",
+     "page": "https://www.idealo.at/preisvergleich/OffersOfProduct/215539413_-for-her-pure-musc-geschenkset-damen-narciso-rodriguez.html",
      "via": "Bing Imágenes",
-     "credit": "tiktok.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.JkDCJixHo3YJ4R2A2gIY2AHaNK&pid=15.1"
+     "credit": "idealo.at",
+     "alt": "https://ts1.mm.bing.net/th?id=OIF.mWTNs7SaBJnX6mql8weAig&pid=15.1"
     },
     {
-     "url": "https://www.instyle.com/thmb/Th5IDuVB-QXnU-BOKrDRq7QLLo8=/fit-in/1500x1000/filters:no_upscale():max_bytes(150000):strip_icc()/old-navy-mid-rise-twisted-seam-flare-jeans-d6082565b5384392ad2c3a0e50a70298.jpg",
-     "page": "https://www.instyle.com/jennifer-lawrence-michelle-obama-flare-jeans-12240848",
+     "url": "https://www.dpharmacy.ie/image/catalog/product/3423222163983-4-Narciso-Rodriguez-Pure-Musc-EDP-30ml-Gift-Set-_2-Piece_-dpharmacy.jpg",
+     "page": "https://www.dpharmacy.ie/narciso-rodriguez-pure-musc-edp-30ml-gift-set-2-piece",
      "via": "Bing Imágenes",
-     "credit": "instyle.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.5HPTinsX4dfC%2fPBDdXUw2A&pid=15.1"
+     "credit": "dpharmacy.ie",
+     "alt": "https://ts3.mm.bing.net/th?id=OIF.4Jt4jix08R1hzw5EWgyT%2fA&pid=15.1"
     },
     {
-     "url": "https://i.pinimg.com/originals/de/80/82/de8082a58da10f45684bd505d4c6d84a.jpg",
-     "page": "https://www.pinterest.com/pin/the-fall-denim-guide--311803974214335028/",
+     "url": "https://cdn.idealo.com/folder/Product/6451/2/6451209/s3_produktbild_gross/narciso-rodriguez-for-her-pure-musc-eau-de-parfum-100ml.jpg",
+     "page": "https://www.idealo.co.uk/list/124553567/narciso-rodriguez-musc.html",
      "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.WgIJGTQWggvA23aNgxLtbwHaDV&pid=15.1"
+     "credit": "idealo.co.uk",
+     "alt": "https://ts2.mm.bing.net/th?id=OIF.r%2fsl%2bdkslIdg%2fT0sznx4AQ&pid=15.1"
     },
     {
-     "url": "https://cdn.shopify.com/s/files/1/0332/0132/4077/files/WAISTMATCH_1_1085_FINAL.jpg?v=1770751573",
-     "page": "https://nydj.com/blogs/nydj-blog/high-rise-vs-mid-rise-jeans-finding-your-perfect-fit",
+     "url": "https://cdn.shopify.com/s/files/1/0259/7733/products/narciso-pure-musc-100ml_1024x1024.png?v=1561088246",
+     "page": "https://www.perfumenz.co.nz/products/pure-musc-by-narciso-rodriguez-100ml-edp",
      "via": "Bing Imágenes",
-     "credit": "nydj.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.s-TULmyZQaGPQIfcqZbrHQHaJi&pid=15.1"
+     "credit": "perfumenz.co.nz",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.OJ4nKLwtDOth_FJLl_BdlQHaHa&pid=15.1"
     },
     {
-     "url": "https://shunvogue.com/images/resources/what-is-difference-between-high-rise-and-mid-rise-jeans_20251227115457.webp",
-     "page": "https://shunvogue.com/article/what-is-difference-between-high-rise-and-mid-rise-jeans",
+     "url": "https://u-mercari-images.mercdn.net/photos/m58041733575_2.jpg?width=1280&quality=75&_=1795964193",
+     "page": "https://www.mercari.com/us/item/m58041733575/",
      "via": "Bing Imágenes",
-     "credit": "shunvogue.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.7M9BVFWN-M7r1iPQF_vI6AHaE6&pid=15.1"
+     "credit": "mercari.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIF.6yRPOK%2b6EKcASeuLXfYZcg&pid=15.1"
     },
     {
-     "url": "https://thumbs.dreamstime.com/b/types-jeans-waist-rise-low-mid-high-comparison-infographic-illustrates-three-main-women-ideal-tailors-fashion-387684704.jpg",
-     "page": "https://www.dreamstime.com/types-jeans-waist-rise-low-mid-high-comparison-infographic-illustrates-three-main-women-ideal-tailors-fashion-image387684704",
+     "url": "https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/N/NARCISO_RODRIGUEZ/P1000211915/115545-media_3-0.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit",
+     "page": "https://www.sephora.pl/p/pure-musc-blanc---eau-de-parfum-intense-801554.html?sv1=affiliate&sv_campaign_id=479991&awc=10176_1795510409_f802423e5e1623ebfebe4f586fd0c6fc",
      "via": "Bing Imágenes",
-     "credit": "dreamstime.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.Qp1Tsm0cf6B51ilGhNuRGwHaE2&pid=15.1"
+     "credit": "sephora.pl",
+     "alt": "https://ts1.mm.bing.net/th?id=OIF.FSEPZSB6GGuG1hUavkjz2Q&pid=15.1"
     },
     {
-     "url": "https://oldnavy.gapcanada.ca/webcontent/0052/497/552/cn52497552.jpg",
-     "page": "https://oldnavy.gapcanada.ca/browse/product.do?pid=549051003",
+     "url": "https://www.narcisorodriguezparfums.com/dw/image/v2/BCMQ_PRD/on/demandware.static/-/Sites-itemmaster_narcisorodriguez/default/dw4c2ea50b/for-her-pure-musc/narciso-rodriguez-for-her-pure-musc-eau-de-parfum-perfume-5.jpg?sw=800&sh=900&sm=fit&q=100",
+     "page": "https://www.narcisorodriguezparfums.com/en/narciso-rodriguez-for-her-pure-musc/for-her-PURE-MUSC.html",
      "via": "Bing Imágenes",
-     "credit": "oldnavy.gapcanada.ca",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.AcY8yRU9CnpCHFmEoJWsngHaJ4&pid=15.1"
+     "credit": "narcisorodriguezparfums.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.SwxDNlTCQkdJjejYyYnoUQHaGl&pid=15.1"
     },
     {
-     "url": "https://shunvogue.com/images/resources/whats-the-difference-between-highrise-and-mid-rise-jeans_20251222090816.webp",
-     "page": "https://shunvogue.com/article/what-the-difference-between-highrise-and-mid-rise-jeans",
+     "url": "https://www.dpharmacy.ie/image/catalog/product/3423222163983-1-Narciso-Rodriguez-Pure-Musc-EDP-30ml-Gift-Set-(2-Piece)-dpharmacy.jpg",
+     "page": "https://www.dpharmacy.ie/narciso-rodriguez-pure-musc-edp-30ml-gift-set-2-piece",
      "via": "Bing Imágenes",
-     "credit": "shunvogue.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.MWe_RHIMtN4uhfU13uoLKwAAAA&pid=15.1"
+     "credit": "dpharmacy.ie",
+     "alt": "https://ts2.mm.bing.net/th?id=OIF.jkZS7mbsRje5IsVZjcKFUw&pid=15.1"
     },
     {
-     "url": "https://www.wtfwardrobe.com/cdn/shop/articles/High_Waist_vs_Mid_Rise_Jeans_Which_One_Is_Better.webp?v=1776490503&width=1100",
-     "page": "https://www.wtfwardrobe.com/blogs/news/ultimate-guide-to-denim-jeans-fabric-and-quality",
+     "url": "https://cdn.idealo.com/folder/Product/215539/4/215539413/s2_produktbild_max_2/narciso-rodriguez-for-her-pure-musc-geschenkset-damen.jpg",
+     "page": "https://www.idealo.at/preisvergleich/OffersOfProduct/215539413_-for-her-pure-musc-geschenkset-damen-narciso-rodriguez.html",
      "via": "Bing Imágenes",
-     "credit": "wtfwardrobe.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.5XvjeKAKvVikWQih5CipQAHaE7&pid=15.1"
+     "credit": "idealo.at",
+     "alt": "https://ts4.mm.bing.net/th?id=OIF.m1ehfSmM0mhhstX6alEaAQ&pid=15.1"
     },
     {
-     "url": "https://shunvogue.com/images/resources/which-is-better-mid-rise-or-high-rise-jeans_20251215164908.webp",
-     "page": "https://shunvogue.com/article/which-is-better-mid-rise-or-high-rise-jeans",
+     "url": "https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/N/NARCISO_RODRIGUEZ/P1000211915/115545-media_2-0.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit",
+     "page": "https://www.sephora.pl/p/pure-musc-blanc---eau-de-parfum-intense-801554.html?sv1=affiliate&sv_campaign_id=479991&awc=10176_1795510409_f802423e5e1623ebfebe4f586fd0c6fc",
      "via": "Bing Imágenes",
-     "credit": "shunvogue.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.t9D8H32KfZNniCqWL88p8gHaE6&pid=15.1"
+     "credit": "sephora.pl",
+     "alt": "https://ts1.mm.bing.net/th?id=OIF.lJRftyEszWfPl9OFYAW1Rw&pid=15.1"
     },
     {
-     "url": "https://cdn.shopify.com/s/files/1/0523/6310/0335/files/Screenshot_2023-10-26_153613_480x480.png?v=1698314803",
-     "page": "https://www.krausjeans.com/blogs/fashion-trends/what-are-high-rise-mid-rise-jeans-get-styling-tips",
+     "url": "https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/N/NARCISO_RODRIGUEZ/P1000211915/115545-media_principal-1.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit",
+     "page": "https://www.sephora.pl/p/pure-musc-blanc---eau-de-parfum-intense-801554.html?sv1=affiliate&sv_campaign_id=479991&awc=10176_1795510409_f802423e5e1623ebfebe4f586fd0c6fc",
      "via": "Bing Imágenes",
-     "credit": "krausjeans.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.KeRlXEUCSAdJ9sZ-9ny-YAAAAA&pid=15.1"
+     "credit": "sephora.pl",
+     "alt": "https://ts4.mm.bing.net/th?id=OIF.1gSEFpJ9YItzVfo5WzyeyQ&pid=15.1"
     }
    ],
-   "extra_at": "2026-12-03T17:24:52.691108+00:00",
+   "extra_at": "2026-12-03T20:28:52.373766+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2841,29 +2852,13 @@
    "n_sources": 3,
    "videos": [
     {
-     "vid": "bOQPhh12lBo",
-     "title": "MISS INTERNATIONAL 2026 | National Costume - Style & Creation | My Overall Scores & Results!",
-     "channel": "Hi Along",
-     "views": 26202,
-     "ago": "hace 2 sem.",
-     "official": false
-    },
-    {
      "vid": "UMAkC2Bf1Rs",
      "title": "I  NATIONAL COSTUME FULL HIGHLIGHTS",
      "channel": "Miss International",
-     "views": 5391,
+     "views": 5399,
      "likes": 15,
      "published": "2026-11-30T21:04:04+00:00",
      "official": true
-    },
-    {
-     "vid": "sBc2cmDSTWE",
-     "title": "MISS INTERNATIONAL 2026 👑 || NEXT LEVEL! 💫 THE MOST STUNNING LATINAS IN NATIONAL COSTUME 💫",
-     "channel": "SNOW SIN FILTRO",
-     "views": 4610,
-     "ago": "hace 2 sem.",
-     "official": false
     },
     {
      "vid": "9rcigVd-bBQ",
@@ -2875,7 +2870,7 @@
      "official": true
     }
    ],
-   "views_total": 38088,
+   "views_total": 7284,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/9rcigVd-bBQ/maxresdefault.jpg",
@@ -2890,20 +2885,6 @@
      "page": "https://www.youtube.com/watch?v=UMAkC2Bf1Rs",
      "via": "YouTube (miniatura)",
      "credit": "Miss International"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/bOQPhh12lBo/maxresdefault.jpg",
-     "alt": "https://i.ytimg.com/vi/bOQPhh12lBo/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=bOQPhh12lBo",
-     "via": "YouTube (miniatura)",
-     "credit": "Hi Along"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/sBc2cmDSTWE/maxresdefault.jpg",
-     "alt": "https://i.ytimg.com/vi/sBc2cmDSTWE/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=sBc2cmDSTWE",
-     "via": "YouTube (miniatura)",
-     "credit": "SNOW SIN FILTRO"
     },
     {
      "url": "https://www.hola.com/us/horizon/landscape/1200/4f086214b400-gettyimages-2306756066.jpg",
@@ -3226,7 +3207,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 14
+   "score": 13
   },
   {
    "key": "p:national costume full highlights",
@@ -3253,13 +3234,13 @@
      "vid": "UMAkC2Bf1Rs",
      "title": "I  NATIONAL COSTUME FULL HIGHLIGHTS",
      "channel": "Miss International",
-     "views": 5391,
+     "views": 5399,
      "likes": 15,
      "published": "2026-11-30T21:04:04+00:00",
      "official": true
     }
    ],
-   "views_total": 5391,
+   "views_total": 5399,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/UMAkC2Bf1Rs/maxresdefault.jpg",
@@ -4167,7 +4148,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
+   "first_seen": "2026-12-03T20:28:52.373766+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -4243,7 +4224,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
+   "first_seen": "2026-12-03T20:28:52.373766+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -4611,7 +4592,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
+   "first_seen": "2026-12-03T20:28:52.373766+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -4631,7 +4612,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Competencia Preliminar",
    "extra_images": [],
-   "extra_at": "2026-12-03T20:20:52.888899+00:00",
+   "extra_at": "2026-12-03T20:28:52.373766+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4651,7 +4632,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
+   "first_seen": "2026-12-03T20:28:52.373766+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -4704,7 +4685,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
+   "first_seen": "2026-12-03T20:28:52.373766+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4935,7 +4916,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
+   "first_seen": "2026-12-03T20:28:52.373766+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -5075,7 +5056,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
+   "first_seen": "2026-12-03T20:28:52.373766+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -5306,7 +5287,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-03T20:20:52.888899+00:00",
+   "first_seen": "2026-12-03T20:28:52.373766+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
