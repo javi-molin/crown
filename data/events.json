@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T15:41:27.687199+00:00",
- "count": 29,
+ "updated": "2026-12-04T15:49:28.170233+00:00",
+ "count": 28,
  "events": [
   {
    "key": "agenda:me:final-hora-por-confirmar",
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T15:41:27.687199+00:00",
+   "first_seen": "2026-12-04T15:49:28.170233+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T15:41:27.687199+00:00",
+   "first_seen": "2026-12-04T15:49:28.170233+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T15:41:27.687199+00:00",
+   "first_seen": "2026-12-04T15:49:28.170233+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -835,6 +835,7 @@
    "last_activity": "2026-12-04T00:54:00+00:00",
    "item_ids": [
     "e7178cbbc32db5",
+    "a98e211a3820ef",
     "047af4be20b981",
     "b4eb3097145d06",
     "99154a26102af8",
@@ -844,16 +845,23 @@
    ],
    "sources": [
     "De Último Minuto",
+    "El Diario",
     "Instagram",
     "Meridiano.net",
     "Minuto60",
     "minuto60"
    ],
-   "n_items": 7,
-   "n_sources": 5,
+   "n_items": 8,
+   "n_sources": 6,
    "videos": [],
    "views_total": 0,
    "images": [
+    {
+     "url": "http://www.bing.com/th?id=ONUT.y15x9dr30GnRaUhZhR3dXg&pid=News",
+     "page": "https://eldiario.com/2026/12/03/miss-venezuela-2026-2/",
+     "via": "Bing (miniatura)",
+     "credit": "El Diario"
+    },
     {
      "url": "https://pxcdn.meridiano.net/122026/1796350523387.jpg?&cw=1200&ch=630",
      "page": "https://meridiano.net/farandula/miss-venezuela-2026-la-elegancia-toma-el-lider-con-el-desfile-en-traje-de-gala-20261232230",
@@ -864,12 +872,6 @@
      "url": "https://pxcdn.meridiano.net/122026/1796350523387.webp?cw=1024&ch=576&extw=jpg&cq=65",
      "page": "https://meridiano.net/farandula/miss-venezuela-2026-la-elegancia-toma-el-lider-con-el-desfile-en-traje-de-gala-20261232230",
      "via": "Meridiano.net",
-     "credit": "Meridiano.net"
-    },
-    {
-     "url": "http://www.bing.com/th?id=ONUT.c_gbPWLL0XJ9ee-G9C29MQ&pid=News",
-     "page": "https://meridiano.net/farandula/miss-venezuela-2026-la-elegancia-toma-el-lider-con-el-desfile-en-traje-de-gala-20261232230",
-     "via": "Bing (miniatura)",
      "credit": "Meridiano.net"
     },
     {
@@ -932,7 +934,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 17
+   "score": 20
   },
   {
    "key": "t:me:Llegada / bienvenida:2026-12-03",
@@ -1528,13 +1530,13 @@
      "vid": "B26P7BLr87I",
      "title": "Miss Universe 2026 Jennifer Barreto continues her Tour around New York City ✨",
      "channel": "Miss Universe",
-     "views": 42305,
+     "views": 42309,
      "likes": 0,
      "published": "2026-11-30T22:24:55+00:00",
      "official": true
     }
    ],
-   "views_total": 42305,
+   "views_total": 42309,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/B26P7BLr87I/maxresdefault.jpg",
@@ -1868,12 +1870,97 @@
      "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
      "via": "El Nuevo Día",
      "credit": "El Nuevo Día"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/April_1962_-_DPLA_-_37773116064918969d104d4831460a1d.pdf/page1-960px-April_1962_-_DPLA_-_37773116064918969d104d4831460a1d.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:April_1962_-_DPLA_-_37773116064918969d104d4831460a1d.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Department of State. Agency for International Development. Office of Personnel A"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Inpursuit-johan-kylander.pdf/page1-960px-Inpursuit-johan-kylander.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Inpursuit-johan-kylander.pdf",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Johan Kylander"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Jennifer_Abreu_Mora_Barreto_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Abreu_Mora_Barreto_(cropped).jpg",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Puerto Rico Tourism Company"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Jennifer_Barreto_and_Ziedakhon_Sharipova.jpg/1920px-Jennifer_Barreto_and_Ziedakhon_Sharipova.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Barreto_and_Ziedakhon_Sharipova.jpg",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Puerto Rico Tourism Company"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_Signpost_volume_22_issue_6.pdf/page1-960px-The_Signpost_volume_22_issue_6.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Signpost_volume_22_issue_6.pdf",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "The Signpost contributors, put in print format by User:OzmoOzmo"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ziedakhon_Sharipova_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Ziedakhon_Sharipova_(cropped).jpg",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Puerto Rico Tourism Company"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Universe 2026 arrival welcome",
-   "extra_images": [],
-   "extra_at": "2026-12-04T15:41:27.687199+00:00",
+   "extra_images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/April_1962_-_DPLA_-_37773116064918969d104d4831460a1d.pdf/page1-960px-April_1962_-_DPLA_-_37773116064918969d104d4831460a1d.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:April_1962_-_DPLA_-_37773116064918969d104d4831460a1d.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Department of State. Agency for International Development. Office of Personnel A"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Inpursuit-johan-kylander.pdf/page1-960px-Inpursuit-johan-kylander.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Inpursuit-johan-kylander.pdf",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Johan Kylander"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Jennifer_Abreu_Mora_Barreto_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Abreu_Mora_Barreto_(cropped).jpg",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Puerto Rico Tourism Company"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Jennifer_Barreto_and_Ziedakhon_Sharipova.jpg/1920px-Jennifer_Barreto_and_Ziedakhon_Sharipova.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Barreto_and_Ziedakhon_Sharipova.jpg",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Puerto Rico Tourism Company"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_Signpost_volume_22_issue_6.pdf/page1-960px-The_Signpost_volume_22_issue_6.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Signpost_volume_22_issue_6.pdf",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "The Signpost contributors, put in print format by User:OzmoOzmo"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ziedakhon_Sharipova_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Ziedakhon_Sharipova_(cropped).jpg",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Puerto Rico Tourism Company"
+    }
+   ],
+   "extra_at": "2026-12-04T15:49:28.170233+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1943,11 +2030,102 @@
      "credit": "minuto60"
     },
     {
-     "url": "https://i.pinimg.com/736x/e8/24/fe/e824fe56ebf1ae4635e73592f5514e8b.jpg",
-     "page": "https://ar.pinterest.com/pin/1020135753069071582/",
+     "url": "https://i.ytimg.com/vi/XG0m5t6wX2o/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=XG0m5t6wX2o",
      "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.IOHraPIqBlWRiX54k5xWSwHaIe&pid=15.1"
+     "credit": "youtube.com",
+     "alt": "https://ts4.explicit.bing.net/th?id=OIP.tcTDVMNcobR1dPF_2oyd6gHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/a0tpCk2mXUA/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=a0tpCk2mXUA",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.H5BWxRD_9N7cR-Axwgy-SgHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/HCgtHwgMmy0/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=HCgtHwgMmy0",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.wURf-ApLRvHPV-P0Knfa8QHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/H4u51qKjOA8/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=H4u51qKjOA8",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.PZx3IVtbsyRJp_FK-CCuggHaFj&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/O-Fbl2nj66s/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWShJMA8=&rs=AOn4CLDDNWmqt0MhHI49hcG7c_0kUiJ5lA",
+     "page": "https://www.youtube.com/watch?v=O-Fbl2nj66s",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.LoKuDmdF1A2MPfgbg0CgdwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/Y82M9eHmi-0/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=Y82M9eHmi-0",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.7ZUagkQbqAw-1uxBoPSAhwHaFj&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/mFXJW-GTIlY/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgXChIMA8=&amp;rs=AOn4CLCf59o-hO-WMg_FCSd7Jym_6dopjg",
+     "page": "https://www.youtube.com/watch?v=mFXJW-GTIlY",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.uaxSf0w_VmF00cUkJfXWWwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/rRlfof6N-mQ/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEQgZSgtMA8=&rs=AOn4CLBbWHddl0zZcemCu-CgUKuFCI8Wjw",
+     "page": "https://www.youtube.com/watch?v=rRlfof6N-mQ",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP._8NEpI1oBiDaviAbyzR5uAHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/keanXNn9PpI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFMgWyhlMA8=&amp;rs=AOn4CLDhOZwu4_isvVGCIF5C7sRUdWnSSQ",
+     "page": "https://www.youtube.com/watch?v=keanXNn9PpI",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.pNfP20FILpSoZpkJNd1z1AHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/prjaaQQw748/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGDIgYChyMA8=&rs=AOn4CLD7jZpEm8n727IvkGfnr2fIm8VVNw",
+     "page": "https://www.youtube.com/watch?v=prjaaQQw748",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.LRvc7lUEfucAS4Ufj-9CwwHaFj&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/m9H8G-S57Jg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgPihwMA8=&amp;rs=AOn4CLDtY1efLByMtT3WrDgpHdaKlkZrBw",
+     "page": "https://www.youtube.com/watch?v=m9H8G-S57Jg",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.hAtkpklfm0VGwshw9kwglgHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/aE7uLl7Gwbg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgXShQMA8=&rs=AOn4CLDFdZ7CkPJxyu1hpHbyNku9KLqE4Q",
+     "page": "https://www.youtube.com/watch?v=aE7uLl7Gwbg",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.z4YmxJBKhd7873JqejZbsQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://www.101soundboards.com/storage/board_pictures/954794-leapster-low-battery-the-first-that-reverberates.jpg",
+     "page": "https://www.101soundboards.com/boards/954794-leapster-low-battery-soundboard",
+     "via": "Bing Imágenes",
+     "credit": "101soundboards.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.tFQB3HlyG5ggDG5WOnblNwHaKl&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/6euRvgnKCFo/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGEgZShTMA8=&rs=AOn4CLDBxysQvv_HNnwYoDAgs4RD6-k0fw",
+     "page": "https://www.youtube.com/watch?v=6euRvgnKCFo",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.hRT7xQ4X4EYiWP0orFLPnAHaEK&pid=15.1"
     }
    ],
    "social_urls": [
@@ -1958,14 +2136,105 @@
    "image_query": "Miss Universe 2026 gala dinner",
    "extra_images": [
     {
-     "url": "https://i.pinimg.com/736x/e8/24/fe/e824fe56ebf1ae4635e73592f5514e8b.jpg",
-     "page": "https://ar.pinterest.com/pin/1020135753069071582/",
+     "url": "https://i.ytimg.com/vi/XG0m5t6wX2o/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=XG0m5t6wX2o",
      "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.IOHraPIqBlWRiX54k5xWSwHaIe&pid=15.1"
+     "credit": "youtube.com",
+     "alt": "https://ts4.explicit.bing.net/th?id=OIP.tcTDVMNcobR1dPF_2oyd6gHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/a0tpCk2mXUA/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=a0tpCk2mXUA",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.H5BWxRD_9N7cR-Axwgy-SgHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/HCgtHwgMmy0/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=HCgtHwgMmy0",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.wURf-ApLRvHPV-P0Knfa8QHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/H4u51qKjOA8/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=H4u51qKjOA8",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.PZx3IVtbsyRJp_FK-CCuggHaFj&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/O-Fbl2nj66s/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWShJMA8=&rs=AOn4CLDDNWmqt0MhHI49hcG7c_0kUiJ5lA",
+     "page": "https://www.youtube.com/watch?v=O-Fbl2nj66s",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.LoKuDmdF1A2MPfgbg0CgdwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/Y82M9eHmi-0/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=Y82M9eHmi-0",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.7ZUagkQbqAw-1uxBoPSAhwHaFj&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/mFXJW-GTIlY/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgXChIMA8=&amp;rs=AOn4CLCf59o-hO-WMg_FCSd7Jym_6dopjg",
+     "page": "https://www.youtube.com/watch?v=mFXJW-GTIlY",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.uaxSf0w_VmF00cUkJfXWWwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/rRlfof6N-mQ/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEQgZSgtMA8=&rs=AOn4CLBbWHddl0zZcemCu-CgUKuFCI8Wjw",
+     "page": "https://www.youtube.com/watch?v=rRlfof6N-mQ",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP._8NEpI1oBiDaviAbyzR5uAHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/keanXNn9PpI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFMgWyhlMA8=&amp;rs=AOn4CLDhOZwu4_isvVGCIF5C7sRUdWnSSQ",
+     "page": "https://www.youtube.com/watch?v=keanXNn9PpI",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.pNfP20FILpSoZpkJNd1z1AHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/prjaaQQw748/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGDIgYChyMA8=&rs=AOn4CLD7jZpEm8n727IvkGfnr2fIm8VVNw",
+     "page": "https://www.youtube.com/watch?v=prjaaQQw748",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.LRvc7lUEfucAS4Ufj-9CwwHaFj&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/m9H8G-S57Jg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgPihwMA8=&amp;rs=AOn4CLDtY1efLByMtT3WrDgpHdaKlkZrBw",
+     "page": "https://www.youtube.com/watch?v=m9H8G-S57Jg",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.hAtkpklfm0VGwshw9kwglgHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/aE7uLl7Gwbg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgXShQMA8=&rs=AOn4CLDFdZ7CkPJxyu1hpHbyNku9KLqE4Q",
+     "page": "https://www.youtube.com/watch?v=aE7uLl7Gwbg",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.z4YmxJBKhd7873JqejZbsQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://www.101soundboards.com/storage/board_pictures/954794-leapster-low-battery-the-first-that-reverberates.jpg",
+     "page": "https://www.101soundboards.com/boards/954794-leapster-low-battery-soundboard",
+     "via": "Bing Imágenes",
+     "credit": "101soundboards.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.tFQB3HlyG5ggDG5WOnblNwHaKl&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/6euRvgnKCFo/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGEgZShTMA8=&rs=AOn4CLDBxysQvv_HNnwYoDAgs4RD6-k0fw",
+     "page": "https://www.youtube.com/watch?v=6euRvgnKCFo",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.hRT7xQ4X4EYiWP0orFLPnAHaEK&pid=15.1"
     }
    ],
-   "extra_at": "2026-12-04T12:45:26.731273+00:00",
+   "extra_at": "2026-12-04T15:49:28.170233+00:00",
    "social": [
     {
      "fetched": "2026-12-04T15:25:26.818050+00:00",
@@ -2509,7 +2778,7 @@
    "extra_at": "2026-12-04T15:33:27.378168+00:00",
    "social": [
     {
-     "fetched": "2026-12-04T14:45:27.142978+00:00",
+     "fetched": "2026-12-04T15:49:28.170233+00:00",
      "url": "https://www.instagram.com/p/DgJ1eXshQn7",
      "platform": "Instagram"
     }
@@ -3300,25 +3569,25 @@
      "credit": "TVN"
     },
     {
-     "url": "https://i.pinimg.com/originals/03/ff/f1/03fff19d7a7ac6c57a1b8c0c5ec5c9d6.jpg",
-     "page": "https://www.pinterest.com/pin/1108870739478942562/",
+     "url": "https://img.magnific.com/vector-premium/dibujo-arquitectonico-lineal-edificios-escaparates-antiguos-modernos-calle-urbana_644836-409.jpg",
+     "page": "https://www.magnific.com/es/vector-premium/dibujo-arquitectonico-lineal-edificios-escaparates-antiguos-modernos-calle-urbana_434674301.htm",
      "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.Rnn8r6lQSmV52geFVaHeBwHaJQ&pid=15.1"
+     "credit": "magnific.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIF.AOsLtrpnCjwAISVL6S7rsw&pid=15.1"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Universe 2026 charity visit",
    "extra_images": [
     {
-     "url": "https://i.pinimg.com/originals/03/ff/f1/03fff19d7a7ac6c57a1b8c0c5ec5c9d6.jpg",
-     "page": "https://www.pinterest.com/pin/1108870739478942562/",
+     "url": "https://img.magnific.com/vector-premium/dibujo-arquitectonico-lineal-edificios-escaparates-antiguos-modernos-calle-urbana_644836-409.jpg",
+     "page": "https://www.magnific.com/es/vector-premium/dibujo-arquitectonico-lineal-edificios-escaparates-antiguos-modernos-calle-urbana_434674301.htm",
      "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.Rnn8r6lQSmV52geFVaHeBwHaJQ&pid=15.1"
+     "credit": "magnific.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIF.AOsLtrpnCjwAISVL6S7rsw&pid=15.1"
     }
    ],
-   "extra_at": "2026-12-04T12:45:26.731273+00:00",
+   "extra_at": "2026-12-04T15:49:28.170233+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3351,6 +3620,14 @@
    "n_sources": 1,
    "videos": [
     {
+     "vid": "bOQPhh12lBo",
+     "title": "MISS INTERNATIONAL 2026 | National Costume - Style & Creation | My Overall Scores & Results!",
+     "channel": "Hi Along",
+     "views": 26207,
+     "ago": "hace 2 sem.",
+     "official": false
+    },
+    {
      "vid": "UMAkC2Bf1Rs",
      "title": "I  NATIONAL COSTUME FULL HIGHLIGHTS",
      "channel": "Miss International",
@@ -3358,14 +3635,6 @@
      "likes": 16,
      "published": "2026-11-30T21:04:04+00:00",
      "official": true
-    },
-    {
-     "vid": "sBc2cmDSTWE",
-     "title": "MISS INTERNATIONAL 2026 👑 || NEXT LEVEL! 💫 THE MOST STUNNING LATINAS IN NATIONAL COSTUME 💫",
-     "channel": "SNOW SIN FILTRO",
-     "views": 4617,
-     "ago": "hace 2 sem.",
-     "official": false
     },
     {
      "vid": "9rcigVd-bBQ",
@@ -3377,7 +3646,7 @@
      "official": true
     }
    ],
-   "views_total": 11509,
+   "views_total": 33099,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/9rcigVd-bBQ/maxresdefault.jpg",
@@ -3394,11 +3663,11 @@
      "credit": "Miss International"
     },
     {
-     "url": "https://i.ytimg.com/vi/sBc2cmDSTWE/maxresdefault.jpg",
-     "alt": "https://i.ytimg.com/vi/sBc2cmDSTWE/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=sBc2cmDSTWE",
+     "url": "https://i.ytimg.com/vi/bOQPhh12lBo/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/bOQPhh12lBo/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=bOQPhh12lBo",
      "via": "YouTube (miniatura)",
-     "credit": "SNOW SIN FILTRO"
+     "credit": "Hi Along"
     },
     {
      "url": "https://i.pinimg.com/736x/e9/90/05/e99005feb6d974f7cf96f8d7b914d083.jpg",
@@ -3427,7 +3696,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 7
+   "score": 8
   },
   {
    "key": "p:national costume full highlights",
@@ -3681,88 +3950,6 @@
    "score": 6
   },
   {
-   "key": "p:episode of monday night raw",
-   "id": "p-episode-of-monday-night-raw-7c97c",
-   "name": "Episode Of Monday Night Raw",
-   "contest": "me",
-   "kind": "detectado",
-   "labels": [],
-   "desc": null,
-   "refs": [],
-   "first_seen": "2026-12-01T05:14:53.883125+00:00",
-   "start": "2026-11-30T13:22:00+00:00",
-   "last_activity": "2026-11-30T13:22:00+00:00",
-   "item_ids": [
-    "570a801f5bf9e1",
-    "9a63d52d20ecc1"
-   ],
-   "sources": [
-    "Sports Illustrated",
-    "Yahoo Sports"
-   ],
-   "n_items": 2,
-   "n_sources": 2,
-   "videos": [],
-   "views_total": 0,
-   "images": [
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/dc89ad5d3f6b95db28843a87dc4aaf8247ccecbb38e13d516ebc9b8fcc9523fc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_takedown_on_si_846%2F903d489673429669034debfda2f31174.jpg_up.jpg",
-     "page": "https://sports.yahoo.com/wrestling/articles/top-star-miss-tonights-episode-212231520.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/9316f70c18ebd16c3f9d1d0b7b1e4e98f53503e6a952c9285e9d59b1efcc7462/lightyear_networkapi/resizefill_w912_h513%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_takedown_on_si_846%2F13857f11f0a0a985c8699e51a2317d68.jpg",
-     "page": "https://sports.yahoo.com/wrestling/articles/top-star-miss-tonights-episode-212231520.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "http://www.bing.com/th?id=ONUT._q6Ns0_jyi-iRLGGxH7Wng&pid=News",
-     "page": "https://sports.yahoo.com/wrestling/articles/top-star-miss-tonights-episode-212231520.html",
-     "via": "Bing (miniatura)",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/Qx3ztKtPc7k/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=Qx3ztKtPc7k",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.NQuxzvbnZs9zP2B_sZMKUwHaEK&pid=15.1"
-    }
-   ],
-   "social_urls": [
-    "https://www.youtube.com/watch?v=NWG1hYXMS0M"
-   ],
-   "image_query": "Miss Earth 2026 Episode Of Monday Night Raw",
-   "extra_images": [
-    {
-     "url": "https://i.ytimg.com/vi/Qx3ztKtPc7k/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=Qx3ztKtPc7k",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.NQuxzvbnZs9zP2B_sZMKUwHaEK&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-04T14:37:27.165114+00:00",
-   "social": [
-    {
-     "fetched": "2026-12-04T15:25:26.818050+00:00",
-     "url": "https://www.youtube.com/watch?v=NWG1hYXMS0M",
-     "platform": "YouTube",
-     "thumb": "https://i.ytimg.com/vi/NWG1hYXMS0M/hqdefault.jpg",
-     "error": "HTTP Error 429: Too Many Requests"
-    }
-   ],
-   "social_totals": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   "score": 6
-  },
-  {
    "key": "agenda:mi:final-final-gala-hora-por-confirmar",
    "id": "agenda-mi-final-final-gala-hora-por-confirmar",
    "name": "Miss International · FINAL (Final Gala) — hora por confirmar",
@@ -3771,7 +3958,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T15:41:27.687199+00:00",
+   "first_seen": "2026-12-04T15:49:28.170233+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3962,7 +4149,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T15:41:27.687199+00:00",
+   "first_seen": "2026-12-04T15:49:28.170233+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -3978,7 +4165,10 @@
     "e7178cbbc32db5",
     "9f16bf35792cd1",
     "422d48c80bef16",
+    "1279e86ad43e90",
     "047af4be20b981",
+    "1c53a3039a76fa",
+    "2bf9937c347fb5",
     "c9d3d834a902e4",
     "ed8655e29850bb",
     "ea4fc9ee98d1ee",
@@ -4059,6 +4249,7 @@
     "17933784cb9f13"
    ],
    "sources": [
+    "13.cl",
     "2001 Online",
     "ABC",
     "ABC News - Breaking News, Latest News and Videos",
@@ -4127,12 +4318,13 @@
     "Yahoo",
     "Yahoo en Español Vida y Estilo",
     "YouTube · Telemundo Entretenimiento",
+    "laiguana",
     "minuto60",
     "nacion.com",
     "seMissourian"
    ],
-   "n_items": 91,
-   "n_sources": 71,
+   "n_items": 94,
+   "n_sources": 73,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -4346,7 +4538,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 236
+   "score": 243
   },
   {
    "key": "agenda:mu:competencia-preliminar",
@@ -4357,7 +4549,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T15:41:27.687199+00:00",
+   "first_seen": "2026-12-04T15:49:28.170233+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -4413,7 +4605,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T15:41:27.687199+00:00",
+   "first_seen": "2026-12-04T15:49:28.170233+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -4648,7 +4840,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T15:41:27.687199+00:00",
+   "first_seen": "2026-12-04T15:49:28.170233+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4879,7 +5071,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T15:41:27.687199+00:00",
+   "first_seen": "2026-12-04T15:49:28.170233+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4928,7 +5120,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T15:41:27.687199+00:00",
+   "first_seen": "2026-12-04T15:49:28.170233+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4977,7 +5169,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T15:41:27.687199+00:00",
+   "first_seen": "2026-12-04T15:49:28.170233+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
