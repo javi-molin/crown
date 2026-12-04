@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:49:15.783747+00:00",
+ "updated": "2026-12-04T07:57:15.693941+00:00",
  "count": 30,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T07:49:15.783747+00:00",
+   "first_seen": "2026-12-04T07:57:15.693941+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T07:49:15.783747+00:00",
+   "first_seen": "2026-12-04T07:57:15.693941+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T07:49:15.783747+00:00",
+   "first_seen": "2026-12-04T07:57:15.693941+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -473,17 +473,43 @@
     "e7178cbbc32db5",
     "047af4be20b981",
     "99154a26102af8",
+    "ea4fc9ee98d1ee",
     "c434b98f752922"
    ],
    "sources": [
     "Instagram",
-    "Minuto60"
+    "Minuto60",
+    "minuto60"
    ],
-   "n_items": 4,
-   "n_sources": 2,
+   "n_items": 5,
+   "n_sources": 3,
    "videos": [],
    "views_total": 0,
    "images": [
+    {
+     "url": "https://d33tk5b80rpokn.cloudfront.net/images/mis-venezuela-2026-20261203-223927_20261203_223927_twitter.jpg",
+     "page": "https://www.minuto60.com/entretenimiento-cultura/en-vivo-miss-venezuela-2026-siga-eleccion-nueva-reina/20198",
+     "via": "minuto60",
+     "credit": "minuto60"
+    },
+    {
+     "url": "https://d33tk5b80rpokn.cloudfront.net/images/mis-venezuela-2026-20261203-223927_20261203_223927_350.webp",
+     "page": "https://www.minuto60.com/entretenimiento-cultura/en-vivo-miss-venezuela-2026-siga-eleccion-nueva-reina/20198",
+     "via": "minuto60",
+     "credit": "minuto60"
+    },
+    {
+     "url": "https://www.minuto60.com/_next/image?url=https%3A%2F%2Fd33tk5b80rpokn.cloudfront.net%2Fimages%2FAlexander.webp&w=256&q=75",
+     "page": "https://www.minuto60.com/entretenimiento-cultura/en-vivo-miss-venezuela-2026-siga-eleccion-nueva-reina/20198",
+     "via": "minuto60",
+     "credit": "minuto60"
+    },
+    {
+     "url": "http://www.bing.com/th?id=ONUT.1zXo6SMbPsqOu88kGVIrJg&pid=News",
+     "page": "https://www.minuto60.com/entretenimiento-cultura/en-vivo-miss-venezuela-2026-siga-eleccion-nueva-reina/20198",
+     "via": "Bing (miniatura)",
+     "credit": "minuto60"
+    },
     {
      "url": "https://thumbs.dreamstime.com/z/cute-cartoon-christmas-tree-happy-face-isolated-background-349565305.jpg",
      "page": "https://www.dreamstime.com/cute-cartoon-christmas-tree-happy-face-isolated-background-image349565305",
@@ -492,7 +518,10 @@
      "alt": "https://ts2.mm.bing.net/th?id=OIP.p0OH6M5hiqJZYCaAxEv6egHaH0&pid=15.1"
     }
    ],
-   "social_urls": [],
+   "social_urls": [
+    "https://www.instagram.com/p/Dct5YGWDLvh",
+    "https://www.youtube.com/watch?v=CYUgOF8UV14"
+   ],
    "image_query": "Miss Universe 2026 gala dinner",
    "extra_images": [
     {
@@ -504,14 +533,26 @@
     }
    ],
    "extra_at": "2026-12-04T07:25:16.259922+00:00",
-   "social": [],
+   "social": [
+    {
+     "fetched": "2026-12-04T07:57:15.693941+00:00",
+     "url": "https://www.instagram.com/p/Dct5YGWDLvh",
+     "platform": "Instagram"
+    },
+    {
+     "fetched": "2026-12-04T07:57:15.693941+00:00",
+     "url": "https://www.youtube.com/watch?v=CYUgOF8UV14",
+     "platform": "YouTube",
+     "thumb": "https://i.ytimg.com/vi/CYUgOF8UV14/hqdefault.jpg"
+    }
+   ],
    "social_totals": {
     "views": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0
    },
-   "score": 8
+   "score": 11
   },
   {
    "key": "t:?:Trajes típicos:2026-12-03",
@@ -545,7 +586,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 national costume",
    "extra_images": [],
-   "extra_at": "2026-12-04T07:49:15.783747+00:00",
+   "extra_at": "2026-12-04T07:57:15.693941+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -797,13 +838,13 @@
      "vid": "B26P7BLr87I",
      "title": "Miss Universe 2026 Jennifer Barreto continues her Tour around New York City ✨",
      "channel": "Miss Universe",
-     "views": 41525,
+     "views": 41553,
      "likes": 0,
      "published": "2026-11-30T22:24:55+00:00",
      "official": true
     }
    ],
-   "views_total": 41525,
+   "views_total": 41553,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/B26P7BLr87I/maxresdefault.jpg",
@@ -1104,13 +1145,13 @@
      "vid": "LScVbxLbZWs",
      "title": "LIVE: Miss Universe’s Welcome Home Caravan in Puerto Rico 👑🇵🇷 (Spanish Audio)",
      "channel": "Miss Universe",
-     "views": 8160,
+     "views": 8165,
      "likes": 0,
      "published": "2026-12-02T21:38:02+00:00",
      "official": true
     }
    ],
-   "views_total": 28734,
+   "views_total": 28739,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/LScVbxLbZWs/maxresdefault.jpg",
@@ -1556,17 +1597,17 @@
    "extra_at": "2026-12-04T05:49:16.312883+00:00",
    "social": [
     {
-     "fetched": "2026-12-04T06:53:15.867578+00:00",
+     "fetched": "2026-12-04T07:57:15.693941+00:00",
      "url": "https://www.instagram.com/p/Dct5YGWDLvh",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-04T06:53:15.867578+00:00",
+     "fetched": "2026-12-04T07:57:15.693941+00:00",
      "url": "https://www.instagram.com/p/DgMAbgLFj4f",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-04T06:53:15.867578+00:00",
+     "fetched": "2026-12-04T07:57:15.693941+00:00",
      "url": "https://www.instagram.com/reel/DgbAKA1hQL6",
      "platform": "Instagram"
     }
@@ -2270,7 +2311,7 @@
    ],
    "image_query": "Miss Grand International 2026 challenge",
    "extra_images": [],
-   "extra_at": "2026-12-04T07:49:15.783747+00:00",
+   "extra_at": "2026-12-04T07:57:15.693941+00:00",
    "social": [
     {
      "fetched": "2026-12-04T07:41:15.940150+00:00",
@@ -2802,7 +2843,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 arrival welcome",
    "extra_images": [],
-   "extra_at": "2026-12-04T07:49:15.783747+00:00",
+   "extra_at": "2026-12-04T07:57:15.693941+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3162,7 +3203,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 National Costume Full Highlights",
    "extra_images": [],
-   "extra_at": "2026-12-04T07:49:15.783747+00:00",
+   "extra_at": "2026-12-04T07:57:15.693941+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3421,7 +3462,7 @@
    "extra_at": "2026-12-04T07:41:15.940150+00:00",
    "social": [
     {
-     "fetched": "2026-12-04T06:53:15.867578+00:00",
+     "fetched": "2026-12-04T07:57:15.693941+00:00",
      "url": "https://www.youtube.com/watch?v=NWG1hYXMS0M",
      "platform": "YouTube",
      "thumb": "https://i.ytimg.com/vi/NWG1hYXMS0M/hqdefault.jpg",
@@ -3499,7 +3540,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T07:49:15.783747+00:00",
+   "first_seen": "2026-12-04T07:57:15.693941+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3692,7 +3733,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T07:49:15.783747+00:00",
+   "first_seen": "2026-12-04T07:57:15.693941+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -3705,6 +3746,7 @@
     "047af4be20b981",
     "c9d3d834a902e4",
     "ed8655e29850bb",
+    "ea4fc9ee98d1ee",
     "ae4d656124db8e",
     "b1ea36869a5f1a",
     "3e3e62cff58f81",
@@ -3779,8 +3821,7 @@
     "321876b6a28446",
     "74e4f81e370a5f",
     "17933784cb9f13",
-    "a3487c5b9959e2",
-    "b1fbd3dc9c37cd"
+    "a3487c5b9959e2"
    ],
    "sources": [
     "2001 Online",
@@ -3847,11 +3888,12 @@
     "Yahoo",
     "Yahoo en Español Vida y Estilo",
     "YouTube · Telemundo Entretenimiento",
+    "minuto60",
     "nacion.com",
     "seMissourian"
    ],
    "n_items": 85,
-   "n_sources": 66,
+   "n_sources": 67,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -4065,7 +4107,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 220
+   "score": 222
   },
   {
    "key": "agenda:mu:competencia-preliminar",
@@ -4076,7 +4118,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T07:49:15.783747+00:00",
+   "first_seen": "2026-12-04T07:57:15.693941+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -4307,7 +4349,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T07:49:15.783747+00:00",
+   "first_seen": "2026-12-04T07:57:15.693941+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -4360,7 +4402,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T07:49:15.783747+00:00",
+   "first_seen": "2026-12-04T07:57:15.693941+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4409,7 +4451,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T07:49:15.783747+00:00",
+   "first_seen": "2026-12-04T07:57:15.693941+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4640,7 +4682,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T07:49:15.783747+00:00",
+   "first_seen": "2026-12-04T07:57:15.693941+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4829,7 +4871,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-04T07:49:15.783747+00:00",
+   "first_seen": "2026-12-04T07:57:15.693941+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
