@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T22:29:52.006869+00:00",
- "new_this_run": 1530,
+ "updated": "2026-12-04T22:37:51.983545+00:00",
+ "new_this_run": 1526,
  "count": 900,
  "items": [
   {
@@ -3435,6 +3435,7 @@
    "published": "2026-12-03T18:59:00+00:00",
    "lang": "en",
    "contests": [
+    "me",
     "mi",
     "mu"
    ],
@@ -5222,7 +5223,13 @@
     "resultados"
    ],
    "query": "\"Miss Earth 2026\"",
-   "who": [],
+   "who": [
+    {
+     "contest": "me",
+     "country": "Philippines",
+     "name": "Rina Andrea Delos Santos"
+    }
+   ],
    "first_seen": "2026-12-03T23:49:08.257014+00:00"
   },
   {
