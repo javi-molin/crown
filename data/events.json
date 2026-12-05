@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:50:10.023601+00:00",
+ "updated": "2026-12-05T13:58:09.771090+00:00",
  "count": 27,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T13:50:10.023601+00:00",
+   "first_seen": "2026-12-05T13:58:09.771090+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T13:50:10.023601+00:00",
+   "first_seen": "2026-12-05T13:58:09.771090+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T13:50:10.023601+00:00",
+   "first_seen": "2026-12-05T13:58:09.771090+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -130,6 +130,7 @@
     "2c9e2fc30de66c",
     "747bd7ebf7ab7d",
     "d59044affd1d9d",
+    "e741eb46bb3823",
     "7d5b2efdc2a38b",
     "98a0fe7a5e27ef",
     "9db3263a60f3d0",
@@ -149,10 +150,11 @@
     "UzDaily.uz",
     "Yahoo Sports",
     "Yahoo! Sports",
+    "Yardbarker",
     "mlive"
    ],
-   "n_items": 19,
-   "n_sources": 12,
+   "n_items": 20,
+   "n_sources": 13,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -271,6 +273,12 @@
      "credit": "AOL"
     },
     {
+     "url": "https://www.yardbarker.com/media/e/1/e1913b24c88f136b235ad71994dbd9174f270261/thumb_16x9/imago1075779548.jpg-scaled-e1777841289425-1200x676.jpg",
+     "page": "https://www.yardbarker.com/golf/articles/justin_thomas_abruptly_withdraws_from_hero_world_challenge_after_back_injury_scare/s1_17730_44667088",
+     "via": "Yardbarker",
+     "credit": "Yardbarker"
+    },
+    {
      "url": "https://s.yimg.com/lo/mysterio/api/117157ba8ca3e6fd877cc6a372edc0b52ca79055db7a980be6f29eb01b0411ca/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2F1fa2e31872e7f7df6d3789b3c541860b",
      "page": "https://sports.yahoo.com/golf/articles/2026-hero-world-challenge-friday-154316510.html",
      "via": "Yahoo Sports",
@@ -387,7 +395,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 43
+   "score": 46
   },
   {
    "key": "seed:voto-top30",
@@ -792,7 +800,7 @@
    "extra_at": "2026-12-05T11:58:09.380945+00:00",
    "social": [
     {
-     "fetched": "2026-12-05T12:54:10.013590+00:00",
+     "fetched": "2026-12-05T13:58:09.771090+00:00",
      "url": "https://www.instagram.com/p/DgDC9CXJe39",
      "platform": "Instagram"
     },
@@ -812,7 +820,7 @@
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-05T12:54:10.013590+00:00",
+     "fetched": "2026-12-05T13:58:09.771090+00:00",
      "url": "https://www.instagram.com/reel/DgJc42WBUsg",
      "platform": "Instagram"
     }
@@ -2168,7 +2176,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 preliminary competition",
    "extra_images": [],
-   "extra_at": "2026-12-05T13:50:10.023601+00:00",
+   "extra_at": "2026-12-05T13:58:09.771090+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2508,6 +2516,76 @@
      "page": "https://www.minuto60.com/entretenimiento-cultura/que-hora-es-miss-venezuela-2026-donde-verlo-vivo-hoy/20144",
      "via": "Bing (miniatura)",
      "credit": "minuto60"
+    },
+    {
+     "url": "https://www.imagui.com/i/camino-musical-guitarra-acustica-hd-19926089.webp",
+     "page": "https://www.imagui.com/a/guitarra-hd-cG6rkBxpp",
+     "via": "Bing Imágenes",
+     "credit": "imagui.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.p0Cc4P2-9DwBYjiO9bB5ggHaFj&pid=15.1"
+    },
+    {
+     "url": "http://p2.music.126.net/HrGIC7ZSiQ5Wzun_pL-uNA==/109951170455678056.jpg",
+     "page": "https://music.163.com/song?id=2672311531",
+     "via": "Bing Imágenes",
+     "credit": "music.163.com",
+     "alt": "https://ts1.explicit.bing.net/th?id=OIP.FmCQdRGoq-MP9vSs2vR36wHaHa&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/foto-gratis/adolescente-pie-camino-tierra-guitarra-exterior_23-2147879945.jpg?t=st=1714500135~exp=1714503735~hmac=b95f54827997f3296898a316f01f08566b4721795a7bf742e7c41691e5105ca5&w=1480",
+     "page": "https://www.freepik.es/foto-gratis/adolescente-pie-camino-tierra-guitarra-exterior_2877774.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.ZqzQqad9KkyRoY7vOyvQ0AHaE7&pid=15.1"
+    },
+    {
+     "url": "https://image.freepik.com/foto-gratis/adolescente-pie-camino-tierra-guitarra_23-2147879937.jpg",
+     "page": "https://www.freepik.es/foto-gratis/adolescente-pie-camino-tierra-guitarra_2877734.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.QiD2JCqnMKu1gIUkCdce8AHaE7&pid=15.1"
+    },
+    {
+     "url": "http://imge.kugou.com/stdmusic/20250206/20250206002400211724.jpg",
+     "page": "https://www.kugou.com/mixsong/c97mh67f.html",
+     "via": "Bing Imágenes",
+     "credit": "kugou.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.GNmlXf9TPXPBiwZLna9ojAHaHa&pid=15.1"
+    },
+    {
+     "url": "https://cdn.pixabay.com/photo/2015/07/13/02/52/girl-842719_1280.jpg",
+     "page": "https://pixabay.com/es/photos/search/guitarra/",
+     "via": "Bing Imágenes",
+     "credit": "pixabay.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.asoeZrIgzMAuwWC6d9o2-gHaE7&pid=15.1"
+    },
+    {
+     "url": "https://www.tiktok.com/api/img/?itemId=7442834209808387384&location=0&aid=1988",
+     "page": "https://www.tiktok.com/@maria_y_manny/video/7442834209808387384",
+     "via": "Bing Imágenes",
+     "credit": "tiktok.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.ELfVeirFM_fIr5qiQ0rsrwHaKw&pid=15.1"
+    },
+    {
+     "url": "https://thumbs.dreamstime.com/b/pares-jovenes-que-se-sientan-en-el-centro-del-camino-con-la-guitarra-14120064.jpg",
+     "page": "https://es.dreamstime.com/imagenes-de-archivo-pares-jovenes-que-se-sientan-en-el-centro-del-camino-con-la-guitarra-image14120064",
+     "via": "Bing Imágenes",
+     "credit": "es.dreamstime.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.Kt_BqogkLQzzf3A661yy8AHaLJ&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/aOvsD68G1y8/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=aOvsD68G1y8",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts2.explicit.bing.net/th?id=OIP.x-UAJQIdtMmx_iBTrJuQTwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-premium/libros-guitarra-camino-cerca-montanas-azul-blanco-vector-ilustracion-linea-circuito_764382-175639.jpg?w=2000",
+     "page": "https://www.freepik.es/vector-premium/libros-guitarra-camino-cerca-montanas-azul-blanco-vector-ilustracion-linea-circuito_322307437.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.l_TMDc7QYW4PwWV0hSceMwHaHa&pid=15.1"
     }
    ],
    "social_urls": [
@@ -2516,8 +2594,79 @@
     "https://www.instagram.com/reel/DgbAKA1hQL6"
    ],
    "image_query": "Miss Universe 2026 gala dinner",
-   "extra_images": [],
-   "extra_at": "2026-12-05T13:50:10.023601+00:00",
+   "extra_images": [
+    {
+     "url": "https://www.imagui.com/i/camino-musical-guitarra-acustica-hd-19926089.webp",
+     "page": "https://www.imagui.com/a/guitarra-hd-cG6rkBxpp",
+     "via": "Bing Imágenes",
+     "credit": "imagui.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.p0Cc4P2-9DwBYjiO9bB5ggHaFj&pid=15.1"
+    },
+    {
+     "url": "http://p2.music.126.net/HrGIC7ZSiQ5Wzun_pL-uNA==/109951170455678056.jpg",
+     "page": "https://music.163.com/song?id=2672311531",
+     "via": "Bing Imágenes",
+     "credit": "music.163.com",
+     "alt": "https://ts1.explicit.bing.net/th?id=OIP.FmCQdRGoq-MP9vSs2vR36wHaHa&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/foto-gratis/adolescente-pie-camino-tierra-guitarra-exterior_23-2147879945.jpg?t=st=1714500135~exp=1714503735~hmac=b95f54827997f3296898a316f01f08566b4721795a7bf742e7c41691e5105ca5&w=1480",
+     "page": "https://www.freepik.es/foto-gratis/adolescente-pie-camino-tierra-guitarra-exterior_2877774.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.ZqzQqad9KkyRoY7vOyvQ0AHaE7&pid=15.1"
+    },
+    {
+     "url": "https://image.freepik.com/foto-gratis/adolescente-pie-camino-tierra-guitarra_23-2147879937.jpg",
+     "page": "https://www.freepik.es/foto-gratis/adolescente-pie-camino-tierra-guitarra_2877734.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.QiD2JCqnMKu1gIUkCdce8AHaE7&pid=15.1"
+    },
+    {
+     "url": "http://imge.kugou.com/stdmusic/20250206/20250206002400211724.jpg",
+     "page": "https://www.kugou.com/mixsong/c97mh67f.html",
+     "via": "Bing Imágenes",
+     "credit": "kugou.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.GNmlXf9TPXPBiwZLna9ojAHaHa&pid=15.1"
+    },
+    {
+     "url": "https://cdn.pixabay.com/photo/2015/07/13/02/52/girl-842719_1280.jpg",
+     "page": "https://pixabay.com/es/photos/search/guitarra/",
+     "via": "Bing Imágenes",
+     "credit": "pixabay.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.asoeZrIgzMAuwWC6d9o2-gHaE7&pid=15.1"
+    },
+    {
+     "url": "https://www.tiktok.com/api/img/?itemId=7442834209808387384&location=0&aid=1988",
+     "page": "https://www.tiktok.com/@maria_y_manny/video/7442834209808387384",
+     "via": "Bing Imágenes",
+     "credit": "tiktok.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.ELfVeirFM_fIr5qiQ0rsrwHaKw&pid=15.1"
+    },
+    {
+     "url": "https://thumbs.dreamstime.com/b/pares-jovenes-que-se-sientan-en-el-centro-del-camino-con-la-guitarra-14120064.jpg",
+     "page": "https://es.dreamstime.com/imagenes-de-archivo-pares-jovenes-que-se-sientan-en-el-centro-del-camino-con-la-guitarra-image14120064",
+     "via": "Bing Imágenes",
+     "credit": "es.dreamstime.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.Kt_BqogkLQzzf3A661yy8AHaLJ&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/aOvsD68G1y8/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=aOvsD68G1y8",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts2.explicit.bing.net/th?id=OIP.x-UAJQIdtMmx_iBTrJuQTwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-premium/libros-guitarra-camino-cerca-montanas-azul-blanco-vector-ilustracion-linea-circuito_764382-175639.jpg?w=2000",
+     "page": "https://www.freepik.es/vector-premium/libros-guitarra-camino-cerca-montanas-azul-blanco-vector-ilustracion-linea-circuito_322307437.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.l_TMDc7QYW4PwWV0hSceMwHaHa&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-05T13:58:09.771090+00:00",
    "social": [
     {
      "fetched": "2026-12-05T13:50:10.023601+00:00",
@@ -3423,7 +3572,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T13:50:10.023601+00:00",
+   "first_seen": "2026-12-05T13:58:09.771090+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3673,7 +3822,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T13:50:10.023601+00:00",
+   "first_seen": "2026-12-05T13:58:09.771090+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -3995,7 +4144,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T13:50:10.023601+00:00",
+   "first_seen": "2026-12-05T13:58:09.771090+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -4015,7 +4164,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Competencia Preliminar",
    "extra_images": [],
-   "extra_at": "2026-12-05T13:50:10.023601+00:00",
+   "extra_at": "2026-12-05T13:58:09.771090+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4035,7 +4184,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T13:50:10.023601+00:00",
+   "first_seen": "2026-12-05T13:58:09.771090+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -4088,7 +4237,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T13:50:10.023601+00:00",
+   "first_seen": "2026-12-05T13:58:09.771090+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4319,7 +4468,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T13:50:10.023601+00:00",
+   "first_seen": "2026-12-05T13:58:09.771090+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4550,7 +4699,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T13:50:10.023601+00:00",
+   "first_seen": "2026-12-05T13:58:09.771090+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4599,7 +4748,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T13:50:10.023601+00:00",
+   "first_seen": "2026-12-05T13:58:09.771090+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
