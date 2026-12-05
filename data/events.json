@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:10:00.704180+00:00",
+ "updated": "2026-12-05T05:18:01.251514+00:00",
  "count": 27,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T05:10:00.704180+00:00",
+   "first_seen": "2026-12-05T05:18:01.251514+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T05:10:00.704180+00:00",
+   "first_seen": "2026-12-05T05:18:01.251514+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T05:10:00.704180+00:00",
+   "first_seen": "2026-12-05T05:18:01.251514+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -100,6 +100,396 @@
     "shares": 0
    },
    "score": 3
+  },
+  {
+   "key": "p:hero world challenge",
+   "id": "p-hero-world-challenge-24f2a",
+   "name": "Hero World Challenge",
+   "contest": "me",
+   "kind": "detectado",
+   "labels": [
+    "Causa / caridad",
+    "Talento / reto"
+   ],
+   "desc": null,
+   "refs": [],
+   "first_seen": "2026-12-01T08:03:01.707106+00:00",
+   "start": "2026-12-01T06:41:00+00:00",
+   "last_activity": "2026-12-04T21:00:00+00:00",
+   "item_ids": [
+    "2f46c579028067",
+    "876af52c24c59d",
+    "1f3a4decbf2915",
+    "fa53174a5d2aba",
+    "b5c4ae4579de7b",
+    "70cb3b64610659",
+    "4d8aa3cc848d37",
+    "87f574ab97542d",
+    "bb5ab96e0772b8",
+    "2c9e2fc30de66c",
+    "747bd7ebf7ab7d",
+    "7d5b2efdc2a38b",
+    "98a0fe7a5e27ef",
+    "9db3263a60f3d0",
+    "8efa28cd3f4710",
+    "7105a0ccfe98f1",
+    "68de2638fce4e9"
+   ],
+   "sources": [
+    "Cappers Picks",
+    "New York Post",
+    "PGA Tour",
+    "SportsLine",
+    "The Citizen",
+    "USA TODAY",
+    "UzDaily.uz",
+    "Yahoo Sports",
+    "Yahoo! Sports",
+    "mlive"
+   ],
+   "n_items": 17,
+   "n_sources": 10,
+   "videos": [],
+   "views_total": 0,
+   "images": [
+    {
+     "url": "http://www.bing.com/th?id=ONUT.XdBKIVYnCPfFEBUJe_aqRA&pid=News",
+     "page": "https://nypost.com/2026/12/05/sports/tiger-woods-takes-key-steps-forward-in-comeback-attempt/",
+     "via": "Bing (miniatura)",
+     "credit": "New York Post"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/f6f72f2c1609d48054e00aee04dd51be51a9386d59006279ef3aefada0ebaffb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_golf_channel_404%2F96a0840ee4bc4d67fc84e6e5c038842b.jpg",
+     "page": "https://sports.yahoo.com/golf/articles/tiger-woods-settles-improving-hero-222418281.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/c5439c594732368854efe8de351f326e9c2df25692d11c724efb4467ee4e1ff9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fc5e8f6c1-1b55-4820-a8fa-c8d384854024",
+     "page": "https://sports.yahoo.com/golf/breaking-news/article/tiger-woods-dead-last-at-midway-point-of-hero-world-challenge-but-more-comfortable-after-second-round-in-latest-comeback-201513087.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/91cc4a33c2ef94d63197fd7c3282eb46aaf0422a6fe8d2598e15a2d4ac2f6e55/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F39e19bcf-e38d-41bc-94d1-aa28e9ba61cd",
+     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/00e70313b87fc3bdb9eeb2f245d729ff68da77243a925f22afac425fa5071045/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb64e4851-9940-4dc5-9d7b-838056fd27bd",
+     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/4495de34471ef3ff643422910acf69aacb1e6013879583e5dbf74f89ba84c9ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F9f78295e-5f19-469f-b283-6a01511921cd",
+     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/c47d285d54539bf8bab1f15a292cba09b8d2885fea9fe301d19a1ed4e238776c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcf946dc8-0982-4ea6-ab0d-db9971bacf35",
+     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/ddff9f68a73fb12e043af27a7053a01dbbd5f21232ec6079e969c56a4085d4b8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7b8f9481-7559-4ab2-9086-1d266638ec59",
+     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/336da6eeb4e227df58d2a3607f44999c404f995538ee7510c6687fea8c6a6dea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fbdae82bb-7449-4292-899c-21f1c4e1bc95",
+     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/432c50ffae0507b4724bfb4c0ccbd8fc05749d5226f94cc44581c90dacae3108/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F396df537-8f47-4723-9940-3619ed94589d",
+     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/634b38c5683d5749ccd22ccb5b5720592e153ca6eb01c0c6785442e4ec6001c6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-03-at-10357-pm_8128.png",
+     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/22f6f7f449747b579b913a2c0801ec8cceee4725503757ab87ec17f9f42ef043/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F98fd3180-fdc4-4cb1-9131-529719fea787",
+     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/eb1fbe93462d80085799be2e2df546adf40e7b63ea9d2137485f3569a170802f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F771d1d1a-ad5a-4539-9a4e-85bc8cccb112",
+     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://res.cloudinary.com/pgatour-prod/w_1200,h_628,c_fill,f_auto,q_auto/pgatour/news/editorial/2026/12/03/Tiger-R1-hero.jpg",
+     "page": "https://www.pgatour.com/article/news/latest/2026/12/03/tiger-woods-round-1-recap-hero-world-challenge-the-bahamas-albany",
+     "via": "PGA Tour",
+     "credit": "PGA Tour"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/011d6823f12458eb0281ba63be75af834e3d3594bbf5a72c3019992844c2e98c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcbce8f3e-6eec-4773-9f87-9c9c52ba0f71",
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/83b974377b898cd44b5a0a8213d8a533bcdebfe5dc6066ec50916bc1f9404846/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F18a21ee3-597a-48ed-8ff2-9eab594a266e",
+     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://splnhub.cbsistatic.com/i/2026/11/30/e00caae1-de6d-4fc4-8105-b67c40728315/tiger-woods-golf-imagn-images.jpg",
+     "page": "https://www.sportsline.com/insiders/2026-hero-world-challenge-odds-picks-proven-golf-model-reveals-projected-leaderboard-tiger-woods-predictions/",
+     "via": "SportsLine",
+     "credit": "SportsLine"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/9be4971ec427640c76a6734f0ebbbcadcee1f7ddac2560546a8f79d71bbc464f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2F75f0954ce28b515b8e16602a404d7770",
+     "page": "https://sports.yahoo.com/golf/articles/2026-hero-world-challenge-tv-151842455.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://s.yimg.com/lo/mysterio/api/117157ba8ca3e6fd877cc6a372edc0b52ca79055db7a980be6f29eb01b0411ca/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2F1fa2e31872e7f7df6d3789b3c541860b",
+     "page": "https://sports.yahoo.com/golf/articles/2026-hero-world-challenge-friday-154316510.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://www.thecitizen.co.tz/resource/image/11239544/landscape_ratio3x2/1200/800/c69ef69bed38b041b9a3ce097ba674ee/F7F5D81FD28E68DE8DE06F66C7E9B3DB/miss-a.jpg",
+     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
+     "via": "The Citizen",
+     "credit": "The Citizen"
+    },
+    {
+     "url": "https://www.thecitizen.co.tz/resource/image/11239544/landscape_ratio2x1/320/160/f07694689ee75398366b357a0d9faf4c/21E2CE700690381305EE3833B3F6949F/miss-a.jpg",
+     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
+     "via": "The Citizen",
+     "credit": "The Citizen"
+    },
+    {
+     "url": "https://www.thecitizen.co.tz/resource/image/11239546/landscape_ratio2x1/320/160/d75ab433f2a5bde05da66bd608f86e64/CB7B185D3950C3374937AAAA30E5F91F/miss-b.jpg",
+     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
+     "via": "The Citizen",
+     "credit": "The Citizen"
+    },
+    {
+     "url": "https://www.thecitizen.co.tz/resource/image/11239552/landscape_ratio2x1/320/160/3a8ce29e601308e2c6e87c3e4f766df1/CB5C4BE550D01C4F824FDC0375640279/miss-c.jpg",
+     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
+     "via": "The Citizen",
+     "credit": "The Citizen"
+    },
+    {
+     "url": "https://www.thecitizen.co.tz/resource/image/11239542/landscape_ratio2x1/320/160/d40131af7898430ce3ec0be1f725a2f1/43A207104812B85283E3139CB747B9D2/miss1.jpg",
+     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
+     "via": "The Citizen",
+     "credit": "The Citizen"
+    },
+    {
+     "url": "https://www.thecitizen.co.tz/resource/image/11237514/landscape_ratio16x9/300/168/6208255626c41c42b6ed0b0385279af0/44AA877BB8B814985EF8A61CA1EC8E8F/nssf-pc.jpg",
+     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
+     "via": "The Citizen",
+     "credit": "The Citizen"
+    },
+    {
+     "url": "https://www.thecitizen.co.tz/resource/image/11240052/landscape_ratio16x9/300/168/6ed67ba63ba1ea992a9298e165e9ed89/4B51B94DAEC34EF8DD40AAB5D583C10C/cut.jpg",
+     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
+     "via": "The Citizen",
+     "credit": "The Citizen"
+    },
+    {
+     "url": "https://www.thecitizen.co.tz/resource/image/11237540/landscape_ratio16x9/300/168/62193735f0230db73be5f5b2155943bb/9C7E8B47715917BF0853586B186C7F94/trade-pc.jpg",
+     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
+     "via": "The Citizen",
+     "credit": "The Citizen"
+    },
+    {
+     "url": "https://www.thecitizen.co.tz/resource/image/11239726/landscape_ratio16x9/300/168/c37f92e48bc6fb1a5897ffb538db5c8c/9F6C985335722885442CEEF260500A66/rco-pic.jpg",
+     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
+     "via": "The Citizen",
+     "credit": "The Citizen"
+    },
+    {
+     "url": "https://www.thecitizen.co.tz/resource/image/11239544/landscape_ratio2x1/1280/640/a96629d32fc2ff5d23f1d19e8a767ca7/D0128138B8D5D52E9AB18516F6D5C9DD/miss-a.jpg",
+     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
+     "via": "The Citizen",
+     "credit": "The Citizen"
+    },
+    {
+     "url": "https://www.uzdaily.uz/media/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp",
+     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
+     "via": "UzDaily.uz",
+     "credit": "UzDaily.uz"
+    },
+    {
+     "url": "https://www.uzdaily.uz/media/filer_public_thumbnails/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp__760x507_crop_subsampling-2.webp",
+     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
+     "via": "UzDaily.uz",
+     "credit": "UzDaily.uz"
+    },
+    {
+     "url": "https://images.media-outreach.com/release.php/Thumb/1600x1067/848283/848283-2-JPG-1600x1067.jpeg",
+     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
+     "via": "UzDaily.uz",
+     "credit": "UzDaily.uz"
+    },
+    {
+     "url": "https://www.uzdaily.uz/media/filer_public_thumbnails/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp__1200x800_crop_subsampling-2.webp",
+     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
+     "via": "UzDaily.uz",
+     "credit": "UzDaily.uz"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/oEPeDUT45Gg/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=oEPeDUT45Gg",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP._KFUAR1k7u2MPkkitrr5PQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/bvN_uOIDZYs/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=bvN_uOIDZYs",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.pcbkGGuILBGwe0GBHK5qMAHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i1.sndcdn.com/artworks-000119460294-s7c5pb-t1080x1080.jpg",
+     "page": "https://soundcloud.com/iconwii/photo-channel-slideshow-scenic",
+     "via": "Bing Imágenes",
+     "credit": "soundcloud.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.Jcg26eJyPEm_5O3ljN-_eAHaHa&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/dAWNB_AW1ZI/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AGuBoACkAWKAgwIABABGGUgVChAMA8=&rs=AOn4CLAOGgiz8A8f4NxuBPdppHd7k3ANRA",
+     "page": "https://www.youtube.com/watch?v=dAWNB_AW1ZI",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.064f6yR7SS4B1YNt8jnNYAHaFj&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/XfiamcOrOPI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AGuCYAC0AWKAgwIABABGGUgWihOMA8=&rs=AOn4CLCnFOtUTORWG5zjRzEAyXFZ8NxOyw",
+     "page": "https://www.youtube.com/watch?v=XfiamcOrOPI",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.G030Nj7XwA9HSZbwuJ4iTgHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/Y94au_RPR2A/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=Y94au_RPR2A",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.fd5SHjOWW9KOWDORUbhrMQHaFj&pid=15.1"
+    },
+    {
+     "url": "https://wiki.dolphin-emu.org/images/thumb/7/76/Photo_Channel.png/1200px-Photo_Channel.png",
+     "page": "http://wiki.dolphin-emu.org/index.php?title=File:Photo_Channel.png",
+     "via": "Bing Imágenes",
+     "credit": "wiki.dolphin-emu.org",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.2t0Ecu_4LRXFJXJqzgBtLgHaED&pid=15.1"
+    }
+   ],
+   "social_urls": [],
+   "image_query": "Miss Earth 2026 Hero World Challenge",
+   "extra_images": [
+    {
+     "url": "https://i.ytimg.com/vi/oEPeDUT45Gg/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=oEPeDUT45Gg",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP._KFUAR1k7u2MPkkitrr5PQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/bvN_uOIDZYs/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=bvN_uOIDZYs",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.pcbkGGuILBGwe0GBHK5qMAHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i1.sndcdn.com/artworks-000119460294-s7c5pb-t1080x1080.jpg",
+     "page": "https://soundcloud.com/iconwii/photo-channel-slideshow-scenic",
+     "via": "Bing Imágenes",
+     "credit": "soundcloud.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.Jcg26eJyPEm_5O3ljN-_eAHaHa&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/dAWNB_AW1ZI/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AGuBoACkAWKAgwIABABGGUgVChAMA8=&rs=AOn4CLAOGgiz8A8f4NxuBPdppHd7k3ANRA",
+     "page": "https://www.youtube.com/watch?v=dAWNB_AW1ZI",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.064f6yR7SS4B1YNt8jnNYAHaFj&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/XfiamcOrOPI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AGuCYAC0AWKAgwIABABGGUgWihOMA8=&rs=AOn4CLCnFOtUTORWG5zjRzEAyXFZ8NxOyw",
+     "page": "https://www.youtube.com/watch?v=XfiamcOrOPI",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.G030Nj7XwA9HSZbwuJ4iTgHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/Y94au_RPR2A/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=Y94au_RPR2A",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.fd5SHjOWW9KOWDORUbhrMQHaFj&pid=15.1"
+    },
+    {
+     "url": "https://wiki.dolphin-emu.org/images/thumb/7/76/Photo_Channel.png/1200px-Photo_Channel.png",
+     "page": "http://wiki.dolphin-emu.org/index.php?title=File:Photo_Channel.png",
+     "via": "Bing Imágenes",
+     "credit": "wiki.dolphin-emu.org",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.2t0Ecu_4LRXFJXJqzgBtLgHaED&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/bO7bYJi5vWQ/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=bO7bYJi5vWQ",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.ZgxJfEpfzIJxfrJjShxoeAHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/etdcJAYWKuU/hq720.jpg?sqp=-oaymwEXCNUGEOADIAQqCwjVARCqCBh4INgESFo&rs=AMzJL3khnJ28IWcwOd4cFF-HmkXTqgtPXg",
+     "page": "https://music.youtube.com/playlist?list=PL8AchYD5KApFbMiz8bpq2zXceY9cAhowR",
+     "via": "Bing Imágenes",
+     "credit": "music.youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.dys-hfVFhgEjgt_tgeOXpgHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/DtKWs1SL8VA/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=DtKWs1SL8VA",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.iSz7Kud6y0Xgay_l3WUj0QHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/_6SSIdLBRos/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-BIAC5gKKAgwIABABGGUgZShZMA8=&rs=AOn4CLA4KJzvNTa4oMIVwGoX-uNp5RRedg",
+     "page": "https://www.youtube.com/watch?v=_6SSIdLBRos",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.qh0ye1gGxJT6bQxM7srBHwHaFj&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-05T03:17:51.582428+00:00",
+   "social": [],
+   "social_totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "score": 37
   },
   {
    "key": "seed:voto-top30",
@@ -916,12 +1306,12 @@
    "extra_at": "2026-12-05T05:02:00.744555+00:00",
    "social": [
     {
-     "fetched": "2026-12-05T04:14:01.098923+00:00",
+     "fetched": "2026-12-05T05:18:01.251514+00:00",
      "url": "https://www.instagram.com/p/Dct5YGWDLvh",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-05T04:14:01.098923+00:00",
+     "fetched": "2026-12-05T05:18:01.251514+00:00",
      "url": "https://www.youtube.com/watch?v=CYUgOF8UV14",
      "platform": "YouTube",
      "thumb": "https://i.ytimg.com/vi/CYUgOF8UV14/hqdefault.jpg"
@@ -934,394 +1324,6 @@
     "shares": 0
    },
    "score": 27
-  },
-  {
-   "key": "p:hero world challenge",
-   "id": "p-hero-world-challenge-24f2a",
-   "name": "Hero World Challenge",
-   "contest": "me",
-   "kind": "detectado",
-   "labels": [
-    "Causa / caridad",
-    "Talento / reto"
-   ],
-   "desc": null,
-   "refs": [],
-   "first_seen": "2026-12-01T08:03:01.707106+00:00",
-   "start": "2026-12-01T06:41:00+00:00",
-   "last_activity": "2026-12-04T14:24:00+00:00",
-   "item_ids": [
-    "876af52c24c59d",
-    "1f3a4decbf2915",
-    "fa53174a5d2aba",
-    "b5c4ae4579de7b",
-    "70cb3b64610659",
-    "4d8aa3cc848d37",
-    "87f574ab97542d",
-    "bb5ab96e0772b8",
-    "2c9e2fc30de66c",
-    "747bd7ebf7ab7d",
-    "7d5b2efdc2a38b",
-    "98a0fe7a5e27ef",
-    "9db3263a60f3d0",
-    "8efa28cd3f4710",
-    "7105a0ccfe98f1",
-    "68de2638fce4e9"
-   ],
-   "sources": [
-    "Cappers Picks",
-    "PGA Tour",
-    "SportsLine",
-    "The Citizen",
-    "USA TODAY",
-    "UzDaily.uz",
-    "Yahoo Sports",
-    "Yahoo! Sports",
-    "mlive"
-   ],
-   "n_items": 16,
-   "n_sources": 9,
-   "videos": [],
-   "views_total": 0,
-   "images": [
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/f6f72f2c1609d48054e00aee04dd51be51a9386d59006279ef3aefada0ebaffb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_golf_channel_404%2F96a0840ee4bc4d67fc84e6e5c038842b.jpg",
-     "page": "https://sports.yahoo.com/golf/articles/tiger-woods-settles-improving-hero-222418281.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "http://www.bing.com/th?id=ONUT.b-uBgUbgnxTuKNB-Inl-VA&pid=News",
-     "page": "https://sports.yahoo.com/golf/articles/tiger-woods-settles-improving-hero-222418281.html",
-     "via": "Bing (miniatura)",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/c5439c594732368854efe8de351f326e9c2df25692d11c724efb4467ee4e1ff9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fc5e8f6c1-1b55-4820-a8fa-c8d384854024",
-     "page": "https://sports.yahoo.com/golf/breaking-news/article/tiger-woods-dead-last-at-midway-point-of-hero-world-challenge-but-more-comfortable-after-second-round-in-latest-comeback-201513087.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/91cc4a33c2ef94d63197fd7c3282eb46aaf0422a6fe8d2598e15a2d4ac2f6e55/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F39e19bcf-e38d-41bc-94d1-aa28e9ba61cd",
-     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/00e70313b87fc3bdb9eeb2f245d729ff68da77243a925f22afac425fa5071045/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb64e4851-9940-4dc5-9d7b-838056fd27bd",
-     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/4495de34471ef3ff643422910acf69aacb1e6013879583e5dbf74f89ba84c9ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F9f78295e-5f19-469f-b283-6a01511921cd",
-     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/c47d285d54539bf8bab1f15a292cba09b8d2885fea9fe301d19a1ed4e238776c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcf946dc8-0982-4ea6-ab0d-db9971bacf35",
-     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/ddff9f68a73fb12e043af27a7053a01dbbd5f21232ec6079e969c56a4085d4b8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7b8f9481-7559-4ab2-9086-1d266638ec59",
-     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/336da6eeb4e227df58d2a3607f44999c404f995538ee7510c6687fea8c6a6dea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fbdae82bb-7449-4292-899c-21f1c4e1bc95",
-     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/432c50ffae0507b4724bfb4c0ccbd8fc05749d5226f94cc44581c90dacae3108/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F396df537-8f47-4723-9940-3619ed94589d",
-     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/634b38c5683d5749ccd22ccb5b5720592e153ca6eb01c0c6785442e4ec6001c6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-03-at-10357-pm_8128.png",
-     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/22f6f7f449747b579b913a2c0801ec8cceee4725503757ab87ec17f9f42ef043/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F98fd3180-fdc4-4cb1-9131-529719fea787",
-     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/eb1fbe93462d80085799be2e2df546adf40e7b63ea9d2137485f3569a170802f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F771d1d1a-ad5a-4539-9a4e-85bc8cccb112",
-     "page": "https://sports.yahoo.com/golf/live/a-little-good-a-lot-bad-tiger-woods-returns-once-again-in-shaky-start-to-hero-world-challenge-230226363.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://res.cloudinary.com/pgatour-prod/w_1200,h_628,c_fill,f_auto,q_auto/pgatour/news/editorial/2026/12/03/Tiger-R1-hero.jpg",
-     "page": "https://www.pgatour.com/article/news/latest/2026/12/03/tiger-woods-round-1-recap-hero-world-challenge-the-bahamas-albany",
-     "via": "PGA Tour",
-     "credit": "PGA Tour"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/011d6823f12458eb0281ba63be75af834e3d3594bbf5a72c3019992844c2e98c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcbce8f3e-6eec-4773-9f87-9c9c52ba0f71",
-     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/83b974377b898cd44b5a0a8213d8a533bcdebfe5dc6066ec50916bc1f9404846/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F18a21ee3-597a-48ed-8ff2-9eab594a266e",
-     "page": "https://sports.yahoo.com/golf/live/hero-world-challenge-tiger-woods-shaky-in-his-return-to-the-course-after-865-day-absence-200337454.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://splnhub.cbsistatic.com/i/2026/11/30/e00caae1-de6d-4fc4-8105-b67c40728315/tiger-woods-golf-imagn-images.jpg",
-     "page": "https://www.sportsline.com/insiders/2026-hero-world-challenge-odds-picks-proven-golf-model-reveals-projected-leaderboard-tiger-woods-predictions/",
-     "via": "SportsLine",
-     "credit": "SportsLine"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/9be4971ec427640c76a6734f0ebbbcadcee1f7ddac2560546a8f79d71bbc464f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2F75f0954ce28b515b8e16602a404d7770",
-     "page": "https://sports.yahoo.com/golf/articles/2026-hero-world-challenge-tv-151842455.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://s.yimg.com/lo/mysterio/api/117157ba8ca3e6fd877cc6a372edc0b52ca79055db7a980be6f29eb01b0411ca/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2F1fa2e31872e7f7df6d3789b3c541860b",
-     "page": "https://sports.yahoo.com/golf/articles/2026-hero-world-challenge-friday-154316510.html",
-     "via": "Yahoo Sports",
-     "credit": "Yahoo Sports"
-    },
-    {
-     "url": "https://www.thecitizen.co.tz/resource/image/11239544/landscape_ratio3x2/1200/800/c69ef69bed38b041b9a3ce097ba674ee/F7F5D81FD28E68DE8DE06F66C7E9B3DB/miss-a.jpg",
-     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
-     "via": "The Citizen",
-     "credit": "The Citizen"
-    },
-    {
-     "url": "https://www.thecitizen.co.tz/resource/image/11239544/landscape_ratio2x1/320/160/f07694689ee75398366b357a0d9faf4c/21E2CE700690381305EE3833B3F6949F/miss-a.jpg",
-     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
-     "via": "The Citizen",
-     "credit": "The Citizen"
-    },
-    {
-     "url": "https://www.thecitizen.co.tz/resource/image/11239546/landscape_ratio2x1/320/160/d75ab433f2a5bde05da66bd608f86e64/CB7B185D3950C3374937AAAA30E5F91F/miss-b.jpg",
-     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
-     "via": "The Citizen",
-     "credit": "The Citizen"
-    },
-    {
-     "url": "https://www.thecitizen.co.tz/resource/image/11239552/landscape_ratio2x1/320/160/3a8ce29e601308e2c6e87c3e4f766df1/CB5C4BE550D01C4F824FDC0375640279/miss-c.jpg",
-     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
-     "via": "The Citizen",
-     "credit": "The Citizen"
-    },
-    {
-     "url": "https://www.thecitizen.co.tz/resource/image/11239542/landscape_ratio2x1/320/160/d40131af7898430ce3ec0be1f725a2f1/43A207104812B85283E3139CB747B9D2/miss1.jpg",
-     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
-     "via": "The Citizen",
-     "credit": "The Citizen"
-    },
-    {
-     "url": "https://www.thecitizen.co.tz/resource/image/11237514/landscape_ratio16x9/300/168/6208255626c41c42b6ed0b0385279af0/44AA877BB8B814985EF8A61CA1EC8E8F/nssf-pc.jpg",
-     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
-     "via": "The Citizen",
-     "credit": "The Citizen"
-    },
-    {
-     "url": "https://www.thecitizen.co.tz/resource/image/11240052/landscape_ratio16x9/300/168/6ed67ba63ba1ea992a9298e165e9ed89/4B51B94DAEC34EF8DD40AAB5D583C10C/cut.jpg",
-     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
-     "via": "The Citizen",
-     "credit": "The Citizen"
-    },
-    {
-     "url": "https://www.thecitizen.co.tz/resource/image/11237540/landscape_ratio16x9/300/168/62193735f0230db73be5f5b2155943bb/9C7E8B47715917BF0853586B186C7F94/trade-pc.jpg",
-     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
-     "via": "The Citizen",
-     "credit": "The Citizen"
-    },
-    {
-     "url": "https://www.thecitizen.co.tz/resource/image/11239726/landscape_ratio16x9/300/168/c37f92e48bc6fb1a5897ffb538db5c8c/9F6C985335722885442CEEF260500A66/rco-pic.jpg",
-     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
-     "via": "The Citizen",
-     "credit": "The Citizen"
-    },
-    {
-     "url": "https://www.thecitizen.co.tz/resource/image/11239544/landscape_ratio2x1/1280/640/a96629d32fc2ff5d23f1d19e8a767ca7/D0128138B8D5D52E9AB18516F6D5C9DD/miss-a.jpg",
-     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
-     "via": "The Citizen",
-     "credit": "The Citizen"
-    },
-    {
-     "url": "https://www.uzdaily.uz/media/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp",
-     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
-     "via": "UzDaily.uz",
-     "credit": "UzDaily.uz"
-    },
-    {
-     "url": "https://www.uzdaily.uz/media/filer_public_thumbnails/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp__760x507_crop_subsampling-2.webp",
-     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
-     "via": "UzDaily.uz",
-     "credit": "UzDaily.uz"
-    },
-    {
-     "url": "https://images.media-outreach.com/release.php/Thumb/1600x1067/848283/848283-2-JPG-1600x1067.jpeg",
-     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
-     "via": "UzDaily.uz",
-     "credit": "UzDaily.uz"
-    },
-    {
-     "url": "https://www.uzdaily.uz/media/filer_public_thumbnails/filer_public/09/36/093672e0-53e2-46cf-b844-6051c0291d90/8482832jpg1600x1067_20261203043401.webp__1200x800_crop_subsampling-2.webp",
-     "page": "https://www.uzdaily.uz/en/bangkok-invites-the-world-to-celebrate-new-year-2027/",
-     "via": "UzDaily.uz",
-     "credit": "UzDaily.uz"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/oEPeDUT45Gg/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=oEPeDUT45Gg",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP._KFUAR1k7u2MPkkitrr5PQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/bvN_uOIDZYs/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=bvN_uOIDZYs",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.pcbkGGuILBGwe0GBHK5qMAHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i1.sndcdn.com/artworks-000119460294-s7c5pb-t1080x1080.jpg",
-     "page": "https://soundcloud.com/iconwii/photo-channel-slideshow-scenic",
-     "via": "Bing Imágenes",
-     "credit": "soundcloud.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.Jcg26eJyPEm_5O3ljN-_eAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/dAWNB_AW1ZI/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AGuBoACkAWKAgwIABABGGUgVChAMA8=&rs=AOn4CLAOGgiz8A8f4NxuBPdppHd7k3ANRA",
-     "page": "https://www.youtube.com/watch?v=dAWNB_AW1ZI",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.064f6yR7SS4B1YNt8jnNYAHaFj&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/XfiamcOrOPI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AGuCYAC0AWKAgwIABABGGUgWihOMA8=&rs=AOn4CLCnFOtUTORWG5zjRzEAyXFZ8NxOyw",
-     "page": "https://www.youtube.com/watch?v=XfiamcOrOPI",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.G030Nj7XwA9HSZbwuJ4iTgHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/Y94au_RPR2A/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=Y94au_RPR2A",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.fd5SHjOWW9KOWDORUbhrMQHaFj&pid=15.1"
-    },
-    {
-     "url": "https://wiki.dolphin-emu.org/images/thumb/7/76/Photo_Channel.png/1200px-Photo_Channel.png",
-     "page": "http://wiki.dolphin-emu.org/index.php?title=File:Photo_Channel.png",
-     "via": "Bing Imágenes",
-     "credit": "wiki.dolphin-emu.org",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.2t0Ecu_4LRXFJXJqzgBtLgHaED&pid=15.1"
-    }
-   ],
-   "social_urls": [],
-   "image_query": "Miss Earth 2026 Hero World Challenge",
-   "extra_images": [
-    {
-     "url": "https://i.ytimg.com/vi/oEPeDUT45Gg/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=oEPeDUT45Gg",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP._KFUAR1k7u2MPkkitrr5PQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/bvN_uOIDZYs/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=bvN_uOIDZYs",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.pcbkGGuILBGwe0GBHK5qMAHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i1.sndcdn.com/artworks-000119460294-s7c5pb-t1080x1080.jpg",
-     "page": "https://soundcloud.com/iconwii/photo-channel-slideshow-scenic",
-     "via": "Bing Imágenes",
-     "credit": "soundcloud.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.Jcg26eJyPEm_5O3ljN-_eAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/dAWNB_AW1ZI/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AGuBoACkAWKAgwIABABGGUgVChAMA8=&rs=AOn4CLAOGgiz8A8f4NxuBPdppHd7k3ANRA",
-     "page": "https://www.youtube.com/watch?v=dAWNB_AW1ZI",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.064f6yR7SS4B1YNt8jnNYAHaFj&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/XfiamcOrOPI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AGuCYAC0AWKAgwIABABGGUgWihOMA8=&rs=AOn4CLCnFOtUTORWG5zjRzEAyXFZ8NxOyw",
-     "page": "https://www.youtube.com/watch?v=XfiamcOrOPI",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.G030Nj7XwA9HSZbwuJ4iTgHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/Y94au_RPR2A/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=Y94au_RPR2A",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.fd5SHjOWW9KOWDORUbhrMQHaFj&pid=15.1"
-    },
-    {
-     "url": "https://wiki.dolphin-emu.org/images/thumb/7/76/Photo_Channel.png/1200px-Photo_Channel.png",
-     "page": "http://wiki.dolphin-emu.org/index.php?title=File:Photo_Channel.png",
-     "via": "Bing Imágenes",
-     "credit": "wiki.dolphin-emu.org",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.2t0Ecu_4LRXFJXJqzgBtLgHaED&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/bO7bYJi5vWQ/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=bO7bYJi5vWQ",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.ZgxJfEpfzIJxfrJjShxoeAHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/etdcJAYWKuU/hq720.jpg?sqp=-oaymwEXCNUGEOADIAQqCwjVARCqCBh4INgESFo&rs=AMzJL3khnJ28IWcwOd4cFF-HmkXTqgtPXg",
-     "page": "https://music.youtube.com/playlist?list=PL8AchYD5KApFbMiz8bpq2zXceY9cAhowR",
-     "via": "Bing Imágenes",
-     "credit": "music.youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.dys-hfVFhgEjgt_tgeOXpgHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/DtKWs1SL8VA/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=DtKWs1SL8VA",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.iSz7Kud6y0Xgay_l3WUj0QHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/_6SSIdLBRos/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-BIAC5gKKAgwIABABGGUgZShZMA8=&rs=AOn4CLA4KJzvNTa4oMIVwGoX-uNp5RRedg",
-     "page": "https://www.youtube.com/watch?v=_6SSIdLBRos",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.qh0ye1gGxJT6bQxM7srBHwHaFj&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-05T03:17:51.582428+00:00",
-   "social": [],
-   "social_totals": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   "score": 34
   },
   {
    "key": "t:mu:Llegada / bienvenida:2026-12-03",
@@ -1940,7 +1942,7 @@
    ],
    "image_query": "Miss Earth 2026 arrival welcome",
    "extra_images": [],
-   "extra_at": "2026-12-05T05:10:00.704180+00:00",
+   "extra_at": "2026-12-05T05:18:01.251514+00:00",
    "social": [
     {
      "fetched": "2026-12-05T04:54:00.594043+00:00",
@@ -2129,13 +2131,13 @@
      "vid": "B26P7BLr87I",
      "title": "Miss Universe 2026 Jennifer Barreto continues her Tour around New York City ✨",
      "channel": "Miss Universe",
-     "views": 43705,
+     "views": 43721,
      "likes": 0,
      "published": "2026-11-30T22:24:55+00:00",
      "official": true
     }
    ],
-   "views_total": 43705,
+   "views_total": 43721,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/B26P7BLr87I/maxresdefault.jpg",
@@ -2351,7 +2353,7 @@
      "vid": "QI88joKzkNw",
      "title": "Welcome Home, Miss Universe! 👑 LIVE Press Conference in Puerto Rico (Spanish Audio)",
      "channel": "Miss Universe",
-     "views": 21016,
+     "views": 21060,
      "likes": 0,
      "published": "2026-12-02T19:17:08+00:00",
      "official": true
@@ -2360,13 +2362,13 @@
      "vid": "LScVbxLbZWs",
      "title": "LIVE: Miss Universe’s Welcome Home Caravan in Puerto Rico 👑🇵🇷 (Spanish Audio)",
      "channel": "Miss Universe",
-     "views": 8602,
+     "views": 8659,
      "likes": 0,
      "published": "2026-12-02T21:38:02+00:00",
      "official": true
     }
    ],
-   "views_total": 29618,
+   "views_total": 29719,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/LScVbxLbZWs/maxresdefault.jpg",
@@ -2808,17 +2810,17 @@
    "extra_at": "2026-12-05T02:37:52.260484+00:00",
    "social": [
     {
-     "fetched": "2026-12-05T04:14:01.098923+00:00",
+     "fetched": "2026-12-05T05:18:01.251514+00:00",
      "url": "https://www.instagram.com/p/Dct5YGWDLvh",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-05T04:14:01.098923+00:00",
+     "fetched": "2026-12-05T05:18:01.251514+00:00",
      "url": "https://www.instagram.com/p/DgMAbgLFj4f",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-05T04:14:01.098923+00:00",
+     "fetched": "2026-12-05T05:18:01.251514+00:00",
      "url": "https://www.instagram.com/reel/DgbAKA1hQL6",
      "platform": "Instagram"
     }
@@ -3060,7 +3062,7 @@
    ],
    "image_query": "Miss Universe 2026 campaign",
    "extra_images": [],
-   "extra_at": "2026-12-05T05:10:00.704180+00:00",
+   "extra_at": "2026-12-05T05:18:01.251514+00:00",
    "social": [
     {
      "fetched": "2026-12-05T04:38:00.477108+00:00",
@@ -3391,12 +3393,209 @@
      "page": "https://www.wionews.com/sports/hardik-pandya-fitness-update-set-to-miss-india-vs-sri-lanka-series-1796213485986",
      "via": "WION",
      "credit": "WION"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/24a6fb24-75b6-455e-95d0-54cef661bdbe/dkiy4vt-a580ca11-867e-4070-99d1-78d8fab81661.png/v1/fill/w_643,h_831,q_80,strp/twilight_sparkle_hates_fecto_elfilis_by_habanero2009_dkiy4vt-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODMxIiwicGF0aCI6Ii9mLzI0YTZmYjI0LTc1YjYtNDU1ZS05NWQwLTU0Y2VmNjYxYmRiZS9ka2l5NHZ0LWE1ODBjYTExLTg2N2UtNDA3MC05OWQxLTc4ZDhmYWI4MTY2MS5wbmciLCJ3aWR0aCI6Ijw9NjQzIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.ei_iCVoWxf8cwY-c6Wsnu5TlkkZoxxRUN8IEbcpvFcI",
+     "page": "https://www.deviantart.com/habanero2009/art/Twilight-Sparkle-Hates-Fecto-elfilis-1241149241",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.-uZW7NQljZbwJHWDIu2OhAHaJk&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/77dbae43-9906-4d84-bdf5-473ca46229ce/dhtfcvv-ee5d6fb3-ca3f-4355-b889-9fbd6262c90a.jpg/v1/fill/w_500,h_747,q_75,strp/twilight_hates_mordetwi__by_matth8w8nvy_dhtfcvv-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzQ3IiwicGF0aCI6IlwvZlwvNzdkYmFlNDMtOTkwNi00ZDg0LWJkZjUtNDczY2E0NjIyOWNlXC9kaHRmY3Z2LWVlNWQ2ZmIzLWNhM2YtNDM1NS1iODg5LTlmYmQ2MjYyYzkwYS5qcGciLCJ3aWR0aCI6Ijw9NTAwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.z2thOlmIkIHCc15vC4V1drkDTcnzDbSrNMdzNiumcUQ",
+     "page": "https://www.deviantart.com/matth8w8nvy/art/Twilight-hates-mordetwi-1077350395",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.nJL-_79l9tu3qV7JvuxtEAHaLE&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5ad96c59-af77-44ac-b005-e438e6f11b40/dlmpixj-2262895d-5afd-47f8-8455-1afca70b6250.png/v1/fill/w_898,h_890,q_80,strp/twilight_sparkle_hates_eatiocib_by_convbobcat_dlmpixj-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODkwIiwicGF0aCI6Ii9mLzVhZDk2YzU5LWFmNzctNDRhYy1iMDA1LWU0MzhlNmYxMWI0MC9kbG1waXhqLTIyNjI4OTVkLTVhZmQtNDdmOC04NDU1LTFhZmNhNzBiNjI1MC5wbmciLCJ3aWR0aCI6Ijw9ODk4In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.qDWp6yIb6ykUFXGo1HFW33hwQVPIbmhbHVG1UpUMqiI",
+     "page": "https://www.deviantart.com/convbobcat/art/Twilight-Sparkle-Hates-EATIOCIB-1307932183",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.QKh2u7n3PKmS5qPGh7oTkwHaHV&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/39e70d13-a34d-4f4d-9050-6b81d82f77fd/dkpu1rq-a6c172a1-7600-413f-bd90-1b9e89a977cb.jpg/v1/fill/w_541,h_651,q_75,strp/twilight_sparkle_hates_not_a_halloween_special_by_questphillips_dkpu1rq-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjUxIiwicGF0aCI6Ii9mLzM5ZTcwZDEzLWEzNGQtNGY0ZC05MDUwLTZiODFkODJmNzdmZC9ka3B1MXJxLWE2YzE3MmExLTc2MDAtNDEzZi1iZDkwLTFiOWU4OWE5NzdjYi5qcGciLCJ3aWR0aCI6Ijw9NTQxIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.t8I_xmwiK_vpD2kqSgHmfTZU7A_pNjCjrQei7HypPIk",
+     "page": "https://www.deviantart.com/questphillips/art/Twilight-Sparkle-Hates-Not-a-Halloween-Special-1252715894",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.qJwhDp_ps2T9NeeXv0aoDgHaI6&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a78467f2-3fab-4c8f-b727-167ba01df2a1/dfllm5z-89a8d737-1646-4788-a9a4-5be9991871a6.jpg/v1/fill/w_1024,h_1152,q_75,strp/twilight_hate_2022_by_cartoonmasterv3_dfllm5z-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE1MiIsInBhdGgiOiJcL2ZcL2E3ODQ2N2YyLTNmYWItNGM4Zi1iNzI3LTE2N2JhMDFkZjJhMVwvZGZsbG01ei04OWE4ZDczNy0xNjQ2LTQ3ODgtYTlhNC01YmU5OTkxODcxYTYuanBnIiwid2lkdGgiOiI8PTEwMjQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.tkVIbcrHFMErlfvu9q3XPKTlrFvHLIpKb5JMqG3XuBk",
+     "page": "https://www.deviantart.com/cartoonmasterv3/art/Twilight-Hate-2022-943273079",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.eRL8zv-rNzV1DmO6cK4ZwgHaIV&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/39e70d13-a34d-4f4d-9050-6b81d82f77fd/dh83j1g-5a2e13e9-5cee-43ec-a60f-14e0318c8dc9.jpg/v1/fill/w_1058,h_755,q_70,strp/twilight_sparkle_hates_the_return_of_slade_by_questphillips_dh83j1g-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE0MyIsInBhdGgiOiJcL2ZcLzM5ZTcwZDEzLWEzNGQtNGY0ZC05MDUwLTZiODFkODJmNzdmZFwvZGg4M2oxZy01YTJlMTNlOS01Y2VlLTQzZWMtYTYwZi0xNGUwMzE4YzhkYzkuanBnIiwid2lkdGgiOiI8PTE2MDAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.n1Ph5QSR4ivofL8wO8WY2-5e_PZUlyQARQqF3W3T7rA",
+     "page": "https://www.deviantart.com/questphillips/art/Twilight-Sparkle-Hates-The-Return-of-Slade-1041526564",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.EOYdbzq0z1r1lwtQbKAIbwHaFS&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f6f634b0-9eab-4ce6-9c63-e6465a9281de/dho1rac-93034a30-cc20-4a04-ac83-ee108e3f4cd9.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2Y2ZjYzNGIwLTllYWItNGNlNi05YzYzLWU2NDY1YTkyODFkZVwvZGhvMXJhYy05MzAzNGEzMC1jYzIwLTRhMDQtYWM4My1lZTEwOGUzZjRjZDkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3lO2-XB2LE61DO4u3QEk0vYdl7TBAdIaDtYY8ztvfKM",
+     "page": "https://www.deviantart.com/netflix32guy/art/Twilight-hates-Lumity-1068317796",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.Mjxt231Q4gsSyFP5PMk76QAAAA&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c423b161-2915-4b18-a22c-e9e4c9f2d519/dj0c9fu-87dab061-ac7a-4d77-964f-fa82c77806bf.jpg/v1/fill/w_843,h_948,q_70,strp/twilight_sparkle_hates_glitter_force__by_danielunicomb_dj0c9fu-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MzYwMCIsInBhdGgiOiJcL2ZcL2M0MjNiMTYxLTI5MTUtNGIxOC1hMjJjLWU5ZTRjOWYyZDUxOVwvZGowYzlmdS04N2RhYjA2MS1hYzdhLTRkNzctOTY0Zi1mYTgyYzc3ODA2YmYuanBnIiwid2lkdGgiOiI8PTMyMDIifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.PjCuAFduzGykqurwvm3DeZDFgI0_etVuDrSNt4wO254",
+     "page": "https://www.deviantart.com/danielunicomb/art/Twilight-Sparkle-Hates-Glitter-force-1149429450",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.VTa0Acf9GEucfEynO1IrfgHaIV&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/bO5lpLf4noM/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=bO5lpLf4noM",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.3j4BfM6N9j9d7NUdD5ifTQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9da57471-0a08-42e4-a63d-0da08d31cb86/dg49qvv-7d185a3c-5de8-457d-991f-f58fa471bf7a.png/v1/fill/w_894,h_894/twilight_hates_who_reaction_bank_meme_by_wonderred1222_dg49qvv-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTI4MCIsInBhdGgiOiJcL2ZcLzlkYTU3NDcxLTBhMDgtNDJlNC1hNjNkLTBkYTA4ZDMxY2I4NlwvZGc0OXF2di03ZDE4NWEzYy01ZGU4LTQ1N2QtOTkxZi1mNThmYTQ3MWJmN2EucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.lUXvXAIUiBXAaJcs9Dl7z-LgTQK4XCY9bD6wNF94pYI",
+     "page": "https://www.deviantart.com/wonderred1222/art/Twilight-Hates-Who-Reaction-Bank-Meme-974632027",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.Bp8MVr6RVcDlTxv61NCVVAHaHa&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/128e4807-0d46-4a7d-95eb-5b14d504bab9/dfy54cs-dc03f431-9d28-4585-b4a3-cfe82ac64f38.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzEyOGU0ODA3LTBkNDYtNGE3ZC05NWViLTViMTRkNTA0YmFiOVwvZGZ5NTRjcy1kYzAzZjQzMS05ZDI4LTQ1ODUtYjRhMy1jZmU4MmFjNjRmMzguanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.-0CkkcJsjNNeqVmy0Iwk7NNW4aGsl2-xCevTpZz9dvE",
+     "page": "https://www.deviantart.com/masedog78/art/Twilight-Sparkles-Hates-FTWS-and-Likes-Winx-Club-964338508",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.QlSLNgE0NpjjhTBUaL1mjgHaHX&pid=15.1"
+    },
+    {
+     "url": "https://64.media.tumblr.com/a8ebaa4d0be952ae9af7eec90f536505/tumblr_inline_p7wb0ghPpE1tpf47e_1280.png",
+     "page": "https://robertpattinsonhatingtwilight.tumblr.com/post/187719952825/the-last-twilight-movie-comes-out-this-month-its",
+     "via": "Bing Imágenes",
+     "credit": "robertpattinsonhatingtwilight.tumblr.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.mGAwwV8DGIrAiHoX5B9oIQAAAA&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af7ea146-a7fc-4bb7-a326-396d740ccf86/dlav0p6-5977285a-a4bd-4953-98bf-86d1880133a0.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjdlYTE0Ni1hN2ZjLTRiYjctYTMyNi0zOTZkNzQwY2NmODYvZGxhdjBwNi01OTc3Mjg1YS1hNGJkLTQ5NTMtOThiZi04NmQxODgwMTMzYTAucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.R5HpZGP64OjRMylZxlSCVIlgSEMU85rBsXu2dX-B83U",
+     "page": "https://www.deviantart.com/randumbroni926/art/Twilight-Hates-Manchildren-1288033098",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.E_SjRAZHywUR58RbLubFUgAAAA&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/4417248d-9763-464e-857f-5a42655b0a0c/d6g1lio-c7c7fa2e-1492-4ddd-b811-74b55712e678.jpg/v1/fill/w_563,h_699,q_75,strp/twilight_hate_twilight_by_vpxaj21_d6g1lio-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9Njk5IiwicGF0aCI6IlwvZlwvNDQxNzI0OGQtOTc2My00NjRlLTg1N2YtNWE0MjY1NWIwYTBjXC9kNmcxbGlvLWM3YzdmYTJlLTE0OTItNGRkZC1iODExLTc0YjU1NzEyZTY3OC5qcGciLCJ3aWR0aCI6Ijw9NTYzIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.UlH9WTqzjQCFbaGthvFT2fjm19irJ06wu160KoehvTk",
+     "page": "https://www.deviantart.com/vpxaj21/art/Twilight-Hate-Twilight-389745456",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.c6ZRNKgQxCX1_pna0pNtJwHaJM&pid=15.1"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Earth 2026 tour",
-   "extra_images": [],
-   "extra_at": "2026-12-05T05:10:00.704180+00:00",
+   "extra_images": [
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/24a6fb24-75b6-455e-95d0-54cef661bdbe/dkiy4vt-a580ca11-867e-4070-99d1-78d8fab81661.png/v1/fill/w_643,h_831,q_80,strp/twilight_sparkle_hates_fecto_elfilis_by_habanero2009_dkiy4vt-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODMxIiwicGF0aCI6Ii9mLzI0YTZmYjI0LTc1YjYtNDU1ZS05NWQwLTU0Y2VmNjYxYmRiZS9ka2l5NHZ0LWE1ODBjYTExLTg2N2UtNDA3MC05OWQxLTc4ZDhmYWI4MTY2MS5wbmciLCJ3aWR0aCI6Ijw9NjQzIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.ei_iCVoWxf8cwY-c6Wsnu5TlkkZoxxRUN8IEbcpvFcI",
+     "page": "https://www.deviantart.com/habanero2009/art/Twilight-Sparkle-Hates-Fecto-elfilis-1241149241",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.-uZW7NQljZbwJHWDIu2OhAHaJk&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/77dbae43-9906-4d84-bdf5-473ca46229ce/dhtfcvv-ee5d6fb3-ca3f-4355-b889-9fbd6262c90a.jpg/v1/fill/w_500,h_747,q_75,strp/twilight_hates_mordetwi__by_matth8w8nvy_dhtfcvv-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzQ3IiwicGF0aCI6IlwvZlwvNzdkYmFlNDMtOTkwNi00ZDg0LWJkZjUtNDczY2E0NjIyOWNlXC9kaHRmY3Z2LWVlNWQ2ZmIzLWNhM2YtNDM1NS1iODg5LTlmYmQ2MjYyYzkwYS5qcGciLCJ3aWR0aCI6Ijw9NTAwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.z2thOlmIkIHCc15vC4V1drkDTcnzDbSrNMdzNiumcUQ",
+     "page": "https://www.deviantart.com/matth8w8nvy/art/Twilight-hates-mordetwi-1077350395",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.nJL-_79l9tu3qV7JvuxtEAHaLE&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5ad96c59-af77-44ac-b005-e438e6f11b40/dlmpixj-2262895d-5afd-47f8-8455-1afca70b6250.png/v1/fill/w_898,h_890,q_80,strp/twilight_sparkle_hates_eatiocib_by_convbobcat_dlmpixj-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODkwIiwicGF0aCI6Ii9mLzVhZDk2YzU5LWFmNzctNDRhYy1iMDA1LWU0MzhlNmYxMWI0MC9kbG1waXhqLTIyNjI4OTVkLTVhZmQtNDdmOC04NDU1LTFhZmNhNzBiNjI1MC5wbmciLCJ3aWR0aCI6Ijw9ODk4In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.qDWp6yIb6ykUFXGo1HFW33hwQVPIbmhbHVG1UpUMqiI",
+     "page": "https://www.deviantart.com/convbobcat/art/Twilight-Sparkle-Hates-EATIOCIB-1307932183",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.QKh2u7n3PKmS5qPGh7oTkwHaHV&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/39e70d13-a34d-4f4d-9050-6b81d82f77fd/dkpu1rq-a6c172a1-7600-413f-bd90-1b9e89a977cb.jpg/v1/fill/w_541,h_651,q_75,strp/twilight_sparkle_hates_not_a_halloween_special_by_questphillips_dkpu1rq-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjUxIiwicGF0aCI6Ii9mLzM5ZTcwZDEzLWEzNGQtNGY0ZC05MDUwLTZiODFkODJmNzdmZC9ka3B1MXJxLWE2YzE3MmExLTc2MDAtNDEzZi1iZDkwLTFiOWU4OWE5NzdjYi5qcGciLCJ3aWR0aCI6Ijw9NTQxIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.t8I_xmwiK_vpD2kqSgHmfTZU7A_pNjCjrQei7HypPIk",
+     "page": "https://www.deviantart.com/questphillips/art/Twilight-Sparkle-Hates-Not-a-Halloween-Special-1252715894",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.qJwhDp_ps2T9NeeXv0aoDgHaI6&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a78467f2-3fab-4c8f-b727-167ba01df2a1/dfllm5z-89a8d737-1646-4788-a9a4-5be9991871a6.jpg/v1/fill/w_1024,h_1152,q_75,strp/twilight_hate_2022_by_cartoonmasterv3_dfllm5z-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE1MiIsInBhdGgiOiJcL2ZcL2E3ODQ2N2YyLTNmYWItNGM4Zi1iNzI3LTE2N2JhMDFkZjJhMVwvZGZsbG01ei04OWE4ZDczNy0xNjQ2LTQ3ODgtYTlhNC01YmU5OTkxODcxYTYuanBnIiwid2lkdGgiOiI8PTEwMjQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.tkVIbcrHFMErlfvu9q3XPKTlrFvHLIpKb5JMqG3XuBk",
+     "page": "https://www.deviantart.com/cartoonmasterv3/art/Twilight-Hate-2022-943273079",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.eRL8zv-rNzV1DmO6cK4ZwgHaIV&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/39e70d13-a34d-4f4d-9050-6b81d82f77fd/dh83j1g-5a2e13e9-5cee-43ec-a60f-14e0318c8dc9.jpg/v1/fill/w_1058,h_755,q_70,strp/twilight_sparkle_hates_the_return_of_slade_by_questphillips_dh83j1g-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE0MyIsInBhdGgiOiJcL2ZcLzM5ZTcwZDEzLWEzNGQtNGY0ZC05MDUwLTZiODFkODJmNzdmZFwvZGg4M2oxZy01YTJlMTNlOS01Y2VlLTQzZWMtYTYwZi0xNGUwMzE4YzhkYzkuanBnIiwid2lkdGgiOiI8PTE2MDAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.n1Ph5QSR4ivofL8wO8WY2-5e_PZUlyQARQqF3W3T7rA",
+     "page": "https://www.deviantart.com/questphillips/art/Twilight-Sparkle-Hates-The-Return-of-Slade-1041526564",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.EOYdbzq0z1r1lwtQbKAIbwHaFS&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f6f634b0-9eab-4ce6-9c63-e6465a9281de/dho1rac-93034a30-cc20-4a04-ac83-ee108e3f4cd9.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2Y2ZjYzNGIwLTllYWItNGNlNi05YzYzLWU2NDY1YTkyODFkZVwvZGhvMXJhYy05MzAzNGEzMC1jYzIwLTRhMDQtYWM4My1lZTEwOGUzZjRjZDkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3lO2-XB2LE61DO4u3QEk0vYdl7TBAdIaDtYY8ztvfKM",
+     "page": "https://www.deviantart.com/netflix32guy/art/Twilight-hates-Lumity-1068317796",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.Mjxt231Q4gsSyFP5PMk76QAAAA&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c423b161-2915-4b18-a22c-e9e4c9f2d519/dj0c9fu-87dab061-ac7a-4d77-964f-fa82c77806bf.jpg/v1/fill/w_843,h_948,q_70,strp/twilight_sparkle_hates_glitter_force__by_danielunicomb_dj0c9fu-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MzYwMCIsInBhdGgiOiJcL2ZcL2M0MjNiMTYxLTI5MTUtNGIxOC1hMjJjLWU5ZTRjOWYyZDUxOVwvZGowYzlmdS04N2RhYjA2MS1hYzdhLTRkNzctOTY0Zi1mYTgyYzc3ODA2YmYuanBnIiwid2lkdGgiOiI8PTMyMDIifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.PjCuAFduzGykqurwvm3DeZDFgI0_etVuDrSNt4wO254",
+     "page": "https://www.deviantart.com/danielunicomb/art/Twilight-Sparkle-Hates-Glitter-force-1149429450",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.VTa0Acf9GEucfEynO1IrfgHaIV&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/bO5lpLf4noM/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=bO5lpLf4noM",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.3j4BfM6N9j9d7NUdD5ifTQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9da57471-0a08-42e4-a63d-0da08d31cb86/dg49qvv-7d185a3c-5de8-457d-991f-f58fa471bf7a.png/v1/fill/w_894,h_894/twilight_hates_who_reaction_bank_meme_by_wonderred1222_dg49qvv-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTI4MCIsInBhdGgiOiJcL2ZcLzlkYTU3NDcxLTBhMDgtNDJlNC1hNjNkLTBkYTA4ZDMxY2I4NlwvZGc0OXF2di03ZDE4NWEzYy01ZGU4LTQ1N2QtOTkxZi1mNThmYTQ3MWJmN2EucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.lUXvXAIUiBXAaJcs9Dl7z-LgTQK4XCY9bD6wNF94pYI",
+     "page": "https://www.deviantart.com/wonderred1222/art/Twilight-Hates-Who-Reaction-Bank-Meme-974632027",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.Bp8MVr6RVcDlTxv61NCVVAHaHa&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/128e4807-0d46-4a7d-95eb-5b14d504bab9/dfy54cs-dc03f431-9d28-4585-b4a3-cfe82ac64f38.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzEyOGU0ODA3LTBkNDYtNGE3ZC05NWViLTViMTRkNTA0YmFiOVwvZGZ5NTRjcy1kYzAzZjQzMS05ZDI4LTQ1ODUtYjRhMy1jZmU4MmFjNjRmMzguanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.-0CkkcJsjNNeqVmy0Iwk7NNW4aGsl2-xCevTpZz9dvE",
+     "page": "https://www.deviantart.com/masedog78/art/Twilight-Sparkles-Hates-FTWS-and-Likes-Winx-Club-964338508",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.QlSLNgE0NpjjhTBUaL1mjgHaHX&pid=15.1"
+    },
+    {
+     "url": "https://64.media.tumblr.com/a8ebaa4d0be952ae9af7eec90f536505/tumblr_inline_p7wb0ghPpE1tpf47e_1280.png",
+     "page": "https://robertpattinsonhatingtwilight.tumblr.com/post/187719952825/the-last-twilight-movie-comes-out-this-month-its",
+     "via": "Bing Imágenes",
+     "credit": "robertpattinsonhatingtwilight.tumblr.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.mGAwwV8DGIrAiHoX5B9oIQAAAA&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af7ea146-a7fc-4bb7-a326-396d740ccf86/dlav0p6-5977285a-a4bd-4953-98bf-86d1880133a0.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjdlYTE0Ni1hN2ZjLTRiYjctYTMyNi0zOTZkNzQwY2NmODYvZGxhdjBwNi01OTc3Mjg1YS1hNGJkLTQ5NTMtOThiZi04NmQxODgwMTMzYTAucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.R5HpZGP64OjRMylZxlSCVIlgSEMU85rBsXu2dX-B83U",
+     "page": "https://www.deviantart.com/randumbroni926/art/Twilight-Hates-Manchildren-1288033098",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.E_SjRAZHywUR58RbLubFUgAAAA&pid=15.1"
+    },
+    {
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/4417248d-9763-464e-857f-5a42655b0a0c/d6g1lio-c7c7fa2e-1492-4ddd-b811-74b55712e678.jpg/v1/fill/w_563,h_699,q_75,strp/twilight_hate_twilight_by_vpxaj21_d6g1lio-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9Njk5IiwicGF0aCI6IlwvZlwvNDQxNzI0OGQtOTc2My00NjRlLTg1N2YtNWE0MjY1NWIwYTBjXC9kNmcxbGlvLWM3YzdmYTJlLTE0OTItNGRkZC1iODExLTc0YjU1NzEyZTY3OC5qcGciLCJ3aWR0aCI6Ijw9NTYzIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.UlH9WTqzjQCFbaGthvFT2fjm19irJ06wu160KoehvTk",
+     "page": "https://www.deviantart.com/vpxaj21/art/Twilight-Hate-Twilight-389745456",
+     "via": "Bing Imágenes",
+     "credit": "deviantart.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.c6ZRNKgQxCX1_pna0pNtJwHaJM&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-05T05:18:01.251514+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3503,7 +3702,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T05:10:00.704180+00:00",
+   "first_seen": "2026-12-05T05:18:01.251514+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3535,7 +3734,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 FINAL (Final Gala) — hora por confirmar",
    "extra_images": [],
-   "extra_at": "2026-12-05T05:10:00.704180+00:00",
+   "extra_at": "2026-12-05T05:18:01.251514+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -3555,7 +3754,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T05:10:00.704180+00:00",
+   "first_seen": "2026-12-05T05:18:01.251514+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -3959,7 +4158,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T05:10:00.704180+00:00",
+   "first_seen": "2026-12-05T05:18:01.251514+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -4197,7 +4396,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T05:10:00.704180+00:00",
+   "first_seen": "2026-12-05T05:18:01.251514+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -4214,7 +4413,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Desfile de Trajes Típicos (National Costume)",
    "extra_images": [],
-   "extra_at": "2026-12-05T05:10:00.704180+00:00",
+   "extra_at": "2026-12-05T05:18:01.251514+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4234,7 +4433,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T05:10:00.704180+00:00",
+   "first_seen": "2026-12-05T05:18:01.251514+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4283,7 +4482,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T05:10:00.704180+00:00",
+   "first_seen": "2026-12-05T05:18:01.251514+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4514,7 +4713,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T05:10:00.704180+00:00",
+   "first_seen": "2026-12-05T05:18:01.251514+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4523,209 +4722,11 @@
    "n_sources": 0,
    "videos": [],
    "views_total": 0,
-   "images": [
-    {
-     "url": "https://down-my.img.susercontent.com/file/vn-11134208-820l4-mhj9x8kr7ny817",
-     "page": "https://shopee.com.my/Fuggler-Funny-Ugly-Monster-Keypers-V6-Series-Plush-Key-Chain-BlindBox-(Genuine)-i.1619521619.54952144727",
-     "via": "Bing Imágenes",
-     "credit": "shopee.com.my",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.Mf7c_8xrAqD10DtCN1ezkwHaHa&pid=15.1"
-    },
-    {
-     "url": "https://fuggler.com/cdn/shop/files/15797B.png?v=1789893485&width=720",
-     "page": "https://fuggler.com/pages/collection",
-     "via": "Bing Imágenes",
-     "credit": "fuggler.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIF.mtL29EKLSEXGrLO3mOlZCg&pid=15.1"
-    },
-    {
-     "url": "https://assets.kmart.com.au/transform/73eaf3f9-bd68-4017-81a2-7c882b1049d3/43626441-3?io=transform:fit,width:3840,height:4800&quality=90",
-     "page": "https://www.kmart.com.au/product/zuru-fuggler-old-fogies-toy-assorted-43626441/",
-     "via": "Bing Imágenes",
-     "credit": "kmart.com.au",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.ERkITvcAJn5O8b9SLb8-IgHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i5.walmartimages.com/seo/Fuggler-Chaos-Crew-Multipack-Walmart-exclusive-by-ZURU-Funny-Ugly-Monster-Plush-Toy_d7422f28-52de-4e0e-9a51-e4e197fbeece.a2e2b408226666553fda91744cb8592e.jpeg",
-     "page": "https://www.walmart.com/ip/Fuggler-Chaos-Crew-Multipack-Walmart-exclusive-by-ZURU-Funny-Ugly-Monster-Plush-Toy/15092974624",
-     "via": "Bing Imágenes",
-     "credit": "walmart.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.04bpo8AO1-An-o8PHpZjdAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://cdn.sanity.io/images/j1qnzlrr/production/5692bdcba7369d71a1a82e73b07dc2898f1c8585-1200x1200.png?w=1024&h=1024&auto=format",
-     "page": "https://zurutoys.com/brands/fuggler/",
-     "via": "Bing Imágenes",
-     "credit": "zurutoys.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.460m1kBNywHMxhC_757ZPAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://m.media-amazon.com/images/I/61SPLfCkKuL.jpg",
-     "page": "https://www.amazon.co.uk/Fuggler-Children-Monster-Monsters-Plushie/dp/B0DDXKCGMW",
-     "via": "Bing Imágenes",
-     "credit": "amazon.co.uk",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.Dnf_K9QUEBD4NuDbVNJDFwHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i5.walmartimages.com/seo/Fuggler-Chaos-Crew-Multipack-Walmart-exclusive-by-ZURU-Funny-Ugly-Monster-Plush-Toy_c47769b2-9672-4925-824e-920935d993c6.2e4bd48ebd5100bfce39ffe53a012c4c.jpeg?odnHeight=580&odnWidth=580&odnBg=FFFFFF",
-     "page": "https://www.walmart.com/c/kp/fuggler-funny-ugly-monsters",
-     "via": "Bing Imágenes",
-     "credit": "walmart.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.3PH2p1LY5aYD3PWdkIv27AHaHa&pid=15.1"
-    },
-    {
-     "url": "https://cdn.sanity.io/images/j1qnzlrr/production/95fc8870f8698f704194c8ea6d99e28b677e9f30-1600x1600.png?w=1024&h=1024&auto=format",
-     "page": "https://zurutoys.com/brands/fuggler/",
-     "via": "Bing Imágenes",
-     "credit": "zurutoys.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.5riCBtvMRmgeoLZbMkMTpAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://zurutoys.com/_next/image?url=https:%2F%2Fcdn.sanity.io%2Fimages%2Fuaxsnstw%2Fproduction%2F776e312a6bd8df48a429e7ded7ea7fa44abbf054-2450x962.jpg&w=1920&q=75",
-     "page": "https://zurutoys.com/en-US/brands/fuggler?collection=lord-of-the-ring",
-     "via": "Bing Imágenes",
-     "credit": "zurutoys.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIF.C4q8rxx2ojm0Fw0rcUl%2fVQ&pid=15.1"
-    },
-    {
-     "url": "https://m.media-amazon.com/images/I/81YBJBOYC8L.jpg",
-     "page": "https://snapklik.com/en-ca/product/fuggler-series-2-collectible-6-pack-window-box-creepy-funny-plush-figures-including-rare-hidden-surprise-character-paramount-crossovers-assortment-a-g-assortment-f/0U284P07YF1K5",
-     "via": "Bing Imágenes",
-     "credit": "snapklik.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.MIFej6g9jxxDtA3h8YQorwHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/474x/03/81/73/0381735fc3e7bcadf5fe88c1deef3454.jpg",
-     "page": "https://www.pinterest.com/pin/fuggler-funny-ugly-monster--246361042112608245/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.SgC6ryLDIT-FJBm_OYBZvQAAAA&pid=15.1"
-    },
-    {
-     "url": "https://cdn.media.amplience.net/s/hottopic/36375939_hi?$productMainDesktop$&fmt=auto",
-     "page": "https://www.hottopic.com/product/fuggler-cartoon-character-series-2-blind-box-figure/36375944.html",
-     "via": "Bing Imágenes",
-     "credit": "hottopic.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.OHl1lzDFQL4bIdWPA-hPVQHaJt&pid=15.1"
-    },
-    {
-     "url": "https://www.hobbydigi.com/media/catalog/product/cache/image/e9c3970ab036de70892d86c6d221abfe/f/u/fuggler_blind_box_-_fuggler_characters_monster_series_original_box_of_24__250821085425_1.jpg",
-     "page": "https://www.hobbydigi.com/tc/fuggler-blind-box-fuggler-characters-monster-series-original-box-of-24",
-     "via": "Bing Imágenes",
-     "credit": "hobbydigi.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.wBBggNduhzT1DTPxQ_Y3tAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://plushparadise.co.uk/cdn/shop/collections/DC96352D-B23E-4649-A409-D5EEDD2F6AF5.png?v=1768919511",
-     "page": "https://plushparadise.co.uk/collections/fugglers-funny-ugly-monsters",
-     "via": "Bing Imágenes",
-     "credit": "plushparadise.co.uk",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.I45mhfEv-JMjoP4gYgp6aQHaHa&pid=15.1"
-    }
-   ],
+   "images": [],
    "social_urls": [],
    "image_query": "Miss International 2026 Llegada de candidatas",
-   "extra_images": [
-    {
-     "url": "https://down-my.img.susercontent.com/file/vn-11134208-820l4-mhj9x8kr7ny817",
-     "page": "https://shopee.com.my/Fuggler-Funny-Ugly-Monster-Keypers-V6-Series-Plush-Key-Chain-BlindBox-(Genuine)-i.1619521619.54952144727",
-     "via": "Bing Imágenes",
-     "credit": "shopee.com.my",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.Mf7c_8xrAqD10DtCN1ezkwHaHa&pid=15.1"
-    },
-    {
-     "url": "https://fuggler.com/cdn/shop/files/15797B.png?v=1789893485&width=720",
-     "page": "https://fuggler.com/pages/collection",
-     "via": "Bing Imágenes",
-     "credit": "fuggler.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIF.mtL29EKLSEXGrLO3mOlZCg&pid=15.1"
-    },
-    {
-     "url": "https://assets.kmart.com.au/transform/73eaf3f9-bd68-4017-81a2-7c882b1049d3/43626441-3?io=transform:fit,width:3840,height:4800&quality=90",
-     "page": "https://www.kmart.com.au/product/zuru-fuggler-old-fogies-toy-assorted-43626441/",
-     "via": "Bing Imágenes",
-     "credit": "kmart.com.au",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.ERkITvcAJn5O8b9SLb8-IgHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i5.walmartimages.com/seo/Fuggler-Chaos-Crew-Multipack-Walmart-exclusive-by-ZURU-Funny-Ugly-Monster-Plush-Toy_d7422f28-52de-4e0e-9a51-e4e197fbeece.a2e2b408226666553fda91744cb8592e.jpeg",
-     "page": "https://www.walmart.com/ip/Fuggler-Chaos-Crew-Multipack-Walmart-exclusive-by-ZURU-Funny-Ugly-Monster-Plush-Toy/15092974624",
-     "via": "Bing Imágenes",
-     "credit": "walmart.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.04bpo8AO1-An-o8PHpZjdAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://cdn.sanity.io/images/j1qnzlrr/production/5692bdcba7369d71a1a82e73b07dc2898f1c8585-1200x1200.png?w=1024&h=1024&auto=format",
-     "page": "https://zurutoys.com/brands/fuggler/",
-     "via": "Bing Imágenes",
-     "credit": "zurutoys.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.460m1kBNywHMxhC_757ZPAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://m.media-amazon.com/images/I/61SPLfCkKuL.jpg",
-     "page": "https://www.amazon.co.uk/Fuggler-Children-Monster-Monsters-Plushie/dp/B0DDXKCGMW",
-     "via": "Bing Imágenes",
-     "credit": "amazon.co.uk",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.Dnf_K9QUEBD4NuDbVNJDFwHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i5.walmartimages.com/seo/Fuggler-Chaos-Crew-Multipack-Walmart-exclusive-by-ZURU-Funny-Ugly-Monster-Plush-Toy_c47769b2-9672-4925-824e-920935d993c6.2e4bd48ebd5100bfce39ffe53a012c4c.jpeg?odnHeight=580&odnWidth=580&odnBg=FFFFFF",
-     "page": "https://www.walmart.com/c/kp/fuggler-funny-ugly-monsters",
-     "via": "Bing Imágenes",
-     "credit": "walmart.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.3PH2p1LY5aYD3PWdkIv27AHaHa&pid=15.1"
-    },
-    {
-     "url": "https://cdn.sanity.io/images/j1qnzlrr/production/95fc8870f8698f704194c8ea6d99e28b677e9f30-1600x1600.png?w=1024&h=1024&auto=format",
-     "page": "https://zurutoys.com/brands/fuggler/",
-     "via": "Bing Imágenes",
-     "credit": "zurutoys.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.5riCBtvMRmgeoLZbMkMTpAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://zurutoys.com/_next/image?url=https:%2F%2Fcdn.sanity.io%2Fimages%2Fuaxsnstw%2Fproduction%2F776e312a6bd8df48a429e7ded7ea7fa44abbf054-2450x962.jpg&w=1920&q=75",
-     "page": "https://zurutoys.com/en-US/brands/fuggler?collection=lord-of-the-ring",
-     "via": "Bing Imágenes",
-     "credit": "zurutoys.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIF.C4q8rxx2ojm0Fw0rcUl%2fVQ&pid=15.1"
-    },
-    {
-     "url": "https://m.media-amazon.com/images/I/81YBJBOYC8L.jpg",
-     "page": "https://snapklik.com/en-ca/product/fuggler-series-2-collectible-6-pack-window-box-creepy-funny-plush-figures-including-rare-hidden-surprise-character-paramount-crossovers-assortment-a-g-assortment-f/0U284P07YF1K5",
-     "via": "Bing Imágenes",
-     "credit": "snapklik.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.MIFej6g9jxxDtA3h8YQorwHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/474x/03/81/73/0381735fc3e7bcadf5fe88c1deef3454.jpg",
-     "page": "https://www.pinterest.com/pin/fuggler-funny-ugly-monster--246361042112608245/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.SgC6ryLDIT-FJBm_OYBZvQAAAA&pid=15.1"
-    },
-    {
-     "url": "https://cdn.media.amplience.net/s/hottopic/36375939_hi?$productMainDesktop$&fmt=auto",
-     "page": "https://www.hottopic.com/product/fuggler-cartoon-character-series-2-blind-box-figure/36375944.html",
-     "via": "Bing Imágenes",
-     "credit": "hottopic.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.OHl1lzDFQL4bIdWPA-hPVQHaJt&pid=15.1"
-    },
-    {
-     "url": "https://www.hobbydigi.com/media/catalog/product/cache/image/e9c3970ab036de70892d86c6d221abfe/f/u/fuggler_blind_box_-_fuggler_characters_monster_series_original_box_of_24__250821085425_1.jpg",
-     "page": "https://www.hobbydigi.com/tc/fuggler-blind-box-fuggler-characters-monster-series-original-box-of-24",
-     "via": "Bing Imágenes",
-     "credit": "hobbydigi.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.wBBggNduhzT1DTPxQ_Y3tAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://plushparadise.co.uk/cdn/shop/collections/DC96352D-B23E-4649-A409-D5EEDD2F6AF5.png?v=1768919511",
-     "page": "https://plushparadise.co.uk/collections/fugglers-funny-ugly-monsters",
-     "via": "Bing Imágenes",
-     "credit": "plushparadise.co.uk",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.I45mhfEv-JMjoP4gYgp6aQHaHa&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-05T02:13:51.621200+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-05T05:18:01.251514+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4745,7 +4746,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T05:10:00.704180+00:00",
+   "first_seen": "2026-12-05T05:18:01.251514+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
