@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:14:09.713375+00:00",
+ "updated": "2026-12-05T12:22:09.776005+00:00",
  "count": 27,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T12:14:09.713375+00:00",
+   "first_seen": "2026-12-05T12:22:09.776005+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T12:14:09.713375+00:00",
+   "first_seen": "2026-12-05T12:22:09.776005+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T12:14:09.713375+00:00",
+   "first_seen": "2026-12-05T12:22:09.776005+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -549,9 +549,25 @@
    ],
    "n_items": 8,
    "n_sources": 6,
-   "videos": [],
-   "views_total": 0,
+   "videos": [
+    {
+     "vid": "XCtbtzp-L9Y",
+     "title": "Top 15 MOST VOTED National Costumes | Miss Universe 2026  VOTE NOW!",
+     "channel": "The Filmy Folk",
+     "views": 3365,
+     "ago": "hace 10 días",
+     "official": false
+    }
+   ],
+   "views_total": 3365,
    "images": [
+    {
+     "url": "https://i.ytimg.com/vi/XCtbtzp-L9Y/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/XCtbtzp-L9Y/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=XCtbtzp-L9Y",
+     "via": "YouTube (miniatura)",
+     "credit": "The Filmy Folk"
+    },
     {
      "url": "https://www.eluniverso.com/resizer/v2/6V5HR5FBX5BVTLJOKYMITWPI4Q.jpg?auth=fde01fe417976e704fe20e7bea3ea4df58ae09878d9e0999231130addc6d4596&width=1195&height=670&quality=75&smart=true",
      "page": "https://www.eluniverso.com/entretenimiento/gente/asi-puedes-votar-por-mara-topic-para-que-llegue-al-top-30-del-miss-grand-all-stars-2026-nota/",
@@ -798,13 +814,6 @@
      "via": "Bing Imágenes",
      "credit": "pinterest.ph",
      "alt": "https://ts2.mm.bing.net/th?id=OIP.DJsVFJgrVWvWgo_d3E-jdAHaJB&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/1c/d9/6f/1cd96f010e7dcd08f1152c6df68afd96.jpg",
-     "page": "https://www.pinterest.com/pin/59180182595017790/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.ms0fU98koxkMNZFn8qivXAHaJ6&pid=15.1"
     }
    ],
    "social_urls": [
@@ -1001,14 +1010,99 @@
      "page": "https://www.eluniverso.com/entretenimiento/gente/asi-puedes-votar-por-mara-topic-para-que-llegue-al-top-30-del-miss-grand-all-stars-2026-nota/",
      "via": "El Universo",
      "credit": "El Universo"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Brazilian_American_%28vol._6%29.pdf/page1-1280px-Brazilian_American_%28vol._6%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Brazilian_American_(vol._6).pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Brazilian American"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf/page1-960px-Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Francisco Pi y Margall"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/WHSF-_Contested%2C_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf/page1-1280px-WHSF-_Contested%2C_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Contested,_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/WHSF-_Contested%2C_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf/page1-1280px-WHSF-_Contested%2C_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Contested,_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/WHSF-_Returned%2C_49-13_-_DPLA_-_7fb8b5764b8ac980deaa4c84c3af068a.pdf/page1-960px-WHSF-_Returned%2C_49-13_-_DPLA_-_7fb8b5764b8ac980deaa4c84c3af068a.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_49-13_-_DPLA_-_7fb8b5764b8ac980deaa4c84c3af068a.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf/page1-960px-WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
     }
    ],
    "social_urls": [
     "https://www.instagram.com/p/Dgg7NWNhSC4"
    ],
    "image_query": "Miss Grand International 2026 vote",
-   "extra_images": [],
-   "extra_at": "2026-12-05T12:14:09.713375+00:00",
+   "extra_images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Brazilian_American_%28vol._6%29.pdf/page1-1280px-Brazilian_American_%28vol._6%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Brazilian_American_(vol._6).pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Brazilian American"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf/page1-960px-Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Francisco Pi y Margall"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/WHSF-_Contested%2C_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf/page1-1280px-WHSF-_Contested%2C_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Contested,_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/WHSF-_Contested%2C_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf/page1-1280px-WHSF-_Contested%2C_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Contested,_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/WHSF-_Returned%2C_49-13_-_DPLA_-_7fb8b5764b8ac980deaa4c84c3af068a.pdf/page1-960px-WHSF-_Returned%2C_49-13_-_DPLA_-_7fb8b5764b8ac980deaa4c84c3af068a.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_49-13_-_DPLA_-_7fb8b5764b8ac980deaa4c84c3af068a.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf/page1-960px-WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
+    }
+   ],
+   "extra_at": "2026-12-05T12:22:09.776005+00:00",
    "social": [
     {
      "fetched": "2026-12-05T11:58:09.380945+00:00",
@@ -1401,7 +1495,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 arrival welcome",
    "extra_images": [],
-   "extra_at": "2026-12-05T12:14:09.713375+00:00",
+   "extra_at": "2026-12-05T12:22:09.776005+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1544,6 +1638,13 @@
      "page": "https://www.metroecuador.com.ec/entretenimiento/2026/12/03/mara-topic-podria-clasificar-directamente-al-top-20-del-miss-grand-all-stars-2026-como-votar/",
      "via": "Metro Ecuador",
      "credit": "Metro Ecuador"
+    },
+    {
+     "url": "https://walmartgt.vtexassets.com/arquivos/ids/431094/3Pk-Deka-C-Pediatrico-2-Ampollas-Una-Caja-1-28286.jpg?v=638373011773130000",
+     "page": "https://www.paiz.com.gt/3-pack-deka-c-pediatrico-2-ampollas/p",
+     "via": "Bing Imágenes",
+     "credit": "paiz.com.gt",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.wwLeSsQBFYxZCKse_2HOKAHaHa&pid=15.1"
     }
    ],
    "social_urls": [
@@ -1551,8 +1652,16 @@
     "https://www.instagram.com/p/DgfNuB2Bt-I"
    ],
    "image_query": "Miss Earth 2026 vote",
-   "extra_images": [],
-   "extra_at": "2026-12-05T12:14:09.713375+00:00",
+   "extra_images": [
+    {
+     "url": "https://walmartgt.vtexassets.com/arquivos/ids/431094/3Pk-Deka-C-Pediatrico-2-Ampollas-Una-Caja-1-28286.jpg?v=638373011773130000",
+     "page": "https://www.paiz.com.gt/3-pack-deka-c-pediatrico-2-ampollas/p",
+     "via": "Bing Imágenes",
+     "credit": "paiz.com.gt",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.wwLeSsQBFYxZCKse_2HOKAHaHa&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-05T12:22:09.776005+00:00",
    "social": [
     {
      "fetched": "2026-12-05T11:34:10.100577+00:00",
@@ -1657,20 +1766,20 @@
    ],
    "image_query": "Miss Earth 2026 arrival welcome",
    "extra_images": [],
-   "extra_at": "2026-12-05T12:14:09.713375+00:00",
+   "extra_at": "2026-12-05T12:22:09.776005+00:00",
    "social": [
     {
-     "fetched": "2026-12-05T11:18:09.700521+00:00",
+     "fetched": "2026-12-05T12:22:09.776005+00:00",
      "url": "https://www.instagram.com/p/DggjPbahBYy",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-05T11:18:09.700521+00:00",
+     "fetched": "2026-12-05T12:22:09.776005+00:00",
      "url": "https://www.instagram.com/p/Dggksk3POLc",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-05T11:18:09.700521+00:00",
+     "fetched": "2026-12-05T12:22:09.776005+00:00",
      "url": "https://www.instagram.com/p/DggnbPhB7QL",
      "platform": "Instagram"
     }
@@ -1870,7 +1979,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 preliminary competition",
    "extra_images": [],
-   "extra_at": "2026-12-05T12:14:09.713375+00:00",
+   "extra_at": "2026-12-05T12:22:09.776005+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2219,7 +2328,7 @@
    ],
    "image_query": "Miss Universe 2026 gala dinner",
    "extra_images": [],
-   "extra_at": "2026-12-05T12:14:09.713375+00:00",
+   "extra_at": "2026-12-05T12:22:09.776005+00:00",
    "social": [
     {
      "fetched": "2026-12-05T11:42:09.838241+00:00",
@@ -2620,102 +2729,11 @@
      "credit": "Vistazo"
     },
     {
-     "url": "https://http2.mlstatic.com/D_NQ_NP_855864-MLM47589341664_092021-O.webp",
-     "page": "https://www.mercadolibre.com.mx/pack-75-vectores-para-navidad-cnc-laser-corte-de-vinil/up/MLMU442570166",
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/36114f89-0dee-4902-9d73-afb2a97b0565/dht1arr-0ebed768-e116-417d-bb77-ce99d876b132.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzM2MTE0Zjg5LTBkZWUtNDkwMi05ZDczLWFmYjJhOTdiMDU2NVwvZGh0MWFyci0wZWJlZDc2OC1lMTE2LTQxN2QtYmI3Ny1jZTk5ZDg3NmIxMzIuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.HDnvbsFExHysredhhf1Cooa2BMgWhtUTIVWpFzJfK3E",
+     "page": "https://www.deviantart.com/trojdenwar/art/Guys-in-a-bar-2-1076694471",
      "via": "Bing Imágenes",
-     "credit": "mercadolibre.com.mx",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.A9CWtVMTMzUp7Hi9pk_vMgHaEM&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/eb/87/ed/eb87ed48e0455212f66f56315a719436.jpg",
-     "page": "https://ar.pinterest.com/pin/437060338854053270/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.hU4pV9AWjEkAaY2UtOq4sgHaFP&pid=15.1"
-    },
-    {
-     "url": "https://static.vecteezy.com/system/resources/previews/051/864/388/non_2x/christmas-silhouettes-collection-vector.jpg",
-     "page": "https://es.vecteezy.com/arte-vectorial/51864388-navidad-siluetas-recopilacion",
-     "via": "Bing Imágenes",
-     "credit": "es.vecteezy.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.BNnuvhPRdb6Y5dhPoiYTpgHaE7&pid=15.1"
-    },
-    {
-     "url": "https://static.vecteezy.com/system/resources/previews/016/086/808/large_2x/christmas-tree-silhouette-x-mas-tree-vector.jpg",
-     "page": "https://es.vecteezy.com/arte-vectorial/16086808-silueta-del-arbol-de-navidad-arbol-de-navidad",
-     "via": "Bing Imágenes",
-     "credit": "es.vecteezy.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.MJN0jU9ZKBx-6KRyVleCvQHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/b8/2b/73/b82b73cd8fc2017d26cefed5844b3dca.jpg",
-     "page": "https://ar.pinterest.com/pin/1688918605454768/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.vB4M6xK7X8dieBP8OSnfagAAAA&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/a0/9d/fc/a09dfc692c73d6d13859c1eb19270a83.jpg",
-     "page": "https://br.pinterest.com/pin/169307267236385105/",
-     "via": "Bing Imágenes",
-     "credit": "br.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.qi0zZESWQcZioRprGZNObAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/6c/cb/31/6ccb318dc6c1ade2b8a223bbc31dced5.jpg",
-     "page": "https://pl.pinterest.com/pin/76701999895208806/",
-     "via": "Bing Imágenes",
-     "credit": "pl.pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.c76WVfoZdUYWbrt_HUemuAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/60/7e/fa/607efa75d0a3b9b37d2d897dc2885ff3.jpg",
-     "page": "https://www.pinterest.com/pin/736971926495433822/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.EAy10FAifr-kHqk5zYqh1gHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/1d/50/99/1d5099c3a7c05bd9d3e60435c474acb1.jpg",
-     "page": "https://www.pinterest.com/pin/siluetas-de-ngel-svg-adorno-de-corte-de-papel-adornos-de-navidad-svg-ngel-svg-para-cricut-plantilla-cricut-calcomana-de-vinilo-svg-uso-comercial-etsy--337699672077205828/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.AT8wYvCEWoYfh5V51p2fOQHaHZ&pid=15.1"
-    },
-    {
-     "url": "https://png.pngtree.com/png-vector/20220901/ourmid/pngtree-set-of-laser-cutting-template-of-christmas-balls-with-snowflakes-image_48219472.jpg",
-     "page": "https://es.pngtree.com/templates/navidad-azul",
-     "via": "Bing Imágenes",
-     "credit": "es.pngtree.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIF.wB3hSUaUblTXQLIfIvgh1A&pid=15.1"
-    },
-    {
-     "url": "https://cdn.create.vista.com/api/media/small/205494188/stock-vector-set-christmas-decoration-silhouettes-angels-template-laser-cutting-wood-carving",
-     "page": "https://create.vista.com/es/vectors/christmas-laser-cut/",
-     "via": "Bing Imágenes",
-     "credit": "create.vista.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.bvjjmPLNCGPfYePKCxew7A&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/d5/51/cb/d551cb79d6c7fd0bfe3b3d4cf77bc8d6.jpg",
-     "page": "https://www.pinterest.com/pin/siluetas-de-ngel-svg-adorno-de-corte-de-papel-adornos-de-navidad-svg-ngel-svg-para-cricut-plantilla-cricut-calcomana-de-vinilo-svg-uso-comercial-etsy-in-2024--644155552984477747/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.MFNS0cesbVFA6wbP1LRTUwHaFi&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/236x/c2/75/06/c27506fe97371f9da87571f1a8f31a18.jpg",
-     "page": "https://www.pinterest.com/liscerobeth/siluetas-de-navidad/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.y3laguHYriEyWiMmxvYLKgAAAA&pid=15.1"
-    },
-    {
-     "url": "https://files.cults3d.com/uploaders/31921373/illustration-file/82e114df-331b-4f91-89d5-31a74fe60761/2019-10-31-12.png",
-     "page": "https://cults3d.com/ru/3d-model/art/pack-vectores-corte-laser-54-arboles-navidad-con-bases",
-     "via": "Bing Imágenes",
-     "credit": "cults3d.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.6swjgYwJEsKeKPt8_HAXLAHaFk&pid=15.1"
+     "credit": "deviantart.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.JCmqJEjl5JTPVTj5HjJPfwHaHa&pid=15.1"
     }
    ],
    "social_urls": [
@@ -2725,105 +2743,14 @@
    "image_query": "Miss Grand International 2026 challenge",
    "extra_images": [
     {
-     "url": "https://http2.mlstatic.com/D_NQ_NP_855864-MLM47589341664_092021-O.webp",
-     "page": "https://www.mercadolibre.com.mx/pack-75-vectores-para-navidad-cnc-laser-corte-de-vinil/up/MLMU442570166",
+     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/36114f89-0dee-4902-9d73-afb2a97b0565/dht1arr-0ebed768-e116-417d-bb77-ce99d876b132.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzM2MTE0Zjg5LTBkZWUtNDkwMi05ZDczLWFmYjJhOTdiMDU2NVwvZGh0MWFyci0wZWJlZDc2OC1lMTE2LTQxN2QtYmI3Ny1jZTk5ZDg3NmIxMzIuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.HDnvbsFExHysredhhf1Cooa2BMgWhtUTIVWpFzJfK3E",
+     "page": "https://www.deviantart.com/trojdenwar/art/Guys-in-a-bar-2-1076694471",
      "via": "Bing Imágenes",
-     "credit": "mercadolibre.com.mx",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.A9CWtVMTMzUp7Hi9pk_vMgHaEM&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/eb/87/ed/eb87ed48e0455212f66f56315a719436.jpg",
-     "page": "https://ar.pinterest.com/pin/437060338854053270/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.hU4pV9AWjEkAaY2UtOq4sgHaFP&pid=15.1"
-    },
-    {
-     "url": "https://static.vecteezy.com/system/resources/previews/051/864/388/non_2x/christmas-silhouettes-collection-vector.jpg",
-     "page": "https://es.vecteezy.com/arte-vectorial/51864388-navidad-siluetas-recopilacion",
-     "via": "Bing Imágenes",
-     "credit": "es.vecteezy.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.BNnuvhPRdb6Y5dhPoiYTpgHaE7&pid=15.1"
-    },
-    {
-     "url": "https://static.vecteezy.com/system/resources/previews/016/086/808/large_2x/christmas-tree-silhouette-x-mas-tree-vector.jpg",
-     "page": "https://es.vecteezy.com/arte-vectorial/16086808-silueta-del-arbol-de-navidad-arbol-de-navidad",
-     "via": "Bing Imágenes",
-     "credit": "es.vecteezy.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.MJN0jU9ZKBx-6KRyVleCvQHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/b8/2b/73/b82b73cd8fc2017d26cefed5844b3dca.jpg",
-     "page": "https://ar.pinterest.com/pin/1688918605454768/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.vB4M6xK7X8dieBP8OSnfagAAAA&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/a0/9d/fc/a09dfc692c73d6d13859c1eb19270a83.jpg",
-     "page": "https://br.pinterest.com/pin/169307267236385105/",
-     "via": "Bing Imágenes",
-     "credit": "br.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.qi0zZESWQcZioRprGZNObAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/6c/cb/31/6ccb318dc6c1ade2b8a223bbc31dced5.jpg",
-     "page": "https://pl.pinterest.com/pin/76701999895208806/",
-     "via": "Bing Imágenes",
-     "credit": "pl.pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.c76WVfoZdUYWbrt_HUemuAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/60/7e/fa/607efa75d0a3b9b37d2d897dc2885ff3.jpg",
-     "page": "https://www.pinterest.com/pin/736971926495433822/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.EAy10FAifr-kHqk5zYqh1gHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/1d/50/99/1d5099c3a7c05bd9d3e60435c474acb1.jpg",
-     "page": "https://www.pinterest.com/pin/siluetas-de-ngel-svg-adorno-de-corte-de-papel-adornos-de-navidad-svg-ngel-svg-para-cricut-plantilla-cricut-calcomana-de-vinilo-svg-uso-comercial-etsy--337699672077205828/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.AT8wYvCEWoYfh5V51p2fOQHaHZ&pid=15.1"
-    },
-    {
-     "url": "https://png.pngtree.com/png-vector/20220901/ourmid/pngtree-set-of-laser-cutting-template-of-christmas-balls-with-snowflakes-image_48219472.jpg",
-     "page": "https://es.pngtree.com/templates/navidad-azul",
-     "via": "Bing Imágenes",
-     "credit": "es.pngtree.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIF.wB3hSUaUblTXQLIfIvgh1A&pid=15.1"
-    },
-    {
-     "url": "https://cdn.create.vista.com/api/media/small/205494188/stock-vector-set-christmas-decoration-silhouettes-angels-template-laser-cutting-wood-carving",
-     "page": "https://create.vista.com/es/vectors/christmas-laser-cut/",
-     "via": "Bing Imágenes",
-     "credit": "create.vista.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.bvjjmPLNCGPfYePKCxew7A&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/d5/51/cb/d551cb79d6c7fd0bfe3b3d4cf77bc8d6.jpg",
-     "page": "https://www.pinterest.com/pin/siluetas-de-ngel-svg-adorno-de-corte-de-papel-adornos-de-navidad-svg-ngel-svg-para-cricut-plantilla-cricut-calcomana-de-vinilo-svg-uso-comercial-etsy-in-2024--644155552984477747/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.MFNS0cesbVFA6wbP1LRTUwHaFi&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/236x/c2/75/06/c27506fe97371f9da87571f1a8f31a18.jpg",
-     "page": "https://www.pinterest.com/liscerobeth/siluetas-de-navidad/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.y3laguHYriEyWiMmxvYLKgAAAA&pid=15.1"
-    },
-    {
-     "url": "https://files.cults3d.com/uploaders/31921373/illustration-file/82e114df-331b-4f91-89d5-31a74fe60761/2019-10-31-12.png",
-     "page": "https://cults3d.com/ru/3d-model/art/pack-vectores-corte-laser-54-arboles-navidad-con-bases",
-     "via": "Bing Imágenes",
-     "credit": "cults3d.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.6swjgYwJEsKeKPt8_HAXLAHaFk&pid=15.1"
+     "credit": "deviantart.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.JCmqJEjl5JTPVTj5HjJPfwHaHa&pid=15.1"
     }
    ],
-   "extra_at": "2026-12-05T09:18:09.970032+00:00",
+   "extra_at": "2026-12-05T12:22:09.776005+00:00",
    "social": [
     {
      "fetched": "2026-12-05T11:26:09.444561+00:00",
@@ -3127,7 +3054,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T12:14:09.713375+00:00",
+   "first_seen": "2026-12-05T12:22:09.776005+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3377,7 +3304,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T12:14:09.713375+00:00",
+   "first_seen": "2026-12-05T12:22:09.776005+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -3601,7 +3528,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T12:14:09.713375+00:00",
+   "first_seen": "2026-12-05T12:22:09.776005+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -3657,7 +3584,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T12:14:09.713375+00:00",
+   "first_seen": "2026-12-05T12:22:09.776005+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -3710,7 +3637,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T12:14:09.713375+00:00",
+   "first_seen": "2026-12-05T12:22:09.776005+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -3759,7 +3686,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T12:14:09.713375+00:00",
+   "first_seen": "2026-12-05T12:22:09.776005+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -3990,7 +3917,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T12:14:09.713375+00:00",
+   "first_seen": "2026-12-05T12:22:09.776005+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4039,7 +3966,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T12:14:09.713375+00:00",
+   "first_seen": "2026-12-05T12:22:09.776005+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
