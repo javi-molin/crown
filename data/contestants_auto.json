@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:14:18.984577+00:00",
+ "updated": "2026-12-05T20:46:31.024284+00:00",
  "contestants": [
   {
    "contest": "mu",
@@ -2205,13 +2205,24 @@
   },
   {
    "contest": "me",
+   "country": "Brazil",
+   "country_es": "Brasil",
+   "iso": "BR",
+   "region": "Américas",
+   "name": "Karine Stella Cardoso",
+   "age": null,
+   "hometown": "Americas and Caribbean",
+   "from_wiki": true
+  },
+  {
+   "contest": "me",
    "country": "Bulgaria",
    "country_es": "Bulgaria",
    "iso": "BG",
    "region": "Europa",
    "name": "Julia Todorova",
    "age": null,
-   "hometown": "colspan=\"2\"",
+   "hometown": "Europe",
    "from_wiki": true
   },
   {
@@ -2227,24 +2238,13 @@
   },
   {
    "contest": "me",
-   "country": "Brazil",
-   "country_es": "Brasil",
-   "iso": "BR",
-   "region": "Américas",
-   "name": "Karine Stella Cardoso",
-   "age": null,
-   "hometown": "Americas and Caribbean",
-   "from_wiki": true
-  },
-  {
-   "contest": "me",
    "country": "Canada",
    "country_es": "Canadá",
    "iso": "CA",
    "region": "Américas",
    "name": "Sophia Koster",
    "age": null,
-   "hometown": "colspan=\"2\"",
+   "hometown": "Americas and Caribbean",
    "from_wiki": true
   },
   {
@@ -2700,10 +2700,10 @@
   },
   {
    "contest": "me",
-   "country": "North Macedona",
-   "country_es": "North Macedona",
-   "iso": "",
-   "region": "",
+   "country": "North Macedonia",
+   "country_es": "Macedonia del Norte",
+   "iso": "MK",
+   "region": "Europa",
    "name": "Anamaria Ivanovska",
    "age": null,
    "hometown": "Europe",
@@ -2772,7 +2772,7 @@
    "region": "África",
    "name": "Madeleine Bourdesoulle",
    "age": null,
-   "hometown": "Asia and Oceania",
+   "hometown": "Africa",
    "from_wiki": true
   },
   {
