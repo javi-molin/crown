@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:02:09.485182+00:00",
+ "updated": "2026-12-05T11:10:09.940422+00:00",
  "count": 27,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T11:02:09.485182+00:00",
+   "first_seen": "2026-12-05T11:10:09.940422+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T11:02:09.485182+00:00",
+   "first_seen": "2026-12-05T11:10:09.940422+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T11:02:09.485182+00:00",
+   "first_seen": "2026-12-05T11:10:09.940422+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -115,7 +115,7 @@
    "refs": [],
    "first_seen": "2026-12-01T08:03:01.707106+00:00",
    "start": "2026-12-01T06:41:00+00:00",
-   "last_activity": "2026-12-04T21:00:00+00:00",
+   "last_activity": "2026-12-05T02:30:00+00:00",
    "item_ids": [
     "2f46c579028067",
     "8a326a5559dcf0",
@@ -129,6 +129,7 @@
     "bb5ab96e0772b8",
     "2c9e2fc30de66c",
     "747bd7ebf7ab7d",
+    "d59044affd1d9d",
     "7d5b2efdc2a38b",
     "98a0fe7a5e27ef",
     "9db3263a60f3d0",
@@ -137,6 +138,7 @@
     "68de2638fce4e9"
    ],
    "sources": [
+    "AOL",
     "Cappers Picks",
     "Golfweek",
     "New York Post",
@@ -149,8 +151,8 @@
     "Yahoo! Sports",
     "mlive"
    ],
-   "n_items": 18,
-   "n_sources": 11,
+   "n_items": 19,
+   "n_sources": 12,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -261,6 +263,12 @@
      "page": "https://sports.yahoo.com/golf/articles/2026-hero-world-challenge-tv-151842455.html",
      "via": "Yahoo Sports",
      "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://hermes.media.transform.aol.com/1d1ae17b1fc01c122393975c5c7138d6c389716b/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/05/f32d3b4b-1571-384f-81aa-b7d204f8879b/20a7ab96-4679-48dc-a122-e39bb06b66dc.jpg",
+     "page": "https://www.aol.com/articles/justin-thomas-abruptly-withdraws-hero-100513000.html",
+     "via": "AOL",
+     "credit": "AOL"
     },
     {
      "url": "https://s.yimg.com/lo/mysterio/api/117157ba8ca3e6fd877cc6a372edc0b52ca79055db7a980be6f29eb01b0411ca/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2F1fa2e31872e7f7df6d3789b3c541860b",
@@ -393,13 +401,6 @@
      "via": "Bing Imágenes",
      "credit": "spanish.china.org.cn",
      "alt": "https://ts2.mm.bing.net/th?id=OIP.4g1_VuPL-pDU-mew72gDxQHaFi&pid=15.1"
-    },
-    {
-     "url": "http://images.china.cn/site1006/2025-07/18/117985422_t2_4X20X600X349_c41fdc4d-173f-4a6c-856e-14dd4573a398copy.jpg",
-     "page": "http://spanish.china.org.cn/txt/2025-07/18/content_117985422_4.htm",
-     "via": "Bing Imágenes",
-     "credit": "spanish.china.org.cn",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.Yms0TlcGs0poBDqqYRP_fgHaEE&pid=15.1"
     }
    ],
    "social_urls": [],
@@ -512,7 +513,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 40
+   "score": 43
   },
   {
    "key": "seed:voto-top30",
@@ -717,7 +718,7 @@
    ],
    "image_query": "Miss Universe 2026 vote top 30",
    "extra_images": [],
-   "extra_at": "2026-12-05T11:02:09.485182+00:00",
+   "extra_at": "2026-12-05T11:10:09.940422+00:00",
    "social": [
     {
      "fetched": "2026-12-05T10:46:10.207888+00:00",
@@ -3256,207 +3257,25 @@
      "credit": "Harper's Bazaar"
     },
     {
-     "url": "https://i.pinimg.com/736x/cb/37/9a/cb379a9023f1e031f0021fd7f6fd54c8.jpg",
-     "page": "https://mx.pinterest.com/edwinhalil/bocetos/",
+     "url": "https://wallpaper.forfun.com/fetch/aa/aa4f240ba651a85cdd9bf9557233789b.jpeg?w=1470&r=0.5625",
+     "page": "https://fr.wallpaper.mob.org/pc/image/anime-naruto-akatsuki_naruto-deidara_naruto-hidan_naruto-itachi_uchiha-kabuto_yakushi-kakuzu_naruto-kisame_hoshigaki-konan_naruto-nagato_naruto-obito_uchiha-orochimaru_naruto-pain_naruto-sasori_naruto-sasuke_uchiha-388468.html",
      "via": "Bing Imágenes",
-     "credit": "mx.pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.J26cbZ_U-K6RvNdJT6bXMAHaJa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/c6/31/54/c631546be528a9da59af57a39b042b76.jpg",
-     "page": "https://ar.pinterest.com/huilkwerty/ideas-de-poses/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.cYfu8GTniMQcPniA2ShgdAHaJk&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/236x/3a/c1/53/3ac153d1362ef87ef881f62cd0db6533.jpg",
-     "page": "https://ar.pinterest.com/reflexygrl_/poses/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.Z62qd-xtNOXFn9H4t-A2CQAAAA&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/cf/f9/14/cff9147200233b2456b42f209b666bf6.jpg",
-     "page": "https://ar.pinterest.com/pin/29132728834338109/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.ozFyyqJAk9dUmvPLKtVpZgHaLH&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/39/61/d1/3961d1218a424664bc2e136b773646bd.jpg",
-     "page": "https://es.pinterest.com/josemitogil/moda/",
-     "via": "Bing Imágenes",
-     "credit": "es.pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.PTu6Tbn7Zt01rv4Z2Y-ivgHaEe&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/7e/66/02/7e6602770c03439082a3fc0d4e10a2e3.jpg",
-     "page": "https://ar.pinterest.com/xsweetraven/poses-mujer/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.p_7FLyknmk0_VzvYYmviygHaKH&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/b3/b9/d1/b3b9d176d7337c1f3dc581994b32367d.jpg",
-     "page": "https://www.pinterest.com/greciacristodulo/aprende-a-dibujar/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.B741l4Sk_OtFb2pDKaP_7QHaKd&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/236x/51/f9/e0/51f9e0be01c53f8d58a78295a4a656aa.jpg",
-     "page": "https://es.pinterest.com/ideas/poses-para-dibujar-mujer/926015645392/",
-     "via": "Bing Imágenes",
-     "credit": "es.pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.xloV-onykqRIj-SxDlZfAAAAAA&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/ab/49/d2/ab49d28b293029644643aa677e6a14e9.jpg",
-     "page": "https://www.pinterest.com/maricielo_tintaya_izaguirre/base-mujer/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.7yUN_5d5Txkz_-FoP_pepwHaJr&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/06/b0/e4/06b0e49a816625924fc4b495a4e5a8b8.jpg?nii=t",
-     "page": "https://es.pinterest.com/ideas/poses-mujer-dibujo/935529399039/",
-     "via": "Bing Imágenes",
-     "credit": "es.pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.b_2stWmn4kdqQJ7fv64OXgHaLH&pid=15.1"
-    },
-    {
-     "url": "https://img.freepik.com/vector-premium/coleccion-mujeres-diferentes-poses_514586-819.jpg?w=2000",
-     "page": "https://www.freepik.es/vector-premium/coleccion-mujeres-diferentes-poses_45279456.htm",
-     "via": "Bing Imágenes",
-     "credit": "freepik.es",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.RH-ZHh3Z_S12ZQT3x-gcXAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://img.freepik.com/fotos-premium/como-dibujar-mujer-diferentes-poses_853677-161254.jpg?w=996",
-     "page": "https://www.freepik.es/imagen-ia-premium/como-dibujar-mujer-diferentes-poses_252955496.htm",
-     "via": "Bing Imágenes",
-     "credit": "freepik.es",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.wReZgWvUCdTsE5PD_mgxzwHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/5f/b1/d6/5fb1d615970ab0f85e29006399600d3a.jpg",
-     "page": "https://www.pinterest.com.mx/pin/11751649021211326/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com.mx",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.r1AK14QvdEzn_CT4XL9UZAHaOs&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/azFnxX-S0Pk/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=azFnxX-S0Pk",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.U1hiOYp6HmkYGHPRPlM1wQHaEK&pid=15.1"
+     "credit": "fr.wallpaper.mob.org",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.SMjFtOU34ruOWNP2XeM8lQHaEK&pid=15.1"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Earth 2026 arrival welcome",
    "extra_images": [
     {
-     "url": "https://i.pinimg.com/736x/cb/37/9a/cb379a9023f1e031f0021fd7f6fd54c8.jpg",
-     "page": "https://mx.pinterest.com/edwinhalil/bocetos/",
+     "url": "https://wallpaper.forfun.com/fetch/aa/aa4f240ba651a85cdd9bf9557233789b.jpeg?w=1470&r=0.5625",
+     "page": "https://fr.wallpaper.mob.org/pc/image/anime-naruto-akatsuki_naruto-deidara_naruto-hidan_naruto-itachi_uchiha-kabuto_yakushi-kakuzu_naruto-kisame_hoshigaki-konan_naruto-nagato_naruto-obito_uchiha-orochimaru_naruto-pain_naruto-sasori_naruto-sasuke_uchiha-388468.html",
      "via": "Bing Imágenes",
-     "credit": "mx.pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.J26cbZ_U-K6RvNdJT6bXMAHaJa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/c6/31/54/c631546be528a9da59af57a39b042b76.jpg",
-     "page": "https://ar.pinterest.com/huilkwerty/ideas-de-poses/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.cYfu8GTniMQcPniA2ShgdAHaJk&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/236x/3a/c1/53/3ac153d1362ef87ef881f62cd0db6533.jpg",
-     "page": "https://ar.pinterest.com/reflexygrl_/poses/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.Z62qd-xtNOXFn9H4t-A2CQAAAA&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/cf/f9/14/cff9147200233b2456b42f209b666bf6.jpg",
-     "page": "https://ar.pinterest.com/pin/29132728834338109/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.ozFyyqJAk9dUmvPLKtVpZgHaLH&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/39/61/d1/3961d1218a424664bc2e136b773646bd.jpg",
-     "page": "https://es.pinterest.com/josemitogil/moda/",
-     "via": "Bing Imágenes",
-     "credit": "es.pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.PTu6Tbn7Zt01rv4Z2Y-ivgHaEe&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/7e/66/02/7e6602770c03439082a3fc0d4e10a2e3.jpg",
-     "page": "https://ar.pinterest.com/xsweetraven/poses-mujer/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.p_7FLyknmk0_VzvYYmviygHaKH&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/b3/b9/d1/b3b9d176d7337c1f3dc581994b32367d.jpg",
-     "page": "https://www.pinterest.com/greciacristodulo/aprende-a-dibujar/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.B741l4Sk_OtFb2pDKaP_7QHaKd&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/236x/51/f9/e0/51f9e0be01c53f8d58a78295a4a656aa.jpg",
-     "page": "https://es.pinterest.com/ideas/poses-para-dibujar-mujer/926015645392/",
-     "via": "Bing Imágenes",
-     "credit": "es.pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.xloV-onykqRIj-SxDlZfAAAAAA&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/ab/49/d2/ab49d28b293029644643aa677e6a14e9.jpg",
-     "page": "https://www.pinterest.com/maricielo_tintaya_izaguirre/base-mujer/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.7yUN_5d5Txkz_-FoP_pepwHaJr&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/06/b0/e4/06b0e49a816625924fc4b495a4e5a8b8.jpg?nii=t",
-     "page": "https://es.pinterest.com/ideas/poses-mujer-dibujo/935529399039/",
-     "via": "Bing Imágenes",
-     "credit": "es.pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.b_2stWmn4kdqQJ7fv64OXgHaLH&pid=15.1"
-    },
-    {
-     "url": "https://img.freepik.com/vector-premium/coleccion-mujeres-diferentes-poses_514586-819.jpg?w=2000",
-     "page": "https://www.freepik.es/vector-premium/coleccion-mujeres-diferentes-poses_45279456.htm",
-     "via": "Bing Imágenes",
-     "credit": "freepik.es",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.RH-ZHh3Z_S12ZQT3x-gcXAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://img.freepik.com/fotos-premium/como-dibujar-mujer-diferentes-poses_853677-161254.jpg?w=996",
-     "page": "https://www.freepik.es/imagen-ia-premium/como-dibujar-mujer-diferentes-poses_252955496.htm",
-     "via": "Bing Imágenes",
-     "credit": "freepik.es",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.wReZgWvUCdTsE5PD_mgxzwHaHa&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/5f/b1/d6/5fb1d615970ab0f85e29006399600d3a.jpg",
-     "page": "https://www.pinterest.com.mx/pin/11751649021211326/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com.mx",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.r1AK14QvdEzn_CT4XL9UZAHaOs&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/azFnxX-S0Pk/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=azFnxX-S0Pk",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.U1hiOYp6HmkYGHPRPlM1wQHaEK&pid=15.1"
+     "credit": "fr.wallpaper.mob.org",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.SMjFtOU34ruOWNP2XeM8lQHaEK&pid=15.1"
     }
    ],
-   "extra_at": "2026-12-05T08:06:01.113976+00:00",
+   "extra_at": "2026-12-05T11:10:09.940422+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3547,197 +3366,14 @@
      "page": "https://www.vanidades.com/belleza/jennifer-barreto-maquillaje-mirada-miss-universe-2026",
      "via": "Vanidades",
      "credit": "Vanidades"
-    },
-    {
-     "url": "https://assets.ecuavisa.com/img/2022/01/01/20251209_083707930_Crimen_organizado_ataca_con_explosivosx_deja_muertos_y_heridos_en_Guayaquil-0.jpg?__scale=w:1200,h:630,t:2,",
-     "page": "https://www.ecuavisa.com/seguridad/crimen-organizado-ataca-con-explosivos-deja-muertos-y-heridos-en-guayaquil-20220814-0001.html",
-     "via": "Bing Imágenes",
-     "credit": "ecuavisa.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.pdZbAahi-vL6wLmumkx1SwHaD4&pid=15.1"
-    },
-    {
-     "url": "https://imgmedia.larepublica.pe/1200x630/larepublica/original/2025/03/06/67ca67cc702f9e6ad14d6202.jpg",
-     "page": "https://larepublica.pe/mundo/2025/03/06/violencia-del-crimen-organizado-en-ecuador-al-menos-nueve-muertos-y-tres-heridos-dejo-enfrentamiento-entre-bandas-narcos-en-guayaquil-hnews-375714",
-     "via": "Bing Imágenes",
-     "credit": "larepublica.pe",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.6bAQhPw6hRdK4kIpqq6uJwHaD4&pid=15.1"
-    },
-    {
-     "url": "https://media.primicias.ec/2022/08/14110305/Cristo-del-Consuelo-4.jpeg",
-     "page": "https://www.primicias.ec/noticias/seccionales-2023/nuevo-alcalde-guayaquil-debera-enfrentar-crimen-organizado/",
-     "via": "Bing Imágenes",
-     "credit": "primicias.ec",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.TuoXpV1UR65VQRYBxDkuMwHaEJ&pid=15.1"
-    },
-    {
-     "url": "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0CC6/production/_126807230_6.redada.jpg.webp",
-     "page": "https://www.bbc.com/mundo/noticias-america-latina-63051832",
-     "via": "Bing Imágenes",
-     "credit": "bbc.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.mb__wsHOCPzjYuq5bNm5eQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://assets.ecuavisa.com/__export/1768271508141/sites/ecuavisa/img/2026/01/12/20250917189540-gye-explosion-coche.jpg_1064385732.jpg",
-     "page": "https://www.ecuavisa.com/seguridad/guayaquil-se-ubica-entre-las-15-ciudades-con-mayor-criminalidad-del-mundo-segun-indice-internacional-20260112-0112.html",
-     "via": "Bing Imágenes",
-     "credit": "ecuavisa.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.g-dRRyk53hPzTaRjzQ49YQHaD4&pid=15.1"
-    },
-    {
-     "url": "https://www.eluniverso.com/resizer/BN9VFBKROQokNfPMEul38S69Qeo=/1786x1340/smart/filters:quality(70)/cloudfront-us-east-1.images.arcpublishing.com/eluniverso/2J6K4ZARURFEPDTPXUZK7S5BRM.jpg",
-     "page": "https://www.eluniverso.com/noticias/seguridad/estas-son-las-acciones-que-el-gobierno-de-guillermo-lasso-ha-ejecutado-en-dos-anos-nota/",
-     "via": "Bing Imágenes",
-     "credit": "eluniverso.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.P-WF80or46HPeLb7Z9b06QHaFj&pid=15.1"
-    },
-    {
-     "url": "https://media.diariolasamericas.com/p/e7329df0dca0e3fb5f431710d531b971/adjuntos/216/imagenes/100/106/0100106262/cuador-1jpg.jpg",
-     "page": "https://www.diariolasamericas.com/america-latina/guayaquil-una-ciudad-fantasma-la-guerra-contra-las-bandas-criminales-n5349621",
-     "via": "Bing Imágenes",
-     "credit": "diariolasamericas.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.kX_-vjN8jLieIQpkzDQrqwHaD4&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/p3fXwrYGt_g/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=p3fXwrYGt_g",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.ABYo82HdD1EtJccQgqfqMQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://resizer.glanacion.com/resizer/v2/HSM5NSDXZVHOVGDR7ODWCQNXMA.jpeg?auth=5c5d92bb3a883b04e4617ede083dd8f49009b604631444d42df5f6df442a0cb5&smart=true&width=1599&height=899",
-     "page": "https://prensamercosur.org/2025/10/15/ecuador-en-crisis-ola-de-violencia-y-el-impacto-del-crimen-organizado/",
-     "via": "Bing Imágenes",
-     "credit": "prensamercosur.org",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.HDM_szzY4Dg9GKr1vPpbVAHaEK&pid=15.1"
-    },
-    {
-     "url": "https://assets.ecuavisa.com/__export/1765313616223/sites/ecuavisa/img/2023/01/01/20251209_055335393_El_mapa_del_crimen_en_Guayaquilx_las_zonas_mxs_peligrosas_y_las_bandas_que_las_controlan-0.jpg_15473280.jpg",
-     "page": "https://www.ecuavisa.com/la-noticia-a-fondo/el-mapa-del-crimen-en-guayaquil-las-zonas-mas-peligrosas-y-las-bandas-que-las-controlan-20230405-0069.html",
-     "via": "Bing Imágenes",
-     "credit": "ecuavisa.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.VLmrtRZ35fBJcbQTQ1koWgHaEK&pid=15.1"
-    },
-    {
-     "url": "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/16A43/production/_126793729_2.casaexplotada.jpg.webp",
-     "page": "https://www.bbc.com/mundo/noticias-america-latina-63051832",
-     "via": "Bing Imágenes",
-     "credit": "bbc.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.1WyFuPwG_6-uadnNxLHd7QHaEK&pid=15.1"
-    },
-    {
-     "url": "https://s.france24.com/media/display/de05f484-1461-11ef-95c0-005056bfb2b6/w:1280/p:16x9/capture-65517979666477626d05175.48627495-1.png",
-     "page": "https://www.france24.com/es/programas/reporteros/20240517-guayaquil-una-ciudad-ecuatoriana-acorralada-por-el-crimen-organizado",
-     "via": "Bing Imágenes",
-     "credit": "france24.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.__NuSngyWctsb4i_-1NdHQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://www.eluniverso.com/resizer/iNYcS-eFvoADurwk9pckVkjM7PY=/arc-anglerfish-arc2-prod-eluniverso/public/OS7DCTPP5VH6XHEZ5STVY2BOHA.jpg",
-     "page": "https://www.eluniverso.com/noticias/ecuador/como-se-volvio-tan-violenta-guayaquil-la-ciudad-en-medio-de-la-crisis-de-seguridad-de-ecuador-es-como-lo-que-colombia-vivia-en-los-80-y-90-nota/",
-     "via": "Bing Imágenes",
-     "credit": "eluniverso.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.ABCHtWyoRFwCUXYyfmye4wHaEK&pid=15.1"
     }
    ],
    "social_urls": [
     "https://www.instagram.com/p/DgJ1eXshQn7"
    ],
    "image_query": "Miss Universe 2026 campaign",
-   "extra_images": [
-    {
-     "url": "https://assets.ecuavisa.com/img/2022/01/01/20251209_083707930_Crimen_organizado_ataca_con_explosivosx_deja_muertos_y_heridos_en_Guayaquil-0.jpg?__scale=w:1200,h:630,t:2,",
-     "page": "https://www.ecuavisa.com/seguridad/crimen-organizado-ataca-con-explosivos-deja-muertos-y-heridos-en-guayaquil-20220814-0001.html",
-     "via": "Bing Imágenes",
-     "credit": "ecuavisa.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.pdZbAahi-vL6wLmumkx1SwHaD4&pid=15.1"
-    },
-    {
-     "url": "https://imgmedia.larepublica.pe/1200x630/larepublica/original/2025/03/06/67ca67cc702f9e6ad14d6202.jpg",
-     "page": "https://larepublica.pe/mundo/2025/03/06/violencia-del-crimen-organizado-en-ecuador-al-menos-nueve-muertos-y-tres-heridos-dejo-enfrentamiento-entre-bandas-narcos-en-guayaquil-hnews-375714",
-     "via": "Bing Imágenes",
-     "credit": "larepublica.pe",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.6bAQhPw6hRdK4kIpqq6uJwHaD4&pid=15.1"
-    },
-    {
-     "url": "https://media.primicias.ec/2022/08/14110305/Cristo-del-Consuelo-4.jpeg",
-     "page": "https://www.primicias.ec/noticias/seccionales-2023/nuevo-alcalde-guayaquil-debera-enfrentar-crimen-organizado/",
-     "via": "Bing Imágenes",
-     "credit": "primicias.ec",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.TuoXpV1UR65VQRYBxDkuMwHaEJ&pid=15.1"
-    },
-    {
-     "url": "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/0CC6/production/_126807230_6.redada.jpg.webp",
-     "page": "https://www.bbc.com/mundo/noticias-america-latina-63051832",
-     "via": "Bing Imágenes",
-     "credit": "bbc.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.mb__wsHOCPzjYuq5bNm5eQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://assets.ecuavisa.com/__export/1768271508141/sites/ecuavisa/img/2026/01/12/20250917189540-gye-explosion-coche.jpg_1064385732.jpg",
-     "page": "https://www.ecuavisa.com/seguridad/guayaquil-se-ubica-entre-las-15-ciudades-con-mayor-criminalidad-del-mundo-segun-indice-internacional-20260112-0112.html",
-     "via": "Bing Imágenes",
-     "credit": "ecuavisa.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.g-dRRyk53hPzTaRjzQ49YQHaD4&pid=15.1"
-    },
-    {
-     "url": "https://www.eluniverso.com/resizer/BN9VFBKROQokNfPMEul38S69Qeo=/1786x1340/smart/filters:quality(70)/cloudfront-us-east-1.images.arcpublishing.com/eluniverso/2J6K4ZARURFEPDTPXUZK7S5BRM.jpg",
-     "page": "https://www.eluniverso.com/noticias/seguridad/estas-son-las-acciones-que-el-gobierno-de-guillermo-lasso-ha-ejecutado-en-dos-anos-nota/",
-     "via": "Bing Imágenes",
-     "credit": "eluniverso.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.P-WF80or46HPeLb7Z9b06QHaFj&pid=15.1"
-    },
-    {
-     "url": "https://media.diariolasamericas.com/p/e7329df0dca0e3fb5f431710d531b971/adjuntos/216/imagenes/100/106/0100106262/cuador-1jpg.jpg",
-     "page": "https://www.diariolasamericas.com/america-latina/guayaquil-una-ciudad-fantasma-la-guerra-contra-las-bandas-criminales-n5349621",
-     "via": "Bing Imágenes",
-     "credit": "diariolasamericas.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.kX_-vjN8jLieIQpkzDQrqwHaD4&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/p3fXwrYGt_g/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=p3fXwrYGt_g",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.ABYo82HdD1EtJccQgqfqMQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://resizer.glanacion.com/resizer/v2/HSM5NSDXZVHOVGDR7ODWCQNXMA.jpeg?auth=5c5d92bb3a883b04e4617ede083dd8f49009b604631444d42df5f6df442a0cb5&smart=true&width=1599&height=899",
-     "page": "https://prensamercosur.org/2025/10/15/ecuador-en-crisis-ola-de-violencia-y-el-impacto-del-crimen-organizado/",
-     "via": "Bing Imágenes",
-     "credit": "prensamercosur.org",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.HDM_szzY4Dg9GKr1vPpbVAHaEK&pid=15.1"
-    },
-    {
-     "url": "https://assets.ecuavisa.com/__export/1765313616223/sites/ecuavisa/img/2023/01/01/20251209_055335393_El_mapa_del_crimen_en_Guayaquilx_las_zonas_mxs_peligrosas_y_las_bandas_que_las_controlan-0.jpg_15473280.jpg",
-     "page": "https://www.ecuavisa.com/la-noticia-a-fondo/el-mapa-del-crimen-en-guayaquil-las-zonas-mas-peligrosas-y-las-bandas-que-las-controlan-20230405-0069.html",
-     "via": "Bing Imágenes",
-     "credit": "ecuavisa.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.VLmrtRZ35fBJcbQTQ1koWgHaEK&pid=15.1"
-    },
-    {
-     "url": "https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/16A43/production/_126793729_2.casaexplotada.jpg.webp",
-     "page": "https://www.bbc.com/mundo/noticias-america-latina-63051832",
-     "via": "Bing Imágenes",
-     "credit": "bbc.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.1WyFuPwG_6-uadnNxLHd7QHaEK&pid=15.1"
-    },
-    {
-     "url": "https://s.france24.com/media/display/de05f484-1461-11ef-95c0-005056bfb2b6/w:1280/p:16x9/capture-65517979666477626d05175.48627495-1.png",
-     "page": "https://www.france24.com/es/programas/reporteros/20240517-guayaquil-una-ciudad-ecuatoriana-acorralada-por-el-crimen-organizado",
-     "via": "Bing Imágenes",
-     "credit": "france24.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.__NuSngyWctsb4i_-1NdHQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://www.eluniverso.com/resizer/iNYcS-eFvoADurwk9pckVkjM7PY=/arc-anglerfish-arc2-prod-eluniverso/public/OS7DCTPP5VH6XHEZ5STVY2BOHA.jpg",
-     "page": "https://www.eluniverso.com/noticias/ecuador/como-se-volvio-tan-violenta-guayaquil-la-ciudad-en-medio-de-la-crisis-de-seguridad-de-ecuador-es-como-lo-que-colombia-vivia-en-los-80-y-90-nota/",
-     "via": "Bing Imágenes",
-     "credit": "eluniverso.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.ABCHtWyoRFwCUXYyfmye4wHaEK&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-05T08:06:01.113976+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-05T11:10:09.940422+00:00",
    "social": [
     {
      "fetched": "2026-12-05T11:02:09.485182+00:00",
@@ -4343,7 +3979,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 charity visit",
    "extra_images": [],
-   "extra_at": "2026-12-05T11:02:09.485182+00:00",
+   "extra_at": "2026-12-05T11:10:09.940422+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -4362,7 +3998,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T11:02:09.485182+00:00",
+   "first_seen": "2026-12-05T11:10:09.940422+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -4612,7 +4248,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T11:02:09.485182+00:00",
+   "first_seen": "2026-12-05T11:10:09.940422+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -4836,7 +4472,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T11:02:09.485182+00:00",
+   "first_seen": "2026-12-05T11:10:09.940422+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -4892,7 +4528,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T11:02:09.485182+00:00",
+   "first_seen": "2026-12-05T11:10:09.940422+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -5127,7 +4763,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T11:02:09.485182+00:00",
+   "first_seen": "2026-12-05T11:10:09.940422+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -5176,7 +4812,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T11:02:09.485182+00:00",
+   "first_seen": "2026-12-05T11:10:09.940422+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -5189,7 +4825,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Tours culturales y beneficencia",
    "extra_images": [],
-   "extra_at": "2026-12-05T11:02:09.485182+00:00",
+   "extra_at": "2026-12-05T11:10:09.940422+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -5209,7 +4845,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T11:02:09.485182+00:00",
+   "first_seen": "2026-12-05T11:10:09.940422+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -5440,7 +5076,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-05T11:02:09.485182+00:00",
+   "first_seen": "2026-12-05T11:10:09.940422+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
