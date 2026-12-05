@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-05T15:58:18.377700+00:00",
+ "run_at": "2026-12-05T16:06:19.182361+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -100,7 +100,7 @@
   {
    "source": "Google News · \"Miss Supranational\" 2027",
    "ok": true,
-   "items": 44,
+   "items": 42,
    "error": null
   },
   {
@@ -268,7 +268,7 @@
   {
    "source": "Artículos (imágenes y posts incrustados)",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "error": null
   },
   {
@@ -306,6 +306,12 @@
    "ok": true,
    "items": 23,
    "error": "76 cuentas sincronizadas en total · 44 candidatas · 90 organizaciones"
+  },
+  {
+   "source": "Instagram · hashtags oficiales (#missuniverse2026, #missuniverse…)",
+   "ok": true,
+   "items": 0,
+   "error": "#missuniverse2026: 400 {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this "
   },
   {
    "source": "Instagram · posts encontrados por búsqueda web",
@@ -392,6 +398,6 @@
    "error": null
   }
  ],
- "new_items": 1554,
+ "new_items": 1553,
  "total_items": 900
 }
