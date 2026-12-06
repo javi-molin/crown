@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:42:40.245183+00:00",
+ "updated": "2026-12-06T05:50:40.264514+00:00",
  "count": 26,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T05:42:40.245183+00:00",
+   "first_seen": "2026-12-06T05:50:40.264514+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T05:42:40.245183+00:00",
+   "first_seen": "2026-12-06T05:50:40.264514+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T05:42:40.245183+00:00",
+   "first_seen": "2026-12-06T05:50:40.264514+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -473,7 +473,7 @@
    "extra_at": "2026-12-06T05:42:40.245183+00:00",
    "social": [
     {
-     "fetched": "2026-12-06T04:46:40.106568+00:00",
+     "fetched": "2026-12-06T05:50:40.264514+00:00",
      "url": "https://www.instagram.com/p/Dct5YGWDLvh",
      "platform": "Instagram"
     },
@@ -493,7 +493,7 @@
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-06T04:46:40.106568+00:00",
+     "fetched": "2026-12-06T05:50:40.264514+00:00",
      "url": "https://www.youtube.com/watch?v=CYUgOF8UV14",
      "platform": "YouTube",
      "thumb": "https://i.ytimg.com/vi/CYUgOF8UV14/hqdefault.jpg"
@@ -538,6 +538,7 @@
     "4560158b796c8c",
     "d59044affd1d9d",
     "e741eb46bb3823",
+    "eea563d4138161",
     "7d5b2efdc2a38b",
     "98a0fe7a5e27ef",
     "9db3263a60f3d0",
@@ -558,7 +559,7 @@
     "Yardbarker",
     "mlive"
    ],
-   "n_items": 20,
+   "n_items": 21,
    "n_sources": 12,
    "videos": [],
    "views_total": 0,
@@ -780,6 +781,12 @@
      "credit": "Yardbarker"
     },
     {
+     "url": "https://s.yimg.com/lo/mysterio/api/433282f9ac7a377b6e8fbb3d7d216f0f9fe96a3588305f6ab8377522af563777/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2Ff7f701a2fc9a2bf782596be161c24621.jpg",
+     "page": "https://sports.yahoo.com/golf/articles/justin-thomas-abruptly-withdraws-hero-100513867.html",
+     "via": "Yahoo Sports",
+     "credit": "Yahoo Sports"
+    },
+    {
      "url": "https://s.yimg.com/lo/mysterio/api/117157ba8ca3e6fd877cc6a372edc0b52ca79055db7a980be6f29eb01b0411ca/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgolf_articles_613%2F1fa2e31872e7f7df6d3789b3c541860b",
      "page": "https://sports.yahoo.com/golf/articles/2026-hero-world-challenge-friday-154316510.html",
      "via": "Yahoo Sports",
@@ -796,18 +803,20 @@
      "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
      "via": "The Citizen",
      "credit": "The Citizen"
-    },
-    {
-     "url": "https://www.thecitizen.co.tz/resource/image/11239546/landscape_ratio2x1/320/160/d75ab433f2a5bde05da66bd608f86e64/CB7B185D3950C3374937AAAA30E5F91F/miss-b.jpg",
-     "page": "https://www.thecitizen.co.tz/tanzania/news/entertainment/when-miss-world-met-tanzania-s-cultural-identity-and-creative-talent-11239536",
-     "via": "The Citizen",
-     "credit": "The Citizen"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Earth 2026 Hero World Challenge",
-   "extra_images": [],
-   "extra_at": "2026-12-06T05:42:40.245183+00:00",
+   "extra_images": [
+    {
+     "url": "https://i.ytimg.com/vi/wxorXNUszBQ/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=wxorXNUszBQ",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.x3JJDEi158u4MvsgXj0rOgHaEK&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-06T05:50:40.264514+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -815,7 +824,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 44
+   "score": 45
   },
   {
    "key": "seed:voto-top30",
@@ -1369,7 +1378,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 arrival welcome",
    "extra_images": [],
-   "extra_at": "2026-12-06T05:42:40.245183+00:00",
+   "extra_at": "2026-12-06T05:50:40.264514+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2021,7 +2030,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 national costume",
    "extra_images": [],
-   "extra_at": "2026-12-06T05:42:40.245183+00:00",
+   "extra_at": "2026-12-06T05:50:40.264514+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2392,12 +2401,27 @@
      "page": "https://www.elnuevodia.com/entretenimiento/cultura/notas/recibimiento-a-miss-universe-jennifer-barreto-ya-se-sabe-la-ruta/",
      "via": "El Nuevo Día",
      "credit": "El Nuevo Día"
+    },
+    {
+     "url": "https://http2.mlstatic.com/D_NQ_NP_862636-MLC75863820754_042024-O.webp",
+     "page": "https://articulo.mercadolibre.cl/MLC-1410853787-toppers-para-tortas-despedida-de-soltera-matrimonios-_JM",
+     "via": "Bing Imágenes",
+     "credit": "articulo.mercadolibre.cl",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.G1fnnJ8rMYEaYQXTCNSXrwAAAA&pid=15.1"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Universe 2026 arrival welcome",
-   "extra_images": [],
-   "extra_at": "2026-12-06T05:42:40.245183+00:00",
+   "extra_images": [
+    {
+     "url": "https://http2.mlstatic.com/D_NQ_NP_862636-MLC75863820754_042024-O.webp",
+     "page": "https://articulo.mercadolibre.cl/MLC-1410853787-toppers-para-tortas-despedida-de-soltera-matrimonios-_JM",
+     "via": "Bing Imágenes",
+     "credit": "articulo.mercadolibre.cl",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.G1fnnJ8rMYEaYQXTCNSXrwAAAA&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-06T05:50:40.264514+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2670,17 +2694,17 @@
    "extra_at": "2026-12-06T03:02:40.074133+00:00",
    "social": [
     {
-     "fetched": "2026-12-06T04:46:40.106568+00:00",
+     "fetched": "2026-12-06T05:50:40.264514+00:00",
      "url": "https://www.instagram.com/p/Dct5YGWDLvh",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-06T04:46:40.106568+00:00",
+     "fetched": "2026-12-06T05:50:40.264514+00:00",
      "url": "https://www.instagram.com/p/DgMAbgLFj4f",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-06T04:46:40.106568+00:00",
+     "fetched": "2026-12-06T05:50:40.264514+00:00",
      "url": "https://www.instagram.com/reel/DgbAKA1hQL6",
      "platform": "Instagram"
     }
@@ -2799,7 +2823,7 @@
    "social_urls": [],
    "image_query": "Miss Earth 2026 arrival welcome",
    "extra_images": [],
-   "extra_at": "2026-12-06T05:42:40.245183+00:00",
+   "extra_at": "2026-12-06T05:50:40.264514+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3109,7 +3133,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T05:42:40.245183+00:00",
+   "first_seen": "2026-12-06T05:50:40.264514+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3289,7 +3313,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T05:42:40.245183+00:00",
+   "first_seen": "2026-12-06T05:50:40.264514+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -3520,7 +3544,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T05:42:40.245183+00:00",
+   "first_seen": "2026-12-06T05:50:40.264514+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -3536,27 +3560,11 @@
    "n_sources": 1,
    "videos": [],
    "views_total": 0,
-   "images": [
-    {
-     "url": "https://simkl.in/episodes/26/26525903f2ae6b4fb_w.jpg",
-     "page": "https://simkl.com/tv/15960/waybuloo/season-1/episode-5/",
-     "via": "Bing Imágenes",
-     "credit": "simkl.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.0rPncCgPXeQRAbLeM3UrjwHaEK&pid=15.1"
-    }
-   ],
+   "images": [],
    "social_urls": [],
    "image_query": "Miss Universe 2026 Competencia Preliminar",
-   "extra_images": [
-    {
-     "url": "https://simkl.in/episodes/26/26525903f2ae6b4fb_w.jpg",
-     "page": "https://simkl.com/tv/15960/waybuloo/season-1/episode-5/",
-     "via": "Bing Imágenes",
-     "credit": "simkl.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.0rPncCgPXeQRAbLeM3UrjwHaEK&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-06T02:46:40.243804+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-06T05:50:40.264514+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -3576,7 +3584,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T05:42:40.245183+00:00",
+   "first_seen": "2026-12-06T05:50:40.264514+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -3629,7 +3637,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T05:42:40.245183+00:00",
+   "first_seen": "2026-12-06T05:50:40.264514+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -3678,7 +3686,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T05:42:40.245183+00:00",
+   "first_seen": "2026-12-06T05:50:40.264514+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -3687,27 +3695,11 @@
    "n_sources": 0,
    "videos": [],
    "views_total": 0,
-   "images": [
-    {
-     "url": "https://images1.ynet.co.il/PicServer4/2016/02/07/6803839/68038310991397640360no.jpg",
-     "page": "https://www.ynet.co.il/articles/0,7340,L-4763111,00.html",
-     "via": "Bing Imágenes",
-     "credit": "ynet.co.il",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.lnM7JlcmEXfkThq18KEOCAHaEK&pid=15.1"
-    }
-   ],
+   "images": [],
    "social_urls": [],
    "image_query": "Miss Universe 2026 Tours culturales y beneficencia",
-   "extra_images": [
-    {
-     "url": "https://images1.ynet.co.il/PicServer4/2016/02/07/6803839/68038310991397640360no.jpg",
-     "page": "https://www.ynet.co.il/articles/0,7340,L-4763111,00.html",
-     "via": "Bing Imágenes",
-     "credit": "ynet.co.il",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.lnM7JlcmEXfkThq18KEOCAHaEK&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-06T02:46:40.243804+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-06T05:50:40.264514+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -3727,7 +3719,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T05:42:40.245183+00:00",
+   "first_seen": "2026-12-06T05:50:40.264514+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -3776,7 +3768,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T05:42:40.245183+00:00",
+   "first_seen": "2026-12-06T05:50:40.264514+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
