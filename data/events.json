@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T00:14:30.577039+00:00",
- "count": 28,
+ "updated": "2026-12-06T00:22:31.023018+00:00",
+ "count": 27,
  "events": [
   {
    "key": "agenda:me:final-hora-por-confirmar",
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T00:14:30.577039+00:00",
+   "first_seen": "2026-12-06T00:22:31.023018+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T00:14:30.577039+00:00",
+   "first_seen": "2026-12-06T00:22:31.023018+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -77,7 +77,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T00:14:30.577039+00:00",
+   "first_seen": "2026-12-06T00:22:31.023018+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -735,7 +735,9 @@
    "name": "Voto del público: pase directo al Top 30",
    "contest": "mu",
    "kind": "campaña oficial",
-   "labels": [],
+   "labels": [
+    "Votación"
+   ],
    "desc": "La candidata más votada en missuniverseorg.com/vote o en la app MU Fan entra directo al Top 30. También se vota mejor traje típico, traje de baño y gala.",
    "refs": [
     "https://www.elnuevodia.com/entretenimiento/farandula/notas/miss-universe-abre-votaciones-para-seleccion-de-una-de-las-30-semifinalistas-asi-puedes-apoyar-a-tu-favorita/"
@@ -745,27 +747,40 @@
    "last_activity": "2026-12-04T16:25:08+00:00",
    "item_ids": [
     "0003b03dee6101",
+    "08b0926c60d992",
     "1e3a702c79b795",
     "89a5455788d595",
     "fa24686ae40e7f",
     "cd17912ecc268e",
+    "9bcf90ff84acb6",
+    "a9120cfb3ca61f",
+    "42a9ccb7620996",
     "cdc26174e79b25",
     "41143999a94a67",
     "0d224eb74ce981"
    ],
    "sources": [
+    "Diario Extra",
+    "Diario La Prensa Riobamba",
     "Ecuavisa",
     "El Universo",
     "Metro Ecuador",
     "Metro Ecuador on MSN",
+    "Panorama Ecuador",
     "Philstar.com",
     "Vistazo"
    ],
-   "n_items": 8,
-   "n_sources": 6,
+   "n_items": 12,
+   "n_sources": 9,
    "videos": [],
    "views_total": 0,
    "images": [
+    {
+     "url": "http://www.bing.com/th?id=ONUT.cdwsqWnP4prUMVufuwqBOg&pid=News",
+     "page": "https://laprensa.com.ec/como-votar-por-mara-topic-top-30-miss-grand-2026/",
+     "via": "Bing (miniatura)",
+     "credit": "Diario La Prensa Riobamba"
+    },
     {
      "url": "https://www.eluniverso.com/resizer/v2/6V5HR5FBX5BVTLJOKYMITWPI4Q.jpg?auth=fde01fe417976e704fe20e7bea3ea4df58ae09878d9e0999231130addc6d4596&width=1195&height=670&quality=75&smart=true",
      "page": "https://www.eluniverso.com/entretenimiento/gente/asi-puedes-votar-por-mara-topic-para-que-llegue-al-top-30-del-miss-grand-all-stars-2026-nota/",
@@ -818,12 +833,6 @@
      "url": "https://www.eluniverso.com/resizer/v2/HXMZZANPE5BQVDHEGTS5GCFARY.jpg?auth=a766c79d66fe7a8b35851b3e6e919566d424a31e1fa28c6e97d2896631d207bf&width=1005&height=670&quality=75&smart=true",
      "page": "https://www.eluniverso.com/entretenimiento/gente/dalia-bucaram-descarta-entrar-en-la-politica-y-revela-sus-prioridades-como-miss-universo-ecuador-2026-tras-su-regreso-al-pais-nota/",
      "via": "El Universo",
-     "credit": "El Universo"
-    },
-    {
-     "url": "http://www.bing.com/th?id=ONUT.-waU5wzzCnMnnJCfMivCAQ&pid=News",
-     "page": "https://www.eluniverso.com/entretenimiento/gente/dalia-bucaram-descarta-entrar-en-la-politica-y-revela-sus-prioridades-como-miss-universo-ecuador-2026-tras-su-regreso-al-pais-nota/",
-     "via": "Bing (miniatura)",
      "credit": "El Universo"
     },
     {
@@ -1025,12 +1034,12 @@
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-05T23:18:30.867560+00:00",
+     "fetched": "2026-12-06T00:22:31.023018+00:00",
      "url": "https://www.instagram.com/p/DgexlhvBYDr",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-05T23:18:30.867560+00:00",
+     "fetched": "2026-12-06T00:22:31.023018+00:00",
      "url": "https://www.instagram.com/p/DgfNuB2Bt-I",
      "platform": "Instagram"
     },
@@ -1051,165 +1060,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 23
-  },
-  {
-   "key": "t:mgi:Votación:2026-12-03",
-   "id": "t-mgi-votacion-2026-12-03-69043",
-   "name": "Votación · 3–5 dic",
-   "contest": "mgi",
-   "kind": "detectado",
-   "labels": [
-    "Votación"
-   ],
-   "desc": null,
-   "refs": [],
-   "first_seen": "2026-12-04T13:09:27.013294+00:00",
-   "start": "2026-12-03T15:20:10+00:00",
-   "last_activity": "2026-12-04T16:25:08+00:00",
-   "item_ids": [
-    "0003b03dee6101",
-    "9bcf90ff84acb6",
-    "1e3a702c79b795",
-    "a9120cfb3ca61f",
-    "42a9ccb7620996"
-   ],
-   "sources": [
-    "Diario Extra",
-    "Ecuavisa",
-    "El Universo",
-    "Panorama Ecuador",
-    "Vistazo"
-   ],
-   "n_items": 5,
-   "n_sources": 5,
-   "videos": [],
-   "views_total": 0,
-   "images": [
-    {
-     "url": "https://www.eluniverso.com/resizer/v2/6V5HR5FBX5BVTLJOKYMITWPI4Q.jpg?auth=fde01fe417976e704fe20e7bea3ea4df58ae09878d9e0999231130addc6d4596&width=1195&height=670&quality=75&smart=true",
-     "page": "https://www.eluniverso.com/entretenimiento/gente/asi-puedes-votar-por-mara-topic-para-que-llegue-al-top-30-del-miss-grand-all-stars-2026-nota/",
-     "via": "El Universo",
-     "credit": "El Universo"
-    },
-    {
-     "url": "https://www.eluniverso.com/resizer/v2/HPSWQAKKKFGM7LNIIU62IYTJBQ.jpg?auth=b297015a3a0cf1716c415ab3ac1a5049db099560a7acb2237346ce3a55850177&width=80&height=80&quality=75&smart=true",
-     "page": "https://www.eluniverso.com/entretenimiento/gente/asi-puedes-votar-por-mara-topic-para-que-llegue-al-top-30-del-miss-grand-all-stars-2026-nota/",
-     "via": "El Universo",
-     "credit": "El Universo"
-    },
-    {
-     "url": "https://www.eluniverso.com/resizer/v2/BJVAILU6LNGWDEK2ELY4QYH2BY.jpg?auth=d7fd026d23ead194884953e0a8d80bc849c90fa91db6a3fe737b4a1dcd4bd044&width=80&height=80&quality=75&smart=true",
-     "page": "https://www.eluniverso.com/entretenimiento/gente/asi-puedes-votar-por-mara-topic-para-que-llegue-al-top-30-del-miss-grand-all-stars-2026-nota/",
-     "via": "El Universo",
-     "credit": "El Universo"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Brazilian_American_%28vol._6%29.pdf/page1-1280px-Brazilian_American_%28vol._6%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Brazilian_American_(vol._6).pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Brazilian American"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf/page1-960px-Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Francisco Pi y Margall"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/May_-_June_1962_-_DPLA_-_4d7778d1afcb509b2f175d5316751b06.pdf/page1-960px-May_-_June_1962_-_DPLA_-_4d7778d1afcb509b2f175d5316751b06.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:May_-_June_1962_-_DPLA_-_4d7778d1afcb509b2f175d5316751b06.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Department of State. Agency for International Development. Office of Personnel A"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/WHSF-_Contested%2C_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf/page1-1280px-WHSF-_Contested%2C_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Contested,_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/WHSF-_Contested%2C_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf/page1-1280px-WHSF-_Contested%2C_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Contested,_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf/page1-960px-WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
-    }
-   ],
-   "social_urls": [
-    "https://www.instagram.com/p/Dgg7NWNhSC4"
-   ],
-   "image_query": "Miss Grand International 2026 vote",
-   "extra_images": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Brazilian_American_%28vol._6%29.pdf/page1-1280px-Brazilian_American_%28vol._6%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Brazilian_American_(vol._6).pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Brazilian American"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf/page1-960px-Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Discurso_de_Pi_y_Margall_del_2_de_noviembre_de_1871._Defensa_de_la_Internacional_-_Parte_II.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Francisco Pi y Margall"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/May_-_June_1962_-_DPLA_-_4d7778d1afcb509b2f175d5316751b06.pdf/page1-960px-May_-_June_1962_-_DPLA_-_4d7778d1afcb509b2f175d5316751b06.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:May_-_June_1962_-_DPLA_-_4d7778d1afcb509b2f175d5316751b06.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Department of State. Agency for International Development. Office of Personnel A"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/WHSF-_Contested%2C_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf/page1-1280px-WHSF-_Contested%2C_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Contested,_20-6_-_DPLA_-_47112ec52d414f5d1525ea373177c4b0.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/WHSF-_Contested%2C_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf/page1-1280px-WHSF-_Contested%2C_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Contested,_30-1_-_DPLA_-_e3d0a4cac4086ef31f2d052e8f355cd7.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf/page1-960px-WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
-    }
-   ],
-   "extra_at": "2026-12-05T22:06:30.793366+00:00",
-   "social": [
-    {
-     "fetched": "2026-12-05T23:42:30.872527+00:00",
-     "url": "https://www.instagram.com/p/Dgg7NWNhSC4",
-     "platform": "Instagram"
-    }
-   ],
-   "social_totals": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   "score": 15
+   "score": 33
   },
   {
    "key": "t:mu:Llegada / bienvenida:2026-12-03",
@@ -1642,12 +1493,12 @@
    "extra_at": "2026-12-05T22:06:30.793366+00:00",
    "social": [
     {
-     "fetched": "2026-12-05T23:18:30.867560+00:00",
+     "fetched": "2026-12-06T00:22:31.023018+00:00",
      "url": "https://www.instagram.com/p/DgexlhvBYDr",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-05T23:18:30.867560+00:00",
+     "fetched": "2026-12-06T00:22:31.023018+00:00",
      "url": "https://www.instagram.com/p/DgfNuB2Bt-I",
      "platform": "Instagram"
     }
@@ -3952,7 +3803,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T00:14:30.577039+00:00",
+   "first_seen": "2026-12-06T00:22:31.023018+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3962,18 +3813,18 @@
     "f1ea19718a61cb",
     "e09a5278de3879",
     "c35a9c665801d5",
+    "bf2942d8377b31",
     "a4407114fdb4aa",
     "ad9dc8206db668",
-    "b6cc743f72e941",
-    "feab862c778e23"
+    "b6cc743f72e941"
    ],
    "sources": [
     "Daily Tribune",
     "El Universo",
     "La Otra Versión",
     "La República",
-    "Nueva Mujer",
     "PEP.ph (Philippine Entertainment Portal)",
+    "Vistazo",
     "africasoccer",
     "minuto60",
     "Últimas Noticias"
@@ -4022,7 +3873,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T00:14:30.577039+00:00",
+   "first_seen": "2026-12-06T00:22:31.023018+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -4431,7 +4282,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T00:14:30.577039+00:00",
+   "first_seen": "2026-12-06T00:22:31.023018+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -4613,7 +4464,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T00:14:30.577039+00:00",
+   "first_seen": "2026-12-06T00:22:31.023018+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -4666,7 +4517,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T00:14:30.577039+00:00",
+   "first_seen": "2026-12-06T00:22:31.023018+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4679,7 +4530,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 Ceremonia de apertura",
    "extra_images": [],
-   "extra_at": "2026-12-06T00:14:30.577039+00:00",
+   "extra_at": "2026-12-06T00:22:31.023018+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4699,7 +4550,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T00:14:30.577039+00:00",
+   "first_seen": "2026-12-06T00:22:31.023018+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4712,7 +4563,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Tours culturales y beneficencia",
    "extra_images": [],
-   "extra_at": "2026-12-06T00:14:30.577039+00:00",
+   "extra_at": "2026-12-06T00:22:31.023018+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4732,7 +4583,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T00:14:30.577039+00:00",
+   "first_seen": "2026-12-06T00:22:31.023018+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4963,7 +4814,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-06T00:14:30.577039+00:00",
+   "first_seen": "2026-12-06T00:22:31.023018+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
