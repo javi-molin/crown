@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:55:44.248234+00:00",
+ "updated": "2026-12-07T17:03:43.345268+00:00",
  "count": 27,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:55:44.248234+00:00",
+   "first_seen": "2026-12-07T17:03:43.345268+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:55:44.248234+00:00",
+   "first_seen": "2026-12-07T17:03:43.345268+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -331,7 +331,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:55:44.248234+00:00",
+   "first_seen": "2026-12-07T17:03:43.345268+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -482,7 +482,7 @@
    ],
    "image_query": "Miss Earth 2026 challenge",
    "extra_images": [],
-   "extra_at": "2026-12-07T16:55:44.248234+00:00",
+   "extra_at": "2026-12-07T17:03:43.345268+00:00",
    "social": [
     {
      "fetched": "2026-12-07T16:23:44.154213+00:00",
@@ -966,7 +966,7 @@
    "social_urls": [],
    "image_query": "Miss Earth 2026 Hero World Challenge",
    "extra_images": [],
-   "extra_at": "2026-12-07T16:55:44.248234+00:00",
+   "extra_at": "2026-12-07T17:03:43.345268+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1262,11 +1262,27 @@
    "n_sources": 2,
    "videos": [],
    "views_total": 0,
-   "images": [],
+   "images": [
+    {
+     "url": "https://i.ytimg.com/vi/Q5iYsseS7T4/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAk9GwtZR9oHgtVWLSaSNyLg4PRBA&usqp=CCk",
+     "page": "https://www.youtube.com/shorts/Q5iYsseS7T4",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.ZZIN3n5UKgpf9s4oIa0O3gAAAA&pid=15.1"
+    }
+   ],
    "social_urls": [],
    "image_query": "Miss Universe 2026 swimsuit",
-   "extra_images": [],
-   "extra_at": "2026-12-07T16:55:44.248234+00:00",
+   "extra_images": [
+    {
+     "url": "https://i.ytimg.com/vi/Q5iYsseS7T4/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAk9GwtZR9oHgtVWLSaSNyLg4PRBA&usqp=CCk",
+     "page": "https://www.youtube.com/shorts/Q5iYsseS7T4",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.ZZIN3n5UKgpf9s4oIa0O3gAAAA&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-07T17:03:43.345268+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1782,10 +1798,10 @@
    ],
    "image_query": "Miss Universe 2026 gala dinner",
    "extra_images": [],
-   "extra_at": "2026-12-07T16:55:44.248234+00:00",
+   "extra_at": "2026-12-07T17:03:43.345268+00:00",
    "social": [
     {
-     "fetched": "2026-12-07T15:59:43.926166+00:00",
+     "fetched": "2026-12-07T17:03:43.345268+00:00",
      "url": "https://www.instagram.com/p/Dct5YGWDLvh",
      "platform": "Instagram"
     },
@@ -1805,7 +1821,7 @@
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-07T15:59:43.926166+00:00",
+     "fetched": "2026-12-07T17:03:43.345268+00:00",
      "url": "https://www.youtube.com/watch?v=CYUgOF8UV14",
      "platform": "YouTube",
      "thumb": "https://i.ytimg.com/vi/CYUgOF8UV14/hqdefault.jpg"
@@ -1930,12 +1946,153 @@
      "page": "https://www.telediario.mx/espectaculos/miss-universo-2026-jennifer-barreto-regresa-puerto-rico",
      "via": "Telediario México",
      "credit": "Telediario México"
+    },
+    {
+     "url": "https://img.freepik.com/vector-gratis/modelo-pancarta-horizontal-realista-concienciacion-sobre-dia-mundial-salud_23-2151261058.jpg?t=st=1722428072~exp=1722431672~hmac=e9fd12c5d39066214d32a618a3dd005e52ef3109aa66c23bc54f95a6b77287bc&w=1060",
+     "page": "https://www.freepik.es/vector-gratis/modelo-pancarta-horizontal-realista-concienciacion-sobre-dia-mundial-salud_144442836.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.w2-TCU2QilP_FY8hP0fFHAHaFn&pid=15.1"
+    },
+    {
+     "url": "https://media.istockphoto.com/id/1369064034/es/vector/salud-y-bienestar-rayas-de-colores-símbolos-de-salud-texto-horizontal.jpg?s=1024x1024&w=is&k=20&c=niic1N3lnLu3cbyJQzH2UXfq7kllPcn_INrL987TKuU=",
+     "page": "https://www.istockphoto.com/es/vector/salud-y-bienestar-rayas-de-colores-símbolos-de-salud-texto-horizontal-gm1369064034-438898195",
+     "via": "Bing Imágenes",
+     "credit": "istockphoto.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.R125KIdw0W_LN9ezQVAalQHaC5&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-gratis/modelo-pancarta-horizontal-realista-concienciacion-sobre-dia-mundial-salud_23-2151297064.jpg?t=st=1719782641~exp=1719786241~hmac=c13fa508d7713ae2c66ea8c54577a6b7d97834261b068366b65e2d36bc437ac6&w=2000",
+     "page": "https://www.freepik.es/vector-gratis/modelo-pancarta-horizontal-realista-concienciacion-sobre-dia-mundial-salud_150525869.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.JiUiZ4Q5X8qtxYZTOR-bUQHaE7&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-gratis/ilustracion-horizontal-salud_1284-40297.jpg",
+     "page": "https://www.freepik.es/vector-gratis/ilustracion-horizontal-salud_10155867.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.rMWHsZCeGqVMskPM0WjIvQHaDt&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-gratis/plantilla-pancarta-horizontal-plana-concienciacion-dia-mundial-salud_23-2151256329.jpg?w=1480&t=st=1710644514~exp=1710645114~hmac=63ef9b54e193f6729d1c91221ecefed6e757b71de905c4e9d4d6f8f1e1062305",
+     "page": "https://www.freepik.es/vector-gratis/plantilla-pancarta-horizontal-plana-concienciacion-dia-mundial-salud_144442093.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.wMnDYshxLe8M85PeHhouYAHaEQ&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/fotos-premium/estandarte-salud-fotos-gratuitas_1041666-10242.jpg",
+     "page": "https://www.freepik.es/fotos-vectores-gratis/salud-casa",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.R3Y0oQUVQfjgpWHgVGC0dgHaHa&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-premium/fondo-plano-dibujado-mano-dia-mundial-salud-elementos-medicos_98292-31629.jpg?w=1480",
+     "page": "https://www.freepik.es/vector-premium/fondo-plano-dibujado-mano-dia-mundial-salud-elementos-medicos_153760952.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.zkWzhpEVQBQ-F2sG7HqmXgHaE7&pid=15.1"
+    },
+    {
+     "url": "https://wallpapers.com/images/featured/imagenes-de-salud-wzhn47jws3e8w5zc.jpg",
+     "page": "https://es.wallpapers.com/imagenes-de-salud",
+     "via": "Bing Imágenes",
+     "credit": "es.wallpapers.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.JUtU1LZfW-wJ1ObMYKsVpQHaD_&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-premium/medico-alegre-bata-laboratorio-sostiene-corazon-mientras-rodeado-simbolos-salud-dia-mundial-salud-dia-mundial-salud-ilustracion-semi-plana-personalizable_538213-138521.jpg",
+     "page": "https://www.freepik.es/fotos-vectores-gratis/salud-f",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.8Xupux57rMcHZaCpmsvIEAHaE7&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-premium/ilustracion-concepto-medico_339976-32470.jpg",
+     "page": "https://www.freepik.es/fotos-vectores-gratis/salud-ilustracion/4",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.rzfVoGckSe0ChaKffn2ZnAHaHa&pid=15.1"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Universe 2026 arrival welcome",
-   "extra_images": [],
-   "extra_at": "2026-12-07T16:55:44.248234+00:00",
+   "extra_images": [
+    {
+     "url": "https://img.freepik.com/vector-gratis/modelo-pancarta-horizontal-realista-concienciacion-sobre-dia-mundial-salud_23-2151261058.jpg?t=st=1722428072~exp=1722431672~hmac=e9fd12c5d39066214d32a618a3dd005e52ef3109aa66c23bc54f95a6b77287bc&w=1060",
+     "page": "https://www.freepik.es/vector-gratis/modelo-pancarta-horizontal-realista-concienciacion-sobre-dia-mundial-salud_144442836.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.w2-TCU2QilP_FY8hP0fFHAHaFn&pid=15.1"
+    },
+    {
+     "url": "https://media.istockphoto.com/id/1369064034/es/vector/salud-y-bienestar-rayas-de-colores-símbolos-de-salud-texto-horizontal.jpg?s=1024x1024&w=is&k=20&c=niic1N3lnLu3cbyJQzH2UXfq7kllPcn_INrL987TKuU=",
+     "page": "https://www.istockphoto.com/es/vector/salud-y-bienestar-rayas-de-colores-símbolos-de-salud-texto-horizontal-gm1369064034-438898195",
+     "via": "Bing Imágenes",
+     "credit": "istockphoto.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.R125KIdw0W_LN9ezQVAalQHaC5&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-gratis/modelo-pancarta-horizontal-realista-concienciacion-sobre-dia-mundial-salud_23-2151297064.jpg?t=st=1719782641~exp=1719786241~hmac=c13fa508d7713ae2c66ea8c54577a6b7d97834261b068366b65e2d36bc437ac6&w=2000",
+     "page": "https://www.freepik.es/vector-gratis/modelo-pancarta-horizontal-realista-concienciacion-sobre-dia-mundial-salud_150525869.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.JiUiZ4Q5X8qtxYZTOR-bUQHaE7&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-gratis/ilustracion-horizontal-salud_1284-40297.jpg",
+     "page": "https://www.freepik.es/vector-gratis/ilustracion-horizontal-salud_10155867.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.rMWHsZCeGqVMskPM0WjIvQHaDt&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-gratis/plantilla-pancarta-horizontal-plana-concienciacion-dia-mundial-salud_23-2151256329.jpg?w=1480&t=st=1710644514~exp=1710645114~hmac=63ef9b54e193f6729d1c91221ecefed6e757b71de905c4e9d4d6f8f1e1062305",
+     "page": "https://www.freepik.es/vector-gratis/plantilla-pancarta-horizontal-plana-concienciacion-dia-mundial-salud_144442093.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.wMnDYshxLe8M85PeHhouYAHaEQ&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/fotos-premium/estandarte-salud-fotos-gratuitas_1041666-10242.jpg",
+     "page": "https://www.freepik.es/fotos-vectores-gratis/salud-casa",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.R3Y0oQUVQfjgpWHgVGC0dgHaHa&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-premium/fondo-plano-dibujado-mano-dia-mundial-salud-elementos-medicos_98292-31629.jpg?w=1480",
+     "page": "https://www.freepik.es/vector-premium/fondo-plano-dibujado-mano-dia-mundial-salud-elementos-medicos_153760952.htm",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.zkWzhpEVQBQ-F2sG7HqmXgHaE7&pid=15.1"
+    },
+    {
+     "url": "https://wallpapers.com/images/featured/imagenes-de-salud-wzhn47jws3e8w5zc.jpg",
+     "page": "https://es.wallpapers.com/imagenes-de-salud",
+     "via": "Bing Imágenes",
+     "credit": "es.wallpapers.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.JUtU1LZfW-wJ1ObMYKsVpQHaD_&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-premium/medico-alegre-bata-laboratorio-sostiene-corazon-mientras-rodeado-simbolos-salud-dia-mundial-salud-dia-mundial-salud-ilustracion-semi-plana-personalizable_538213-138521.jpg",
+     "page": "https://www.freepik.es/fotos-vectores-gratis/salud-f",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.8Xupux57rMcHZaCpmsvIEAHaE7&pid=15.1"
+    },
+    {
+     "url": "https://img.freepik.com/vector-premium/ilustracion-concepto-medico_339976-32470.jpg",
+     "page": "https://www.freepik.es/fotos-vectores-gratis/salud-ilustracion/4",
+     "via": "Bing Imágenes",
+     "credit": "freepik.es",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.rzfVoGckSe0ChaKffn2ZnAHaHa&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-07T17:03:43.345268+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3047,17 +3204,17 @@
    "extra_at": "2026-12-07T14:31:43.999422+00:00",
    "social": [
     {
-     "fetched": "2026-12-07T15:59:43.926166+00:00",
+     "fetched": "2026-12-07T17:03:43.345268+00:00",
      "url": "https://www.instagram.com/p/Dct5YGWDLvh",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-07T15:59:43.926166+00:00",
+     "fetched": "2026-12-07T17:03:43.345268+00:00",
      "url": "https://www.instagram.com/p/DgMAbgLFj4f",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-07T15:59:43.926166+00:00",
+     "fetched": "2026-12-07T17:03:43.345268+00:00",
      "url": "https://www.instagram.com/reel/DgbAKA1hQL6",
      "platform": "Instagram"
     }
@@ -3450,7 +3607,7 @@
    ],
    "image_query": "Miss Universe 2026 campaign",
    "extra_images": [],
-   "extra_at": "2026-12-07T16:55:44.248234+00:00",
+   "extra_at": "2026-12-07T17:03:43.345268+00:00",
    "social": [
     {
      "fetched": "2026-12-07T16:23:44.154213+00:00",
@@ -3475,7 +3632,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:55:44.248234+00:00",
+   "first_seen": "2026-12-07T17:03:43.345268+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3504,7 +3661,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 FINAL (Final Gala) — hora por confirmar",
    "extra_images": [],
-   "extra_at": "2026-12-07T16:55:44.248234+00:00",
+   "extra_at": "2026-12-07T17:03:43.345268+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -3524,10 +3681,12 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:55:44.248234+00:00",
+   "first_seen": "2026-12-07T17:03:43.345268+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
+    "79a17fd3dae223",
+    "cb9389f05f2a9a",
     "5830ef4c5402b9",
     "7e9fe7ac04c0bb",
     "17fce27454f3fc",
@@ -3708,6 +3867,7 @@
     "WV News",
     "X",
     "Yahoo",
+    "YouTube · Miss Universe",
     "YouTube · Telemundo Entretenimiento",
     "chronicleonline.com",
     "laiguana",
@@ -3716,8 +3876,8 @@
     "seMissourian",
     "sharonherald.com"
    ],
-   "n_items": 102,
-   "n_sources": 83,
+   "n_items": 104,
+   "n_sources": 84,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -3931,7 +4091,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 271
+   "score": 275
   },
   {
    "key": "agenda:mu:competencia-preliminar",
@@ -3942,7 +4102,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:55:44.248234+00:00",
+   "first_seen": "2026-12-07T17:03:43.345268+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -3958,209 +4118,11 @@
    "n_sources": 1,
    "videos": [],
    "views_total": 0,
-   "images": [
-    {
-     "url": "https://down-ph.img.susercontent.com/file/ph-11134207-7rasm-m1fa65yx3qbjf3",
-     "page": "https://shopee.ph/TEEN-GIRLS-RIPPED-JEANS-torn-Jeans-i.41728383.27313898091",
-     "via": "Bing Imágenes",
-     "credit": "shopee.ph",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.TNmYVkOFaFa_SzgW-200xwHaHa&pid=15.1"
-    },
-    {
-     "url": "https://img.freepik.com/free-photo/female-child_144627-37890.jpg",
-     "page": "https://www.freepik.com/free-photos-vectors/young-tween-model",
-     "via": "Bing Imágenes",
-     "credit": "freepik.com",
-     "alt": "https://ts4.explicit.bing.net/th?id=OIP.dnAwvl1r-7wqYItB9kLDLgAAAA&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/6a/7b/42/6a7b429777821fa011376af1c14fc051.jpg",
-     "page": "https://www.pinterest.com/pin/sophia-outfits--355995545562851398/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.explicit.bing.net/th?id=OIP.UdQyoxLyuzM-f1Sf3537mwHaJ3&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/52/44/8f/52448f3258b4254c54261545a7df3dfd.jpg",
-     "page": "https://www.pinterest.com/pin/sophie-eipos--891501688719996805/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.fKY6PQnOUVfRBTlqA4YwNgHaNL&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/474x/8e/32/da/8e32da4470becfabc9818ce4223eeee0.jpg",
-     "page": "https://www.pinterest.com/legionfirethorne/tween/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.98uEeW6O2ch7fjGqGUFHpwAAAA&pid=15.1"
-    },
-    {
-     "url": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3567442871415313678",
-     "page": "https://www.instagram.com/popular/tween-female-models/",
-     "via": "Bing Imágenes",
-     "credit": "instagram.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.ZZQw7Zvc3y3S6JTDbvf_7QHaNJ&pid=15.1"
-    },
-    {
-     "url": "https://images.pexels.com/photos/15394123/pexels-photo-15394123.jpeg?cs=srgb&dl=pexels-tatiana-cardoso-1868958-15394123.jpg&fm=jpg",
-     "page": "https://www.pexels.com/search/filedot teen model/",
-     "via": "Bing Imágenes",
-     "credit": "pexels.com",
-     "alt": "https://ts1.explicit.bing.net/th?id=OIP.rOLCaaqLAZPALQjNVCEqaAHaLH&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/a9/c5/5d/a9c55d0ad577b4b72e5899abf94bd15b.jpg",
-     "page": "https://uk.pinterest.com/pin/224898575136361828/",
-     "via": "Bing Imágenes",
-     "credit": "uk.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.jq0guMWQDoxdIFUo057DAQHaJ3&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/60/12/f6/6012f61ca0fa65682f555c37ddcf56a2--tween-fashion-girl-fashion.jpg",
-     "page": "https://www.pinterest.com/pin/84231455506982073/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.30LWXoIM-uQYr0yw6PkQxAHaJ3&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/29/4c/bd/294cbd9f3f6436cdb59a7885fb92b9ca.jpg",
-     "page": "https://www.pinterest.com/pin/model-outfits--88805423896206813/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.oBStnKq7KDzjKSbiIdRsagHaJG&pid=15.1"
-    },
-    {
-     "url": "https://static.vecteezy.com/system/resources/previews/009/856/502/large_2x/beautiful-girl-in-torn-jeans-on-a-construction-site-near-the-excavator-photo.jpg",
-     "page": "https://www.vecteezy.com/photo/9856502-beautiful-girl-in-torn-jeans-on-a-construction-site-near-the-excavator",
-     "via": "Bing Imágenes",
-     "credit": "vecteezy.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.tuKEAYTuvPhAtUKR3O-AKAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://image.shutterstock.com/z/stock-photo-cheeky-teen-boy-in-a-torn-white-shirt-defiantly-protest-and-revolt-1370206919.jpg",
-     "page": "https://www.shutterstock.com/image-photo/cheeky-teen-boy-torn-white-shirt-1370206919",
-     "via": "Bing Imágenes",
-     "credit": "shutterstock.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.YIlxpjayUB2hFSdWO2gddQHaLV&pid=15.1"
-    },
-    {
-     "url": "https://images.pexels.com/photos/27785716/pexels-photo-27785716.jpeg?cs=srgb&dl=pexels-daniel-duarte-270529097-27785716.jpg&fm=jpg",
-     "page": "https://www.pexels.com/search/teen fashion model/",
-     "via": "Bing Imágenes",
-     "credit": "pexels.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.qpEkFzB4ZzDa1aRl8KofgAHaJQ&pid=15.1"
-    },
-    {
-     "url": "https://image.tensorartassets.com/cdn-cgi/image/anim=true,plain=false,w=2048,f=jpeg,q=85/model_showcase/807155231432574158/d60bee08-9bca-1f78-6481-8542f3a63fc7.png",
-     "page": "https://tensor.art/images/807170225175963468?model_id=807155231432574158",
-     "via": "Bing Imágenes",
-     "credit": "tensor.art",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.tjWlLea8cqv0gjPDfnQI0wHaLH&pid=15.1"
-    }
-   ],
+   "images": [],
    "social_urls": [],
    "image_query": "Miss Universe 2026 Competencia Preliminar",
-   "extra_images": [
-    {
-     "url": "https://down-ph.img.susercontent.com/file/ph-11134207-7rasm-m1fa65yx3qbjf3",
-     "page": "https://shopee.ph/TEEN-GIRLS-RIPPED-JEANS-torn-Jeans-i.41728383.27313898091",
-     "via": "Bing Imágenes",
-     "credit": "shopee.ph",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.TNmYVkOFaFa_SzgW-200xwHaHa&pid=15.1"
-    },
-    {
-     "url": "https://img.freepik.com/free-photo/female-child_144627-37890.jpg",
-     "page": "https://www.freepik.com/free-photos-vectors/young-tween-model",
-     "via": "Bing Imágenes",
-     "credit": "freepik.com",
-     "alt": "https://ts4.explicit.bing.net/th?id=OIP.dnAwvl1r-7wqYItB9kLDLgAAAA&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/6a/7b/42/6a7b429777821fa011376af1c14fc051.jpg",
-     "page": "https://www.pinterest.com/pin/sophia-outfits--355995545562851398/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.explicit.bing.net/th?id=OIP.UdQyoxLyuzM-f1Sf3537mwHaJ3&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/52/44/8f/52448f3258b4254c54261545a7df3dfd.jpg",
-     "page": "https://www.pinterest.com/pin/sophie-eipos--891501688719996805/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.fKY6PQnOUVfRBTlqA4YwNgHaNL&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/474x/8e/32/da/8e32da4470becfabc9818ce4223eeee0.jpg",
-     "page": "https://www.pinterest.com/legionfirethorne/tween/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.98uEeW6O2ch7fjGqGUFHpwAAAA&pid=15.1"
-    },
-    {
-     "url": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3567442871415313678",
-     "page": "https://www.instagram.com/popular/tween-female-models/",
-     "via": "Bing Imágenes",
-     "credit": "instagram.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.ZZQw7Zvc3y3S6JTDbvf_7QHaNJ&pid=15.1"
-    },
-    {
-     "url": "https://images.pexels.com/photos/15394123/pexels-photo-15394123.jpeg?cs=srgb&dl=pexels-tatiana-cardoso-1868958-15394123.jpg&fm=jpg",
-     "page": "https://www.pexels.com/search/filedot teen model/",
-     "via": "Bing Imágenes",
-     "credit": "pexels.com",
-     "alt": "https://ts1.explicit.bing.net/th?id=OIP.rOLCaaqLAZPALQjNVCEqaAHaLH&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/a9/c5/5d/a9c55d0ad577b4b72e5899abf94bd15b.jpg",
-     "page": "https://uk.pinterest.com/pin/224898575136361828/",
-     "via": "Bing Imágenes",
-     "credit": "uk.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.jq0guMWQDoxdIFUo057DAQHaJ3&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/60/12/f6/6012f61ca0fa65682f555c37ddcf56a2--tween-fashion-girl-fashion.jpg",
-     "page": "https://www.pinterest.com/pin/84231455506982073/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.30LWXoIM-uQYr0yw6PkQxAHaJ3&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/29/4c/bd/294cbd9f3f6436cdb59a7885fb92b9ca.jpg",
-     "page": "https://www.pinterest.com/pin/model-outfits--88805423896206813/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.oBStnKq7KDzjKSbiIdRsagHaJG&pid=15.1"
-    },
-    {
-     "url": "https://static.vecteezy.com/system/resources/previews/009/856/502/large_2x/beautiful-girl-in-torn-jeans-on-a-construction-site-near-the-excavator-photo.jpg",
-     "page": "https://www.vecteezy.com/photo/9856502-beautiful-girl-in-torn-jeans-on-a-construction-site-near-the-excavator",
-     "via": "Bing Imágenes",
-     "credit": "vecteezy.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.tuKEAYTuvPhAtUKR3O-AKAHaHa&pid=15.1"
-    },
-    {
-     "url": "https://image.shutterstock.com/z/stock-photo-cheeky-teen-boy-in-a-torn-white-shirt-defiantly-protest-and-revolt-1370206919.jpg",
-     "page": "https://www.shutterstock.com/image-photo/cheeky-teen-boy-torn-white-shirt-1370206919",
-     "via": "Bing Imágenes",
-     "credit": "shutterstock.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.YIlxpjayUB2hFSdWO2gddQHaLV&pid=15.1"
-    },
-    {
-     "url": "https://images.pexels.com/photos/27785716/pexels-photo-27785716.jpeg?cs=srgb&dl=pexels-daniel-duarte-270529097-27785716.jpg&fm=jpg",
-     "page": "https://www.pexels.com/search/teen fashion model/",
-     "via": "Bing Imágenes",
-     "credit": "pexels.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.qpEkFzB4ZzDa1aRl8KofgAHaJQ&pid=15.1"
-    },
-    {
-     "url": "https://image.tensorartassets.com/cdn-cgi/image/anim=true,plain=false,w=2048,f=jpeg,q=85/model_showcase/807155231432574158/d60bee08-9bca-1f78-6481-8542f3a63fc7.png",
-     "page": "https://tensor.art/images/807170225175963468?model_id=807155231432574158",
-     "via": "Bing Imágenes",
-     "credit": "tensor.art",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.tjWlLea8cqv0gjPDfnQI0wHaLH&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-07T13:11:42.499005+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-07T17:03:43.345268+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4180,7 +4142,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:55:44.248234+00:00",
+   "first_seen": "2026-12-07T17:03:43.345268+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -4217,7 +4179,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:55:44.248234+00:00",
+   "first_seen": "2026-12-07T17:03:43.345268+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4250,7 +4212,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:55:44.248234+00:00",
+   "first_seen": "2026-12-07T17:03:43.345268+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4283,7 +4245,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:55:44.248234+00:00",
+   "first_seen": "2026-12-07T17:03:43.345268+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4332,7 +4294,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:55:44.248234+00:00",
+   "first_seen": "2026-12-07T17:03:43.345268+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],

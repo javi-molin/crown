@@ -1,8 +1,70 @@
 {
- "updated": "2026-12-07T16:55:44.248234+00:00",
- "new_this_run": 1438,
+ "updated": "2026-12-07T17:03:43.345268+00:00",
+ "new_this_run": 1522,
  "count": 900,
  "items": [
+  {
+   "id": "12011872243226",
+   "type": "video",
+   "title": "Jennifer Barreto, Miss Universe 2026, in a New York State of Mind",
+   "link": "https://www.youtube.com/watch?v=Z1Q_bu4tv9s",
+   "source": "YouTube · Miss Universe",
+   "published": "2026-12-07T16:58:03+00:00",
+   "contests": [
+    "mu"
+   ],
+   "tags": [
+    "video"
+   ],
+   "thumb": "https://i.ytimg.com/vi/Z1Q_bu4tv9s/hqdefault.jpg",
+   "official": true,
+   "who": [
+    {
+     "contest": "mu",
+     "country": "Puerto Rico",
+     "name": "Jennifer Barreto"
+    }
+   ],
+   "first_seen": "2026-12-07T17:03:43.345268+00:00"
+  },
+  {
+   "id": "23dac93692e128",
+   "type": "video",
+   "title": "Top 30 Announcement Round 1: Meet the First Semi-Finalists!",
+   "link": "https://www.youtube.com/watch?v=vHbf1u445hU",
+   "source": "YouTube · Miss Universe",
+   "published": "2026-12-07T16:54:16+00:00",
+   "contests": [
+    "mu"
+   ],
+   "tags": [
+    "resultados",
+    "video"
+   ],
+   "thumb": "https://i.ytimg.com/vi/vHbf1u445hU/hqdefault.jpg",
+   "official": true,
+   "who": [],
+   "first_seen": "2026-12-07T17:03:43.345268+00:00"
+  },
+  {
+   "id": "79a17fd3dae223",
+   "type": "video",
+   "title": "Top 30 Announcement Round 2: Final Delegates Advance!",
+   "link": "https://www.youtube.com/watch?v=xJ3G8XKbtJs",
+   "source": "YouTube · Miss Universe",
+   "published": "2026-12-07T16:54:11+00:00",
+   "contests": [
+    "mu"
+   ],
+   "tags": [
+    "resultados",
+    "video"
+   ],
+   "thumb": "https://i.ytimg.com/vi/xJ3G8XKbtJs/hqdefault.jpg",
+   "official": true,
+   "who": [],
+   "first_seen": "2026-12-07T17:03:43.345268+00:00"
+  },
   {
    "id": "043b36d110ad68",
    "type": "news",
@@ -51,7 +113,9 @@
    "source": "Facebook",
    "published": "2026-12-07T15:56:30+00:00",
    "lang": "en",
-   "contests": [],
+   "contests": [
+    "mu"
+   ],
    "tags": [
     "resultados"
    ],
@@ -1072,7 +1136,8 @@
    "published": "2026-12-07T03:16:57+00:00",
    "lang": "en",
    "contests": [
-    "me"
+    "me",
+    "mgi"
    ],
    "tags": [
     "looks",
@@ -1173,6 +1238,39 @@
    "query": "Miss International 2026",
    "who": [],
    "first_seen": "2026-12-07T15:51:43.883308+00:00"
+  },
+  {
+   "id": "afc43145683466",
+   "type": "news",
+   "title": "Bea Millan-Windorski, may reaksiyon sa naging Q&A ng Miss Universe Top 5",
+   "summary": "Bea Millan-Windorski shared her thoughts on the Miss Universe Top 5 answers, praised Jennifer Barreto's performance, and revealed her favorite Q&A moments.",
+   "link": "https://kami.com.ph/entertainment/193716-bea-millan-windorski-reaksiyon-sa-naging-qa-ng-universe-top-5/",
+   "direct": true,
+   "source": "KAMI.com.ph",
+   "published": "2026-12-07T01:51:00+00:00",
+   "lang": "en",
+   "contests": [
+    "me",
+    "mu"
+   ],
+   "tags": [
+    "resultados"
+   ],
+   "thumb": "http://www.bing.com/th?id=ONUT.up6pGIrCwbBsO4jrf702ow&pid=News",
+   "query": "Miss Earth 2026",
+   "who": [
+    {
+     "contest": "mu",
+     "country": "Philippines",
+     "name": "Bea Millan-Windorski"
+    },
+    {
+     "contest": "mu",
+     "country": "Puerto Rico",
+     "name": "Jennifer Barreto"
+    }
+   ],
+   "first_seen": "2026-12-07T17:03:43.345268+00:00"
   },
   {
    "id": "671f1a549d8cf9",
@@ -16900,6 +16998,31 @@
    "first_seen": "2026-12-02T20:28:01.718635+00:00"
   },
   {
+   "id": "66a62daef79d16",
+   "type": "news",
+   "title": "¡En suelo boricua! Jennifer Barreto, Miss Universe 2026, llega a Puerto Rico",
+   "summary": "Miss Universe 2026 aterrizó cerca de las 11:20 a.m. en la pista del terminal del Jet Blue en el aeropuerto Luis Muñoz Marín, procedente de un vuelo desde Nueva York. En el vuelo todos los pasajeros ...",
+   "link": "https://www.elnuevodia.com/entretenimiento/farandula/notas/en-suelo-boricua-jennifer-barreto-miss-universe-2026-llega-a-puerto-rico/",
+   "direct": true,
+   "source": "El Nuevo Día",
+   "published": "2026-12-02T11:56:00+00:00",
+   "lang": "es",
+   "contests": [
+    "mu"
+   ],
+   "tags": [],
+   "thumb": "http://www.bing.com/th?id=ONUT.iYWVklf-dhjkq8wwLZ6arg&pid=News",
+   "query": "Miss Universe 2026",
+   "who": [
+    {
+     "contest": "mu",
+     "country": "Puerto Rico",
+     "name": "Jennifer Barreto"
+    }
+   ],
+   "first_seen": "2026-12-07T17:03:43.345268+00:00"
+  },
+  {
    "id": "275fee5f6eb6a8",
    "type": "news",
    "title": "La Miss Universo 2026 Jennifer Barreto regresa a Puerto Rico para celebrar su histórica corona",
@@ -17715,114 +17838,6 @@
    "thumb": "http://www.bing.com/th?id=ONUT.p3xECCxPPkc3kpqSgTPyWg&pid=News",
    "query": "Miss Earth 2026",
    "who": [],
-   "first_seen": "2026-12-02T16:19:52.243794+00:00"
-  },
-  {
-   "id": "292943aecf442b",
-   "type": "news",
-   "title": "VIDEO: ¡Ya está en casa! Jennifer Barreto regresa a Puerto Rico como Miss Universe 2026",
-   "summary": "Con el tradicional arco de agua fue recibido el avión de JetBlue que trasladó a Puerto Rico a Miss Universe 2026, Jennifer Barreto, procedente de la ciudad de Nueva York, donde pasó los primeros días ...",
-   "link": "https://www.elvocero.com/escenario/video-ya-est-en-casa-jennifer-barreto-regresa-a-puerto-rico-como-miss-universe-2026/article_277a280c-bcc1-4c2f-8167-da6e870514ba.html",
-   "direct": true,
-   "source": "elvocero",
-   "published": "2026-12-02T08:02:00+00:00",
-   "lang": "en",
-   "contests": [
-    "mu"
-   ],
-   "tags": [],
-   "thumb": null,
-   "query": "Miss Universe 2026",
-   "who": [
-    {
-     "contest": "mu",
-     "country": "Puerto Rico",
-     "name": "Jennifer Barreto"
-    }
-   ],
-   "first_seen": "2026-12-02T23:16:01.969124+00:00"
-  },
-  {
-   "id": "bc0382a06ebe37",
-   "type": "news",
-   "title": "Miss Universe dejó una proyección económica de $65 millones para Puerto Rico",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUnl4bTJUclRwdGc2YkRCVUtuN21fT19jby15cjhZWXYtVjhKeHA1XzVwOWlmSmg2RHRjYmJIRWpIZFhPMmJzclNXZHdOdGx4TE1VOUdaVDJkTXBfU1FiQnhlQkc5VjRZRG1wM3VGTHpKbnE1YWRhbmRYVWVfTk5PdmNrWXZGaUx3TzFtSXF2d01wT3c4SThJaHd0MWVLOUYwZTIzOXJ4NVdhSnhLeUl1dW96aW1HRW9qREVrNDZJc1hCcmUwUUIzY2RwOFlhc2pGU1ZXMzNyMEJ2MjVpNTBXNEplN1drSzNEenVPc0wyM0FyMURjY0taTHp6RTF2ZlYzX0twMlR5b9IBjAJBVV95cUxQV2lfcTBNbktaLVAwMEsxanUyRV9CMzFNTEdtenV3a3hqREhUVlp5bklsY3hFaEpXLVQ3LTdTOXdpOU5tMmZlQ3ZXd3dqRm41Z25MSmExWGNoVFp0VmZZX2EzUkxNZERUU1pka3ZkZUhpQnZxaC10VWtYWXFuNkd2cERqWWlsNEQxNThLRmQyVFVMSTJacVBQR3ZSRHROeEVrZkJfMnlfcldSZ2NxQ0I4V1pCSEpHbVNJcS1IeTZuX1pqcFhTYlIxbmx0V1FjT2RFSmFrazdoS2hNOU5pWlZWX19NYm5zcVU1RTl1ejdpVEhfQ1ZlNlcwc0JQVjZDN0JFUFBoVEo0ZlRsUFVT?oc=5",
-   "source": "El Vocero de Puerto Rico",
-   "published": "2026-12-02T08:00:00+00:00",
-   "lang": "es",
-   "contests": [
-    "mu"
-   ],
-   "tags": [],
-   "query": "certamen de belleza",
-   "who": [],
-   "first_seen": "2026-12-02T08:43:41.805618+00:00"
-  },
-  {
-   "id": "814c496dce0fba",
-   "type": "news",
-   "title": "Brad Gilbert explains why he doesn’t believe Carlos Alcaraz will be ranked world number one in April 2027",
-   "summary": "Carlos Alcaraz ended the 2026 season in fantastic form, winning three consecutive ATP titles to close out the year. Upon returning from a long-term ...",
-   "link": "https://sports.yahoo.com/tennis/articles/brad-gilbert-explains-why-doesn-160000341.html",
-   "direct": true,
-   "source": "Yahoo Sports",
-   "published": "2026-12-02T08:00:00+00:00",
-   "lang": "en",
-   "contests": [
-    "me"
-   ],
-   "tags": [],
-   "thumb": "http://www.bing.com/th?id=ONUT.yvyzPFwKpytqtVcnJjLYOA&pid=News",
-   "query": "Miss Earth 2026",
-   "who": [],
-   "first_seen": "2026-12-02T17:55:51.434110+00:00"
-  },
-  {
-   "id": "ac4266ad8306f3",
-   "type": "news",
-   "title": "Brad Gilbert explains why he doesn’t believe Carlos Alcaraz will be ranked world number one in April 2027",
-   "summary": "Carlos Alcaraz ended the 2026 season in fantastic form, winning three consecutive ATP titles to close out the year. Upon returning from a long-term wrist injury at the end of August, Alcaraz compiled ...",
-   "link": "https://tennishead.net/brad-gilbert-explains-why-he-doesnt-believe-carlos-alcaraz-will-be-ranked-world-number-one-in-april-2027/",
-   "direct": true,
-   "source": "tennishead",
-   "published": "2026-12-02T08:00:00+00:00",
-   "lang": "en",
-   "contests": [
-    "me"
-   ],
-   "tags": [],
-   "thumb": null,
-   "query": "Miss Earth 2026",
-   "who": [],
-   "first_seen": "2026-12-02T20:28:01.718635+00:00"
-  },
-  {
-   "id": "846f01bc07d0e9",
-   "type": "news",
-   "title": "Miss Universe 2026: Osmel Sousa Backs Puerto Rico’s Win",
-   "summary": "Osmel Sousa didn't have a vote at Miss Universe 2026, but he had plenty to say about runner-up Melissa Núñez's finale gown and who deserved a top-five spot.",
-   "link": "https://www.yahoo.com/entertainment/articles/miss-universe-2026-osmel-sousa-153637190.html",
-   "direct": true,
-   "source": "Yahoo",
-   "published": "2026-12-02T07:36:00+00:00",
-   "lang": "en",
-   "contests": [
-    "me",
-    "mu"
-   ],
-   "tags": [
-    "looks",
-    "resultados"
-   ],
-   "thumb": "http://www.bing.com/th?id=ONUT.NKOVwQsl28-dB_nizzUs1w&pid=News",
-   "query": "Miss Earth 2026",
-   "who": [
-    {
-     "contest": "mu",
-     "country": "Dominican Republic",
-     "name": "Melissa Núñez"
-    }
-   ],
    "first_seen": "2026-12-02T16:19:52.243794+00:00"
   }
  ]
