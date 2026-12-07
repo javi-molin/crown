@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-07T03:11:20.983570+00:00",
+ "run_at": "2026-12-07T03:19:20.539996+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -172,13 +172,13 @@
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 20,
+   "items": 19,
    "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 16,
+   "items": 14,
    "error": null
   },
   {
@@ -231,33 +231,33 @@
   },
   {
    "source": "Wikipedia · Miss_Universe_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+   "ok": true,
+   "items": 150,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_International_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+   "ok": true,
+   "items": 109,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_Earth_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+   "ok": true,
+   "items": 78,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_World_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+   "ok": true,
+   "items": 50,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_Grand_International_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+   "ok": true,
+   "items": 36,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_Supranational_2026",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1557,
+ "new_items": 1559,
  "total_items": 900
 }
