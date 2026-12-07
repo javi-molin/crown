@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:27:43.350028+00:00",
+ "updated": "2026-12-07T17:35:43.538489+00:00",
  "count": 27,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T17:27:43.350028+00:00",
+   "first_seen": "2026-12-07T17:35:43.538489+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T17:27:43.350028+00:00",
+   "first_seen": "2026-12-07T17:35:43.538489+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -323,55 +323,6 @@
    "score": 12
   },
   {
-   "key": "agenda:me:visita-a-panglao-bohol",
-   "id": "agenda-me-visita-a-panglao-bohol",
-   "name": "Miss Earth · Visita a Panglao, Bohol",
-   "contest": "me",
-   "kind": "agenda oficial",
-   "labels": [],
-   "desc": null,
-   "refs": [],
-   "first_seen": "2026-12-07T17:27:43.350028+00:00",
-   "start": "2026-12-07T09:00:00+08:00",
-   "last_activity": "2026-12-07T09:00:00+08:00",
-   "item_ids": [],
-   "sources": [],
-   "n_items": 0,
-   "n_sources": 0,
-   "videos": [],
-   "views_total": 0,
-   "images": [
-    {
-     "url": "https://target.scene7.com/is/image/Target/GUEST_04cee39f-9b01-4cee-9984-6d3f2c963c13",
-     "page": "https://www.target.com/p/girls-snow-white-and-the-seven-dwarfs-will-you-take-me-there-t-shirt-tahiti-blue-small/-/A-1002995698",
-     "via": "Bing Imágenes",
-     "credit": "target.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.VCoUscvxQtVMFWM0-Xn1DAAAAA&pid=15.1"
-    }
-   ],
-   "social_urls": [],
-   "image_query": "Miss Earth 2026 Visita a Panglao, Bohol",
-   "extra_images": [
-    {
-     "url": "https://target.scene7.com/is/image/Target/GUEST_04cee39f-9b01-4cee-9984-6d3f2c963c13",
-     "page": "https://www.target.com/p/girls-snow-white-and-the-seven-dwarfs-will-you-take-me-there-t-shirt-tahiti-blue-small/-/A-1002995698",
-     "via": "Bing Imágenes",
-     "credit": "target.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.VCoUscvxQtVMFWM0-Xn1DAAAAA&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-07T16:31:43.903185+00:00",
-   "upcoming": false,
-   "social": [],
-   "social_totals": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   "score": 3
-  },
-  {
    "key": "t:me:Talento / reto:2026-12-06",
    "id": "t-me-talento-reto-2026-12-06-67634",
    "name": "Talento / reto · 6–8 dic",
@@ -384,8 +335,9 @@
    "refs": [],
    "first_seen": "2026-12-07T07:51:31.844062+00:00",
    "start": "2026-12-06T07:19:00+00:00",
-   "last_activity": "2026-12-06T23:42:00+00:00",
+   "last_activity": "2026-12-07T05:45:00+00:00",
    "item_ids": [
+    "bee89d9d9142d0",
     "1d074acce6d8bd",
     "73ae860b0c6f7a",
     "bd5531c8366548"
@@ -393,13 +345,20 @@
    "sources": [
     "CBS Sports",
     "Golfweek",
+    "International Business Times AU",
     "Times Now"
    ],
-   "n_items": 3,
-   "n_sources": 3,
+   "n_items": 4,
+   "n_sources": 4,
    "videos": [],
    "views_total": 0,
    "images": [
+    {
+     "url": "https://d.ibtimes.com.au/en/full/205091/tottenham-striker-harry-kane-now-has-150-premier-league-goals.jpg",
+     "page": "https://www.ibtimes.com.au/harry-kane-best-footballers-ranking-2027-1880028",
+     "via": "International Business Times AU",
+     "credit": "International Business Times AU"
+    },
     {
      "url": "https://images.timesnownews.com/thumb/msid-156627258,thumbsize-1500302,width-1280,height-720,resizemode-75/156627258.jpg",
      "page": "https://www.timesnownews.com/lifestyle/fashion/exclusive-miss-diva-2026-winners-on-what-their-titles-mean-to-them-and-taking-indian-talent-global-article-156627145",
@@ -482,7 +441,7 @@
    ],
    "image_query": "Miss Earth 2026 challenge",
    "extra_images": [],
-   "extra_at": "2026-12-07T17:27:43.350028+00:00",
+   "extra_at": "2026-12-07T17:35:43.538489+00:00",
    "social": [
     {
      "fetched": "2026-12-07T17:27:43.350028+00:00",
@@ -519,7 +478,56 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 9
+   "score": 12
+  },
+  {
+   "key": "agenda:me:visita-a-panglao-bohol",
+   "id": "agenda-me-visita-a-panglao-bohol",
+   "name": "Miss Earth · Visita a Panglao, Bohol",
+   "contest": "me",
+   "kind": "agenda oficial",
+   "labels": [],
+   "desc": null,
+   "refs": [],
+   "first_seen": "2026-12-07T17:35:43.538489+00:00",
+   "start": "2026-12-07T09:00:00+08:00",
+   "last_activity": "2026-12-07T09:00:00+08:00",
+   "item_ids": [],
+   "sources": [],
+   "n_items": 0,
+   "n_sources": 0,
+   "videos": [],
+   "views_total": 0,
+   "images": [
+    {
+     "url": "https://target.scene7.com/is/image/Target/GUEST_04cee39f-9b01-4cee-9984-6d3f2c963c13",
+     "page": "https://www.target.com/p/girls-snow-white-and-the-seven-dwarfs-will-you-take-me-there-t-shirt-tahiti-blue-small/-/A-1002995698",
+     "via": "Bing Imágenes",
+     "credit": "target.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.VCoUscvxQtVMFWM0-Xn1DAAAAA&pid=15.1"
+    }
+   ],
+   "social_urls": [],
+   "image_query": "Miss Earth 2026 Visita a Panglao, Bohol",
+   "extra_images": [
+    {
+     "url": "https://target.scene7.com/is/image/Target/GUEST_04cee39f-9b01-4cee-9984-6d3f2c963c13",
+     "page": "https://www.target.com/p/girls-snow-white-and-the-seven-dwarfs-will-you-take-me-there-t-shirt-tahiti-blue-small/-/A-1002995698",
+     "via": "Bing Imágenes",
+     "credit": "target.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.VCoUscvxQtVMFWM0-Xn1DAAAAA&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-07T16:31:43.903185+00:00",
+   "upcoming": false,
+   "social": [],
+   "social_totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "score": 3
   },
   {
    "key": "t:me:Causa / caridad:2026-12-06",
@@ -2917,7 +2925,7 @@
    "desc": null,
    "refs": [],
    "first_seen": "2026-11-30T23:30:45.101002+00:00",
-   "start": "2026-12-02T08:40:00+00:00",
+   "start": "2026-12-02T08:57:00+00:00",
    "last_activity": "2026-12-02T22:29:31+00:00",
    "item_ids": [
     "0730a9d26caeed",
@@ -2953,14 +2961,12 @@
     "67f9f4cdc74781",
     "4dac3d773f879a",
     "ced358e69bf185",
-    "0a5d601cc452f2",
-    "adc4e651d3f998"
+    "0a5d601cc452f2"
    ],
    "sources": [
     "AP News",
     "Alton Telegraph",
     "Click2Houston",
-    "Debate",
     "Durango Herald",
     "El Vocero de Puerto Rico",
     "Goshen News",
@@ -2989,14 +2995,14 @@
     "chronicleonline.com",
     "seMissourian"
    ],
-   "n_items": 35,
-   "n_sources": 31,
+   "n_items": 34,
+   "n_sources": 30,
    "videos": [
     {
      "vid": "QI88joKzkNw",
      "title": "Welcome Home, Miss Universe! 👑 LIVE Press Conference in Puerto Rico (Spanish Audio)",
      "channel": "Miss Universe",
-     "views": 21570,
+     "views": 21566,
      "likes": 0,
      "published": "2026-12-02T19:17:08+00:00",
      "official": true
@@ -3005,13 +3011,13 @@
      "vid": "LScVbxLbZWs",
      "title": "LIVE: Miss Universe’s Welcome Home Caravan in Puerto Rico 👑🇵🇷 (Spanish Audio)",
      "channel": "Miss Universe",
-     "views": 9473,
+     "views": 9479,
      "likes": 0,
      "published": "2026-12-02T21:38:02+00:00",
      "official": true
     }
    ],
-   "views_total": 31043,
+   "views_total": 31045,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/LScVbxLbZWs/maxresdefault.jpg",
@@ -3144,7 +3150,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 101
+   "score": 98
   },
   {
    "key": "t:mu:Gala / cena:2026-11-30",
@@ -3158,22 +3164,20 @@
    "desc": null,
    "refs": [],
    "first_seen": "2026-12-01T01:14:45.229525+00:00",
-   "start": "2026-12-02T08:40:00+00:00",
+   "start": "2026-12-02T16:21:34+00:00",
    "last_activity": "2026-12-02T20:27:00+00:00",
    "item_ids": [
     "e7cd7986b22799",
     "e00d1190c2b5fd",
-    "4040475ff028c8",
-    "adc4e651d3f998"
+    "4040475ff028c8"
    ],
    "sources": [
-    "Debate",
     "Instagram",
     "NTN24",
     "minuto60"
    ],
-   "n_items": 4,
-   "n_sources": 4,
+   "n_items": 3,
+   "n_sources": 3,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -3200,104 +3204,6 @@
      "page": "https://www.minuto60.com/entretenimiento-cultura/que-hora-es-miss-venezuela-2026-donde-verlo-vivo-hoy/20144",
      "via": "Bing (miniatura)",
      "credit": "minuto60"
-    },
-    {
-     "url": "https://media.tatacroma.com/Croma Assets/Communication/Mobiles/Images/319503_0_0j7D4uiiZU.png?updatedAt=1762260211159",
-     "page": "https://www.croma.com/unboxed/oppo-find-x10-series-chipset-tipped",
-     "via": "Bing Imágenes",
-     "credit": "croma.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.itrZJVtqHGDSKN7F2kbsxQAAAA&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/H2egpl-eJbs/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=H2egpl-eJbs",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.h-X95W1MMncmI-9kJfdODQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Oppo-Find-X10-Pro-Max-Globaler-Start-und-Preisziel-China-Launchplaene-fuer-Kamera-Flaggschiffe.jpg",
-     "page": "https://www.notebookcheck.net/Global-Oppo-Find-X10-Pro-Max-launch-window-specs-and-price-target-leaked-All-camera-flagships-starting-in-China-next-month.1383223.0.html",
-     "via": "Bing Imágenes",
-     "credit": "notebookcheck.net",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.cR67InLzAQ1p1ENEqQtmgQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/3ByhlwBkMII/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=3ByhlwBkMII",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.kxUqatUKB20oBWysSZvqzAHaEK&pid=15.1"
-    },
-    {
-     "url": "https://cdn-media.sforum.vn/storage/app/media/trannghia/trannghia/1/man-hinh-oppo-find-x10-2.jpg",
-     "page": "https://cellphones.com.vn/sforum/ro-ri-may-anh-oppo-find-x10-pro-max",
-     "via": "Bing Imágenes",
-     "credit": "cellphones.com.vn",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.--I6OC5cYFpOQ_oYpHYuQgHaEF&pid=15.1"
-    },
-    {
-     "url": "https://sudospaces.com/sudo-dienthoaiviet/oppo-find-x10-anh-minh-hoa-01.jpg",
-     "page": "https://dienthoaiviet.vn/dien-thoai/oppo-find-x10-5g.html",
-     "via": "Bing Imágenes",
-     "credit": "dienthoaiviet.vn",
-     "alt": "https://ts3.explicit.bing.net/th?id=OIP.MhD1aiBFS345ao585asnfgHaHa&pid=15.1"
-    },
-    {
-     "url": "https://daknong.1cdn.vn/2026/02/27/img_3320c2a7.jpg",
-     "page": "https://baolamdong.vn/oppo-find-x10-pro-max-lo-thong-so-camera-200mp-cung-chip-2nm-manh-me-nhat-tu-mediatek-426742.html",
-     "via": "Bing Imágenes",
-     "credit": "baolamdong.vn",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.RqL76UG4SVNBi2GvBGucSAHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/rG7KBj7xoiA/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=rG7KBj7xoiA",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.kB0dgB9l6PyJrkogQoPf0QHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/1LXZiq8S7jc/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=1LXZiq8S7jc",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.qnrkAhj99_Y9DtqmYKw-SwHaEK&pid=15.1"
-    },
-    {
-     "url": "https://storage.yandexcloud.net/mobiltelefon/may26/12/oppo_find_x10_pro_max_mozhet_poluchit_ne_dve_a_tri_200_mp_kamery_preview.webp",
-     "page": "https://mt.today/oppo_find_x10_pro_max_mozhet_poluchit_ne_dve_a_tri_200_mp_kamery!rovwet",
-     "via": "Bing Imágenes",
-     "credit": "mt.today",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.RybBe21iL_e4ybNtSEL1IQHaE4&pid=15.1"
-    },
-    {
-     "url": "https://i.blogs.es/3227fe/oppo-find-x-01/1366_2000.jpg",
-     "page": "https://www.xataka.com/analisis/oppo-find-x-analisis-caracteristicas-precio-especificaciones",
-     "via": "Bing Imágenes",
-     "credit": "xataka.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.SmkhpyEJR9RrmwioTVLp_QHaFR&pid=15.1"
-    },
-    {
-     "url": "https://i.blogs.es/9afbc8/oppo-find-x-escritorio-fabrica/1366_2000.jpg",
-     "page": "https://www.xataka.com/analisis/oppo-find-x-analisis-caracteristicas-precio-especificaciones",
-     "via": "Bing Imágenes",
-     "credit": "xataka.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.ckJ_Y4KJ__SftnhrXHXVqQHaF7&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/b2CvzBSa7WM/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=b2CvzBSa7WM",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.Cog6MgCIMmQ6e-q-ML3fHQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://cdn.idealo.com/folder/Product/214629/5/214629561/s1_produktbild_gross/oppo-find-x10.jpg",
-     "page": "https://www.idealo.de/preisvergleich/Liste/124649105/oppo-find-10x.html",
-     "via": "Bing Imágenes",
-     "credit": "idealo.de",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.hnDxarCyUzMT%2flft5tdlTw&pid=15.1"
     }
    ],
    "social_urls": [
@@ -3306,107 +3212,8 @@
     "https://www.instagram.com/reel/DgbAKA1hQL6"
    ],
    "image_query": "Miss Universe 2026 gala dinner",
-   "extra_images": [
-    {
-     "url": "https://media.tatacroma.com/Croma Assets/Communication/Mobiles/Images/319503_0_0j7D4uiiZU.png?updatedAt=1762260211159",
-     "page": "https://www.croma.com/unboxed/oppo-find-x10-series-chipset-tipped",
-     "via": "Bing Imágenes",
-     "credit": "croma.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.itrZJVtqHGDSKN7F2kbsxQAAAA&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/H2egpl-eJbs/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=H2egpl-eJbs",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.h-X95W1MMncmI-9kJfdODQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Oppo-Find-X10-Pro-Max-Globaler-Start-und-Preisziel-China-Launchplaene-fuer-Kamera-Flaggschiffe.jpg",
-     "page": "https://www.notebookcheck.net/Global-Oppo-Find-X10-Pro-Max-launch-window-specs-and-price-target-leaked-All-camera-flagships-starting-in-China-next-month.1383223.0.html",
-     "via": "Bing Imágenes",
-     "credit": "notebookcheck.net",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.cR67InLzAQ1p1ENEqQtmgQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/3ByhlwBkMII/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=3ByhlwBkMII",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.kxUqatUKB20oBWysSZvqzAHaEK&pid=15.1"
-    },
-    {
-     "url": "https://cdn-media.sforum.vn/storage/app/media/trannghia/trannghia/1/man-hinh-oppo-find-x10-2.jpg",
-     "page": "https://cellphones.com.vn/sforum/ro-ri-may-anh-oppo-find-x10-pro-max",
-     "via": "Bing Imágenes",
-     "credit": "cellphones.com.vn",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.--I6OC5cYFpOQ_oYpHYuQgHaEF&pid=15.1"
-    },
-    {
-     "url": "https://sudospaces.com/sudo-dienthoaiviet/oppo-find-x10-anh-minh-hoa-01.jpg",
-     "page": "https://dienthoaiviet.vn/dien-thoai/oppo-find-x10-5g.html",
-     "via": "Bing Imágenes",
-     "credit": "dienthoaiviet.vn",
-     "alt": "https://ts3.explicit.bing.net/th?id=OIP.MhD1aiBFS345ao585asnfgHaHa&pid=15.1"
-    },
-    {
-     "url": "https://daknong.1cdn.vn/2026/02/27/img_3320c2a7.jpg",
-     "page": "https://baolamdong.vn/oppo-find-x10-pro-max-lo-thong-so-camera-200mp-cung-chip-2nm-manh-me-nhat-tu-mediatek-426742.html",
-     "via": "Bing Imágenes",
-     "credit": "baolamdong.vn",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.RqL76UG4SVNBi2GvBGucSAHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/rG7KBj7xoiA/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=rG7KBj7xoiA",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.kB0dgB9l6PyJrkogQoPf0QHaEK&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/1LXZiq8S7jc/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=1LXZiq8S7jc",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.qnrkAhj99_Y9DtqmYKw-SwHaEK&pid=15.1"
-    },
-    {
-     "url": "https://storage.yandexcloud.net/mobiltelefon/may26/12/oppo_find_x10_pro_max_mozhet_poluchit_ne_dve_a_tri_200_mp_kamery_preview.webp",
-     "page": "https://mt.today/oppo_find_x10_pro_max_mozhet_poluchit_ne_dve_a_tri_200_mp_kamery!rovwet",
-     "via": "Bing Imágenes",
-     "credit": "mt.today",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.RybBe21iL_e4ybNtSEL1IQHaE4&pid=15.1"
-    },
-    {
-     "url": "https://i.blogs.es/3227fe/oppo-find-x-01/1366_2000.jpg",
-     "page": "https://www.xataka.com/analisis/oppo-find-x-analisis-caracteristicas-precio-especificaciones",
-     "via": "Bing Imágenes",
-     "credit": "xataka.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.SmkhpyEJR9RrmwioTVLp_QHaFR&pid=15.1"
-    },
-    {
-     "url": "https://i.blogs.es/9afbc8/oppo-find-x-escritorio-fabrica/1366_2000.jpg",
-     "page": "https://www.xataka.com/analisis/oppo-find-x-analisis-caracteristicas-precio-especificaciones",
-     "via": "Bing Imágenes",
-     "credit": "xataka.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.ckJ_Y4KJ__SftnhrXHXVqQHaF7&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/b2CvzBSa7WM/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=b2CvzBSa7WM",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.Cog6MgCIMmQ6e-q-ML3fHQHaEK&pid=15.1"
-    },
-    {
-     "url": "https://cdn.idealo.com/folder/Product/214629/5/214629561/s1_produktbild_gross/oppo-find-x10.jpg",
-     "page": "https://www.idealo.de/preisvergleich/Liste/124649105/oppo-find-10x.html",
-     "via": "Bing Imágenes",
-     "credit": "idealo.de",
-     "alt": "https://ts2.mm.bing.net/th?id=OIF.hnDxarCyUzMT%2flft5tdlTw&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-07T14:31:43.999422+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-07T17:35:43.538489+00:00",
    "social": [
     {
      "fetched": "2026-12-07T17:03:43.345268+00:00",
@@ -3430,7 +3237,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 12
+   "score": 9
   },
   {
    "key": "t:me:Llegada / bienvenida:2026-11-30",
@@ -3444,25 +3251,23 @@
    "desc": null,
    "refs": [],
    "first_seen": "2026-11-30T22:58:45.219848+00:00",
-   "start": "2026-12-02T08:45:00+00:00",
+   "start": "2026-12-02T09:35:53+00:00",
    "last_activity": "2026-12-02T16:30:00+00:00",
    "item_ids": [
     "47be88c707e9a9",
     "bdf99741ea1340",
     "c231b9ab1490dc",
     "23d7b966028180",
-    "7bc2cae1521276",
-    "6b7761fe2a1280"
+    "7bc2cae1521276"
    ],
    "sources": [
     "Briefly",
     "Facebook",
     "Sports Illustrated",
-    "USA Today",
-    "WTOP"
+    "USA Today"
    ],
-   "n_items": 6,
-   "n_sources": 5,
+   "n_items": 5,
+   "n_sources": 4,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -3721,7 +3526,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 16
+   "score": 13
   },
   {
    "key": "t:mu:Campaña / marca:2026-11-30",
@@ -3812,7 +3617,7 @@
    ],
    "image_query": "Miss Universe 2026 campaign",
    "extra_images": [],
-   "extra_at": "2026-12-07T17:27:43.350028+00:00",
+   "extra_at": "2026-12-07T17:35:43.538489+00:00",
    "social": [
     {
      "fetched": "2026-12-07T17:27:43.350028+00:00",
@@ -3837,7 +3642,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T17:27:43.350028+00:00",
+   "first_seen": "2026-12-07T17:35:43.538489+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3866,7 +3671,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 FINAL (Final Gala) — hora por confirmar",
    "extra_images": [],
-   "extra_at": "2026-12-07T17:27:43.350028+00:00",
+   "extra_at": "2026-12-07T17:35:43.538489+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -3886,7 +3691,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T17:27:43.350028+00:00",
+   "first_seen": "2026-12-07T17:35:43.538489+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -3992,8 +3797,7 @@
     "e00d1190c2b5fd",
     "4040475ff028c8",
     "8cefb0340ef62d",
-    "275fee5f6eb6a8",
-    "6b7761fe2a1280"
+    "275fee5f6eb6a8"
    ],
    "sources": [
     "13.cl",
@@ -4068,7 +3872,6 @@
     "WBOY.com",
     "WCBD News 2",
     "WSYR",
-    "WTOP",
     "WV News",
     "X",
     "Yahoo",
@@ -4081,8 +3884,8 @@
     "seMissourian",
     "sharonherald.com"
    ],
-   "n_items": 104,
-   "n_sources": 84,
+   "n_items": 103,
+   "n_sources": 83,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -4296,7 +4099,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 275
+   "score": 272
   },
   {
    "key": "agenda:mu:competencia-preliminar",
@@ -4307,7 +4110,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T17:27:43.350028+00:00",
+   "first_seen": "2026-12-07T17:35:43.538489+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -4327,7 +4130,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Competencia Preliminar",
    "extra_images": [],
-   "extra_at": "2026-12-07T17:27:43.350028+00:00",
+   "extra_at": "2026-12-07T17:35:43.538489+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4347,7 +4150,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T17:27:43.350028+00:00",
+   "first_seen": "2026-12-07T17:35:43.538489+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -4540,7 +4343,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T17:27:43.350028+00:00",
+   "first_seen": "2026-12-07T17:35:43.538489+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4553,7 +4356,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 Ceremonia de apertura",
    "extra_images": [],
-   "extra_at": "2026-12-07T17:27:43.350028+00:00",
+   "extra_at": "2026-12-07T17:35:43.538489+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4573,7 +4376,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T17:27:43.350028+00:00",
+   "first_seen": "2026-12-07T17:35:43.538489+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4586,7 +4389,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Tours culturales y beneficencia",
    "extra_images": [],
-   "extra_at": "2026-12-07T17:27:43.350028+00:00",
+   "extra_at": "2026-12-07T17:35:43.538489+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4606,7 +4409,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T17:27:43.350028+00:00",
+   "first_seen": "2026-12-07T17:35:43.538489+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4617,25 +4420,25 @@
    "views_total": 0,
    "images": [
     {
-     "url": "https://t3.ftcdn.net/jpg/07/58/66/10/360_F_758661042_3NTApi4G80B6Ir90r1U3Yy37ZCW7A8Q6.jpg",
-     "page": "https://stock.adobe.com/jp/search?k=videosnow",
+     "url": "https://www.nlschools.ca/schools/img/1786500276562.jpeg",
+     "page": "https://www.nlschools.ca/schools/schoolprofile.jsp?id=414",
      "via": "Bing Imágenes",
-     "credit": "stock.adobe.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.fxbLelz43NSEj65PpARS_QHaFE&pid=15.1"
+     "credit": "nlschools.ca",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.b41AColVCcQic0wVtlZgzAHaFg&pid=15.1"
     }
    ],
    "social_urls": [],
    "image_query": "Miss International 2026 Llegada de candidatas",
    "extra_images": [
     {
-     "url": "https://t3.ftcdn.net/jpg/07/58/66/10/360_F_758661042_3NTApi4G80B6Ir90r1U3Yy37ZCW7A8Q6.jpg",
-     "page": "https://stock.adobe.com/jp/search?k=videosnow",
+     "url": "https://www.nlschools.ca/schools/img/1786500276562.jpeg",
+     "page": "https://www.nlschools.ca/schools/schoolprofile.jsp?id=414",
      "via": "Bing Imágenes",
-     "credit": "stock.adobe.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.fxbLelz43NSEj65PpARS_QHaFE&pid=15.1"
+     "credit": "nlschools.ca",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.b41AColVCcQic0wVtlZgzAHaFg&pid=15.1"
     }
    ],
-   "extra_at": "2026-12-07T13:35:42.480326+00:00",
+   "extra_at": "2026-12-07T17:35:43.538489+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4655,7 +4458,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T17:27:43.350028+00:00",
+   "first_seen": "2026-12-07T17:35:43.538489+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
