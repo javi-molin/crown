@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:23:59.553041+00:00",
+ "updated": "2026-12-07T20:31:59.837947+00:00",
  "count": 27,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T20:23:59.553041+00:00",
+   "first_seen": "2026-12-07T20:31:59.837947+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T20:23:59.553041+00:00",
+   "first_seen": "2026-12-07T20:31:59.837947+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -117,7 +117,7 @@
    "social_urls": [],
    "image_query": "Miss Earth 2026 tour",
    "extra_images": [],
-   "extra_at": "2026-12-07T20:23:59.553041+00:00",
+   "extra_at": "2026-12-07T20:31:59.837947+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -309,7 +309,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T20:23:59.553041+00:00",
+   "first_seen": "2026-12-07T20:31:59.837947+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -322,7 +322,7 @@
    "social_urls": [],
    "image_query": "Miss Earth 2026 Visita a Panglao, Bohol",
    "extra_images": [],
-   "extra_at": "2026-12-07T20:23:59.553041+00:00",
+   "extra_at": "2026-12-07T20:31:59.837947+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -453,18 +453,20 @@
    "extra_at": "2026-12-07T19:43:59.387869+00:00",
    "social": [
     {
-     "fetched": "2026-12-07T19:27:59.312047+00:00",
+     "fetched": "2026-12-07T20:31:59.837947+00:00",
      "url": "https://www.youtube.com/watch?v=-_MK5bvlaYQ",
      "platform": "YouTube",
      "views": 843,
-     "thumb": "https://i.ytimg.com/vi/-_MK5bvlaYQ/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/-_MK5bvlaYQ/hqdefault.jpg",
+     "error": "HTTP Error 429: Too Many Requests"
     },
     {
-     "fetched": "2026-12-07T19:27:59.312047+00:00",
+     "fetched": "2026-12-07T20:31:59.837947+00:00",
      "url": "https://www.youtube.com/watch?v=85rtYJgDkZo",
      "platform": "YouTube",
      "views": 317,
-     "thumb": "https://i.ytimg.com/vi/85rtYJgDkZo/hqdefault.jpg"
+     "thumb": "https://i.ytimg.com/vi/85rtYJgDkZo/hqdefault.jpg",
+     "error": "HTTP Error 429: Too Many Requests"
     }
    ],
    "social_totals": {
@@ -777,16 +779,8 @@
    ],
    "social_urls": [],
    "image_query": "Miss Earth 2026 Hero World Challenge",
-   "extra_images": [
-    {
-     "url": "https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/bee841bb-c03c-43d2-a6b2-b7113006c654/jordan-1-mid-se-zapatillas-e-NDGbvM.png",
-     "page": "https://www.nike.com/es/w/ninos-jordan-37eefzv4dh",
-     "via": "Bing Imágenes",
-     "credit": "nike.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.xA4TfnqTtnkYr3J9QRqMggHaHa&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-07T17:27:43.350028+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-07T20:31:59.837947+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -904,7 +898,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 swimsuit",
    "extra_images": [],
-   "extra_at": "2026-12-07T20:23:59.553041+00:00",
+   "extra_at": "2026-12-07T20:31:59.837947+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -959,9 +953,25 @@
    ],
    "n_items": 13,
    "n_sources": 10,
-   "videos": [],
-   "views_total": 0,
+   "videos": [
+    {
+     "vid": "XCtbtzp-L9Y",
+     "title": "Top 15 MOST VOTED National Costumes | Miss Universe 2026  VOTE NOW!",
+     "channel": "The Filmy Folk",
+     "views": 3369,
+     "ago": "hace 13 días",
+     "official": false
+    }
+   ],
+   "views_total": 3369,
    "images": [
+    {
+     "url": "https://i.ytimg.com/vi/XCtbtzp-L9Y/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/XCtbtzp-L9Y/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=XCtbtzp-L9Y",
+     "via": "YouTube (miniatura)",
+     "credit": "The Filmy Folk"
+    },
     {
      "url": "http://www.bing.com/th?id=ONUT.cdwsqWnP4prUMVufuwqBOg&pid=News",
      "page": "https://laprensa.com.ec/como-votar-por-mara-topic-top-30-miss-grand-2026/",
@@ -1182,7 +1192,7 @@
    ],
    "image_query": "Miss Universe 2026 vote top 30",
    "extra_images": [],
-   "extra_at": "2026-12-07T20:23:59.553041+00:00",
+   "extra_at": "2026-12-07T20:31:59.837947+00:00",
    "social": [
     {
      "fetched": "2026-12-07T20:23:59.553041+00:00",
@@ -1200,7 +1210,7 @@
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-07T19:27:59.312047+00:00",
+     "fetched": "2026-12-07T20:31:59.837947+00:00",
      "url": "https://www.instagram.com/p/Dgg7NWNhSC4",
      "platform": "Instagram"
     },
@@ -1692,7 +1702,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 arrival welcome",
    "extra_images": [],
-   "extra_at": "2026-12-07T20:23:59.553041+00:00",
+   "extra_at": "2026-12-07T20:31:59.837947+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2145,7 +2155,7 @@
    ],
    "image_query": "Miss Earth 2026 arrival welcome",
    "extra_images": [],
-   "extra_at": "2026-12-07T20:23:59.553041+00:00",
+   "extra_at": "2026-12-07T20:31:59.837947+00:00",
    "social": [
     {
      "fetched": "2026-12-07T19:51:59.571042+00:00",
@@ -2203,7 +2213,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 national costume",
    "extra_images": [],
-   "extra_at": "2026-12-07T20:23:59.553041+00:00",
+   "extra_at": "2026-12-07T20:31:59.837947+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2301,7 +2311,7 @@
      "vid": "QI88joKzkNw",
      "title": "Welcome Home, Miss Universe! 👑 LIVE Press Conference in Puerto Rico (Spanish Audio)",
      "channel": "Miss Universe",
-     "views": 21579,
+     "views": 21588,
      "likes": 0,
      "published": "2026-12-02T19:17:08+00:00",
      "official": true
@@ -2310,13 +2320,13 @@
      "vid": "LScVbxLbZWs",
      "title": "LIVE: Miss Universe’s Welcome Home Caravan in Puerto Rico 👑🇵🇷 (Spanish Audio)",
      "channel": "Miss Universe",
-     "views": 9516,
+     "views": 9514,
      "likes": 0,
      "published": "2026-12-02T21:38:02+00:00",
      "official": true
     }
    ],
-   "views_total": 31095,
+   "views_total": 31102,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/LScVbxLbZWs/maxresdefault.jpg",
@@ -3297,7 +3307,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T20:23:59.553041+00:00",
+   "first_seen": "2026-12-07T20:31:59.837947+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3542,7 +3552,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T20:23:59.553041+00:00",
+   "first_seen": "2026-12-07T20:31:59.837947+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -3765,7 +3775,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T20:23:59.553041+00:00",
+   "first_seen": "2026-12-07T20:31:59.837947+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -3821,7 +3831,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T20:23:59.553041+00:00",
+   "first_seen": "2026-12-07T20:31:59.837947+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -4014,7 +4024,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T20:23:59.553041+00:00",
+   "first_seen": "2026-12-07T20:31:59.837947+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4063,7 +4073,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T20:23:59.553041+00:00",
+   "first_seen": "2026-12-07T20:31:59.837947+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4112,7 +4122,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T20:23:59.553041+00:00",
+   "first_seen": "2026-12-07T20:31:59.837947+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4161,7 +4171,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T20:23:59.553041+00:00",
+   "first_seen": "2026-12-07T20:31:59.837947+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
