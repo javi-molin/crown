@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:23:44.154213+00:00",
+ "updated": "2026-12-07T16:31:43.903185+00:00",
  "count": 27,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:23:44.154213+00:00",
+   "first_seen": "2026-12-07T16:31:43.903185+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:23:44.154213+00:00",
+   "first_seen": "2026-12-07T16:31:43.903185+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -69,39 +69,6 @@
    "score": 3
   },
   {
-   "key": "agenda:me:visita-a-panglao-bohol",
-   "id": "agenda-me-visita-a-panglao-bohol",
-   "name": "Miss Earth · Visita a Panglao, Bohol",
-   "contest": "me",
-   "kind": "agenda oficial",
-   "labels": [],
-   "desc": null,
-   "refs": [],
-   "first_seen": "2026-12-07T16:23:44.154213+00:00",
-   "start": "2026-12-07T09:00:00+08:00",
-   "last_activity": "2026-12-07T09:00:00+08:00",
-   "item_ids": [],
-   "sources": [],
-   "n_items": 0,
-   "n_sources": 0,
-   "videos": [],
-   "views_total": 0,
-   "images": [],
-   "social_urls": [],
-   "image_query": "Miss Earth 2026 Visita a Panglao, Bohol",
-   "extra_images": [],
-   "extra_at": "2026-12-07T16:23:44.154213+00:00",
-   "upcoming": false,
-   "social": [],
-   "social_totals": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   "score": 3
-  },
-  {
    "key": "t:me:Tour / visita:2026-12-06",
    "id": "t-me-tour-visita-2026-12-06-27da1",
    "name": "Tour / visita · 6–8 dic",
@@ -114,39 +81,41 @@
    "refs": [],
    "first_seen": "2026-12-07T14:23:44.259407+00:00",
    "start": "2026-12-06T07:19:00+00:00",
-   "last_activity": "2026-12-07T00:20:00+00:00",
+   "last_activity": "2026-12-07T07:34:00+00:00",
    "item_ids": [
+    "32f0f9be36bde6",
     "595e48048d2414",
     "16d9fb8d84d4fa",
     "bd5531c8366548"
    ],
    "sources": [
+    "411MANIA",
     "Forbes",
     "Golfweek",
     "WEBTECH 360"
    ],
-   "n_items": 3,
-   "n_sources": 3,
+   "n_items": 4,
+   "n_sources": 4,
    "videos": [],
    "views_total": 0,
    "images": [
     {
+     "url": "http://www.bing.com/th?id=ONUT.YCkQW1kySCMk-Wt51ahRRw&pid=News",
+     "page": "https://411mania.com/wrestling/masatora-yasuda-to-miss-rest-of-njpw-world-tag-league-tour/",
+     "via": "Bing (miniatura)",
+     "credit": "411MANIA"
+    },
+    {
      "url": "https://cdn2.webtech360.com/img/news/1226/joaquin-niemanns-dp-world-tour-suspension_38c00z8y.webp",
      "page": "https://www.webtech360.com/detail/joaquin-niemanns-dp-world-tour-suspension-which-en-trend-hp2-99929306.html",
      "via": "WEBTECH 360",
-     "credit": "WEBTECH 360"
-    },
-    {
-     "url": "http://www.bing.com/th?id=ONUT.9-hNPpQZAPfP8crrDYBcrA&pid=News",
-     "page": "https://www.webtech360.com/detail/joaquin-niemanns-dp-world-tour-suspension-which-en-trend-hp2-99929306.html",
-     "via": "Bing (miniatura)",
      "credit": "WEBTECH 360"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Earth 2026 tour",
    "extra_images": [],
-   "extra_at": "2026-12-07T16:23:44.154213+00:00",
+   "extra_at": "2026-12-07T16:31:43.903185+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -154,7 +123,56 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 9
+   "score": 12
+  },
+  {
+   "key": "agenda:me:visita-a-panglao-bohol",
+   "id": "agenda-me-visita-a-panglao-bohol",
+   "name": "Miss Earth · Visita a Panglao, Bohol",
+   "contest": "me",
+   "kind": "agenda oficial",
+   "labels": [],
+   "desc": null,
+   "refs": [],
+   "first_seen": "2026-12-07T16:31:43.903185+00:00",
+   "start": "2026-12-07T09:00:00+08:00",
+   "last_activity": "2026-12-07T09:00:00+08:00",
+   "item_ids": [],
+   "sources": [],
+   "n_items": 0,
+   "n_sources": 0,
+   "videos": [],
+   "views_total": 0,
+   "images": [
+    {
+     "url": "https://target.scene7.com/is/image/Target/GUEST_04cee39f-9b01-4cee-9984-6d3f2c963c13",
+     "page": "https://www.target.com/p/girls-snow-white-and-the-seven-dwarfs-will-you-take-me-there-t-shirt-tahiti-blue-small/-/A-1002995698",
+     "via": "Bing Imágenes",
+     "credit": "target.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.VCoUscvxQtVMFWM0-Xn1DAAAAA&pid=15.1"
+    }
+   ],
+   "social_urls": [],
+   "image_query": "Miss Earth 2026 Visita a Panglao, Bohol",
+   "extra_images": [
+    {
+     "url": "https://target.scene7.com/is/image/Target/GUEST_04cee39f-9b01-4cee-9984-6d3f2c963c13",
+     "page": "https://www.target.com/p/girls-snow-white-and-the-seven-dwarfs-will-you-take-me-there-t-shirt-tahiti-blue-small/-/A-1002995698",
+     "via": "Bing Imágenes",
+     "credit": "target.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.VCoUscvxQtVMFWM0-Xn1DAAAAA&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-07T16:31:43.903185+00:00",
+   "upcoming": false,
+   "social": [],
+   "social_totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "score": 3
   },
   {
    "key": "t:me:Talento / reto:2026-12-06",
@@ -267,7 +285,7 @@
    ],
    "image_query": "Miss Earth 2026 challenge",
    "extra_images": [],
-   "extra_at": "2026-12-07T16:23:44.154213+00:00",
+   "extra_at": "2026-12-07T16:31:43.903185+00:00",
    "social": [
     {
      "fetched": "2026-12-07T16:23:44.154213+00:00",
@@ -751,7 +769,7 @@
    "social_urls": [],
    "image_query": "Miss Earth 2026 Hero World Challenge",
    "extra_images": [],
-   "extra_at": "2026-12-07T16:23:44.154213+00:00",
+   "extra_at": "2026-12-07T16:31:43.903185+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1051,7 +1069,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 swimsuit",
    "extra_images": [],
-   "extra_at": "2026-12-07T16:23:44.154213+00:00",
+   "extra_at": "2026-12-07T16:31:43.903185+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1329,7 +1347,7 @@
    ],
    "image_query": "Miss Universe 2026 vote top 30",
    "extra_images": [],
-   "extra_at": "2026-12-07T16:23:44.154213+00:00",
+   "extra_at": "2026-12-07T16:31:43.903185+00:00",
    "social": [
     {
      "fetched": "2026-12-07T16:07:43.687724+00:00",
@@ -1478,13 +1496,6 @@
      "page": "https://www.minuto60.com/entretenimiento-cultura/en-vivo-miss-venezuela-2026-siga-eleccion-nueva-reina/20198",
      "via": "minuto60",
      "credit": "minuto60"
-    },
-    {
-     "url": "https://vis.iaai.com/resizer?imageKeys=43016884~SID~B441~S0~I1~RW2576~H1932~TH0&width=845&height=633",
-     "page": "https://bidexport.com/vehicle/42524076/2007-dodge-ram-1d7ha16p47j518908",
-     "via": "Bing Imágenes",
-     "credit": "bidexport.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.qdFv9F68XVc3fLfB7Dsi5QHaFj&pid=15.1"
     }
    ],
    "social_urls": [
@@ -1495,16 +1506,8 @@
     "https://www.youtube.com/watch?v=CYUgOF8UV14"
    ],
    "image_query": "Miss Universe 2026 gala dinner",
-   "extra_images": [
-    {
-     "url": "https://vis.iaai.com/resizer?imageKeys=43016884~SID~B441~S0~I1~RW2576~H1932~TH0&width=845&height=633",
-     "page": "https://bidexport.com/vehicle/42524076/2007-dodge-ram-1d7ha16p47j518908",
-     "via": "Bing Imágenes",
-     "credit": "bidexport.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.qdFv9F68XVc3fLfB7Dsi5QHaFj&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-07T13:27:43.072931+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-07T16:31:43.903185+00:00",
    "social": [
     {
      "fetched": "2026-12-07T15:59:43.926166+00:00",
@@ -1657,7 +1660,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 arrival welcome",
    "extra_images": [],
-   "extra_at": "2026-12-07T16:23:44.154213+00:00",
+   "extra_at": "2026-12-07T16:31:43.903185+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3197,7 +3200,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:23:44.154213+00:00",
+   "first_seen": "2026-12-07T16:31:43.903185+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3246,7 +3249,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:23:44.154213+00:00",
+   "first_seen": "2026-12-07T16:31:43.903185+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -3466,7 +3469,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:23:44.154213+00:00",
+   "first_seen": "2026-12-07T16:31:43.903185+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -3704,7 +3707,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:23:44.154213+00:00",
+   "first_seen": "2026-12-07T16:31:43.903185+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -3741,7 +3744,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:23:44.154213+00:00",
+   "first_seen": "2026-12-07T16:31:43.903185+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -3774,7 +3777,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:23:44.154213+00:00",
+   "first_seen": "2026-12-07T16:31:43.903185+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -3807,7 +3810,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:23:44.154213+00:00",
+   "first_seen": "2026-12-07T16:31:43.903185+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -3856,7 +3859,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-07T16:23:44.154213+00:00",
+   "first_seen": "2026-12-07T16:31:43.903185+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
