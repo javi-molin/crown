@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-07T00:47:10.747688+00:00",
+ "run_at": "2026-12-07T00:55:11.082037+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -172,14 +172,14 @@
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
-   "ok": false,
-   "items": 0,
-   "error": "sin ytInitialData"
+   "ok": true,
+   "items": 18,
+   "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026 national costume",
@@ -190,7 +190,7 @@
   {
    "source": "YouTube búsqueda · Miss Universe 2026 preliminary",
    "ok": true,
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -214,7 +214,7 @@
   {
    "source": "Bing Noticias · Miss Universe 2026 runway fashion · en-US",
    "ok": true,
-   "items": 11,
+   "items": 12,
    "error": null
   },
   {
@@ -268,7 +268,7 @@
   {
    "source": "Artículos (imágenes y posts incrustados)",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "error": null
   },
   {
@@ -347,7 +347,7 @@
    "source": "Fotos oficiales Miss Universe · galería de candidatas (El Nuevo Día, crédito Organización Miss Universe)",
    "ok": true,
    "items": 109,
-   "error": "en caché; se vuelve a leer cada 6 h"
+   "error": "109 fotos leídas en la galería"
   },
   {
    "source": "Instagram · retratos oficiales por candidata",
@@ -359,7 +359,7 @@
    "source": "Instagram · fotos y looks por candidata (filtradas)",
    "ok": true,
    "items": 1161,
-   "error": "94 candidatas · descartadas: 854 fuera de fecha, 43 no habla de ella ni del concurso, 0 hashtag / no oficial, 39 promoción / votación / afiche"
+   "error": "94 candidatas · descartadas: 853 fuera de fecha, 43 no habla de ella ni del concurso, 0 hashtag / no oficial, 39 promoción / votación / afiche"
   },
   {
    "source": "Espejo de imágenes (copias propias para mostrar y descargar)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1561,
+ "new_items": 1558,
  "total_items": 900
 }
