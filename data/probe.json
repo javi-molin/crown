@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T10:56:18.753281+00:00",
+ "at": "2026-12-08T14:00:34.909082+00:00",
  "results": [
   {
    "url": "https://missuniverseorg.com/vote",
@@ -170,37 +170,19 @@
   },
   {
    "url": "https://missuniverse.piwigo.com/ws.php?format=json&method=pwg.categories.getList&recursive=true",
-   "len": 11516,
-   "title": "",
+   "len": 3023,
+   "title": "Piwigo, Suspended Gallery",
    "iframes": [],
    "scripts": [],
    "endpoints": [],
    "hosts": [
-    "missuniverse.piwigo.com"
+    "piwigo.com",
+    "www.w3.org"
    ],
-   "imgs": [
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/19/20251119104956-2d97f88c-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/14/20251114073814-c988d08d-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/13/pwg_representative/20251113125241-da68ec72-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/13/20251113123645-4f39082d-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/12/20251112154456-a67b5fce-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/12/pwg_representative/20251112092507-12e3dc0f-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/10/20251110153453-22f62ec2-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/10/20251110103934-32410c40-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/10/20251110131706-5b3af48a-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/10/20251110080041-0a3433b2-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/09/pwg_representative/20251109160451-e40c74fc-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/09/20251109125027-7a298c20-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/09/20251109111327-000e1bc9-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/08/20251108181844-978fd0f3-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/08/20251108125403-20ca985e-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/08/20251108123745-ace8699a-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/08/20251108123606-ce312350-th.jpg",
-    "https://missuniverse.piwigo.com/_datas/r/s/o/rsojx3ulgb/i/uploads/r/s/o/rsojx3ulgb//2025/11/08/20251108123058-2efe3666-th.jpg"
-   ],
-   "n_imgs": 18,
+   "imgs": [],
+   "n_imgs": 0,
    "words": [],
-   "sample": "{\"stat\":\"ok\",\"result\":{\"categories\":[{\"id\":18,\"name\":\"National Costume \",\"comment\":\"\",\"permalink\":null,\"status\":\"public\",\"uppercats\":\"18\",\"global_rank\":\"1\",\"id_uppercat\":null,\"nb_images\":69,\"total_nb_images\":69,\"representative_picture_id\":\"832\",\"date_last\":\"2025-11-19 11:02:25\",\"max_date_last\":\"2025-11-19 11:02:25\",\"nb_categories\":0,\"image_order\":\"date_available DESC, file ASC, id ASC\",\"url\":\"https:\\/\\/missuniverse.piwigo.com\\/index?\\/category\\/18-national_costume\",\"name_raw\":\"National Costume \",\"comment_raw\":null,\"tn_url\":\"https:\\/\\/missuniverse.piwigo.com\\/_datas\\/r\\/s\\/o\\/rsojx3ulgb\\/i\\/uploads\\/r\\/s\\/o\\/rsojx3ulgb\\/\\/2025\\/11\\/19\\/20251119104956-2d97f88c-th.jpg\"},{\"id\":17,\"name\":\"Day 12 (Aquaverse)\",\"comment\":\"\",\"permalink\":null,\"status\":\"public\",\"uppercats\":\"17\",\"global_rank\":\"2\",\"id_uppercat\":null,\"nb_images\":97,\"total_nb_images\":97,\"representative_picture_id\":\"801\",\"date_last\":\"2025-11-14 07:39:19\",\"max_date_last\":\"2025-11-14 07:39:19\",\"nb_categories\":0,\"image_order\":\"date_available DESC, file ASC, id ASC\",\"url\":\"https:\\/\\/missuniverse.piwigo.com\\/index?\\/category\\/17-day_12_aquaverse\",\"name_raw\":\"Day 12 (Aquaverse)\",\"comment_raw\":null,\"tn_url\":\"https:\\/\\/missuniverse.piwigo.com\\/_datas\\/r\\/s\\/o\\/rsojx3ulgb\\/i\\/uploads\\/r\\/s\\/o\\/rsojx3ulgb\\/\\/2025\\/11\\/14\\/20251114073814-c988d08d-th.jpg\"},{\"id\":16,\"name\":\"Highlights (Video)\",\"comment\":\"\",\"permalink\":null,\"status\":\"public\",\"uppercats\":\"16\",\"global_rank\":\"3\",\"id_uppercat\":null,\"nb_images\":4,\"total_nb_images\":4,\"represent"
+   "sample": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n<link rel=\"stylesheet\" type=\"text/css\" href=\"themes/default/theme.css\">\n<title>Piwigo, Suspended Gallery</title>\n\n<style type=\"text/css\">\nbody {\nmargin: 0;\npadding: 0;\nbackground-color:#f9f9f9;\n}\n\nP {text-align:center;}\nTD {color:#888; letter-spacing:1px;}\n\n#global {\nposition:absolute;\nleft: 50%;\ntop: 50%;\nwidth: 700px;\nheight: 400px;\nmargin-top: -200px; /* height half */\nmargin-left: -350px; /* width half */\n\nbackground-color: #f1f1f1;\nborder:2px solid #dddddd;\n}\n\n#noPhotoWelcome {font-size:25px; color:#555;text-align:center; letter-spacing:1px; margin-top:30px;}\n.bigButton {}\n\n.bigButton {text-align:center; margin-top:120px;}\n\n.bigButton a {\n    background-color:#666;\n    padding:10px;\n    text-decoration:none;\n    margin:0px 5px 0px 5px;\n    -moz-border-radius:6px;\n    -webkit-border-radius:6px;\n    color:#fff;\n    font-size:25px;\n    letter-spacing:2px;\n    padding:20px;\n}\n\n.bigButton a:hover {\n    background-color:#ff3363;\n    outline:none;\n    color:#fff;\n    border:none;\n}\n\n#deactivate {\n    position:absolute;\n    bottom:10px;\n    text-align:center;\n    width:100%;\n\n    font-style:normal;\n    font-size:1.0em;\n}\n\n.submit {font-size:1.0em; letter-spacing:2px; font-weight:normal;}\n\n#deactivate A {\n    text-decoration:none;\n    border:none;\n    color:#f70;\n}\n\n#deactivate A:hover {\n  border-bottom:1px do"
   },
   {
    "url": "https://hayekqueens.com/en/pageants/miss-universe/editions/2026",
