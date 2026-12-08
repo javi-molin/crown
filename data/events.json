@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:15:59.474486+00:00",
+ "updated": "2026-12-08T00:24:09.484903+00:00",
  "count": 25,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-08T00:15:59.474486+00:00",
+   "first_seen": "2026-12-08T00:24:09.484903+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -44,7 +44,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-08T00:15:59.474486+00:00",
+   "first_seen": "2026-12-08T00:24:09.484903+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -263,7 +263,7 @@
    "social_urls": [],
    "image_query": "Miss Earth 2026 tour",
    "extra_images": [],
-   "extra_at": "2026-12-08T00:15:59.474486+00:00",
+   "extra_at": "2026-12-08T00:24:09.484903+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -638,7 +638,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-08T00:15:59.474486+00:00",
+   "first_seen": "2026-12-08T00:24:09.484903+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -978,8 +978,51 @@
    ],
    "social_urls": [],
    "image_query": "Miss Earth 2026 Hero World Challenge",
-   "extra_images": [],
-   "extra_at": "2026-12-08T00:15:59.474486+00:00",
+   "extra_images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%28Education%29_-_Guidelines_for_Moral_Instruction_in_California_Schools%2C_1969_-_DPLA_-_9c09226231e6df63505c3d3f3b7b4cd4.pdf/page1-960px-%28Education%29_-_Guidelines_for_Moral_Instruction_in_California_Schools%2C_1969_-_DPLA_-_9c09226231e6df63505c3d3f3b7b4cd4.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:(Education)_-_Guidelines_for_Moral_Instruction_in_California_Schools,_1969_-_DPLA_-_9c09226231e6df63505c3d3f3b7b4cd4.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Reagan, Ronald, 1911-2004"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/%28JGR-Appointee_Clearances_-_10-01-1983-11-30-1983%29_-_DPLA_-_ba538bf9efba67576dccbed8b37a29f3.pdf/page1-960px-%28JGR-Appointee_Clearances_-_10-01-1983-11-30-1983%29_-_DPLA_-_ba538bf9efba67576dccbed8b37a29f3.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:(JGR-Appointee_Clearances_-_10-01-1983-11-30-1983)_-_DPLA_-_ba538bf9efba67576dccbed8b37a29f3.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1981-1989 : Reagan). Office of Counsel to the President. 1/1981-1/198"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Blue_Book_Magazine_1930-08.pdf/page1-330px-Blue_Book_Magazine_1930-08.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Blue_Book_Magazine_1930-08.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "\nVarious"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Ireland%2C_May-December_1942_-_DPLA_-_c83d9e22b45eb10cede81bd33b52b9e9.pdf/page1-1280px-Ireland%2C_May-December_1942_-_DPLA_-_c83d9e22b45eb10cede81bd33b52b9e9.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ireland,_May-December_1942_-_DPLA_-_c83d9e22b45eb10cede81bd33b52b9e9.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1933-1945 : Roosevelt). 1933-1945"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/JGR-Presidential_Articles_-_DPLA_-_9388fce627208a7b82ce4b7bad4d9843.pdf/page1-960px-JGR-Presidential_Articles_-_DPLA_-_9388fce627208a7b82ce4b7bad4d9843.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:JGR-Presidential_Articles_-_DPLA_-_9388fce627208a7b82ce4b7bad4d9843.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1981-1989 : Reagan). Office of Counsel to the President. 1/1981-1/198"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_Signpost_volume_22_issue_6.pdf/page1-960px-The_Signpost_volume_22_issue_6.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Signpost_volume_22_issue_6.pdf",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "The Signpost contributors, put in print format by User:OzmoOzmo"
+    }
+   ],
+   "extra_at": "2026-12-08T00:24:09.484903+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1533,12 +1576,12 @@
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-07T23:20:00.028003+00:00",
+     "fetched": "2026-12-08T00:24:09.484903+00:00",
      "url": "https://www.instagram.com/p/DgexlhvBYDr",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-07T23:20:00.028003+00:00",
+     "fetched": "2026-12-08T00:24:09.484903+00:00",
      "url": "https://www.instagram.com/p/DgfNuB2Bt-I",
      "platform": "Instagram"
     },
@@ -1685,7 +1728,7 @@
    ],
    "image_query": "Miss Universe 2026 gala dinner",
    "extra_images": [],
-   "extra_at": "2026-12-08T00:15:59.474486+00:00",
+   "extra_at": "2026-12-08T00:24:09.484903+00:00",
    "social": [
     {
      "fetched": "2026-12-07T23:27:59.810082+00:00",
@@ -2205,12 +2248,12 @@
    "extra_at": "2026-12-07T21:43:59.886439+00:00",
    "social": [
     {
-     "fetched": "2026-12-07T23:20:00.028003+00:00",
+     "fetched": "2026-12-08T00:24:09.484903+00:00",
      "url": "https://www.instagram.com/p/DgexlhvBYDr",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-07T23:20:00.028003+00:00",
+     "fetched": "2026-12-08T00:24:09.484903+00:00",
      "url": "https://www.instagram.com/p/DgfNuB2Bt-I",
      "platform": "Instagram"
     }
@@ -2376,27 +2419,11 @@
    "n_sources": 2,
    "videos": [],
    "views_total": 0,
-   "images": [
-    {
-     "url": "https://imagizer.imageshack.com/img923/2384/J9Hfsd.jpg",
-     "page": "https://www.laprensa.hn/espectaculos/robert-pattinson-deberia-ser-nuevo-james-bond-danny-boyle-daniel-craig-BGLP1295361",
-     "via": "Bing Imágenes",
-     "credit": "laprensa.hn",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.0Fsc7GWScBaF-VV7o4EiMwHaEq&pid=15.1"
-    }
-   ],
+   "images": [],
    "social_urls": [],
    "image_query": "Miss Universe 2026 national costume",
-   "extra_images": [
-    {
-     "url": "https://imagizer.imageshack.com/img923/2384/J9Hfsd.jpg",
-     "page": "https://www.laprensa.hn/espectaculos/robert-pattinson-deberia-ser-nuevo-james-bond-danny-boyle-daniel-craig-BGLP1295361",
-     "via": "Bing Imágenes",
-     "credit": "laprensa.hn",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.0Fsc7GWScBaF-VV7o4EiMwHaEq&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-07T21:19:59.618276+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-08T00:24:09.484903+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2418,7 +2445,7 @@
    "desc": null,
    "refs": [],
    "first_seen": "2026-11-30T23:30:45.101002+00:00",
-   "start": "2026-12-02T13:11:00+00:00",
+   "start": "2026-12-02T18:24:05+00:00",
    "last_activity": "2026-12-02T22:29:31+00:00",
    "item_ids": [
     "0730a9d26caeed",
@@ -2452,15 +2479,13 @@
     "a50efa58205983",
     "473f3b86895793",
     "67f9f4cdc74781",
-    "4dac3d773f879a",
-    "ced358e69bf185"
+    "4dac3d773f879a"
    ],
    "sources": [
     "AP News",
     "Alton Telegraph",
     "Click2Houston",
     "Durango Herald",
-    "El Vocero de Puerto Rico",
     "Goshen News",
     "Herald Bulletin",
     "Idaho State Journal",
@@ -2487,8 +2512,8 @@
     "chronicleonline.com",
     "seMissourian"
    ],
-   "n_items": 33,
-   "n_sources": 30,
+   "n_items": 32,
+   "n_sources": 29,
    "videos": [
     {
      "vid": "QI88joKzkNw",
@@ -2526,54 +2551,6 @@
      "credit": "Miss Universe"
     },
     {
-     "url": "https://bloximages.newyork1.vip.townnews.com/elvocero.com/content/tncms/assets/v3/editorial/9/ed/9ed1acea-ab70-4df9-bfdc-043655a79faa/6b10ca6ee24e5.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
-     "page": "https://www.elvocero.com/escenario/en-vivo-jennifer-barreto-llega-a-su-celebraci-n-de-bienvenida-como-miss-universe-2026/article_277a280c-bcc1-4c2f-8167-da6e870514ba.html",
-     "via": "El Vocero de Puerto Rico",
-     "credit": "El Vocero de Puerto Rico"
-    },
-    {
-     "url": "https://bloximages.newyork1.vip.townnews.com/elvocero.com/content/tncms/assets/v3/editorial/a/d7/ad7290c4-49ee-4c30-b822-f37f2e05637e/6b060851e9709.image.webp?crop=660%2C660%2C165%2C0&resize=400%2C400&order=crop%2Cresize",
-     "page": "https://www.elvocero.com/escenario/en-vivo-jennifer-barreto-llega-a-su-celebraci-n-de-bienvenida-como-miss-universe-2026/article_277a280c-bcc1-4c2f-8167-da6e870514ba.html",
-     "via": "El Vocero de Puerto Rico",
-     "credit": "El Vocero de Puerto Rico"
-    },
-    {
-     "url": "https://bloximages.newyork1.vip.townnews.com/elvocero.com/content/tncms/assets/v3/editorial/9/49/9498abb1-c077-4b37-8cd6-28b7a49c29f1/6b1075c7b5f84.image.jpg?crop=1175%2C1175%2C294%2C0&resize=400%2C400&order=crop%2Cresize",
-     "page": "https://www.elvocero.com/escenario/en-vivo-jennifer-barreto-llega-a-su-celebraci-n-de-bienvenida-como-miss-universe-2026/article_277a280c-bcc1-4c2f-8167-da6e870514ba.html",
-     "via": "El Vocero de Puerto Rico",
-     "credit": "El Vocero de Puerto Rico"
-    },
-    {
-     "url": "https://bloximages.newyork1.vip.townnews.com/elvocero.com/content/tncms/assets/v3/editorial/d/5f/d5f4e4c6-6b0c-4801-87e5-d0f8cc14deda/6b10a8bf9e837.image.png?crop=1175%2C1175%2C294%2C0&resize=400%2C400&order=crop%2Cresize",
-     "page": "https://www.elvocero.com/escenario/en-vivo-jennifer-barreto-llega-a-su-celebraci-n-de-bienvenida-como-miss-universe-2026/article_277a280c-bcc1-4c2f-8167-da6e870514ba.html",
-     "via": "El Vocero de Puerto Rico",
-     "credit": "El Vocero de Puerto Rico"
-    },
-    {
-     "url": "https://bloximages.newyork1.vip.townnews.com/elvocero.com/content/tncms/assets/v3/editorial/8/34/83433358-ef6f-421b-880f-c8b53367260f/6a20867cce8d6.image.jpg?crop=1175%2C1175%2C294%2C0&resize=400%2C400&order=crop%2Cresize",
-     "page": "https://www.elvocero.com/escenario/en-vivo-jennifer-barreto-llega-a-su-celebraci-n-de-bienvenida-como-miss-universe-2026/article_277a280c-bcc1-4c2f-8167-da6e870514ba.html",
-     "via": "El Vocero de Puerto Rico",
-     "credit": "El Vocero de Puerto Rico"
-    },
-    {
-     "url": "https://bloximages.newyork1.vip.townnews.com/elvocero.com/content/tncms/assets/v3/editorial/5/1d/51d8429f-39e7-4f34-956c-11fdf778af2f/6a4c0dcf4b806.image.jpg?crop=1175%2C1175%2C294%2C0&resize=400%2C400&order=crop%2Cresize",
-     "page": "https://www.elvocero.com/escenario/en-vivo-jennifer-barreto-llega-a-su-celebraci-n-de-bienvenida-como-miss-universe-2026/article_277a280c-bcc1-4c2f-8167-da6e870514ba.html",
-     "via": "El Vocero de Puerto Rico",
-     "credit": "El Vocero de Puerto Rico"
-    },
-    {
-     "url": "https://bloximages.newyork1.vip.townnews.com/elvocero.com/content/tncms/assets/v3/editorial/b/92/b9255422-0384-41a5-9d60-daba390ab536/6b10a5a0ba74e.image.jpg?crop=1115%2C1115%2C372%2C0&resize=400%2C400&order=crop%2Cresize",
-     "page": "https://www.elvocero.com/escenario/en-vivo-jennifer-barreto-llega-a-su-celebraci-n-de-bienvenida-como-miss-universe-2026/article_277a280c-bcc1-4c2f-8167-da6e870514ba.html",
-     "via": "El Vocero de Puerto Rico",
-     "credit": "El Vocero de Puerto Rico"
-    },
-    {
-     "url": "http://www.bing.com/th?id=ONUT.o1anRnMTLBuP_culXGdFmw&pid=News",
-     "page": "https://www.elvocero.com/escenario/en-vivo-jennifer-barreto-llega-a-su-celebraci-n-de-bienvenida-como-miss-universe-2026/article_277a280c-bcc1-4c2f-8167-da6e870514ba.html",
-     "via": "Bing (miniatura)",
-     "credit": "El Vocero de Puerto Rico"
-    },
-    {
      "url": "https://storage-us.atomm.com/resource/xtool/community/attachment/xtool-community/d15ec6ce-1145-4b32-88bb-f95b9017d1f0.jpeg",
      "page": "https://www.atomm.com/ko/project/95479-vaso-termico-personalizado-con-grabado-laser-de-colibri-y-flores",
      "via": "Bing Imágenes",
@@ -2600,7 +2577,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 97
+   "score": 94
   },
   {
    "key": "t:mu:Gala / cena:2026-11-30",
@@ -2895,7 +2872,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-08T00:15:59.474486+00:00",
+   "first_seen": "2026-12-08T00:24:09.484903+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3042,7 +3019,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-08T00:15:59.474486+00:00",
+   "first_seen": "2026-12-08T00:24:09.484903+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -3148,8 +3125,7 @@
     "a6b750d16cd09a",
     "e58a657df2e0f1",
     "e00d1190c2b5fd",
-    "4040475ff028c8",
-    "8cefb0340ef62d"
+    "4040475ff028c8"
    ],
    "sources": [
     "13.cl",
@@ -3190,7 +3166,6 @@
     "La Verdad de Monagas",
     "LaPatilla.com",
     "Laredo Morning Times",
-    "Meridiano.net",
     "Metro.Style",
     "Minuto60",
     "NTN24",
@@ -3236,8 +3211,8 @@
     "seMissourian",
     "sharonherald.com"
    ],
-   "n_items": 104,
-   "n_sources": 83,
+   "n_items": 103,
+   "n_sources": 82,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -3451,7 +3426,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 273
+   "score": 270
   },
   {
    "key": "agenda:mu:competencia-preliminar",
@@ -3462,7 +3437,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-08T00:15:59.474486+00:00",
+   "first_seen": "2026-12-08T00:24:09.484903+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -3700,7 +3675,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-08T00:15:59.474486+00:00",
+   "first_seen": "2026-12-08T00:24:09.484903+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -3753,7 +3728,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-08T00:15:59.474486+00:00",
+   "first_seen": "2026-12-08T00:24:09.484903+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -3802,7 +3777,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-08T00:15:59.474486+00:00",
+   "first_seen": "2026-12-08T00:24:09.484903+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -3851,7 +3826,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-08T00:15:59.474486+00:00",
+   "first_seen": "2026-12-08T00:24:09.484903+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4026,7 +4001,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-08T00:15:59.474486+00:00",
+   "first_seen": "2026-12-08T00:24:09.484903+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
