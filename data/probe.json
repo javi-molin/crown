@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T02:16:56.771194+00:00",
+ "at": "2026-12-09T05:21:07.142858+00:00",
  "results": [
   {
    "url": "https://missuniverseorg.com/vote",
@@ -170,19 +170,7 @@
   },
   {
    "url": "https://missuniverse.piwigo.com/ws.php?format=json&method=pwg.categories.getList&recursive=true",
-   "len": 3023,
-   "title": "Piwigo, Suspended Gallery",
-   "iframes": [],
-   "scripts": [],
-   "endpoints": [],
-   "hosts": [
-    "piwigo.com",
-    "www.w3.org"
-   ],
-   "imgs": [],
-   "n_imgs": 0,
-   "words": [],
-   "sample": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n<link rel=\"stylesheet\" type=\"text/css\" href=\"themes/default/theme.css\">\n<title>Piwigo, Suspended Gallery</title>\n\n<style type=\"text/css\">\nbody {\nmargin: 0;\npadding: 0;\nbackground-color:#f9f9f9;\n}\n\nP {text-align:center;}\nTD {color:#888; letter-spacing:1px;}\n\n#global {\nposition:absolute;\nleft: 50%;\ntop: 50%;\nwidth: 700px;\nheight: 400px;\nmargin-top: -200px; /* height half */\nmargin-left: -350px; /* width half */\n\nbackground-color: #f1f1f1;\nborder:2px solid #dddddd;\n}\n\n#noPhotoWelcome {font-size:25px; color:#555;text-align:center; letter-spacing:1px; margin-top:30px;}\n.bigButton {}\n\n.bigButton {text-align:center; margin-top:120px;}\n\n.bigButton a {\n    background-color:#666;\n    padding:10px;\n    text-decoration:none;\n    margin:0px 5px 0px 5px;\n    -moz-border-radius:6px;\n    -webkit-border-radius:6px;\n    color:#fff;\n    font-size:25px;\n    letter-spacing:2px;\n    padding:20px;\n}\n\n.bigButton a:hover {\n    background-color:#ff3363;\n    outline:none;\n    color:#fff;\n    border:none;\n}\n\n#deactivate {\n    position:absolute;\n    bottom:10px;\n    text-align:center;\n    width:100%;\n\n    font-style:normal;\n    font-size:1.0em;\n}\n\n.submit {font-size:1.0em; letter-spacing:2px; font-weight:normal;}\n\n#deactivate A {\n    text-decoration:none;\n    border:none;\n    color:#f70;\n}\n\n#deactivate A:hover {\n  border-bottom:1px do"
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "url": "https://hayekqueens.com/en/pageants/miss-universe/editions/2026",
