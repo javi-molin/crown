@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-09T10:49:16.524048+00:00",
+ "run_at": "2026-12-09T10:57:16.446520+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -178,7 +178,7 @@
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 18,
+   "items": 17,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 11,
+   "items": 14,
    "error": "77 cuentas sincronizadas en total · 45 candidatas · 90 organizaciones"
   },
   {
@@ -327,9 +327,9 @@
   },
   {
    "source": "Galería · Bing por candidata (26/834 celdas)",
-   "ok": true,
-   "items": 29,
-   "error": null
+   "ok": false,
+   "items": 4,
+   "error": "Bing no entrega resultados de imágenes por candidata a los servidores de GitHub; se usan prensa, YouTube e Instagram"
   },
   {
    "source": "Galería · biblioteca oficial missuniverse.com",
@@ -365,7 +365,7 @@
    "source": "Espejo de imágenes (copias propias para mostrar y descargar)",
    "ok": true,
    "items": 6,
-   "error": "4789 imágenes en el espejo"
+   "error": "4795 imágenes en el espejo"
   },
   {
    "source": "Retratos oficiales (fondo neutro claro, verificados por color)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1511,
+ "new_items": 1523,
  "total_items": 900
 }
