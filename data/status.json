@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-09T14:41:17.075298+00:00",
+ "run_at": "2026-12-09T14:49:16.351610+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -51,9 +51,9 @@
   },
   {
    "source": "Google News · Miss Universo favoritas",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · Miss Universe hot picks",
@@ -70,7 +70,7 @@
   {
    "source": "Google News · \"Miss Internacional 2026\"",
    "ok": true,
-   "items": 66,
+   "items": 68,
    "error": null
   },
   {
@@ -93,9 +93,9 @@
   },
   {
    "source": "Google News · \"Miss Grand International\" 2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · \"Miss Supranational\" 2027",
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 17,
+   "items": 16,
    "error": "77 cuentas sincronizadas en total · 45 candidatas · 90 organizaciones"
   },
   {
@@ -364,7 +364,7 @@
   {
    "source": "Espejo de imágenes (copias propias para mostrar y descargar)",
    "ok": true,
-   "items": 6,
+   "items": 0,
    "error": "4805 imágenes en el espejo"
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1348,
+ "new_items": 1515,
  "total_items": 900
 }
