@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-09T19:13:36.719412+00:00",
+ "run_at": "2026-12-09T19:21:36.782229+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -15,9 +15,9 @@
   },
   {
    "source": "Google News · Miss Universo polémica",
-   "ok": true,
-   "items": 100,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · Miss Universe controversy",
@@ -40,7 +40,7 @@
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
    "ok": true,
-   "items": 75,
+   "items": 76,
    "error": null
   },
   {
@@ -58,7 +58,7 @@
   {
    "source": "Google News · Miss Universe hot picks",
    "ok": true,
-   "items": 83,
+   "items": 84,
    "error": null
   },
   {
@@ -99,9 +99,9 @@
   },
   {
    "source": "Google News · \"Miss Supranational\" 2027",
-   "ok": true,
-   "items": 47,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · certamen de belleza",
@@ -172,13 +172,13 @@
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 19,
+   "items": 18,
    "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 16,
+   "items": 0,
    "error": null
   },
   {
@@ -255,20 +255,20 @@
   },
   {
    "source": "Wikipedia · Miss_Grand_International_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "ok": true,
+   "items": 36,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_Supranational_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "ok": true,
+   "items": 31,
+   "error": null
   },
   {
    "source": "Artículos (imágenes y posts incrustados)",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "error": null
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1530,
+ "new_items": 1399,
  "total_items": 900
 }
