@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-09T15:45:17.251110+00:00",
+ "run_at": "2026-12-09T15:53:16.746020+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · Miss Universo looks traje típico",
    "ok": true,
-   "items": 76,
+   "items": 77,
    "error": null
   },
   {
@@ -40,7 +40,7 @@
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
    "ok": true,
-   "items": 74,
+   "items": 75,
    "error": null
   },
   {
@@ -70,14 +70,14 @@
   {
    "source": "Google News · \"Miss Internacional 2026\"",
    "ok": true,
-   "items": 65,
+   "items": 67,
    "error": null
   },
   {
    "source": "Google News · \"Miss Earth 2026\"",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · Miss Earth Philippines December",
@@ -100,7 +100,7 @@
   {
    "source": "Google News · \"Miss Supranational\" 2027",
    "ok": true,
-   "items": 49,
+   "items": 51,
    "error": null
   },
   {
@@ -178,7 +178,7 @@
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 0,
+   "items": 16,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
   {
    "source": "YouTube búsqueda · Miss Universe 2026 preliminary",
    "ok": true,
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -231,21 +231,21 @@
   },
   {
    "source": "Wikipedia · Miss_Universe_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "ok": true,
+   "items": 150,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_International_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "ok": true,
+   "items": 109,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_Earth_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "ok": true,
+   "items": 85,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_World_2026",
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 18,
+   "items": 11,
    "error": "77 cuentas sincronizadas en total · 45 candidatas · 90 organizaciones"
   },
   {
@@ -328,7 +328,7 @@
   {
    "source": "Galería · Bing por candidata (26/834 celdas)",
    "ok": true,
-   "items": 12,
+   "items": 22,
    "error": null
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1441,
+ "new_items": 1517,
  "total_items": 900
 }
