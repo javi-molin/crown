@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-11T02:58:58.922135+00:00",
+ "run_at": "2026-12-11T03:06:57.464322+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -82,7 +82,7 @@
   {
    "source": "Google News · Miss Earth Philippines December",
    "ok": true,
-   "items": 73,
+   "items": 74,
    "error": null
   },
   {
@@ -178,7 +178,7 @@
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 20,
+   "items": 19,
    "error": null
   },
   {
@@ -327,9 +327,9 @@
   },
   {
    "source": "Galería · Bing por candidata (26/711 celdas)",
-   "ok": true,
-   "items": 6,
-   "error": null
+   "ok": false,
+   "items": 4,
+   "error": "Bing no entrega resultados de imágenes por candidata a los servidores de GitHub; se usan prensa, YouTube e Instagram"
   },
   {
    "source": "Galería · biblioteca oficial missuniverse.com",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1557,
+ "new_items": 1546,
  "total_items": 900
 }
