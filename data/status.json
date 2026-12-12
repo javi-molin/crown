@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-12T06:35:40.322496+00:00",
+ "run_at": "2026-12-12T06:43:40.567239+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -87,9 +87,9 @@
   },
   {
    "source": "Google News · \"Miss World\" Joheirry Mola",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · \"Miss Grand International\" 2026",
@@ -99,9 +99,9 @@
   },
   {
    "source": "Google News · \"Miss Supranational\" 2027",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 45,
+   "error": null
   },
   {
    "source": "Google News · certamen de belleza",
@@ -117,9 +117,9 @@
   },
   {
    "source": "YouTube oficial search:Miss Universe official|miss universe",
-   "ok": true,
-   "items": 15,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube oficial search:Miss International Beauty Pageant|miss international",
@@ -172,7 +172,7 @@
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 20,
+   "items": 19,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 23,
+   "items": 19,
    "error": "77 cuentas sincronizadas en total · 45 candidatas · 90 organizaciones"
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1371,
+ "new_items": 1501,
  "total_items": 900
 }
