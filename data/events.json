@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:55:55.741016+00:00",
+ "updated": "2026-12-12T08:03:55.197561+00:00",
  "count": 36,
  "events": [
   {
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T07:55:55.741016+00:00",
+   "first_seen": "2026-12-12T08:03:55.197561+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -189,7 +189,7 @@
    ],
    "image_query": "Miss Grand International 2026 gala dinner",
    "extra_images": [],
-   "extra_at": "2026-12-12T07:55:55.741016+00:00",
+   "extra_at": "2026-12-12T08:03:55.197561+00:00",
    "social": [
     {
      "fetched": "2026-12-12T07:07:40.837877+00:00",
@@ -448,7 +448,7 @@
    ],
    "image_query": "Miss Universe 2026 vote top 30",
    "extra_images": [],
-   "extra_at": "2026-12-12T07:55:55.741016+00:00",
+   "extra_at": "2026-12-12T08:03:55.197561+00:00",
    "social": [
     {
      "fetched": "2026-12-12T07:47:55.747924+00:00",
@@ -789,28 +789,47 @@
    ],
    "n_items": 2,
    "n_sources": 1,
-   "videos": [],
-   "views_total": 0,
+   "videos": [
+    {
+     "vid": "rtRlbqPxIns",
+     "title": "MISS EARTH 2026 — PRE-JUDGING DAY",
+     "channel": "MISS EARTH Official",
+     "views": 3842,
+     "likes": 82,
+     "published": "2026-12-11T03:02:45+00:00",
+     "official": true
+    },
+    {
+     "vid": "lIdL6s4WbLc",
+     "title": "MISS EARTH 2026 — PRE-JUDGING DAY",
+     "channel": "MISS EARTH Official",
+     "views": 0,
+     "likes": 1,
+     "published": "2026-12-11T02:58:30+00:00",
+     "official": true
+    }
+   ],
+   "views_total": 3842,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/lIdL6s4WbLc/maxresdefault.jpg",
      "alt": "https://i.ytimg.com/vi/lIdL6s4WbLc/hqdefault.jpg",
      "page": "https://www.youtube.com/watch?v=lIdL6s4WbLc",
      "via": "YouTube (miniatura)",
-     "credit": "YouTube · MISS EARTH Official"
+     "credit": "MISS EARTH Official"
     },
     {
      "url": "https://i.ytimg.com/vi/rtRlbqPxIns/maxresdefault.jpg",
      "alt": "https://i.ytimg.com/vi/rtRlbqPxIns/hqdefault.jpg",
      "page": "https://www.youtube.com/watch?v=rtRlbqPxIns",
      "via": "YouTube (miniatura)",
-     "credit": "YouTube · MISS EARTH Official"
+     "credit": "MISS EARTH Official"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Earth 2026 Judging Day",
    "extra_images": [],
-   "extra_at": "2026-12-12T07:55:55.741016+00:00",
+   "extra_at": "2026-12-12T08:03:55.197561+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -873,9 +892,42 @@
    ],
    "n_items": 22,
    "n_sources": 11,
-   "videos": [],
-   "views_total": 0,
+   "videos": [
+    {
+     "vid": "GzwyTRP1dVA",
+     "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟐 : Swimsuit Competition",
+     "channel": "GrandTV",
+     "views": 1254484,
+     "likes": 9291,
+     "published": "2026-12-09T14:16:26+00:00",
+     "official": true
+    },
+    {
+     "vid": "7SQDDkvpnbU",
+     "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟐: No Face Competition",
+     "channel": "GrandTV",
+     "views": 893801,
+     "likes": 6116,
+     "published": "2026-12-09T15:37:30+00:00",
+     "official": true
+    }
+   ],
+   "views_total": 2148285,
    "images": [
+    {
+     "url": "https://i.ytimg.com/vi/7SQDDkvpnbU/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/7SQDDkvpnbU/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=7SQDDkvpnbU",
+     "via": "YouTube (miniatura)",
+     "credit": "GrandTV"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/GzwyTRP1dVA/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/GzwyTRP1dVA/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=GzwyTRP1dVA",
+     "via": "YouTube (miniatura)",
+     "credit": "GrandTV"
+    },
     {
      "url": "http://www.bing.com/th?id=ONUT.HphZgYd7TGkFb0MTgIRAxQ&pid=News",
      "page": "https://www.extra.ec/noticia/farandula/mara-topic-gran-favorita-ganar-miss-grand-all-stars-170511.html",
@@ -1027,20 +1079,6 @@
      "credit": "Infobae"
     },
     {
-     "url": "https://i.ytimg.com/vi/7SQDDkvpnbU/maxresdefault.jpg",
-     "alt": "https://i.ytimg.com/vi/7SQDDkvpnbU/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=7SQDDkvpnbU",
-     "via": "YouTube (miniatura)",
-     "credit": "YouTube · GrandTV"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/GzwyTRP1dVA/maxresdefault.jpg",
-     "alt": "https://i.ytimg.com/vi/GzwyTRP1dVA/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=GzwyTRP1dVA",
-     "via": "YouTube (miniatura)",
-     "credit": "YouTube · GrandTV"
-    },
-    {
      "url": "https://www.vistazo.com/binrepository/1148x601/187c0/600d600/none/12727/GMXC/portadas-web-2026-12-09t113538_2786069_20261209113558.jpg",
      "page": "https://www.vistazo.com/entretenimiento/2026-12-09-busca-corona-mara-topic-alcanza-9-44-puntos-traje-bano-miss-grand-international-all-stars-JF11360768",
      "via": "Vistazo",
@@ -1153,7 +1191,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 47
+   "score": 154
   },
   {
    "key": "p:world tour finals",
@@ -1588,12 +1626,13 @@
      "vid": "k0ErM2jU5Nc",
      "title": "MISS EARTH 2026 - SWIMSUIT COMPETITON",
      "channel": "MISS EARTH Official",
-     "views": 137271,
-     "ago": "Transmitido hace 2 días",
-     "official": false
+     "views": 137315,
+     "likes": 1393,
+     "published": "2026-12-09T14:26:22+00:00",
+     "official": true
     }
    ],
-   "views_total": 137271,
+   "views_total": 137315,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/k0ErM2jU5Nc/maxresdefault.jpg",
@@ -1693,9 +1732,26 @@
    ],
    "n_items": 9,
    "n_sources": 7,
-   "videos": [],
-   "views_total": 0,
+   "videos": [
+    {
+     "vid": "GzwyTRP1dVA",
+     "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟐 : Swimsuit Competition",
+     "channel": "GrandTV",
+     "views": 1254484,
+     "likes": 9291,
+     "published": "2026-12-09T14:16:26+00:00",
+     "official": true
+    }
+   ],
+   "views_total": 1254484,
    "images": [
+    {
+     "url": "https://i.ytimg.com/vi/GzwyTRP1dVA/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/GzwyTRP1dVA/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=GzwyTRP1dVA",
+     "via": "YouTube (miniatura)",
+     "credit": "GrandTV"
+    },
     {
      "url": "https://www.eluniverso.com/resizer/v2/MNMA6Y3J5ZFL5BCSK435TA4JKA.png?auth=5c46c1e56b69afc48bbbf3c5c327d26fce5a08ca8f478efbf4c10de11788f858&width=908&height=670&quality=75&smart=true",
      "page": "https://www.eluniverso.com/entretenimiento/gente/cuando-es-la-final-de-miss-grand-international-all-stars-2026-donde-concursa-la-ecuatoriana-mara-topic-nota/",
@@ -1725,13 +1781,6 @@
      "page": "https://www.eluniverso.com/entretenimiento/gente/cuando-es-la-final-de-miss-grand-international-all-stars-2026-donde-concursa-la-ecuatoriana-mara-topic-nota/",
      "via": "Bing (miniatura)",
      "credit": "El Universo"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/GzwyTRP1dVA/maxresdefault.jpg",
-     "alt": "https://i.ytimg.com/vi/GzwyTRP1dVA/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=GzwyTRP1dVA",
-     "via": "YouTube (miniatura)",
-     "credit": "YouTube · GrandTV"
     },
     {
      "url": "https://www.vistazo.com/binrepository/1148x601/187c0/600d600/none/12727/GMXC/portadas-web-2026-12-09t113538_2786069_20261209113558.jpg",
@@ -2016,7 +2065,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 26
+   "score": 88
   },
   {
    "key": "t:mgi:Campaña / marca:2026-12-09",
@@ -2084,7 +2133,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T07:55:55.741016+00:00",
+   "first_seen": "2026-12-12T08:03:55.197561+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -2093,11 +2142,209 @@
    "n_sources": 0,
    "videos": [],
    "views_total": 0,
-   "images": [],
+   "images": [
+    {
+     "url": "https://i.ytimg.com/vi/BIxwtXo3RPs/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=BIxwtXo3RPs",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP._7KlUhPa1HZvAxhYzDUKVAHaEK&pid=15.1"
+    },
+    {
+     "url": "https://images.justwatch.com/poster/306910264/s718/pocoyo-and-the-space-circus.jpg",
+     "page": "https://www.justwatch.com/us/movie/pocoyo-and-the-space-circus",
+     "via": "Bing Imágenes",
+     "credit": "justwatch.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.aAT70QbgKdmS0UbLFGN1TAHaKk&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/YHErVtIe6hQ/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=YHErVtIe6hQ",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.uM6OnCFBNtdrE2t5uZ9Z_gHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/clD1NfuA4UY/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=clD1NfuA4UY",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.12XzfcJ7JkCUnAvUUwM7hAHaEK&pid=15.1"
+    },
+    {
+     "url": "https://static.wikia.nocookie.net/pocoyoworld/images/4/43/Pocoyo_%26_the_Space_Circus_Poster.jpg/revision/latest?cb=20250520210412",
+     "page": "https://pocoyoworld.fandom.com/wiki/Pocoyo_&_the_Space_Circus",
+     "via": "Bing Imágenes",
+     "credit": "pocoyoworld.fandom.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.Hsmua8EzbPw00pXkoEAhDwAAAA&pid=15.1"
+    },
+    {
+     "url": "https://cdn.flixboss.com/80235767/backdrops/large/fd16cb163edeb2b778e4216fec065722e8314822.jpg",
+     "page": "https://bestflix.es/pelicula/pocoyo-y-el-circo-espacial-80235767",
+     "via": "Bing Imágenes",
+     "credit": "bestflix.es",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.bUrxqRPTfYQzL96Qsjn3PQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://www.sdpnoticias.com/resizer/v2/JQYVHK67MJADPLBUXZM3ZLEABM.png?smart=true&auth=7c9e2496c823dddb69158732b6754aba0bff1308e4c5f7d912a3ed6fa9192700&width=922&height=516",
+     "page": "https://www.sdpnoticias.com/estilo-de-vida/el-circo-de-pocoyo-45-minutos-de-capitulos-en-youtube-para-ver-en-espanol-por-el-dia-mundial-del-circo/",
+     "via": "Bing Imágenes",
+     "credit": "sdpnoticias.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.G0IdYWiNDdgnQNwf4VlFBgHaEJ&pid=15.1"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/611hUxSx4IL._SL1181_.jpg",
+     "page": "https://www.amazon.com/Pocoyó-vamos-al-circo-Zinkia/dp/840808819X",
+     "via": "Bing Imágenes",
+     "credit": "amazon.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.qZ3NoWJ83Hd9iCLt_xbfiQHaHd&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/ubzDWlXwCAo/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=ubzDWlXwCAo",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.explicit.bing.net/th?id=OIP.MDYtiBnZducIgGJ38l8pAgHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/otBaMzy07x8/maxresdefault.jpg",
+     "page": "https://music.youtube.com/watch?v=otBaMzy07x8",
+     "via": "Bing Imágenes",
+     "credit": "music.youtube.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.iZ9sSRU6XhSaFexndkgxJwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://image.tmdb.org/t/p/original/6fEiA06IWwbtpQJXuXRrlE8bKtR.jpg",
+     "page": "https://www.themoviedb.org/movie/110353-pocoyo-y-el-circo-espacial/images/posters?language=es-ES",
+     "via": "Bing Imágenes",
+     "credit": "themoviedb.org",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.A0SRn7OU_iQ-4iMM1p23pAHaKi&pid=15.1"
+    },
+    {
+     "url": "https://static.wikia.nocookie.net/doblaje/images/0/03/Pocoyo-circo-espacial.jpg/revision/latest/scale-to-width-down/343?cb=20140301161912&path-prefix=es",
+     "page": "https://doblaje.fandom.com/es/wiki/Pocoyo_y_el_circo_espacial",
+     "via": "Bing Imágenes",
+     "credit": "doblaje.fandom.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.Pz3POJ2xrrQaKoR15zTMEgAAAA&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/igKMFWugy5E/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=igKMFWugy5E",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.8IYl4HeHjPPvZi2lgDrJwQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://static.wikia.nocookie.net/pocoyo8381/images/a/a0/Circo_2.jpg/revision/latest/scale-to-width-down/185?cb=20230406032339&path-prefix=es",
+     "page": "https://pocoyo.fandom.com/es/wiki/Circo",
+     "via": "Bing Imágenes",
+     "credit": "pocoyo.fandom.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.4t5-42NxP8HQBwsB2xh2dgAAAA&pid=15.1"
+    }
+   ],
    "social_urls": [],
    "image_query": "Miss Earth 2026 Competencia de traje de baño (Panglao)",
-   "extra_images": [],
-   "extra_at": "2026-12-12T07:55:55.741016+00:00",
+   "extra_images": [
+    {
+     "url": "https://i.ytimg.com/vi/BIxwtXo3RPs/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=BIxwtXo3RPs",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP._7KlUhPa1HZvAxhYzDUKVAHaEK&pid=15.1"
+    },
+    {
+     "url": "https://images.justwatch.com/poster/306910264/s718/pocoyo-and-the-space-circus.jpg",
+     "page": "https://www.justwatch.com/us/movie/pocoyo-and-the-space-circus",
+     "via": "Bing Imágenes",
+     "credit": "justwatch.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.aAT70QbgKdmS0UbLFGN1TAHaKk&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/YHErVtIe6hQ/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=YHErVtIe6hQ",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.uM6OnCFBNtdrE2t5uZ9Z_gHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/clD1NfuA4UY/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=clD1NfuA4UY",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.12XzfcJ7JkCUnAvUUwM7hAHaEK&pid=15.1"
+    },
+    {
+     "url": "https://static.wikia.nocookie.net/pocoyoworld/images/4/43/Pocoyo_%26_the_Space_Circus_Poster.jpg/revision/latest?cb=20250520210412",
+     "page": "https://pocoyoworld.fandom.com/wiki/Pocoyo_&_the_Space_Circus",
+     "via": "Bing Imágenes",
+     "credit": "pocoyoworld.fandom.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.Hsmua8EzbPw00pXkoEAhDwAAAA&pid=15.1"
+    },
+    {
+     "url": "https://cdn.flixboss.com/80235767/backdrops/large/fd16cb163edeb2b778e4216fec065722e8314822.jpg",
+     "page": "https://bestflix.es/pelicula/pocoyo-y-el-circo-espacial-80235767",
+     "via": "Bing Imágenes",
+     "credit": "bestflix.es",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.bUrxqRPTfYQzL96Qsjn3PQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://www.sdpnoticias.com/resizer/v2/JQYVHK67MJADPLBUXZM3ZLEABM.png?smart=true&auth=7c9e2496c823dddb69158732b6754aba0bff1308e4c5f7d912a3ed6fa9192700&width=922&height=516",
+     "page": "https://www.sdpnoticias.com/estilo-de-vida/el-circo-de-pocoyo-45-minutos-de-capitulos-en-youtube-para-ver-en-espanol-por-el-dia-mundial-del-circo/",
+     "via": "Bing Imágenes",
+     "credit": "sdpnoticias.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.G0IdYWiNDdgnQNwf4VlFBgHaEJ&pid=15.1"
+    },
+    {
+     "url": "https://m.media-amazon.com/images/I/611hUxSx4IL._SL1181_.jpg",
+     "page": "https://www.amazon.com/Pocoyó-vamos-al-circo-Zinkia/dp/840808819X",
+     "via": "Bing Imágenes",
+     "credit": "amazon.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.qZ3NoWJ83Hd9iCLt_xbfiQHaHd&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/ubzDWlXwCAo/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=ubzDWlXwCAo",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.explicit.bing.net/th?id=OIP.MDYtiBnZducIgGJ38l8pAgHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/otBaMzy07x8/maxresdefault.jpg",
+     "page": "https://music.youtube.com/watch?v=otBaMzy07x8",
+     "via": "Bing Imágenes",
+     "credit": "music.youtube.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.iZ9sSRU6XhSaFexndkgxJwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://image.tmdb.org/t/p/original/6fEiA06IWwbtpQJXuXRrlE8bKtR.jpg",
+     "page": "https://www.themoviedb.org/movie/110353-pocoyo-y-el-circo-espacial/images/posters?language=es-ES",
+     "via": "Bing Imágenes",
+     "credit": "themoviedb.org",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.A0SRn7OU_iQ-4iMM1p23pAHaKi&pid=15.1"
+    },
+    {
+     "url": "https://static.wikia.nocookie.net/doblaje/images/0/03/Pocoyo-circo-espacial.jpg/revision/latest/scale-to-width-down/343?cb=20140301161912&path-prefix=es",
+     "page": "https://doblaje.fandom.com/es/wiki/Pocoyo_y_el_circo_espacial",
+     "via": "Bing Imágenes",
+     "credit": "doblaje.fandom.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.Pz3POJ2xrrQaKoR15zTMEgAAAA&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/igKMFWugy5E/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=igKMFWugy5E",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.8IYl4HeHjPPvZi2lgDrJwQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://static.wikia.nocookie.net/pocoyo8381/images/a/a0/Circo_2.jpg/revision/latest/scale-to-width-down/185?cb=20230406032339&path-prefix=es",
+     "page": "https://pocoyo.fandom.com/es/wiki/Circo",
+     "via": "Bing Imágenes",
+     "credit": "pocoyo.fandom.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.4t5-42NxP8HQBwsB2xh2dgAAAA&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-12T08:03:55.197561+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -2464,28 +2711,47 @@
    ],
    "n_items": 15,
    "n_sources": 4,
-   "videos": [],
-   "views_total": 0,
+   "videos": [
+    {
+     "vid": "r38_gXDFpDE",
+     "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟏: Evening Gown",
+     "channel": "GrandTV",
+     "views": 1827076,
+     "likes": 14356,
+     "published": "2026-12-08T14:14:09+00:00",
+     "official": true
+    },
+    {
+     "vid": "_TGTOw4apG0",
+     "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟏: Bare Face Competition",
+     "channel": "GrandTV",
+     "views": 1042222,
+     "likes": 7507,
+     "published": "2026-12-08T16:02:34+00:00",
+     "official": true
+    }
+   ],
+   "views_total": 2869298,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/_TGTOw4apG0/maxresdefault.jpg",
      "alt": "https://i.ytimg.com/vi/_TGTOw4apG0/hqdefault.jpg",
      "page": "https://www.youtube.com/watch?v=_TGTOw4apG0",
      "via": "YouTube (miniatura)",
-     "credit": "YouTube · GrandTV"
+     "credit": "GrandTV"
     },
     {
      "url": "https://i.ytimg.com/vi/r38_gXDFpDE/maxresdefault.jpg",
      "alt": "https://i.ytimg.com/vi/r38_gXDFpDE/hqdefault.jpg",
      "page": "https://www.youtube.com/watch?v=r38_gXDFpDE",
      "via": "YouTube (miniatura)",
-     "credit": "YouTube · GrandTV"
+     "credit": "GrandTV"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Grand International 2026 preliminary competition",
    "extra_images": [],
-   "extra_at": "2026-12-12T07:55:55.741016+00:00",
+   "extra_at": "2026-12-12T08:03:55.197561+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2493,7 +2759,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 26
+   "score": 169
   },
   {
    "key": "t:mgi:Campaña / marca:2026-12-06",
@@ -2535,104 +2801,6 @@
      "page": "https://www.minuto60.com/entretenimiento-cultura/asi-fue-desfile-maeya-sunsun-sin-pelo-ni-maquillaje-miss-grand/20517",
      "via": "Bing (miniatura)",
      "credit": "minuto60"
-    },
-    {
-     "url": "https://www.tellini.it/images_web/prod/1600x1600/223_fux.png",
-     "page": "https://www.tellini.it/it/catalogo/completo-intimo-bambina-223.html",
-     "via": "Bing Imágenes",
-     "credit": "tellini.it",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.r7wazwlVfXtsVa38L8vJSwHaKj&pid=15.1"
-    },
-    {
-     "url": "https://img.ltwebstatic.com/images3_pi/2024/06/26/39/171939104359281c126a0496d386dfcbfa42f331f0_thumbnail_900x.jpg",
-     "page": "https://es.shein.com/School-Girl-Lingerie-Girls-Cute-Cat-Balloon-Rabbit-Gradient-Butterfly-6-Piece-Combination-p-37576082.html",
-     "via": "Bing Imágenes",
-     "credit": "es.shein.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.3fvPdwhdeBcY6gta5Wxn_AHaJ2&pid=15.1"
-    },
-    {
-     "url": "https://cdn-3.expansion.mx/dims4/default/886c9d9/2147483647/strip/true/crop/624x351+0+0/resize/1200x675!/format/webp/quality/60/?url=https:%2F%2Fcherry-brightspot.s3.amazonaws.com%2Fmedia%2F2011%2F08%2F19%2Fjours-apres-lunes.jpg",
-     "page": "https://expansion.mx/salud/2011/08/21/ropa-interior-para-ninas-inspirada-en-lenceria-para-mujeres",
-     "via": "Bing Imágenes",
-     "credit": "expansion.mx",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.uo0No4xZCrF7Xxp6Qu2RrwHaEK&pid=15.1"
-    },
-    {
-     "url": "https://lenceriamayorista.api.cygnus.market/static/lenceriamayorista/Global/Pijama_nena_jersey_algod_n_GOOD_DAY_/643b69c0a39642f7a8a599d99388ae9a.webp",
-     "page": "https://www.lenceriamayorista.com.ar/ProductDetail/VIN0935",
-     "via": "Bing Imágenes",
-     "credit": "lenceriamayorista.com.ar",
-     "alt": "https://ts1.explicit.bing.net/th?id=OIP.GTR-n6eAELiXVm7Oh2FFJgAAAA&pid=15.1"
-    },
-    {
-     "url": "https://lenceriamayorista.api.cygnus.market/static/lenceriamayorista/Global/Pijama_interlock_WINTER/855c38b5e94b42b7b94d95505b6e3541.webp",
-     "page": "https://lenceriamayorista.com.ar/ProductDetail/MRY6052",
-     "via": "Bing Imágenes",
-     "credit": "lenceriamayorista.com.ar",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.WWF0SuxvY8LxcsrNlY_6oAAAAA&pid=15.1"
-    },
-    {
-     "url": "https://dresszone.techinfus.com/images/article/cropped/220-308/2017/02/nizhnee-bele-dlya-devochek-58.jpg",
-     "page": "https://dresszone.techinfus.com/es/devochki/nizhnee-bele/",
-     "via": "Bing Imágenes",
-     "credit": "dresszone.techinfus.com",
-     "alt": "https://ts3.explicit.bing.net/th?id=OIP.rMEp_3VF5BFcP3ami6KrigAAAA&pid=15.1"
-    },
-    {
-     "url": "https://images.nexusapp.co/assets/ae/05/19/528685988.jpg",
-     "page": "https://es.grandado.com/products/ropa-interior-para-ninas-lenceria-para-adolescentes-y-jovenes-sujetador-para-estudiantes-de-doble-cubierta-4-uds?variant=UHJvZHVjdFZhcmlhbnQ6NDY3NjY2ODE3",
-     "via": "Bing Imágenes",
-     "credit": "es.grandado.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.qwY0CoFs4d4vp-mbnM89VgHaHa&pid=15.1"
-    },
-    {
-     "url": "https://dresszone.techinfus.com/images/article/cropped/220-308/2017/02/nizhnee-bele-dlya-devochek-1.jpg",
-     "page": "https://dresszone.techinfus.com/es/devochki/nizhnee-bele/",
-     "via": "Bing Imágenes",
-     "credit": "dresszone.techinfus.com",
-     "alt": "https://ts2.explicit.bing.net/th?id=OIP.vlpkC2TYyY3I6FPT8LJRHwAAAA&pid=15.1"
-    },
-    {
-     "url": "https://http2.mlstatic.com/D_NQ_NP_860737-MLA31048439701_062019-W.jpg",
-     "page": "https://listado.mercadolibre.com.ar/lenceria,conjuntos-de-ropa-interior-para-nina-o-adolescente",
-     "via": "Bing Imágenes",
-     "credit": "listado.mercadolibre.com.ar",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.jyojfdZo2aZNtQPQas774gAAAA&pid=15.1"
-    },
-    {
-     "url": "https://d2r9epyceweg5n.cloudfront.net/stores/001/028/399/products/990c0edd-e63c-4eab-acb2-364d9b724292_nube-15904f2488fcd62ab815984452605853-480-0.jpg",
-     "page": "https://lenceriapicardias.mitiendanube.com/ninos-ninas/",
-     "via": "Bing Imágenes",
-     "credit": "lenceriapicardias.mitiendanube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.CQf46OXD3068Wpj_pba3qwHaKr&pid=15.1"
-    },
-    {
-     "url": "https://mayor.lenceriamoda.com/images/products_gallery/5fa69a6c23b0c961882336.jpg",
-     "page": "https://mayor.lenceriamoda.com/producto/infantil/ropa-para-dormir/pijama-dreams-nena-20850",
-     "via": "Bing Imágenes",
-     "credit": "mayor.lenceriamoda.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.Hv80K6i5ESAGmaAAbvubfQHaIr&pid=15.1"
-    },
-    {
-     "url": "https://ugc.joomcdn.net/0d15a1381d63f454fe179b6582bd927cd883db67_768_1024.jpeg",
-     "page": "https://herbedmen.blogspot.com/2022/05/lenceria-para-ninas.html",
-     "via": "Bing Imágenes",
-     "credit": "herbedmen.blogspot.com",
-     "alt": "https://ts3.explicit.bing.net/th?id=OIP.kT3_RUIulK0-FZJ5WVKwZAHaJ4&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/f5/6b/79/f56b790f425117b6e5ddc1ea53f7f8a1.jpg",
-     "page": "https://herbedmen.blogspot.com/2022/05/lenceria-para-ninas.html",
-     "via": "Bing Imágenes",
-     "credit": "herbedmen.blogspot.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.ocw2PM2hL6JqGm-dx1r0MgAAAA&pid=15.1"
-    },
-    {
-     "url": "https://http2.mlstatic.com/D_NQ_NP_940089-CBT78047230453_072024-O.webp",
-     "page": "https://articulo.mercadolibre.com.mx/MLM-3278486110-nueva-lenceria-infantil-de-algodon-fino-para-ninas-_JM",
-     "via": "Bing Imágenes",
-     "credit": "articulo.mercadolibre.com.mx",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.F9Lx5JhQu_bbqIzjVkkVWQAAAA&pid=15.1"
     }
    ],
    "social_urls": [
@@ -2642,125 +2810,26 @@
     "https://www.instagram.com/p/DgsmPR2FLgw"
    ],
    "image_query": "Miss Grand International 2026 campaign",
-   "extra_images": [
-    {
-     "url": "https://www.tellini.it/images_web/prod/1600x1600/223_fux.png",
-     "page": "https://www.tellini.it/it/catalogo/completo-intimo-bambina-223.html",
-     "via": "Bing Imágenes",
-     "credit": "tellini.it",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.r7wazwlVfXtsVa38L8vJSwHaKj&pid=15.1"
-    },
-    {
-     "url": "https://img.ltwebstatic.com/images3_pi/2024/06/26/39/171939104359281c126a0496d386dfcbfa42f331f0_thumbnail_900x.jpg",
-     "page": "https://es.shein.com/School-Girl-Lingerie-Girls-Cute-Cat-Balloon-Rabbit-Gradient-Butterfly-6-Piece-Combination-p-37576082.html",
-     "via": "Bing Imágenes",
-     "credit": "es.shein.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.3fvPdwhdeBcY6gta5Wxn_AHaJ2&pid=15.1"
-    },
-    {
-     "url": "https://cdn-3.expansion.mx/dims4/default/886c9d9/2147483647/strip/true/crop/624x351+0+0/resize/1200x675!/format/webp/quality/60/?url=https:%2F%2Fcherry-brightspot.s3.amazonaws.com%2Fmedia%2F2011%2F08%2F19%2Fjours-apres-lunes.jpg",
-     "page": "https://expansion.mx/salud/2011/08/21/ropa-interior-para-ninas-inspirada-en-lenceria-para-mujeres",
-     "via": "Bing Imágenes",
-     "credit": "expansion.mx",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.uo0No4xZCrF7Xxp6Qu2RrwHaEK&pid=15.1"
-    },
-    {
-     "url": "https://lenceriamayorista.api.cygnus.market/static/lenceriamayorista/Global/Pijama_nena_jersey_algod_n_GOOD_DAY_/643b69c0a39642f7a8a599d99388ae9a.webp",
-     "page": "https://www.lenceriamayorista.com.ar/ProductDetail/VIN0935",
-     "via": "Bing Imágenes",
-     "credit": "lenceriamayorista.com.ar",
-     "alt": "https://ts1.explicit.bing.net/th?id=OIP.GTR-n6eAELiXVm7Oh2FFJgAAAA&pid=15.1"
-    },
-    {
-     "url": "https://lenceriamayorista.api.cygnus.market/static/lenceriamayorista/Global/Pijama_interlock_WINTER/855c38b5e94b42b7b94d95505b6e3541.webp",
-     "page": "https://lenceriamayorista.com.ar/ProductDetail/MRY6052",
-     "via": "Bing Imágenes",
-     "credit": "lenceriamayorista.com.ar",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.WWF0SuxvY8LxcsrNlY_6oAAAAA&pid=15.1"
-    },
-    {
-     "url": "https://dresszone.techinfus.com/images/article/cropped/220-308/2017/02/nizhnee-bele-dlya-devochek-58.jpg",
-     "page": "https://dresszone.techinfus.com/es/devochki/nizhnee-bele/",
-     "via": "Bing Imágenes",
-     "credit": "dresszone.techinfus.com",
-     "alt": "https://ts3.explicit.bing.net/th?id=OIP.rMEp_3VF5BFcP3ami6KrigAAAA&pid=15.1"
-    },
-    {
-     "url": "https://images.nexusapp.co/assets/ae/05/19/528685988.jpg",
-     "page": "https://es.grandado.com/products/ropa-interior-para-ninas-lenceria-para-adolescentes-y-jovenes-sujetador-para-estudiantes-de-doble-cubierta-4-uds?variant=UHJvZHVjdFZhcmlhbnQ6NDY3NjY2ODE3",
-     "via": "Bing Imágenes",
-     "credit": "es.grandado.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.qwY0CoFs4d4vp-mbnM89VgHaHa&pid=15.1"
-    },
-    {
-     "url": "https://dresszone.techinfus.com/images/article/cropped/220-308/2017/02/nizhnee-bele-dlya-devochek-1.jpg",
-     "page": "https://dresszone.techinfus.com/es/devochki/nizhnee-bele/",
-     "via": "Bing Imágenes",
-     "credit": "dresszone.techinfus.com",
-     "alt": "https://ts2.explicit.bing.net/th?id=OIP.vlpkC2TYyY3I6FPT8LJRHwAAAA&pid=15.1"
-    },
-    {
-     "url": "https://http2.mlstatic.com/D_NQ_NP_860737-MLA31048439701_062019-W.jpg",
-     "page": "https://listado.mercadolibre.com.ar/lenceria,conjuntos-de-ropa-interior-para-nina-o-adolescente",
-     "via": "Bing Imágenes",
-     "credit": "listado.mercadolibre.com.ar",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.jyojfdZo2aZNtQPQas774gAAAA&pid=15.1"
-    },
-    {
-     "url": "https://d2r9epyceweg5n.cloudfront.net/stores/001/028/399/products/990c0edd-e63c-4eab-acb2-364d9b724292_nube-15904f2488fcd62ab815984452605853-480-0.jpg",
-     "page": "https://lenceriapicardias.mitiendanube.com/ninos-ninas/",
-     "via": "Bing Imágenes",
-     "credit": "lenceriapicardias.mitiendanube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.CQf46OXD3068Wpj_pba3qwHaKr&pid=15.1"
-    },
-    {
-     "url": "https://mayor.lenceriamoda.com/images/products_gallery/5fa69a6c23b0c961882336.jpg",
-     "page": "https://mayor.lenceriamoda.com/producto/infantil/ropa-para-dormir/pijama-dreams-nena-20850",
-     "via": "Bing Imágenes",
-     "credit": "mayor.lenceriamoda.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.Hv80K6i5ESAGmaAAbvubfQHaIr&pid=15.1"
-    },
-    {
-     "url": "https://ugc.joomcdn.net/0d15a1381d63f454fe179b6582bd927cd883db67_768_1024.jpeg",
-     "page": "https://herbedmen.blogspot.com/2022/05/lenceria-para-ninas.html",
-     "via": "Bing Imágenes",
-     "credit": "herbedmen.blogspot.com",
-     "alt": "https://ts3.explicit.bing.net/th?id=OIP.kT3_RUIulK0-FZJ5WVKwZAHaJ4&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/f5/6b/79/f56b790f425117b6e5ddc1ea53f7f8a1.jpg",
-     "page": "https://herbedmen.blogspot.com/2022/05/lenceria-para-ninas.html",
-     "via": "Bing Imágenes",
-     "credit": "herbedmen.blogspot.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.ocw2PM2hL6JqGm-dx1r0MgAAAA&pid=15.1"
-    },
-    {
-     "url": "https://http2.mlstatic.com/D_NQ_NP_940089-CBT78047230453_072024-O.webp",
-     "page": "https://articulo.mercadolibre.com.mx/MLM-3278486110-nueva-lenceria-infantil-de-algodon-fino-para-ninas-_JM",
-     "via": "Bing Imágenes",
-     "credit": "articulo.mercadolibre.com.mx",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.F9Lx5JhQu_bbqIzjVkkVWQAAAA&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-12T04:59:39.324116+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-12T08:03:55.197561+00:00",
    "social": [
     {
-     "fetched": "2026-12-12T06:59:41.103476+00:00",
+     "fetched": "2026-12-12T08:03:55.197561+00:00",
      "url": "https://www.instagram.com/p/DgsDvo8TQ0W",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-12T06:59:41.103476+00:00",
+     "fetched": "2026-12-12T08:03:55.197561+00:00",
      "url": "https://www.instagram.com/p/DgsTQzGB-Bk",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-12T06:59:41.103476+00:00",
+     "fetched": "2026-12-12T08:03:55.197561+00:00",
      "url": "https://www.instagram.com/p/DgscNKHSbrY",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-12T06:59:41.103476+00:00",
+     "fetched": "2026-12-12T08:03:55.197561+00:00",
      "url": "https://www.instagram.com/p/DgsmPR2FLgw",
      "platform": "Instagram"
     }
@@ -3169,7 +3238,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 arrival welcome",
    "extra_images": [],
-   "extra_at": "2026-12-12T07:55:55.741016+00:00",
+   "extra_at": "2026-12-12T08:03:55.197561+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3207,29 +3276,57 @@
    ],
    "n_items": 6,
    "n_sources": 2,
-   "videos": [],
-   "views_total": 0,
+   "videos": [
+    {
+     "vid": "E7Tj8zC5d14",
+     "title": "Jennifer Barreto visits Hoy Dia | Miss Universe",
+     "channel": "Miss Universe",
+     "views": 67183,
+     "likes": 0,
+     "published": "2026-12-07T17:21:04+00:00",
+     "official": true
+    },
+    {
+     "vid": "W22sJbCsUFY",
+     "title": "Jennifer Barreto's visit to Telemundo | Miss Universe",
+     "channel": "Miss Universe",
+     "views": 13411,
+     "likes": 0,
+     "published": "2026-12-07T17:22:42+00:00",
+     "official": true
+    },
+    {
+     "vid": "OSchcK6LUmc",
+     "title": "Miss Universe 2026 Jennifer Barreto visits Hoy Dia in Telemundo | Miss Universe",
+     "channel": "Miss Universe",
+     "views": 5213,
+     "likes": 0,
+     "published": "2026-12-07T17:46:24+00:00",
+     "official": true
+    }
+   ],
+   "views_total": 85807,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/OSchcK6LUmc/maxresdefault.jpg",
      "alt": "https://i.ytimg.com/vi/OSchcK6LUmc/hqdefault.jpg",
      "page": "https://www.youtube.com/watch?v=OSchcK6LUmc",
      "via": "YouTube (miniatura)",
-     "credit": "YouTube · Miss Universe"
+     "credit": "Miss Universe"
     },
     {
      "url": "https://i.ytimg.com/vi/W22sJbCsUFY/maxresdefault.jpg",
      "alt": "https://i.ytimg.com/vi/W22sJbCsUFY/hqdefault.jpg",
      "page": "https://www.youtube.com/watch?v=W22sJbCsUFY",
      "via": "YouTube (miniatura)",
-     "credit": "YouTube · Miss Universe"
+     "credit": "Miss Universe"
     },
     {
      "url": "https://i.ytimg.com/vi/E7Tj8zC5d14/maxresdefault.jpg",
      "alt": "https://i.ytimg.com/vi/E7Tj8zC5d14/hqdefault.jpg",
      "page": "https://www.youtube.com/watch?v=E7Tj8zC5d14",
      "via": "YouTube (miniatura)",
-     "credit": "YouTube · Miss Universe"
+     "credit": "Miss Universe"
     },
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Grant_Gustin_%2855254462607%29.jpg/1920px-Grant_Gustin_%2855254462607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3328,7 +3425,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 13
+   "score": 17
   },
   {
    "key": "p:hero world challenge",
@@ -3531,7 +3628,7 @@
    "social_urls": [],
    "image_query": "Miss Earth 2026 Hero World Challenge",
    "extra_images": [],
-   "extra_at": "2026-12-12T07:47:55.747924+00:00",
+   "extra_at": "2026-12-12T08:03:55.197561+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3748,15 +3845,25 @@
    ],
    "n_items": 4,
    "n_sources": 3,
-   "videos": [],
-   "views_total": 0,
+   "videos": [
+    {
+     "vid": "k6aPPIbdkGU",
+     "title": "𝐌𝐆𝐈 𝐀𝐥𝐥 𝐒𝐭𝐚𝐫𝐬 𝐑𝐄𝐀𝐋𝐈𝐓𝐘 | EP.1: The Stars Arrive, The Secrets Unfold",
+     "channel": "GrandTV",
+     "views": 145197,
+     "likes": 2116,
+     "published": "2026-12-06T13:00:07+00:00",
+     "official": true
+    }
+   ],
+   "views_total": 145197,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/k6aPPIbdkGU/maxresdefault.jpg",
      "alt": "https://i.ytimg.com/vi/k6aPPIbdkGU/hqdefault.jpg",
      "page": "https://www.youtube.com/watch?v=k6aPPIbdkGU",
      "via": "YouTube (miniatura)",
-     "credit": "YouTube · GrandTV"
+     "credit": "GrandTV"
     },
     {
      "url": "https://static.kcet.kcet.production.k2.m1.brightspot.cloud/dims4/default/e06e728/2147483647/strip/true/crop/1024x681+0+0/resize/848x564!/quality/90/?url=http:%2F%2Fkcet-brightspot.s3.amazonaws.com%2Flegacy%2Fsites%2Fkl%2Ffiles%2Fthumbnails%2Fimage%2Fcsrc_laraza_b4f3c1_staff_018.jpg",
@@ -3785,7 +3892,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 13
+   "score": 20
   },
   {
    "key": "t:me:Tour / visita:2026-12-06",
@@ -4195,7 +4302,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T07:55:55.741016+00:00",
+   "first_seen": "2026-12-12T08:03:55.197561+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -4304,7 +4411,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T07:55:55.741016+00:00",
+   "first_seen": "2026-12-12T08:03:55.197561+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -4356,7 +4463,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T07:55:55.741016+00:00",
+   "first_seen": "2026-12-12T08:03:55.197561+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -4452,7 +4559,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T07:55:55.741016+00:00",
+   "first_seen": "2026-12-12T08:03:55.197561+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -4490,7 +4597,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T07:55:55.741016+00:00",
+   "first_seen": "2026-12-12T08:03:55.197561+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [],
@@ -4523,7 +4630,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T07:55:55.741016+00:00",
+   "first_seen": "2026-12-12T08:03:55.197561+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4754,7 +4861,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T07:55:55.741016+00:00",
+   "first_seen": "2026-12-12T08:03:55.197561+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4985,7 +5092,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T07:55:55.741016+00:00",
+   "first_seen": "2026-12-12T08:03:55.197561+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -5216,7 +5323,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T07:55:55.741016+00:00",
+   "first_seen": "2026-12-12T08:03:55.197561+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
