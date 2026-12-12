@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T00:51:28.496510+00:00",
- "count": 35,
+ "updated": "2026-12-12T00:59:29.011153+00:00",
+ "count": 36,
  "events": [
   {
    "key": "agenda:me:final-hora-por-confirmar",
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T00:51:28.496510+00:00",
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -350,6 +350,194 @@
    "score": 7
   },
   {
+   "key": "t:mgi:Votación:2026-12-09",
+   "id": "t-mgi-votacion-2026-12-09-7f5b4",
+   "name": "Votación · 9–11 dic",
+   "contest": "mgi",
+   "kind": "detectado",
+   "labels": [
+    "Votación"
+   ],
+   "desc": null,
+   "refs": [],
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
+   "start": "2026-12-10T07:50:00+00:00",
+   "last_activity": "2026-12-11T13:22:00+00:00",
+   "item_ids": [
+    "7803233d86d975",
+    "37691f0411cf45",
+    "a8858c847e99ca"
+   ],
+   "sources": [
+    "Metro Ecuador",
+    "Vistazo"
+   ],
+   "n_items": 3,
+   "n_sources": 2,
+   "videos": [],
+   "views_total": 0,
+   "images": [
+    {
+     "url": "https://www.metroecuador.com.ec/resizer/v2/7NOJOVJV65EFXBYWRX5QMEQR4Y.png?smart=true&auth=74130b6f3d330ba87f72d5c994e7ac0169c83e2a5cd29de5c795b32af93b4602&width=1200&height=630",
+     "page": "https://www.metroecuador.com.ec/entretenimiento/2026/12/11/mara-topic-en-el-miss-grand-all-stars-2026-asi-funciona-el-sistema-de-clasificacion/",
+     "via": "Metro Ecuador",
+     "credit": "Metro Ecuador"
+    },
+    {
+     "url": "https://www.metroecuador.com.ec/resizer/v2/H2KHJYI24VBDLHTP4W4MQTIPQU.png?auth=ce3fe1a77bd75b98faa69bd0c40488458a6c7fa3ddb2f6781fbf7f7a867ec7e2&width=800&height=543",
+     "page": "https://www.metroecuador.com.ec/entretenimiento/2026/12/11/mara-topic-en-el-miss-grand-all-stars-2026-asi-funciona-el-sistema-de-clasificacion/",
+     "via": "Metro Ecuador",
+     "credit": "Metro Ecuador"
+    },
+    {
+     "url": "https://www.metroecuador.com.ec/resizer/v2/ZJ6YVO3TKJEPNCYRZRLGYDX4BU.png?smart=true&quality=70&auth=19c1d76dddbac593627c4bc6ff61301580c43141379b98175c5bef5a1429195d&width=250&height=166",
+     "page": "https://www.metroecuador.com.ec/entretenimiento/2026/12/11/mara-topic-en-el-miss-grand-all-stars-2026-asi-funciona-el-sistema-de-clasificacion/",
+     "via": "Metro Ecuador",
+     "credit": "Metro Ecuador"
+    },
+    {
+     "url": "https://www.metroecuador.com.ec/resizer/v2/WB6DPXVLHBA5ZITCGXV5DK7UOA.jpg?smart=true&quality=70&auth=122767c77f7275d18f8d8ab538de858fe9ac670c753b894bc59f243d5567a939&width=250&height=166",
+     "page": "https://www.metroecuador.com.ec/entretenimiento/2026/12/11/mara-topic-en-el-miss-grand-all-stars-2026-asi-funciona-el-sistema-de-clasificacion/",
+     "via": "Metro Ecuador",
+     "credit": "Metro Ecuador"
+    },
+    {
+     "url": "https://www.metroecuador.com.ec/resizer/v2/5GRKG5X4BFBEZNFNETAO374EKI.jpg?smart=true&quality=70&auth=1a305e64195e9a9fe569dae6a0d666e90a5fbbee8af73fe63ac32564eee69b0f&width=250&height=166",
+     "page": "https://www.metroecuador.com.ec/entretenimiento/2026/12/11/mara-topic-en-el-miss-grand-all-stars-2026-asi-funciona-el-sistema-de-clasificacion/",
+     "via": "Metro Ecuador",
+     "credit": "Metro Ecuador"
+    },
+    {
+     "url": "https://www.metroecuador.com.ec/resizer/v2/E6CZDZC7E5B23EUUIQGIDXCD2Q.jpg?smart=true&quality=70&auth=9c16ba4eee2667e5e522e441c2e9d1e7308719a1e0ab051ff29d7cb1af741d22&width=250&height=166",
+     "page": "https://www.metroecuador.com.ec/entretenimiento/2026/12/11/mara-topic-en-el-miss-grand-all-stars-2026-asi-funciona-el-sistema-de-clasificacion/",
+     "via": "Metro Ecuador",
+     "credit": "Metro Ecuador"
+    },
+    {
+     "url": "https://www.metroecuador.com.ec/resizer/v2/35PHXLFKKRFHJOPMGGGLVTEZCI.png?smart=true&quality=70&auth=830e1f8f596ab627d145086a02838fdfe31cce70658810f9dfcbd8ebafe0199d&width=250&height=166",
+     "page": "https://www.metroecuador.com.ec/entretenimiento/2026/12/11/mara-topic-en-el-miss-grand-all-stars-2026-asi-funciona-el-sistema-de-clasificacion/",
+     "via": "Metro Ecuador",
+     "credit": "Metro Ecuador"
+    },
+    {
+     "url": "http://www.bing.com/th?id=ONUT.SXGYCE4YvGbSTaLVRAT-gg&pid=News",
+     "page": "https://www.metroecuador.com.ec/entretenimiento/2026/12/11/mara-topic-en-el-miss-grand-all-stars-2026-asi-funciona-el-sistema-de-clasificacion/",
+     "via": "Bing (miniatura)",
+     "credit": "Metro Ecuador"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/1148x601/547c0/600d600/none/12727/YAXT/portadas-web-2026-12-11t111955_2787364_20261211112109.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-11-mara-topic-esta-paso-clasificar-top-20-asi-puedes-votar-ecuador-miss-grand-all-stars-EF11364033",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/323x169/15c0/300d169/none/12727/YABX/portadas-web-2026-12-11t111955_2787364_20261211112109.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-11-mara-topic-esta-paso-clasificar-top-20-asi-puedes-votar-ecuador-miss-grand-all-stars-EF11364033",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/301x450/1c0/300d300/none/12727/NKXT/cellimage-651205717-9_2735706_20260909083254.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-11-mara-topic-esta-paso-clasificar-top-20-asi-puedes-votar-ecuador-miss-grand-all-stars-EF11364033",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/300x199/0c0/300d169/none/12727/LNIB/clima-ecuador-2787334-2787334_2787334_20261211112737.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-11-mara-topic-esta-paso-clasificar-top-20-asi-puedes-votar-ecuador-miss-grand-all-stars-EF11364033",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/323x169/11c0/300d169/none/12727/SPBC/portadas-web-2026-12-11t100017_2787281_20261211100038.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-11-mara-topic-esta-paso-clasificar-top-20-asi-puedes-votar-ecuador-miss-grand-all-stars-EF11364033",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/300x205/0c18/300d169/none/12727/RKAU/captura-de-pantalla-2026-12-11-a-la-s_2787271_20261211103836.png",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-11-mara-topic-esta-paso-clasificar-top-20-asi-puedes-votar-ecuador-miss-grand-all-stars-EF11364033",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/300x173/0c0/300d169/none/12727/MECJ/ousmane-dembele-ganador-de-the-best-2025-j_2787265_20261211094215.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-11-mara-topic-esta-paso-clasificar-top-20-asi-puedes-votar-ecuador-miss-grand-all-stars-EF11364033",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/443x296/93c36/300d169/none/12727/CBAO/eb97aa17b73253855eabb181a995e91121210_2787253_20261211102958.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-11-mara-topic-esta-paso-clasificar-top-20-asi-puedes-votar-ecuador-miss-grand-all-stars-EF11364033",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/1148x601/332c0/600d600/none/12727/VBXX/portadas-web-2026-12-10t154549_2786882_20261210154712.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-10-mara-topic-busca-avanzar-miss-grand-all-stars-2026-puedes-votar-ecuador-para-llegar-top-20-OF11362837",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/323x169/23c0/300d169/none/12727/VBBB/portadas-web-2026-12-10t154549_2786882_20261210154712.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-10-mara-topic-busca-avanzar-miss-grand-all-stars-2026-puedes-votar-ecuador-para-llegar-top-20-OF11362837",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/300x200/0c16/300d169/none/12727/ELFF/hzid5tzw4aewloq_2787091_20261210221639.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-10-mara-topic-busca-avanzar-miss-grand-all-stars-2026-puedes-votar-ecuador-para-llegar-top-20-OF11362837",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/300x208/0c0/300d169/none/12727/KLHX/carlos-gonzalez-celebrando-la-anotacion-de-i_2787038_20261210212000.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-10-mara-topic-busca-avanzar-miss-grand-all-stars-2026-puedes-votar-ecuador-para-llegar-top-20-OF11362837",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/300x188/0c19/300d169/none/12727/RWFL/heriberto-1200-1000-px-1200-x-12_2787026_20261210205624.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-10-mara-topic-busca-avanzar-miss-grand-all-stars-2026-puedes-votar-ecuador-para-llegar-top-20-OF11362837",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    },
+    {
+     "url": "https://www.vistazo.com/binrepository/383x255/39c43/300d169/none/12727/WFES/bono-de-contigencia_2787008_20261210192640.jpg",
+     "page": "https://www.vistazo.com/entretenimiento/2026-12-10-mara-topic-busca-avanzar-miss-grand-all-stars-2026-puedes-votar-ecuador-para-llegar-top-20-OF11362837",
+     "via": "Vistazo",
+     "credit": "Vistazo"
+    }
+   ],
+   "social_urls": [
+    "https://www.instagram.com/p/DgzvA60Tpb6",
+    "https://www.instagram.com/p/DgzyVczzV42"
+   ],
+   "image_query": "Miss Grand International 2026 vote",
+   "extra_images": [],
+   "extra_at": "2026-12-12T00:59:29.011153+00:00",
+   "social": [
+    {
+     "fetched": "2026-12-12T00:19:28.700055+00:00",
+     "url": "https://www.instagram.com/p/DgzvA60Tpb6",
+     "platform": "Instagram"
+    },
+    {
+     "fetched": "2026-12-12T00:43:28.472386+00:00",
+     "url": "https://www.instagram.com/p/DgzyVczzV42",
+     "platform": "Instagram"
+    }
+   ],
+   "social_totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "score": 7
+  },
+  {
    "key": "t:mi:Sesión de fotos oficial:2026-12-09",
    "id": "t-mi-sesion-de-fotos-oficial-2026-12-09-5aa68",
    "name": "Sesión de fotos oficial · 9–11 dic",
@@ -376,209 +564,11 @@
    "n_sources": 2,
    "videos": [],
    "views_total": 0,
-   "images": [
-    {
-     "url": "https://img.freepik.com/fotos-premium/batido-arandanos-elaborado-arandanos-organicos-frescos-yogur-natural_198639-38079.jpg",
-     "page": "https://www.freepik.es/fotos-premium/batido-arandanos-elaborado-arandanos-organicos-frescos-yogur-natural_21001669.htm",
-     "via": "Bing Imágenes",
-     "credit": "freepik.es",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.XsL-tFJv72rbIJ8ZFnjykAAAAA&pid=15.1"
-    },
-    {
-     "url": "https://img-global.cpcdn.com/recipes/6bb267a56f4a2065/1200x630cq70/photo.jpg",
-     "page": "https://cookpad.com/es/recetas/7647175-batido-de-arandanos",
-     "via": "Bing Imágenes",
-     "credit": "cookpad.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.OCtHUuHx4E2UgvvZpWgoYAHaD4&pid=15.1"
-    },
-    {
-     "url": "https://cdn0.recetasgratis.net/es/posts/7/2/5/batido_de_arandanos_y_frutilla_51527_paso_4_600.jpg",
-     "page": "https://recetas.elperiodico.com/receta-de-batido-de-arandanos-y-frutilla-51527.html",
-     "via": "Bing Imágenes",
-     "credit": "recetas.elperiodico.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.oxKbIEd9LMnnBy0ZJtQWEAHaFh&pid=15.1"
-    },
-    {
-     "url": "https://www.verybestbaking.com/sites/g/files/jgfbjl326/files/styles/facebook_share/public/recipe-thumbnail/103224-2020_06_03T13_19_35_mrs_ImageRecipes_137793lrg.jpg?itok=v0TwP-8i",
-     "page": "https://www.verybestbaking.com/es/carnation/recetas/batido-de-arandanos-azules-y-granada-con-miel-y-naranja/",
-     "via": "Bing Imágenes",
-     "credit": "verybestbaking.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.KqzLL4fE5TZltmgv_D222wHaD4&pid=15.1"
-    },
-    {
-     "url": "https://www.hola.com/horizon/landscape/545bf404cafe-batido-t.jpg?im=Resize=(1200)",
-     "page": "https://www.hola.com/cocina/recetas/2012091760719/batido-vainilla-mora-arandanos/",
-     "via": "Bing Imágenes",
-     "credit": "hola.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.uDe2cF6ZD6-P7kW-PmJLzgHaEK&pid=15.1"
-    },
-    {
-     "url": "https://img.freepik.com/fotos-premium/batido-arandanos-splash_1136875-306.jpg",
-     "page": "https://www.freepik.es/fotos-premium/batido-arandanos-splash_137747386.htm",
-     "via": "Bing Imágenes",
-     "credit": "freepik.es",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.jVA6Ex6WqkDhfPm9w1IUpAHaE7&pid=15.1"
-    },
-    {
-     "url": "https://img-global.cpcdn.com/recipes/2b5cc5c99a7894c4/1200x630cq70/photo.jpg",
-     "page": "https://cookpad.com/pe/recetas/5186595-batido-de-arandanos",
-     "via": "Bing Imágenes",
-     "credit": "cookpad.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.02Bz7juCVwDnRxmzY4AiHAHaD4&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/0AcBxrJq8aY/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=0AcBxrJq8aY",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.Gr0OL49XYMGdKYZ0cc9_nAHaEK&pid=15.1"
-    },
-    {
-     "url": "https://st4.depositphotos.com/9792280/21413/i/950/depositphotos_214136354-stock-photo-blueberry-spinachy-orange-smoothie-wooden.jpg",
-     "page": "https://www.deperu.com/imagenes/214136354-batido-de-arandanos-espinacas-y-naranjas-sobre-fondo-blanco-de-madera-vasos-de-batido-con-bayas-y-menta-la-baya-la-hoja-y-la-lima-las-frambuesas-sobre-la-mesa-fruta-comida-saludable-desayuno.html",
-     "via": "Bing Imágenes",
-     "credit": "deperu.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.xtSwMJDWtcL5lRSJ1WEnYgHaE5&pid=15.1"
-    },
-    {
-     "url": "https://static.vecteezy.com/system/resources/previews/011/900/347/large_2x/blueberry-smoothie-on-wooden-background-free-photo.JPG",
-     "page": "https://es.vecteezy.com/foto/11900347-batido-de-arandanos-sobre-fondo-de-madera",
-     "via": "Bing Imágenes",
-     "credit": "es.vecteezy.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.TbLyneW-nNJBGmkR_zCgxAHaE7&pid=15.1"
-    },
-    {
-     "url": "https://img.cocinarico.es/2021-06/batido-de-arandanos-y-chocolate-ntp-1200.webp",
-     "page": "https://www.cocinarico.es/receta/batido-de-arandanos-y-chocolate",
-     "via": "Bing Imágenes",
-     "credit": "cocinarico.es",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.z8qKfDKd5s2IjmLi7te9UQHaEO&pid=15.1"
-    },
-    {
-     "url": "https://www.petitchef.es/imgupl/recipe/batido-de-arandanos-y-yogur--lg-110374p163614.webp",
-     "page": "https://www.petitchef.es/recetas/bebida/batido-de-arandanos-y-yogur-fid-386768",
-     "via": "Bing Imágenes",
-     "credit": "petitchef.es",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.qah9Ipqs70KyNiDf0Qc2XwHaFj&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/b5/74/9b/b5749b5944804f40be12f3a342d6d6fe.jpg",
-     "page": "https://ar.pinterest.com/pin/batido-de-arndanos--325314773091180554/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.F_bVFjy8UVampCLLscnIEgHaFj&pid=15.1"
-    },
-    {
-     "url": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP3560767A-s-o.webp",
-     "page": "https://www.pulzo.com/recetas/como-hacer-batido-arandanos-mango-PP3560767A",
-     "via": "Bing Imágenes",
-     "credit": "pulzo.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.XWBTYllK6ZlcsGK0yxJYgAHaHa&pid=15.1"
-    }
-   ],
+   "images": [],
    "social_urls": [],
    "image_query": "Miss International 2026 photoshoot",
-   "extra_images": [
-    {
-     "url": "https://img.freepik.com/fotos-premium/batido-arandanos-elaborado-arandanos-organicos-frescos-yogur-natural_198639-38079.jpg",
-     "page": "https://www.freepik.es/fotos-premium/batido-arandanos-elaborado-arandanos-organicos-frescos-yogur-natural_21001669.htm",
-     "via": "Bing Imágenes",
-     "credit": "freepik.es",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.XsL-tFJv72rbIJ8ZFnjykAAAAA&pid=15.1"
-    },
-    {
-     "url": "https://img-global.cpcdn.com/recipes/6bb267a56f4a2065/1200x630cq70/photo.jpg",
-     "page": "https://cookpad.com/es/recetas/7647175-batido-de-arandanos",
-     "via": "Bing Imágenes",
-     "credit": "cookpad.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.OCtHUuHx4E2UgvvZpWgoYAHaD4&pid=15.1"
-    },
-    {
-     "url": "https://cdn0.recetasgratis.net/es/posts/7/2/5/batido_de_arandanos_y_frutilla_51527_paso_4_600.jpg",
-     "page": "https://recetas.elperiodico.com/receta-de-batido-de-arandanos-y-frutilla-51527.html",
-     "via": "Bing Imágenes",
-     "credit": "recetas.elperiodico.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.oxKbIEd9LMnnBy0ZJtQWEAHaFh&pid=15.1"
-    },
-    {
-     "url": "https://www.verybestbaking.com/sites/g/files/jgfbjl326/files/styles/facebook_share/public/recipe-thumbnail/103224-2020_06_03T13_19_35_mrs_ImageRecipes_137793lrg.jpg?itok=v0TwP-8i",
-     "page": "https://www.verybestbaking.com/es/carnation/recetas/batido-de-arandanos-azules-y-granada-con-miel-y-naranja/",
-     "via": "Bing Imágenes",
-     "credit": "verybestbaking.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.KqzLL4fE5TZltmgv_D222wHaD4&pid=15.1"
-    },
-    {
-     "url": "https://www.hola.com/horizon/landscape/545bf404cafe-batido-t.jpg?im=Resize=(1200)",
-     "page": "https://www.hola.com/cocina/recetas/2012091760719/batido-vainilla-mora-arandanos/",
-     "via": "Bing Imágenes",
-     "credit": "hola.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.uDe2cF6ZD6-P7kW-PmJLzgHaEK&pid=15.1"
-    },
-    {
-     "url": "https://img.freepik.com/fotos-premium/batido-arandanos-splash_1136875-306.jpg",
-     "page": "https://www.freepik.es/fotos-premium/batido-arandanos-splash_137747386.htm",
-     "via": "Bing Imágenes",
-     "credit": "freepik.es",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.jVA6Ex6WqkDhfPm9w1IUpAHaE7&pid=15.1"
-    },
-    {
-     "url": "https://img-global.cpcdn.com/recipes/2b5cc5c99a7894c4/1200x630cq70/photo.jpg",
-     "page": "https://cookpad.com/pe/recetas/5186595-batido-de-arandanos",
-     "via": "Bing Imágenes",
-     "credit": "cookpad.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.02Bz7juCVwDnRxmzY4AiHAHaD4&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/0AcBxrJq8aY/maxresdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=0AcBxrJq8aY",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.Gr0OL49XYMGdKYZ0cc9_nAHaEK&pid=15.1"
-    },
-    {
-     "url": "https://st4.depositphotos.com/9792280/21413/i/950/depositphotos_214136354-stock-photo-blueberry-spinachy-orange-smoothie-wooden.jpg",
-     "page": "https://www.deperu.com/imagenes/214136354-batido-de-arandanos-espinacas-y-naranjas-sobre-fondo-blanco-de-madera-vasos-de-batido-con-bayas-y-menta-la-baya-la-hoja-y-la-lima-las-frambuesas-sobre-la-mesa-fruta-comida-saludable-desayuno.html",
-     "via": "Bing Imágenes",
-     "credit": "deperu.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.xtSwMJDWtcL5lRSJ1WEnYgHaE5&pid=15.1"
-    },
-    {
-     "url": "https://static.vecteezy.com/system/resources/previews/011/900/347/large_2x/blueberry-smoothie-on-wooden-background-free-photo.JPG",
-     "page": "https://es.vecteezy.com/foto/11900347-batido-de-arandanos-sobre-fondo-de-madera",
-     "via": "Bing Imágenes",
-     "credit": "es.vecteezy.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.TbLyneW-nNJBGmkR_zCgxAHaE7&pid=15.1"
-    },
-    {
-     "url": "https://img.cocinarico.es/2021-06/batido-de-arandanos-y-chocolate-ntp-1200.webp",
-     "page": "https://www.cocinarico.es/receta/batido-de-arandanos-y-chocolate",
-     "via": "Bing Imágenes",
-     "credit": "cocinarico.es",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.z8qKfDKd5s2IjmLi7te9UQHaEO&pid=15.1"
-    },
-    {
-     "url": "https://www.petitchef.es/imgupl/recipe/batido-de-arandanos-y-yogur--lg-110374p163614.webp",
-     "page": "https://www.petitchef.es/recetas/bebida/batido-de-arandanos-y-yogur-fid-386768",
-     "via": "Bing Imágenes",
-     "credit": "petitchef.es",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.qah9Ipqs70KyNiDf0Qc2XwHaFj&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/b5/74/9b/b5749b5944804f40be12f3a342d6d6fe.jpg",
-     "page": "https://ar.pinterest.com/pin/batido-de-arndanos--325314773091180554/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.F_bVFjy8UVampCLLscnIEgHaFj&pid=15.1"
-    },
-    {
-     "url": "https://d2yoo3qu6vrk5d.cloudfront.net/pulzo-lite/images-resized/PP3560767A-s-o.webp",
-     "page": "https://www.pulzo.com/recetas/como-hacer-batido-arandanos-mango-PP3560767A",
-     "via": "Bing Imágenes",
-     "credit": "pulzo.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.XWBTYllK6ZlcsGK0yxJYgAHaHa&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-11T21:55:28.341290+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-12T00:59:29.011153+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1325,8 +1315,8 @@
      "vid": "GzwyTRP1dVA",
      "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟐 : Swimsuit Competition",
      "channel": "GrandTV",
-     "views": 1239228,
-     "likes": 9221,
+     "views": 1239440,
+     "likes": 9220,
      "published": "2026-12-09T14:16:26+00:00",
      "official": true
     },
@@ -1334,13 +1324,13 @@
      "vid": "7SQDDkvpnbU",
      "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟐: No Face Competition",
      "channel": "GrandTV",
-     "views": 884857,
-     "likes": 6088,
+     "views": 885035,
+     "likes": 6089,
      "published": "2026-12-09T15:37:30+00:00",
      "official": true
     }
    ],
-   "views_total": 2124085,
+   "views_total": 2124475,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/7SQDDkvpnbU/maxresdefault.jpg",
@@ -1717,7 +1707,7 @@
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-11T23:55:29.115450+00:00",
+     "fetched": "2026-12-12T00:59:29.011153+00:00",
      "url": "https://www.instagram.com/reel/DgsC-U7yF5H",
      "platform": "Instagram"
     },
@@ -1838,6 +1828,104 @@
      "page": "https://dartsnews.com/pdc/128-places-yet-no-room-for-these-familiar-faces-the-biggest-names-missing-the-pdc-world-darts-championship",
      "via": "Dartsnews.com",
      "credit": "Dartsnews.com"
+    },
+    {
+     "url": "https://arc-anglerfish-arc2-prod-abccolor.s3.amazonaws.com/public/PNIWKMPIKJDXDEAT3H5RVLPGDA.jpg",
+     "page": "https://www.abc.com.py/espectaculos/cine-y-tv/una-capitana-llega-al-rescate-del-universo-marvel-1792573.html",
+     "via": "Bing Imágenes",
+     "credit": "abc.com.py",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.QRVAjqOjAqhu-HIkz-T7qwHaDj&pid=15.1"
+    },
+    {
+     "url": "https://lumiere-a.akamaihd.net/v1/images/capm_foto_ucm5_e9d33cd0.jpeg?region=0,0,960,480",
+     "page": "https://www.disneylatino.com/novedades/las-apariciones-de-capitana-marvel-en-el-universo-marvel",
+     "via": "Bing Imágenes",
+     "credit": "disneylatino.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.6xM1C1ksxX6jhS4a00FyxQHaDt&pid=15.1"
+    },
+    {
+     "url": "https://img.europapress.es/fotoweb/fotonoticia_20180610103753_1200.jpg",
+     "page": "https://www.culturaocio.com/cine/noticia-capitana-marvel-son-todos-increibles-poderes-comics-marvel-20180610103753.html",
+     "via": "Bing Imágenes",
+     "credit": "culturaocio.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.rJlrsA0LmDkDwMbTbiCShQHaEz&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/cd/d2/d5/cdd2d52c594bbc938a6d39bbf2fc73d1.jpg",
+     "page": "https://br.pinterest.com/pin/610237818275716002/",
+     "via": "Bing Imágenes",
+     "credit": "br.pinterest.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.J_4H_zhTQfaypWxxf2xCpQHaLb&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/QoXbCKLfLSQ/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCu4AlOLCctv_zlf4DimkJYXWwEKg",
+     "page": "https://www.youtube.com/shorts/QoXbCKLfLSQ",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.GpojDJVoJfnaZLaVFVU0SQAAAA&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/tPUHpjE9rwg/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=tPUHpjE9rwg",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.JASLawVAmGY7Wa1503xuaQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/f5/a9/66/f5a966a55ab9dd368aa0456f54c7ce39.jpg",
+     "page": "https://br.pinterest.com/pin/10273905393918800/",
+     "via": "Bing Imágenes",
+     "credit": "br.pinterest.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.oJUSprq4Jl_hqt43aqPEuQHaLc&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/originals/ca/fb/f6/cafbf6b8194e89b24249eb49015ca4fa.jpg",
+     "page": "https://www.culturaocio.com/cine/noticia-capitana-marvel-son-todos-increibles-poderes-comics-marvel-20180610103753.html",
+     "via": "Bing Imágenes",
+     "credit": "culturaocio.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.8TbeydzXoLjaVyB9kuxTiQHaD5&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/eWt6UcCT3qA/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=eWt6UcCT3qA",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.7ISW5P-gUKP9Dc41uInJSwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/hyLAuUv7GFo/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBCKC4wDw==&rs=AOn4CLBjjYRmNd5SR6VVsUZuPX5z3Efu2w",
+     "page": "https://www.youtube.com/watch?v=hyLAuUv7GFo",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.MOPcD25qahcVogqwo2A9eAHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.blogs.es/614486/screenshot_4699/1366_2000.jpeg",
+     "page": "https://www.vidaextra.com/comics/como-picara-logro-volar-vez-que-mutante-x-men-le-robo-sus-poderes-a-capitana-marvel",
+     "via": "Bing Imágenes",
+     "credit": "vidaextra.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.I-7cuPe3bWvarRBDx_0JswHaDt&pid=15.1"
+    },
+    {
+     "url": "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/Rogue_Vol_4_1.jpg/revision/latest/scale-to-width-down/1200?cb=20251011030209",
+     "page": "https://marvel.fandom.com/wiki/Rogue_Vol_4_1",
+     "via": "Bing Imágenes",
+     "credit": "marvel.fandom.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.omdeZetqL2uSXJ-up-OTMwHaLc&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/3bppni-FrTY/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=3bppni-FrTY",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.YHkWeNu8p-acSAxfWNun7gHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/originals/1f/16/20/1f162048e528ed00ffc24dc1c75a25fd.jpg",
+     "page": "https://www.pinterest.com/pin/403142604130551867/",
+     "via": "Bing Imágenes",
+     "credit": "pinterest.com",
+     "alt": "https://ts1.explicit.bing.net/th?id=OIP.LlPWHhxBU4Sn5m3gpcVH0wHaKO&pid=15.1"
     }
    ],
    "social_urls": [
@@ -1845,8 +1933,107 @@
     "https://www.instagram.com/reel/DScurfHjOf8"
    ],
    "image_query": "Miss Earth 2026 World Tour Finals",
-   "extra_images": [],
-   "extra_at": "2026-12-12T00:51:28.496510+00:00",
+   "extra_images": [
+    {
+     "url": "https://arc-anglerfish-arc2-prod-abccolor.s3.amazonaws.com/public/PNIWKMPIKJDXDEAT3H5RVLPGDA.jpg",
+     "page": "https://www.abc.com.py/espectaculos/cine-y-tv/una-capitana-llega-al-rescate-del-universo-marvel-1792573.html",
+     "via": "Bing Imágenes",
+     "credit": "abc.com.py",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.QRVAjqOjAqhu-HIkz-T7qwHaDj&pid=15.1"
+    },
+    {
+     "url": "https://lumiere-a.akamaihd.net/v1/images/capm_foto_ucm5_e9d33cd0.jpeg?region=0,0,960,480",
+     "page": "https://www.disneylatino.com/novedades/las-apariciones-de-capitana-marvel-en-el-universo-marvel",
+     "via": "Bing Imágenes",
+     "credit": "disneylatino.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.6xM1C1ksxX6jhS4a00FyxQHaDt&pid=15.1"
+    },
+    {
+     "url": "https://img.europapress.es/fotoweb/fotonoticia_20180610103753_1200.jpg",
+     "page": "https://www.culturaocio.com/cine/noticia-capitana-marvel-son-todos-increibles-poderes-comics-marvel-20180610103753.html",
+     "via": "Bing Imágenes",
+     "credit": "culturaocio.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.rJlrsA0LmDkDwMbTbiCShQHaEz&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/cd/d2/d5/cdd2d52c594bbc938a6d39bbf2fc73d1.jpg",
+     "page": "https://br.pinterest.com/pin/610237818275716002/",
+     "via": "Bing Imágenes",
+     "credit": "br.pinterest.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.J_4H_zhTQfaypWxxf2xCpQHaLb&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/QoXbCKLfLSQ/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCu4AlOLCctv_zlf4DimkJYXWwEKg",
+     "page": "https://www.youtube.com/shorts/QoXbCKLfLSQ",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.GpojDJVoJfnaZLaVFVU0SQAAAA&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/tPUHpjE9rwg/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=tPUHpjE9rwg",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.JASLawVAmGY7Wa1503xuaQHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/f5/a9/66/f5a966a55ab9dd368aa0456f54c7ce39.jpg",
+     "page": "https://br.pinterest.com/pin/10273905393918800/",
+     "via": "Bing Imágenes",
+     "credit": "br.pinterest.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.oJUSprq4Jl_hqt43aqPEuQHaLc&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/originals/ca/fb/f6/cafbf6b8194e89b24249eb49015ca4fa.jpg",
+     "page": "https://www.culturaocio.com/cine/noticia-capitana-marvel-son-todos-increibles-poderes-comics-marvel-20180610103753.html",
+     "via": "Bing Imágenes",
+     "credit": "culturaocio.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.8TbeydzXoLjaVyB9kuxTiQHaD5&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/eWt6UcCT3qA/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=eWt6UcCT3qA",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.7ISW5P-gUKP9Dc41uInJSwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/hyLAuUv7GFo/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBCKC4wDw==&rs=AOn4CLBjjYRmNd5SR6VVsUZuPX5z3Efu2w",
+     "page": "https://www.youtube.com/watch?v=hyLAuUv7GFo",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.MOPcD25qahcVogqwo2A9eAHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.blogs.es/614486/screenshot_4699/1366_2000.jpeg",
+     "page": "https://www.vidaextra.com/comics/como-picara-logro-volar-vez-que-mutante-x-men-le-robo-sus-poderes-a-capitana-marvel",
+     "via": "Bing Imágenes",
+     "credit": "vidaextra.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.I-7cuPe3bWvarRBDx_0JswHaDt&pid=15.1"
+    },
+    {
+     "url": "https://static.wikia.nocookie.net/marveldatabase/images/b/bf/Rogue_Vol_4_1.jpg/revision/latest/scale-to-width-down/1200?cb=20251011030209",
+     "page": "https://marvel.fandom.com/wiki/Rogue_Vol_4_1",
+     "via": "Bing Imágenes",
+     "credit": "marvel.fandom.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.omdeZetqL2uSXJ-up-OTMwHaLc&pid=15.1"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/3bppni-FrTY/maxresdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=3bppni-FrTY",
+     "via": "Bing Imágenes",
+     "credit": "youtube.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.YHkWeNu8p-acSAxfWNun7gHaEK&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/originals/1f/16/20/1f162048e528ed00ffc24dc1c75a25fd.jpg",
+     "page": "https://www.pinterest.com/pin/403142604130551867/",
+     "via": "Bing Imágenes",
+     "credit": "pinterest.com",
+     "alt": "https://ts1.explicit.bing.net/th?id=OIP.LlPWHhxBU4Sn5m3gpcVH0wHaKO&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-12T00:59:29.011153+00:00",
    "social": [
     {
      "fetched": "2026-12-12T00:27:28.549112+00:00",
@@ -2158,13 +2345,13 @@
      "vid": "k0ErM2jU5Nc",
      "title": "MISS EARTH 2026 - SWIMSUIT COMPETITON",
      "channel": "MISS EARTH Official",
-     "views": 135376,
+     "views": 135407,
      "likes": 1379,
      "published": "2026-12-09T14:26:22+00:00",
      "official": true
     }
    ],
-   "views_total": 135376,
+   "views_total": 135407,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/k0ErM2jU5Nc/maxresdefault.jpg",
@@ -2269,13 +2456,13 @@
      "vid": "GzwyTRP1dVA",
      "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟐 : Swimsuit Competition",
      "channel": "GrandTV",
-     "views": 1239228,
-     "likes": 9221,
+     "views": 1239440,
+     "likes": 9220,
      "published": "2026-12-09T14:16:26+00:00",
      "official": true
     }
    ],
-   "views_total": 1239228,
+   "views_total": 1239440,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/GzwyTRP1dVA/maxresdefault.jpg",
@@ -2840,7 +3027,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T00:51:28.496510+00:00",
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -3367,7 +3554,7 @@
      "vid": "r38_gXDFpDE",
      "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟏: Evening Gown",
      "channel": "GrandTV",
-     "views": 1812324,
+     "views": 1812536,
      "likes": 14322,
      "published": "2026-12-08T14:14:09+00:00",
      "official": true
@@ -3376,13 +3563,13 @@
      "vid": "_TGTOw4apG0",
      "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟏: Bare Face Competition",
      "channel": "GrandTV",
-     "views": 1030853,
+     "views": 1031448,
      "likes": 7471,
      "published": "2026-12-08T16:02:34+00:00",
      "official": true
     }
    ],
-   "views_total": 2843177,
+   "views_total": 2843984,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/_TGTOw4apG0/maxresdefault.jpg",
@@ -4629,7 +4816,7 @@
      "vid": "E7Tj8zC5d14",
      "title": "Jennifer Barreto visits Hoy Dia | Miss Universe",
      "channel": "Miss Universe",
-     "views": 66912,
+     "views": 66923,
      "likes": 0,
      "published": "2026-12-07T17:21:04+00:00",
      "official": true
@@ -4638,7 +4825,7 @@
      "vid": "W22sJbCsUFY",
      "title": "Jennifer Barreto's visit to Telemundo | Miss Universe",
      "channel": "Miss Universe",
-     "views": 13284,
+     "views": 13291,
      "likes": 0,
      "published": "2026-12-07T17:22:42+00:00",
      "official": true
@@ -4653,7 +4840,7 @@
      "official": true
     }
    ],
-   "views_total": 85280,
+   "views_total": 85298,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/OSchcK6LUmc/maxresdefault.jpg",
@@ -5438,27 +5625,27 @@
    "extra_at": "2026-12-11T22:19:28.701430+00:00",
    "social": [
     {
-     "fetched": "2026-12-11T23:55:29.115450+00:00",
+     "fetched": "2026-12-12T00:59:29.011153+00:00",
      "url": "https://www.instagram.com/p/DgVftHJEYcl",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-11T23:55:29.115450+00:00",
+     "fetched": "2026-12-12T00:59:29.011153+00:00",
      "url": "https://www.instagram.com/p/DgVi0cTkXps",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-11T23:55:29.115450+00:00",
+     "fetched": "2026-12-12T00:59:29.011153+00:00",
      "url": "https://www.instagram.com/reel/DgV4O3tMRbt",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-11T23:55:29.115450+00:00",
+     "fetched": "2026-12-12T00:59:29.011153+00:00",
      "url": "https://www.instagram.com/reel/DgV4pSlM4GP",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-11T23:55:29.115450+00:00",
+     "fetched": "2026-12-12T00:59:29.011153+00:00",
      "url": "https://www.youtube.com/watch?v=RIooP4-IJxM",
      "platform": "YouTube",
      "views": 803,
@@ -5507,13 +5694,13 @@
      "vid": "k6aPPIbdkGU",
      "title": "𝐌𝐆𝐈 𝐀𝐥𝐥 𝐒𝐭𝐚𝐫𝐬 𝐑𝐄𝐀𝐋𝐈𝐓𝐘 | EP.1: The Stars Arrive, The Secrets Unfold",
      "channel": "GrandTV",
-     "views": 143402,
+     "views": 143418,
      "likes": 2107,
      "published": "2026-12-06T13:00:07+00:00",
      "official": true
     }
    ],
-   "views_total": 143402,
+   "views_total": 143418,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/k6aPPIbdkGU/maxresdefault.jpg",
@@ -6310,7 +6497,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T00:51:28.496510+00:00",
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -6784,7 +6971,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T00:51:28.496510+00:00",
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -6817,7 +7004,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 FINAL (Final Gala) — hora por confirmar",
    "extra_images": [],
-   "extra_at": "2026-12-12T00:51:28.496510+00:00",
+   "extra_at": "2026-12-12T00:59:29.011153+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -6837,7 +7024,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T00:51:28.496510+00:00",
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -7126,7 +7313,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T00:51:28.496510+00:00",
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -7180,7 +7367,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T00:51:28.496510+00:00",
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [],
@@ -7397,7 +7584,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T00:51:28.496510+00:00",
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -7446,7 +7633,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T00:51:28.496510+00:00",
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -7677,7 +7864,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T00:51:28.496510+00:00",
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -7908,7 +8095,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-12T00:51:28.496510+00:00",
+   "first_seen": "2026-12-12T00:59:29.011153+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
