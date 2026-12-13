@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T22:53:02.505644+00:00",
- "count": 35,
+ "updated": "2026-12-13T23:01:02.537431+00:00",
+ "count": 36,
  "events": [
   {
    "key": "agenda:me:final-hora-por-confirmar",
@@ -11,7 +11,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-13T22:53:02.505644+00:00",
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [],
@@ -118,7 +118,7 @@
      "credit": "GrandTV"
     }
    ],
-   "extra_at": "2026-12-13T19:57:02.783072+00:00",
+   "extra_at": "2026-12-13T23:01:02.537431+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -127,6 +127,206 @@
     "shares": 0
    },
    "score": 15
+  },
+  {
+   "key": "t:me:Tour / visita:2026-12-12",
+   "id": "t-me-tour-visita-2026-12-12-5aac5",
+   "name": "Tour / visita · 12–14 dic",
+   "contest": "me",
+   "kind": "detectado",
+   "labels": [
+    "Tour / visita"
+   ],
+   "desc": null,
+   "refs": [],
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
+   "start": "2026-12-12T00:52:00+00:00",
+   "last_activity": "2026-12-13T14:43:00+00:00",
+   "item_ids": [
+    "1c5cee0fbf7469",
+    "bb8b3470f023a0",
+    "1d4986c9be808c"
+   ],
+   "sources": [
+    "Cricbuzz",
+    "Golfweek",
+    "Sportstar"
+   ],
+   "n_items": 3,
+   "n_sources": 3,
+   "videos": [],
+   "views_total": 0,
+   "images": [
+    {
+     "url": "http://www.bing.com/th?id=ONUT.bwKVCblqM7fJDmyWi0X5sg&pid=News",
+     "page": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/13/pga-tour-q-school-2026-final-stage-leaderboard/93217789007/",
+     "via": "Bing (miniatura)",
+     "credit": "Golfweek"
+    },
+    {
+     "url": "https://ss-i.thgim.com/public/incoming/iucs81/article71807585.ece/alternates/LANDSCAPE_1200/Lakshya%20Antonsen.jpg",
+     "page": "https://sportstar.thehindu.com/badminton/lakshya-sen-vs-anders-antonsen-bwf-world-tour-finals-2026-semifinal-live-score-match-updates/article71807573.ece",
+     "via": "Sportstar",
+     "credit": "Sportstar"
+    },
+    {
+     "url": "https://static.cricbuzz.com/a/img/v1/i1/c582022/i.jpg?d=high&p=det",
+     "page": "https://m.cricbuzz.com/cricket-series/11913/india-v-sri-lanka",
+     "via": "Cricbuzz",
+     "credit": "Cricbuzz"
+    },
+    {
+     "url": "https://static.cricbuzz.com/a/img/v1/i1/c1143673/nitish-reddy-comes-home-to-a-question-india-havent-answered.jpg?d=high&p=det",
+     "page": "https://m.cricbuzz.com/cricket-series/11913/india-v-sri-lanka",
+     "via": "Cricbuzz",
+     "credit": "Cricbuzz"
+    },
+    {
+     "url": "https://static.cricbuzz.com/a/img/v1/i1/c1140392/nitish-reddys-unexpected-odi-call-up-leaves-home-state-unit-in-happy-quandary.jpg?d=high&p=det",
+     "page": "https://m.cricbuzz.com/cricket-series/11913/india-v-sri-lanka",
+     "via": "Cricbuzz",
+     "credit": "Cricbuzz"
+    },
+    {
+     "url": "https://static.cricbuzz.com/a/img/v1/i1/c1140286/bumrah-jadeja-return-for-sri-lanka-odis.jpg?d=high&p=det",
+     "page": "https://m.cricbuzz.com/cricket-series/11913/india-v-sri-lanka",
+     "via": "Cricbuzz",
+     "credit": "Cricbuzz"
+    },
+    {
+     "url": "https://static.cricbuzz.com/a/img/v1/i1/c1139985/pathum-nissanka-back-for-india-tour-dinusha-in-line-for-odi-debut.jpg?d=high&p=det",
+     "page": "https://m.cricbuzz.com/cricket-series/11913/india-v-sri-lanka",
+     "via": "Cricbuzz",
+     "credit": "Cricbuzz"
+    },
+    {
+     "url": "https://static.cricbuzz.com/a/img/v1/i1/c1139961/mayank-yadav-to-be-ruled-out-of-sri-lanka-series.jpg?d=high&p=det",
+     "page": "https://m.cricbuzz.com/cricket-series/11913/india-v-sri-lanka",
+     "via": "Cricbuzz",
+     "credit": "Cricbuzz"
+    },
+    {
+     "url": "https://static.cricbuzz.com/a/img/v1/i1/c1116237/vizag-to-host-india-sri-lanka-first-odi-after-delhi-venue-change.jpg?d=high&p=det",
+     "page": "https://m.cricbuzz.com/cricket-series/11913/india-v-sri-lanka",
+     "via": "Cricbuzz",
+     "credit": "Cricbuzz"
+    },
+    {
+     "url": "https://static.cricbuzz.com/a/img/v1/750x422/i1/c1143627/india-vs-sri-lanka-odi-series-promo.jpg",
+     "page": "https://m.cricbuzz.com/cricket-series/11913/india-v-sri-lanka",
+     "via": "Cricbuzz",
+     "credit": "Cricbuzz"
+    },
+    {
+     "url": "https://static.cricbuzz.com/a/img/v1/750x422/i1/c1143539/hardiks-guidance-was-important-nitish-kumar-reddy.jpg",
+     "page": "https://m.cricbuzz.com/cricket-series/11913/india-v-sri-lanka",
+     "via": "Cricbuzz",
+     "credit": "Cricbuzz"
+    },
+    {
+     "url": "https://static.cricbuzz.com/a/img/v1/750x422/i1/c1140453/india-vs-sri-lanka-samson-axed-rahul-replaces-iyer-as-vice-captain.jpg",
+     "page": "https://m.cricbuzz.com/cricket-series/11913/india-v-sri-lanka",
+     "via": "Cricbuzz",
+     "credit": "Cricbuzz"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%28Presidential_Activities_and_Principle_New_Events%29_%282_of_3%29_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf/page1-960px-%28Presidential_Activities_and_Principle_New_Events%29_%282_of_3%29_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:(Presidential_Activities_and_Principle_New_Events)_(2_of_3)_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1969-1974 : Nixon). Special Files Unit. 9/1972-8/9/1974"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/France_-_Bullitt%2C_William_C.%2C_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf/page1-1280px-France_-_Bullitt%2C_William_C.%2C_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:France_-_Bullitt,_William_C.,_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1933-1945 : Roosevelt). 1933-1945"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_%2803-01-1969-05-04-1969%29_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf/page1-960px-Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_%2803-01-1969-05-04-1969%29_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_(03-01-1969-05-04-1969)_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Reagan, Ronald, 1911-2004"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Grant_Gustin_%2855254462607%29.jpg/1920px-Grant_Gustin_%2855254462607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grant_Gustin_(55254462607).jpg",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Miguel Discart &amp; Kiri Karma"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Grant_Gustin_%2855254462607%29_%28cropped%29.jpg/1920px-Grant_Gustin_%2855254462607%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grant_Gustin_(55254462607)_(cropped).jpg",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Miguel Discart &amp; Kiri Karma"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Wikipedia_for_researchers_-_An_introduction_%28Katowice_2026%29.pdf/page1-1280px-Wikipedia_for_researchers_-_An_introduction_%28Katowice_2026%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Wikipedia_for_researchers_-_An_introduction_(Katowice_2026).pdf",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Asaf (WMF)"
+    }
+   ],
+   "social_urls": [],
+   "image_query": "Miss Earth 2026 tour",
+   "extra_images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%28Presidential_Activities_and_Principle_New_Events%29_%282_of_3%29_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf/page1-960px-%28Presidential_Activities_and_Principle_New_Events%29_%282_of_3%29_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:(Presidential_Activities_and_Principle_New_Events)_(2_of_3)_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1969-1974 : Nixon). Special Files Unit. 9/1972-8/9/1974"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/France_-_Bullitt%2C_William_C.%2C_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf/page1-1280px-France_-_Bullitt%2C_William_C.%2C_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:France_-_Bullitt,_William_C.,_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1933-1945 : Roosevelt). 1933-1945"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_%2803-01-1969-05-04-1969%29_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf/page1-960px-Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_%2803-01-1969-05-04-1969%29_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_(03-01-1969-05-04-1969)_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Reagan, Ronald, 1911-2004"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Grant_Gustin_%2855254462607%29.jpg/1920px-Grant_Gustin_%2855254462607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grant_Gustin_(55254462607).jpg",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Miguel Discart &amp; Kiri Karma"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Grant_Gustin_%2855254462607%29_%28cropped%29.jpg/1920px-Grant_Gustin_%2855254462607%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grant_Gustin_(55254462607)_(cropped).jpg",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Miguel Discart &amp; Kiri Karma"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Wikipedia_for_researchers_-_An_introduction_%28Katowice_2026%29.pdf/page1-1280px-Wikipedia_for_researchers_-_An_introduction_%28Katowice_2026%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Wikipedia_for_researchers_-_An_introduction_(Katowice_2026).pdf",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Asaf (WMF)"
+    }
+   ],
+   "extra_at": "2026-12-13T23:01:02.537431+00:00",
+   "social": [],
+   "social_totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "score": 9
   },
   {
    "key": "t:?:Desfile de moda:2026-12-12",
@@ -392,13 +592,21 @@
      "vid": "-X1qzRohu5c",
      "title": "MGI ALL STARS (2nd Edition) | FINAL COMPETITION — OPENING SHOW",
      "channel": "GrandTV",
-     "views": 16720,
+     "views": 16739,
      "likes": 158,
      "published": "2026-12-12T21:15:42+00:00",
      "official": true
+    },
+    {
+     "vid": "gm8qXPb8Wug",
+     "title": "Miss Universe 2026, Opening Show ",
+     "channel": "SASH MEXICO ",
+     "views": 1382,
+     "ago": "hace 2 sem.",
+     "official": false
     }
    ],
-   "views_total": 16720,
+   "views_total": 18121,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/-X1qzRohu5c/maxresdefault.jpg",
@@ -406,6 +614,13 @@
      "page": "https://www.youtube.com/watch?v=-X1qzRohu5c",
      "via": "YouTube (miniatura)",
      "credit": "GrandTV"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/gm8qXPb8Wug/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/gm8qXPb8Wug/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=gm8qXPb8Wug",
+     "via": "YouTube (miniatura)",
+     "credit": "SASH MEXICO "
     },
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Anecdotalist_%28Color_Reporter%29_File_%283_of_3%29_-_DPLA_-_8fbcbfdb1f44e4238a0970d898b1bba5.pdf/page1-960px-Anecdotalist_%28Color_Reporter%29_File_%283_of_3%29_-_DPLA_-_8fbcbfdb1f44e4238a0970d898b1bba5.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -813,48 +1028,6 @@
      "page": "https://www.eluniverso.com/entretenimiento/gente/link-para-ver-en-vivo-la-final-del-miss-grand-internacionall-all-stars-2026-donde-participa-mara-topic-nota/",
      "via": "El Universo",
      "credit": "El Universo"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1973_%2806-01-1973-09-13-1973%29_-_DPLA_-_2a35487a432906e309c125fbc0350827.pdf/page1-960px-Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1973_%2806-01-1973-09-13-1973%29_-_DPLA_-_2a35487a432906e309c125fbc0350827.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1973_(06-01-1973-09-13-1973)_-_DPLA_-_2a35487a432906e309c125fbc0350827.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Reagan, Ronald, 1911-2004"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Press_Releases_-_August_1973_-_DPLA_-_f603b4af72ccc3aa87e6bd802336aa4b.pdf/page1-960px-Press_Releases_-_August_1973_-_DPLA_-_f603b4af72ccc3aa87e6bd802336aa4b.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Press_Releases_-_August_1973_-_DPLA_-_f603b4af72ccc3aa87e6bd802336aa4b.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Reagan, Ronald, 1911-2004"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Rose_Mary_Woods_Name-Subject_File-_B_%284_of_5%29_-_DPLA_-_eef58fbcd5c9e6dfa1e865222775b3b7.pdf/page1-960px-Rose_Mary_Woods_Name-Subject_File-_B_%284_of_5%29_-_DPLA_-_eef58fbcd5c9e6dfa1e865222775b3b7.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Rose_Mary_Woods_Name-Subject_File-_B_(4_of_5)_-_DPLA_-_eef58fbcd5c9e6dfa1e865222775b3b7.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "President (1969-1974 : Nixon). Office of the President. 1/20/1969-8/1974"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/State_Dinner_in_Honor_of_President_Nicolae_Ceausescu_and_Mrs._Elena_Ceausescu_of_Romania%2C_4-12-78_-_DPLA_-_ffe7c4dfb34406f1afd49d6442987b39.pdf/page1-960px-State_Dinner_in_Honor_of_President_Nicolae_Ceausescu_and_Mrs._Elena_Ceausescu_of_Romania%2C_4-12-78_-_DPLA_-_ffe7c4dfb34406f1afd49d6442987b39.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:State_Dinner_in_Honor_of_President_Nicolae_Ceausescu_and_Mrs._Elena_Ceausescu_of_Romania,_4-12-78_-_DPLA_-_ffe7c4dfb34406f1afd49d6442987b39.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "President (1977-1981 : Carter). Office of the First Lady. Press Office. 1977-198"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/State_Dinner_in_Honor_of_Prime_Minister_Giulio_Andreotti_of_Italy%2C_7-26-77_-_DPLA_-_2e0010c576000e43ab9da7e23162e8e1.pdf/page1-960px-State_Dinner_in_Honor_of_Prime_Minister_Giulio_Andreotti_of_Italy%2C_7-26-77_-_DPLA_-_2e0010c576000e43ab9da7e23162e8e1.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:State_Dinner_in_Honor_of_Prime_Minister_Giulio_Andreotti_of_Italy,_7-26-77_-_DPLA_-_2e0010c576000e43ab9da7e23162e8e1.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "President (1977-1981 : Carter). Office of the First Lady. Press Office. 1977-198"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/WHSF-_Returned%2C_18-14_-_DPLA_-_68218c47b2c94f45e766149dffeb3d59.pdf/page1-960px-WHSF-_Returned%2C_18-14_-_DPLA_-_68218c47b2c94f45e766149dffeb3d59.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_18-14_-_DPLA_-_68218c47b2c94f45e766149dffeb3d59.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
     }
    ],
    "social_urls": [
@@ -865,51 +1038,8 @@
     "https://www.youtube.com/watch?v=eQdFU3-wx8U"
    ],
    "image_query": "Miss Grand International 2026 gala dinner",
-   "extra_images": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1973_%2806-01-1973-09-13-1973%29_-_DPLA_-_2a35487a432906e309c125fbc0350827.pdf/page1-960px-Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1973_%2806-01-1973-09-13-1973%29_-_DPLA_-_2a35487a432906e309c125fbc0350827.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1973_(06-01-1973-09-13-1973)_-_DPLA_-_2a35487a432906e309c125fbc0350827.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Reagan, Ronald, 1911-2004"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Press_Releases_-_August_1973_-_DPLA_-_f603b4af72ccc3aa87e6bd802336aa4b.pdf/page1-960px-Press_Releases_-_August_1973_-_DPLA_-_f603b4af72ccc3aa87e6bd802336aa4b.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Press_Releases_-_August_1973_-_DPLA_-_f603b4af72ccc3aa87e6bd802336aa4b.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Reagan, Ronald, 1911-2004"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Rose_Mary_Woods_Name-Subject_File-_B_%284_of_5%29_-_DPLA_-_eef58fbcd5c9e6dfa1e865222775b3b7.pdf/page1-960px-Rose_Mary_Woods_Name-Subject_File-_B_%284_of_5%29_-_DPLA_-_eef58fbcd5c9e6dfa1e865222775b3b7.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Rose_Mary_Woods_Name-Subject_File-_B_(4_of_5)_-_DPLA_-_eef58fbcd5c9e6dfa1e865222775b3b7.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "President (1969-1974 : Nixon). Office of the President. 1/20/1969-8/1974"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/State_Dinner_in_Honor_of_President_Nicolae_Ceausescu_and_Mrs._Elena_Ceausescu_of_Romania%2C_4-12-78_-_DPLA_-_ffe7c4dfb34406f1afd49d6442987b39.pdf/page1-960px-State_Dinner_in_Honor_of_President_Nicolae_Ceausescu_and_Mrs._Elena_Ceausescu_of_Romania%2C_4-12-78_-_DPLA_-_ffe7c4dfb34406f1afd49d6442987b39.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:State_Dinner_in_Honor_of_President_Nicolae_Ceausescu_and_Mrs._Elena_Ceausescu_of_Romania,_4-12-78_-_DPLA_-_ffe7c4dfb34406f1afd49d6442987b39.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "President (1977-1981 : Carter). Office of the First Lady. Press Office. 1977-198"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/State_Dinner_in_Honor_of_Prime_Minister_Giulio_Andreotti_of_Italy%2C_7-26-77_-_DPLA_-_2e0010c576000e43ab9da7e23162e8e1.pdf/page1-960px-State_Dinner_in_Honor_of_Prime_Minister_Giulio_Andreotti_of_Italy%2C_7-26-77_-_DPLA_-_2e0010c576000e43ab9da7e23162e8e1.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:State_Dinner_in_Honor_of_Prime_Minister_Giulio_Andreotti_of_Italy,_7-26-77_-_DPLA_-_2e0010c576000e43ab9da7e23162e8e1.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "President (1977-1981 : Carter). Office of the First Lady. Press Office. 1977-198"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/WHSF-_Returned%2C_18-14_-_DPLA_-_68218c47b2c94f45e766149dffeb3d59.pdf/page1-960px-WHSF-_Returned%2C_18-14_-_DPLA_-_68218c47b2c94f45e766149dffeb3d59.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_18-14_-_DPLA_-_68218c47b2c94f45e766149dffeb3d59.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
-    }
-   ],
-   "extra_at": "2026-12-13T19:57:02.783072+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-13T23:01:02.537431+00:00",
    "social": [
     {
      "fetched": "2026-12-13T22:37:02.367767+00:00",
@@ -986,97 +1116,12 @@
      "page": "https://www.ntn24.com/noticias-entretenimiento/llore-como-messi-despues-del-mundial-clara-vegas-revela-como-se-sintio-al-no-llevar-la-octava-corona-del-miss-universo-a-venezuela-673226",
      "via": "Bing (miniatura)",
      "credit": "NTN24"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Dominga_L%C3%B3pez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:Dominga_L%C3%B3pez_(cropped).jpg",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Puerto Rico Tourism Company"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Gretha_Matiauda_-_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:Gretha_Matiauda_-_2024.png",
-     "via": "Wikimedia Commons",
-     "license": "CC BY 3.0",
-     "credit": "O Programa da Tamires"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Lor_Payengxa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:Lor_Payengxa.png",
-     "via": "Wikimedia Commons",
-     "license": "CC BY 3.0",
-     "credit": "78TV"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Memorandum_for_the_Record_%28MFR%29_of_the_Interview_of_John_Steven_Hawley_of_the_Transportation_Security_Administration_Conducted_by_Team_7_-_DPLA_-_7b408e5d5d5161c4a2d11ab13c2f5007.pdf/page1-960px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Memorandum_for_the_Record_(MFR)_of_the_Interview_of_John_Steven_Hawley_of_the_Transportation_Security_Administration_Conducted_by_Team_7_-_DPLA_-_7b408e5d5d5161c4a2d11ab13c2f5007.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "National Commission on Terrorist Attacks Upon the United States. 11/27/2002-8/21"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Osmel_Sousa_in_Episode_2_of_Una_noche_tan_linda_con_Osmel.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:Osmel_Sousa_in_Episode_2_of_Una_noche_tan_linda_con_Osmel.png",
-     "via": "Wikimedia Commons",
-     "license": "CC BY 3.0",
-     "credit": "Osmel Sousa TV"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/UNI2026_Contestants.jpg/1920px-UNI2026_Contestants.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:UNI2026_Contestants.jpg",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Puerto Rico Tourism Company"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Universe 2026 interview",
-   "extra_images": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Dominga_L%C3%B3pez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:Dominga_L%C3%B3pez_(cropped).jpg",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Puerto Rico Tourism Company"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Gretha_Matiauda_-_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:Gretha_Matiauda_-_2024.png",
-     "via": "Wikimedia Commons",
-     "license": "CC BY 3.0",
-     "credit": "O Programa da Tamires"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Lor_Payengxa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:Lor_Payengxa.png",
-     "via": "Wikimedia Commons",
-     "license": "CC BY 3.0",
-     "credit": "78TV"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Memorandum_for_the_Record_%28MFR%29_of_the_Interview_of_John_Steven_Hawley_of_the_Transportation_Security_Administration_Conducted_by_Team_7_-_DPLA_-_7b408e5d5d5161c4a2d11ab13c2f5007.pdf/page1-960px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Memorandum_for_the_Record_(MFR)_of_the_Interview_of_John_Steven_Hawley_of_the_Transportation_Security_Administration_Conducted_by_Team_7_-_DPLA_-_7b408e5d5d5161c4a2d11ab13c2f5007.pdf",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "National Commission on Terrorist Attacks Upon the United States. 11/27/2002-8/21"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Osmel_Sousa_in_Episode_2_of_Una_noche_tan_linda_con_Osmel.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:Osmel_Sousa_in_Episode_2_of_Una_noche_tan_linda_con_Osmel.png",
-     "via": "Wikimedia Commons",
-     "license": "CC BY 3.0",
-     "credit": "Osmel Sousa TV"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/UNI2026_Contestants.jpg/1920px-UNI2026_Contestants.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:UNI2026_Contestants.jpg",
-     "via": "Wikimedia Commons",
-     "license": "Public domain",
-     "credit": "Puerto Rico Tourism Company"
-    }
-   ],
-   "extra_at": "2026-12-13T19:57:02.783072+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-13T23:01:02.537431+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1521,7 +1566,7 @@
      "vid": "rtRlbqPxIns",
      "title": "MISS EARTH 2026 — PRE-JUDGING DAY",
      "channel": "MISS EARTH Official",
-     "views": 4662,
+     "views": 4677,
      "likes": 86,
      "published": "2026-12-11T03:02:45+00:00",
      "official": true
@@ -1536,7 +1581,7 @@
      "official": true
     }
    ],
-   "views_total": 4662,
+   "views_total": 4677,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/lIdL6s4WbLc/maxresdefault.jpg",
@@ -1709,7 +1754,7 @@
      "vid": "GzwyTRP1dVA",
      "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟐 : Swimsuit Competition",
      "channel": "GrandTV",
-     "views": 1335715,
+     "views": 1335776,
      "likes": 9420,
      "published": "2026-12-09T14:16:26+00:00",
      "official": true
@@ -1718,13 +1763,13 @@
      "vid": "7SQDDkvpnbU",
      "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟐: No Face Competition",
      "channel": "GrandTV",
-     "views": 915071,
+     "views": 915075,
      "likes": 6159,
      "published": "2026-12-09T15:37:30+00:00",
      "official": true
     }
    ],
-   "views_total": 2250786,
+   "views_total": 2250851,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/7SQDDkvpnbU/maxresdefault.jpg",
@@ -2050,7 +2095,7 @@
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-13T21:57:02.865991+00:00",
+     "fetched": "2026-12-13T23:01:02.537431+00:00",
      "url": "https://www.instagram.com/reel/DgsDvo8TQ0W",
      "platform": "Instagram"
     },
@@ -2459,12 +2504,12 @@
      "vid": "k0ErM2jU5Nc",
      "title": "MISS EARTH 2026 - SWIMSUIT COMPETITON",
      "channel": "MISS EARTH Official",
-     "views": 148135,
+     "views": 148175,
      "ago": "Transmitido hace 4 días",
      "official": false
     }
    ],
-   "views_total": 148135,
+   "views_total": 148175,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/k0ErM2jU5Nc/maxresdefault.jpg",
@@ -2751,13 +2796,13 @@
      "vid": "GzwyTRP1dVA",
      "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟐 : Swimsuit Competition",
      "channel": "GrandTV",
-     "views": 1335715,
+     "views": 1335776,
      "likes": 9420,
      "published": "2026-12-09T14:16:26+00:00",
      "official": true
     }
    ],
-   "views_total": 1335715,
+   "views_total": 1335776,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/GzwyTRP1dVA/maxresdefault.jpg",
@@ -3021,7 +3066,7 @@
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-13T21:57:02.865991+00:00",
+     "fetched": "2026-12-13T23:01:02.537431+00:00",
      "url": "https://www.instagram.com/reel/DgsDvo8TQ0W",
      "platform": "Instagram"
     },
@@ -3175,7 +3220,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-13T22:53:02.505644+00:00",
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -3611,7 +3656,7 @@
      "vid": "r38_gXDFpDE",
      "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟏: Evening Gown",
      "channel": "GrandTV",
-     "views": 1893342,
+     "views": 1893354,
      "likes": 14433,
      "published": "2026-12-08T14:14:09+00:00",
      "official": true
@@ -3620,13 +3665,13 @@
      "vid": "_TGTOw4apG0",
      "title": "MGI All Stars (2nd Edition) | 𝐏𝐫𝐞𝐥𝐢𝐦𝐢𝐧𝐚𝐫𝐲 𝐑𝐨𝐮𝐧𝐝 𝟏: Bare Face Competition",
      "channel": "GrandTV",
-     "views": 1101645,
-     "likes": 7611,
+     "views": 1101668,
+     "likes": 7612,
      "published": "2026-12-08T16:02:34+00:00",
      "official": true
     }
    ],
-   "views_total": 2994987,
+   "views_total": 2995022,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/_TGTOw4apG0/maxresdefault.jpg",
@@ -4279,13 +4324,13 @@
      "vid": "OSchcK6LUmc",
      "title": "Miss Universe 2026 Jennifer Barreto visits Hoy Dia in Telemundo | Miss Universe",
      "channel": "Miss Universe",
-     "views": 5611,
+     "views": 5618,
      "likes": 0,
      "published": "2026-12-07T17:46:24+00:00",
      "official": true
     }
    ],
-   "views_total": 88008,
+   "views_total": 88015,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/OSchcK6LUmc/maxresdefault.jpg",
@@ -4720,12 +4765,97 @@
      "page": "https://sports.yahoo.com/nba/articles/incredibly-awkward-embarrassing-nba-world-040430059.html",
      "via": "Bing (miniatura)",
      "credit": "Yahoo Sports"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%28Presidential_Activities_and_Principle_New_Events%29_%282_of_3%29_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf/page1-960px-%28Presidential_Activities_and_Principle_New_Events%29_%282_of_3%29_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:(Presidential_Activities_and_Principle_New_Events)_(2_of_3)_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1969-1974 : Nixon). Special Files Unit. 9/1972-8/9/1974"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/France_-_Bullitt%2C_William_C.%2C_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf/page1-1280px-France_-_Bullitt%2C_William_C.%2C_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:France_-_Bullitt,_William_C.,_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1933-1945 : Roosevelt). 1933-1945"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_%2803-01-1969-05-04-1969%29_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf/page1-960px-Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_%2803-01-1969-05-04-1969%29_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_(03-01-1969-05-04-1969)_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Reagan, Ronald, 1911-2004"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Grant_Gustin_%2855254462607%29.jpg/1920px-Grant_Gustin_%2855254462607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grant_Gustin_(55254462607).jpg",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Miguel Discart &amp; Kiri Karma"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Grant_Gustin_%2855254462607%29_%28cropped%29.jpg/1920px-Grant_Gustin_%2855254462607%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grant_Gustin_(55254462607)_(cropped).jpg",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Miguel Discart &amp; Kiri Karma"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Wikipedia_for_researchers_-_An_introduction_%28Katowice_2026%29.pdf/page1-1280px-Wikipedia_for_researchers_-_An_introduction_%28Katowice_2026%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Wikipedia_for_researchers_-_An_introduction_(Katowice_2026).pdf",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Asaf (WMF)"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Earth 2026 tour",
-   "extra_images": [],
-   "extra_at": "2026-12-13T22:53:02.505644+00:00",
+   "extra_images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%28Presidential_Activities_and_Principle_New_Events%29_%282_of_3%29_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf/page1-960px-%28Presidential_Activities_and_Principle_New_Events%29_%282_of_3%29_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:(Presidential_Activities_and_Principle_New_Events)_(2_of_3)_-_DPLA_-_e09867f6c97c44f4913c8b09931f0f0f.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1969-1974 : Nixon). Special Files Unit. 9/1972-8/9/1974"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/France_-_Bullitt%2C_William_C.%2C_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf/page1-1280px-France_-_Bullitt%2C_William_C.%2C_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:France_-_Bullitt,_William_C.,_1937_-_DPLA_-_148e42d391225377f58209f0401ee2b3.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1933-1945 : Roosevelt). 1933-1945"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_%2803-01-1969-05-04-1969%29_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf/page1-960px-Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_%2803-01-1969-05-04-1969%29_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Governor%C3%A4%C3%B3%C2%BBs_Daily_Schedules_1969_(03-01-1969-05-04-1969)_-_DPLA_-_5be26b607db28e87ea5e6e26f10126f2.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Reagan, Ronald, 1911-2004"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Grant_Gustin_%2855254462607%29.jpg/1920px-Grant_Gustin_%2855254462607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grant_Gustin_(55254462607).jpg",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Miguel Discart &amp; Kiri Karma"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Grant_Gustin_%2855254462607%29_%28cropped%29.jpg/1920px-Grant_Gustin_%2855254462607%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grant_Gustin_(55254462607)_(cropped).jpg",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Miguel Discart &amp; Kiri Karma"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Wikipedia_for_researchers_-_An_introduction_%28Katowice_2026%29.pdf/page1-1280px-Wikipedia_for_researchers_-_An_introduction_%28Katowice_2026%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Wikipedia_for_researchers_-_An_introduction_(Katowice_2026).pdf",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Asaf (WMF)"
+    }
+   ],
+   "extra_at": "2026-12-13T23:01:02.537431+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -4744,7 +4874,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-13T22:53:02.505644+00:00",
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -4968,7 +5098,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-13T22:53:02.505644+00:00",
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -5019,7 +5149,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 FINAL (Final Gala) — hora por confirmar",
    "extra_images": [],
-   "extra_at": "2026-12-13T22:53:02.505644+00:00",
+   "extra_at": "2026-12-13T23:01:02.537431+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -5039,7 +5169,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-13T22:53:02.505644+00:00",
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -5318,7 +5448,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-13T22:53:02.505644+00:00",
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [
@@ -5554,7 +5684,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-13T22:53:02.505644+00:00",
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [],
@@ -5567,7 +5697,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Desfile de Trajes Típicos (National Costume)",
    "extra_images": [],
-   "extra_at": "2026-12-13T22:53:02.505644+00:00",
+   "extra_at": "2026-12-13T23:01:02.537431+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -5587,7 +5717,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-13T22:53:02.505644+00:00",
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -5600,7 +5730,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 Ceremonia de apertura",
    "extra_images": [],
-   "extra_at": "2026-12-13T22:53:02.505644+00:00",
+   "extra_at": "2026-12-13T23:01:02.537431+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -5620,7 +5750,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-13T22:53:02.505644+00:00",
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -5653,7 +5783,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-13T22:53:02.505644+00:00",
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -5884,7 +6014,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-13T22:53:02.505644+00:00",
+   "first_seen": "2026-12-13T23:01:02.537431+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
