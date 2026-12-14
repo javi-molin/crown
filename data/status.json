@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-14T16:21:33.369763+00:00",
+ "run_at": "2026-12-14T16:29:33.877679+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -21,9 +21,9 @@
   },
   {
    "source": "Google News · Miss Universe controversy",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · Miss Universo looks traje típico",
@@ -184,7 +184,7 @@
   {
    "source": "YouTube búsqueda · Miss Universe 2026 national costume",
    "ok": true,
-   "items": 20,
+   "items": 0,
    "error": null
   },
   {
@@ -220,7 +220,7 @@
   {
    "source": "Bing Noticias · Miss International 2026 · en-US",
    "ok": true,
-   "items": 12,
+   "items": 11,
    "error": null
   },
   {
@@ -268,7 +268,7 @@
   {
    "source": "Artículos (imágenes y posts incrustados)",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 23,
+   "items": 17,
    "error": "77 cuentas sincronizadas en total · 45 candidatas · 90 organizaciones"
   },
   {
@@ -346,8 +346,8 @@
   {
    "source": "Fotos oficiales Miss Universe · galería de candidatas (El Nuevo Día, crédito Organización Miss Universe)",
    "ok": true,
-   "items": 105,
-   "error": "en caché; se vuelve a leer cada 6 h"
+   "items": 108,
+   "error": "108 fotos leídas en la galería"
   },
   {
    "source": "Instagram · retratos oficiales por candidata",
@@ -370,7 +370,7 @@
   {
    "source": "Retratos oficiales (fondo neutro claro, verificados por color)",
    "ok": true,
-   "items": 105,
+   "items": 108,
    "error": null
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1497,
+ "new_items": 1581,
  "total_items": 900
 }
