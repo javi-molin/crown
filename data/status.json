@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-14T20:21:44.623332+00:00",
+ "run_at": "2026-12-14T20:29:44.683078+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -21,14 +21,14 @@
   },
   {
    "source": "Google News · Miss Universe controversy",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · Miss Universo looks traje típico",
    "ok": true,
-   "items": 77,
+   "items": 78,
    "error": null
   },
   {
@@ -40,7 +40,7 @@
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
    "ok": true,
-   "items": 75,
+   "items": 74,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
   {
    "source": "Google News · \"Miss Internacional 2026\"",
    "ok": true,
-   "items": 79,
+   "items": 78,
    "error": null
   },
   {
@@ -87,9 +87,9 @@
   },
   {
    "source": "Google News · \"Miss World\" Joheirry Mola",
-   "ok": true,
-   "items": 100,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · \"Miss Grand International\" 2026",
@@ -172,7 +172,7 @@
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null
   },
   {
@@ -268,7 +268,7 @@
   {
    "source": "Artículos (imágenes y posts incrustados)",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "error": null
   },
   {
@@ -327,9 +327,9 @@
   },
   {
    "source": "Galería · Bing por candidata (27/711 celdas)",
-   "ok": true,
+   "ok": false,
    "items": 4,
-   "error": null
+   "error": "Bing no entrega resultados de imágenes por candidata a los servidores de GitHub; se usan prensa, YouTube e Instagram"
   },
   {
    "source": "Galería · biblioteca oficial missuniverse.com",
@@ -388,10 +388,10 @@
   {
    "source": "Galería · fotos de prensa y video atribuidas a candidatas",
    "ok": true,
-   "items": 36,
+   "items": 40,
    "error": null
   }
  ],
- "new_items": 1494,
+ "new_items": 1473,
  "total_items": 900
 }
