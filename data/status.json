@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-14T07:09:23.826202+00:00",
+ "run_at": "2026-12-14T07:17:23.987616+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -70,7 +70,7 @@
   {
    "source": "Google News · \"Miss Internacional 2026\"",
    "ok": true,
-   "items": 78,
+   "items": 79,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "source": "Google News · \"Miss Supranational\" 2027",
    "ok": true,
-   "items": 48,
+   "items": 49,
    "error": null
   },
   {
@@ -117,9 +117,9 @@
   },
   {
    "source": "YouTube oficial search:Miss Universe official|miss universe",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 15,
+   "error": null
   },
   {
    "source": "YouTube oficial search:Miss International Beauty Pageant|miss international",
@@ -147,9 +147,9 @@
   },
   {
    "source": "YouTube oficial search:Miss Supranational|supranational",
-   "ok": true,
-   "items": 15,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube oficial search:Telemundo Miss Universo|telemundo",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1534,
+ "new_items": 1525,
  "total_items": 900
 }
