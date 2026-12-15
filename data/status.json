@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-15T12:06:17.902259+00:00",
+ "run_at": "2026-12-15T12:14:17.753358+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -33,15 +33,15 @@
   },
   {
    "source": "Google News · Miss Universe national costume gown",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 88,
+   "error": null
   },
   {
    "source": "Google News · \"Dominga López\" Miss Universo",
@@ -82,14 +82,14 @@
   {
    "source": "Google News · Miss Earth Philippines December",
    "ok": true,
-   "items": 70,
+   "items": 72,
    "error": null
   },
   {
    "source": "Google News · \"Miss World\" Joheirry Mola",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · \"Miss Grand International\" 2026",
@@ -100,7 +100,7 @@
   {
    "source": "Google News · \"Miss Supranational\" 2027",
    "ok": true,
-   "items": 47,
+   "items": 48,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 19,
+   "items": 23,
    "error": "77 cuentas sincronizadas en total · 45 candidatas · 90 organizaciones"
   },
   {
@@ -359,7 +359,7 @@
    "source": "Instagram · fotos y looks por candidata (filtradas)",
    "ok": true,
    "items": 1195,
-   "error": "94 candidatas · descartadas: 759 fuera de fecha, 43 no habla de ella ni del concurso, 0 hashtag / no oficial, 40 promoción / votación / afiche"
+   "error": "94 candidatas · descartadas: 758 fuera de fecha, 43 no habla de ella ni del concurso, 0 hashtag / no oficial, 40 promoción / votación / afiche"
   },
   {
    "source": "Espejo de imágenes (copias propias para mostrar y descargar)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1314,
+ "new_items": 1587,
  "total_items": 900
 }
