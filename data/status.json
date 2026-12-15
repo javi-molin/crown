@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-15T06:06:07.232164+00:00",
+ "run_at": "2026-12-15T06:14:06.978129+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -58,7 +58,7 @@
   {
    "source": "Google News · Miss Universe hot picks",
    "ok": true,
-   "items": 90,
+   "items": 89,
    "error": null
   },
   {
@@ -141,9 +141,9 @@
   },
   {
    "source": "YouTube oficial search:GrandTV Miss Grand International|grand",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 15,
+   "error": null
   },
   {
    "source": "YouTube oficial search:Miss Supranational|supranational",
@@ -172,7 +172,7 @@
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 0,
+   "items": 20,
    "error": null
   },
   {
@@ -184,14 +184,14 @@
   {
    "source": "YouTube búsqueda · Miss Universe 2026 national costume",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026 preliminary",
-   "ok": false,
-   "items": 0,
-   "error": "sin ytInitialData"
+   "ok": true,
+   "items": 20,
+   "error": null
   },
   {
    "source": "Bing Noticias · Miss Universe 2026 · es-CL",
@@ -231,39 +231,39 @@
   },
   {
    "source": "Wikipedia · Miss_Universe_2026",
-   "ok": true,
-   "items": 150,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_International_2026",
-   "ok": true,
-   "items": 109,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_Earth_2026",
-   "ok": true,
-   "items": 79,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_World_2026",
-   "ok": true,
-   "items": 50,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_Grand_International_2026",
-   "ok": true,
-   "items": 36,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_Supranational_2026",
-   "ok": true,
-   "items": 19,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Artículos (imágenes y posts incrustados)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1527,
+ "new_items": 1536,
  "total_items": 900
 }
