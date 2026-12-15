@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-15T15:34:18.031433+00:00",
+ "run_at": "2026-12-15T15:42:17.540368+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -40,7 +40,7 @@
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
    "ok": true,
-   "items": 90,
+   "items": 91,
    "error": null
   },
   {
@@ -327,9 +327,9 @@
   },
   {
    "source": "Galería · Bing por candidata (27/834 celdas)",
-   "ok": true,
-   "items": 17,
-   "error": null
+   "ok": false,
+   "items": 4,
+   "error": "Bing no entrega resultados de imágenes por candidata a los servidores de GitHub; se usan prensa, YouTube e Instagram"
   },
   {
    "source": "Galería · biblioteca oficial missuniverse.com",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1581,
+ "new_items": 1578,
  "total_items": 900
 }
