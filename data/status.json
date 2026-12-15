@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-15T23:18:40.044689+00:00",
+ "run_at": "2026-12-15T23:26:39.988456+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -172,7 +172,7 @@
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 17,
+   "items": 15,
    "error": null
   },
   {
@@ -231,9 +231,9 @@
   },
   {
    "source": "Wikipedia · Miss_Universe_2026",
-   "ok": true,
-   "items": 150,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_International_2026",
@@ -243,27 +243,27 @@
   },
   {
    "source": "Wikipedia · Miss_Earth_2026",
-   "ok": true,
-   "items": 79,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_World_2026",
-   "ok": true,
-   "items": 50,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_Grand_International_2026",
-   "ok": true,
-   "items": 36,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_Supranational_2026",
-   "ok": true,
-   "items": 19,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Artículos (imágenes y posts incrustados)",
@@ -316,17 +316,17 @@
   {
    "source": "Instagram · búsqueda activa de cuentas (usuarios probables confirmados por la API)",
    "ok": true,
-   "items": 0,
-   "error": "0 usuarios probados en esta vuelta · 2374 en total"
+   "items": 1,
+   "error": "6 usuarios probados en esta vuelta · 2380 en total"
   },
   {
    "source": "Instagram · cuentas de candidatas y organizaciones (verificadas con la API)",
    "ok": true,
-   "items": 45,
+   "items": 46,
    "error": "0 menciones revisadas en esta vuelta; 90 organizaciones nacionales"
   },
   {
-   "source": "Galería · Bing por candidata (27/834 celdas)",
+   "source": "Galería · Bing por candidata (27/809 celdas)",
    "ok": false,
    "items": 4,
    "error": "Bing no entrega resultados de imágenes por candidata a los servidores de GitHub; se usan prensa, YouTube e Instagram"
@@ -352,8 +352,8 @@
   {
    "source": "Instagram · retratos oficiales por candidata",
    "ok": true,
-   "items": 107,
-   "error": null
+   "items": 101,
+   "error": "sin país reconocido: Iraq, Macau, Poland, Romania, Saint-Martin, Uzbekistan "
   },
   {
    "source": "Instagram · fotos y looks por candidata (filtradas)",
@@ -382,7 +382,7 @@
   {
    "source": "Redes de cada candidata (Instagram confirmado por API, TikTok comprobado)",
    "ok": true,
-   "items": 50,
+   "items": 51,
    "error": "22 con TikTok · 90 con cuenta de su organización nacional · 208 candidatas"
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1579,
+ "new_items": 1576,
  "total_items": 900
 }
