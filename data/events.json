@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T20:47:32.402161+00:00",
- "count": 34,
+ "updated": "2026-12-16T20:55:32.779117+00:00",
+ "count": 35,
  "events": [
   {
    "key": "t:me:Gala / cena:2026-12-15",
@@ -662,6 +662,8 @@
     "65d279fbfca784",
     "f2d27345fa3561",
     "07482e81eef377",
+    "46761fe91fd4d0",
+    "8ad2615ed630e2",
     "3743fd6030852c",
     "e4ddbf4ae9cb3e",
     "b96f07dd36e56d",
@@ -678,10 +680,11 @@
     "Women's Wear Daily",
     "Yahoo Malaysia",
     "Yahoo News Canada",
-    "Yahoo News UK"
+    "Yahoo News UK",
+    "financialcontent"
    ],
-   "n_items": 10,
-   "n_sources": 10,
+   "n_items": 12,
+   "n_sources": 11,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -958,12 +961,12 @@
    "extra_at": "2026-12-16T19:59:16.583422+00:00",
    "social": [
     {
-     "fetched": "2026-12-16T19:51:16.349178+00:00",
+     "fetched": "2026-12-16T20:55:32.779117+00:00",
      "url": "https://www.instagram.com/p/Dg9peyGjQHB",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-16T19:51:16.349178+00:00",
+     "fetched": "2026-12-16T20:55:32.779117+00:00",
      "url": "https://www.instagram.com/reel/Dg_6Rv9hlyO",
      "platform": "Instagram"
     }
@@ -974,7 +977,52 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 30
+   "score": 34
+  },
+  {
+   "key": "p:creativity and runway talent",
+   "id": "p-creativity-and-runway-talent-ed7ef",
+   "name": "Creativity And Runway Talent",
+   "contest": "mu",
+   "kind": "detectado",
+   "labels": [],
+   "desc": null,
+   "refs": [],
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
+   "start": "2026-12-16T11:29:00+00:00",
+   "last_activity": "2026-12-16T12:10:00+00:00",
+   "item_ids": [
+    "07482e81eef377",
+    "46761fe91fd4d0"
+   ],
+   "sources": [
+    "StreetInsider.com",
+    "financialcontent"
+   ],
+   "n_items": 2,
+   "n_sources": 2,
+   "videos": [],
+   "views_total": 0,
+   "images": [
+    {
+     "url": "http://www.bing.com/th?id=ONUT.dqx2UPd36czzA1dfKgw9og&pid=News",
+     "page": "https://www.streetinsider.com/Pinion+Newswire/Super+Chic+Boston+Fashion+Week+Celebrates+Fashion%2C+Creativity+and+Runway+Talent/27484644.html",
+     "via": "Bing (miniatura)",
+     "credit": "StreetInsider.com"
+    }
+   ],
+   "social_urls": [],
+   "image_query": "Miss Universe 2026 Creativity And Runway Talent",
+   "extra_images": [],
+   "extra_at": "2026-12-16T20:55:32.779117+00:00",
+   "social": [],
+   "social_totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "score": 6
   },
   {
    "key": "p:live show transitions",
@@ -1001,13 +1049,13 @@
      "vid": "wHe2iVLMds0",
      "title": "Official Soundtrack | LIVE SHOW TRANSITIONS — MGI ALL STARS",
      "channel": "GrandTV",
-     "views": 638,
-     "likes": 6,
+     "views": 656,
+     "likes": 7,
      "published": "2026-12-16T11:47:14+00:00",
      "official": true
     }
    ],
-   "views_total": 638,
+   "views_total": 656,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/wHe2iVLMds0/maxresdefault.jpg",
@@ -1126,13 +1174,13 @@
      "vid": "xLv13zbAVew",
      "title": "Official Soundtrack | ON AIR (LIVE SHOW INTRO) — MGI ALL STARS",
      "channel": "GrandTV",
-     "views": 333,
-     "likes": 9,
+     "views": 427,
+     "likes": 10,
      "published": "2026-12-16T11:47:07+00:00",
      "official": true
     }
    ],
-   "views_total": 333,
+   "views_total": 427,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/xLv13zbAVew/maxresdefault.jpg",
@@ -1140,12 +1188,69 @@
      "page": "https://www.youtube.com/watch?v=xLv13zbAVew",
      "via": "YouTube (miniatura)",
      "credit": "GrandTV"
+    },
+    {
+     "url": "https://static.wikia.nocookie.net/chucke/images/6/6c/Screenshot67656.png/revision/latest?cb=20240519170945",
+     "page": "https://chucke.fandom.com/wiki/Earl_Schmerle",
+     "via": "Bing Imágenes",
+     "credit": "chucke.fandom.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.rxmd_xvcMhezWa89nmAgoAAAAA&pid=15.1"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sierra_Madre_News_1920-08-27_%28IA_csie_000729%29.pdf/page1-1920px-Sierra_Madre_News_1920-08-27_%28IA_csie_000729%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sierra_Madre_News_1920-08-27_(IA_csie_000729).pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": ""
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Indian_Listener_Vol._VII_No._6.pdf/page1-1280px-The_Indian_Listener_Vol._VII_No._6.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Indian_Listener_Vol._VII_No._6.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "The Indian Listener: The Indian State Broadcasting Service"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf/page1-960px-WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Grand International 2026 Live Show Intro",
-   "extra_images": [],
-   "extra_at": "2026-12-16T20:47:32.402161+00:00",
+   "extra_images": [
+    {
+     "url": "https://static.wikia.nocookie.net/chucke/images/6/6c/Screenshot67656.png/revision/latest?cb=20240519170945",
+     "page": "https://chucke.fandom.com/wiki/Earl_Schmerle",
+     "via": "Bing Imágenes",
+     "credit": "chucke.fandom.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.rxmd_xvcMhezWa89nmAgoAAAAA&pid=15.1"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sierra_Madre_News_1920-08-27_%28IA_csie_000729%29.pdf/page1-1920px-Sierra_Madre_News_1920-08-27_%28IA_csie_000729%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sierra_Madre_News_1920-08-27_(IA_csie_000729).pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": ""
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Indian_Listener_Vol._VII_No._6.pdf/page1-1280px-The_Indian_Listener_Vol._VII_No._6.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Indian_Listener_Vol._VII_No._6.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "The Indian Listener: The Indian State Broadcasting Service"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf/page1-960px-WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
+    }
+   ],
+   "extra_at": "2026-12-16T20:55:32.779117+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1180,13 +1285,13 @@
      "vid": "wWYSvj926Cw",
      "title": "Official Soundtrack | FIRST WALK — MGI ALL STARS",
      "channel": "GrandTV",
-     "views": 428,
-     "likes": 14,
+     "views": 479,
+     "likes": 16,
      "published": "2026-12-16T11:47:02+00:00",
      "official": true
     }
    ],
-   "views_total": 428,
+   "views_total": 479,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/wWYSvj926Cw/maxresdefault.jpg",
@@ -1415,7 +1520,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-16T20:47:32.402161+00:00",
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [
@@ -1478,7 +1583,7 @@
    "social_urls": [],
    "image_query": "Miss Earth 2026 FINAL — hora por confirmar",
    "extra_images": [],
-   "extra_at": "2026-12-16T20:47:32.402161+00:00",
+   "extra_at": "2026-12-16T20:55:32.779117+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -1515,8 +1620,8 @@
      "vid": "FYwucqAZQJ0",
      "title": "Official Soundtrack | WALK INTO THE LIGHT (MARCH ON QUEEN) — SWIMSUIT COMPETITION | MGI ALL STARS",
      "channel": "GrandTV",
-     "views": 2468,
-     "likes": 69,
+     "views": 2480,
+     "likes": 71,
      "published": "2026-12-16T09:16:50+00:00",
      "official": true
     },
@@ -1524,13 +1629,13 @@
      "vid": "gE_BRHpm6NM",
      "title": "Official Soundtrack | WALK INTO THE LIGHT (MARCH ON QUEEN) — BATTLE VERSION | MGI ALL STARS",
      "channel": "GrandTV",
-     "views": 883,
+     "views": 888,
      "likes": 28,
      "published": "2026-12-16T09:48:34+00:00",
      "official": true
     }
    ],
-   "views_total": 3351,
+   "views_total": 3368,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/gE_BRHpm6NM/maxresdefault.jpg",
@@ -1787,81 +1892,95 @@
    "views_total": 0,
    "images": [
     {
-     "url": "https://i.pinimg.com/originals/15/48/91/1548916dcde77b58e10a4b4641d93e28.png",
-     "page": "https://www.pinterest.com/pin/blonde-curly-hair-for-men-lighten-up-your-look-in-2025--34902965859197256/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.explicit.bing.net/th?id=OIP.rgRih8gBykZBicpOK2MWTAHaHa&pid=15.1"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Evans_-_2026_-_Use_of_One-Syllable_Articles_in_the_Literary_Chinese_Translation_Classroom.pdf/page1-960px-Evans_-_2026_-_Use_of_One-Syllable_Articles_in_the_Literary_Chinese_Translation_Classroom.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Evans_-_2026_-_Use_of_One-Syllable_Articles_in_the_Literary_Chinese_Translation_Classroom.pdf",
+     "via": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "credit": "Llinos Evans"
     },
     {
-     "url": "https://i.pinimg.com/originals/08/7d/2d/087d2d46e5f1f99b79a0cf61613be398.jpg",
-     "page": "https://ar.pinterest.com/pin/66428163250438942/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts2.explicit.bing.net/th?id=OIP.RiAWy8dat0sjZIW1kJf8DwHaHa&pid=15.1"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Frontansicht_eines_klassischen_roten_Sportwagens_des_Typs_Morgan_Plus_8.jpg/1920px-Frontansicht_eines_klassischen_roten_Sportwagens_des_Typs_Morgan_Plus_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Frontansicht_eines_klassischen_roten_Sportwagens_des_Typs_Morgan_Plus_8.jpg",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Rolf Kranz"
     },
     {
-     "url": "https://i.pinimg.com/736x/12/51/48/12514846f54c5b16e5d4703bd05afa4b.jpg",
-     "page": "https://in.pinterest.com/pin/mechas-hombre--676102962849651329/",
-     "via": "Bing Imágenes",
-     "credit": "in.pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.uQXbhZ36_SA_JdcodpEz9wHaI2&pid=15.1"
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Suheyn_Cipriani.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Suheyn_Cipriani.png",
+     "via": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "credit": "GrandTV"
     },
     {
-     "url": "https://i.pinimg.com/736x/05/74/cb/0574cbc3748a9bce6deeca6d66a95bb4.jpg",
-     "page": "https://www.pinterest.com/pin/4855512088439787/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.iIrdrjiH-G4LES4mA-cLJQHaQB&pid=15.1"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf/page1-960px-WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
     },
     {
-     "url": "https://i.pinimg.com/736x/22/8a/d1/228ad109353e0edd0a6d1917b88639e0.jpg",
-     "page": "https://ph.pinterest.com/pin/68117013107952402/",
-     "via": "Bing Imágenes",
-     "credit": "ph.pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.4Bm-scLHLRkJQdSZBIpsugHaLH&pid=15.1"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/WHSF-_Returned%2C_68-3_-_DPLA_-_88013ecbd06b8ca31210661ba23a9aed.pdf/page1-960px-WHSF-_Returned%2C_68-3_-_DPLA_-_88013ecbd06b8ca31210661ba23a9aed.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_68-3_-_DPLA_-_88013ecbd06b8ca31210661ba23a9aed.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Watson_-_Gandhi_and_non-violent_resistance_the_non_cooperation_movement_of_India.pdf/page1-960px-Watson_-_Gandhi_and_non-violent_resistance_the_non_cooperation_movement_of_India.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Watson_-_Gandhi_and_non-violent_resistance_the_non_cooperation_movement_of_India.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Creator:Blanche Watson"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Grand International 2026 challenge",
    "extra_images": [
     {
-     "url": "https://i.pinimg.com/originals/15/48/91/1548916dcde77b58e10a4b4641d93e28.png",
-     "page": "https://www.pinterest.com/pin/blonde-curly-hair-for-men-lighten-up-your-look-in-2025--34902965859197256/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts1.explicit.bing.net/th?id=OIP.rgRih8gBykZBicpOK2MWTAHaHa&pid=15.1"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Evans_-_2026_-_Use_of_One-Syllable_Articles_in_the_Literary_Chinese_Translation_Classroom.pdf/page1-960px-Evans_-_2026_-_Use_of_One-Syllable_Articles_in_the_Literary_Chinese_Translation_Classroom.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Evans_-_2026_-_Use_of_One-Syllable_Articles_in_the_Literary_Chinese_Translation_Classroom.pdf",
+     "via": "Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "credit": "Llinos Evans"
     },
     {
-     "url": "https://i.pinimg.com/originals/08/7d/2d/087d2d46e5f1f99b79a0cf61613be398.jpg",
-     "page": "https://ar.pinterest.com/pin/66428163250438942/",
-     "via": "Bing Imágenes",
-     "credit": "ar.pinterest.com",
-     "alt": "https://ts2.explicit.bing.net/th?id=OIP.RiAWy8dat0sjZIW1kJf8DwHaHa&pid=15.1"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Frontansicht_eines_klassischen_roten_Sportwagens_des_Typs_Morgan_Plus_8.jpg/1920px-Frontansicht_eines_klassischen_roten_Sportwagens_des_Typs_Morgan_Plus_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Frontansicht_eines_klassischen_roten_Sportwagens_des_Typs_Morgan_Plus_8.jpg",
+     "via": "Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "credit": "Rolf Kranz"
     },
     {
-     "url": "https://i.pinimg.com/736x/12/51/48/12514846f54c5b16e5d4703bd05afa4b.jpg",
-     "page": "https://in.pinterest.com/pin/mechas-hombre--676102962849651329/",
-     "via": "Bing Imágenes",
-     "credit": "in.pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.uQXbhZ36_SA_JdcodpEz9wHaI2&pid=15.1"
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Suheyn_Cipriani.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Suheyn_Cipriani.png",
+     "via": "Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "credit": "GrandTV"
     },
     {
-     "url": "https://i.pinimg.com/736x/05/74/cb/0574cbc3748a9bce6deeca6d66a95bb4.jpg",
-     "page": "https://www.pinterest.com/pin/4855512088439787/",
-     "via": "Bing Imágenes",
-     "credit": "pinterest.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.iIrdrjiH-G4LES4mA-cLJQHaQB&pid=15.1"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf/page1-960px-WHSF-_Returned%2C_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_58-9_-_DPLA_-_2605af86cdfd65f820ea16fee327109d.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
     },
     {
-     "url": "https://i.pinimg.com/736x/22/8a/d1/228ad109353e0edd0a6d1917b88639e0.jpg",
-     "page": "https://ph.pinterest.com/pin/68117013107952402/",
-     "via": "Bing Imágenes",
-     "credit": "ph.pinterest.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.4Bm-scLHLRkJQdSZBIpsugHaLH&pid=15.1"
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/WHSF-_Returned%2C_68-3_-_DPLA_-_88013ecbd06b8ca31210661ba23a9aed.pdf/page1-960px-WHSF-_Returned%2C_68-3_-_DPLA_-_88013ecbd06b8ca31210661ba23a9aed.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_68-3_-_DPLA_-_88013ecbd06b8ca31210661ba23a9aed.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Watson_-_Gandhi_and_non-violent_resistance_the_non_cooperation_movement_of_India.pdf/page1-960px-Watson_-_Gandhi_and_non-violent_resistance_the_non_cooperation_movement_of_India.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Watson_-_Gandhi_and_non-violent_resistance_the_non_cooperation_movement_of_India.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Creator:Blanche Watson"
     }
    ],
-   "extra_at": "2026-12-16T17:51:16.869751+00:00",
+   "extra_at": "2026-12-16T20:55:32.779117+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2203,167 +2322,12 @@
      "page": "https://www.vistazo.com/entretenimiento/2026-12-14-mara-topic-comparte-retrato-oficial-primera-finalista-miss-grand-international-all-stars-2026-JF11366719",
      "via": "Bing (miniatura)",
      "credit": "Vistazo"
-    },
-    {
-     "url": "https://beautifulquiltfabric.net/cdn/shop/products/air_jr_rotc_w_flag_and_creed_web_1024x1024.jpg?v=1581544051",
-     "page": "https://beautifulquiltfabric.net/products/rotc-fabric-air-force-junior-rotc-cadet-creed-panel-2186",
-     "via": "Bing Imágenes",
-     "credit": "beautifulquiltfabric.net",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.Vyy8uBauEZIBIONaEyZB3QHaHa&pid=15.1"
-    },
-    {
-     "url": "https://image4.slideserve.com/8862972/air-force-junior-rotc-cadet-creed-l.jpg",
-     "page": "https://www.slideserve.com/amalone/communications-social-media-powerpoint-ppt-presentation",
-     "via": "Bing Imágenes",
-     "credit": "slideserve.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.cE3cm1fkpJ_cpmgjzn4FywHaEK&pid=15.1"
-    },
-    {
-     "url": "https://imgv2-2-f.scribdassets.com/img/document/74974573/original/3134303123/1?v=1",
-     "page": "https://www.scribd.com/doc/74974573/Army-JROTC-Cadet-Creed",
-     "via": "Bing Imágenes",
-     "credit": "scribd.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.IU4g-MdwsMkuATI-Kq0anwHaJl&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/b7/bc/90/b7bc909e8990af962866eafb0a5792ea.jpg",
-     "page": "https://valleyacademyus.blogspot.com/2021/07/civic-leadership-academy-civil-air.html",
-     "via": "Bing Imágenes",
-     "credit": "valleyacademyus.blogspot.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.KcMJB3Ftd6DNanAPaPtsbwHaFS&pid=15.1"
-    },
-    {
-     "url": "http://cdn.quotesgram.com/small/3/72/869619909-cadet_creed.jpg",
-     "page": "https://quotesgram.com/jrotc-army-inspirational-quotes/",
-     "via": "Bing Imágenes",
-     "credit": "quotesgram.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.XOXvgJZrgnNsQyv53cjxgAAAAA&pid=15.1"
-    },
-    {
-     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/8aa30fa8-134b-477f-9f23-aca87354bcb5/d9dne8c-d5012619-4d5b-4f10-be6c-25f93a4c889d.jpg/v1/fill/w_1024,h_768,q_75,strp/jrotc_creed_by_doofreedee_d9dne8c-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzY4IiwicGF0aCI6IlwvZlwvOGFhMzBmYTgtMTM0Yi00NzdmLTlmMjMtYWNhODczNTRiY2I1XC9kOWRuZThjLWQ1MDEyNjE5LTRkNWItNGYxMC1iZTZjLTI1ZjkzYTRjODg5ZC5qcGciLCJ3aWR0aCI6Ijw9MTAyNCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.Aci8awlgKsekjYlrh_4v6vaR0M3f70k857FPWp5_vNg",
-     "page": "https://www.deviantart.com/doofreedee/art/JROTC-Creed-567122124",
-     "via": "Bing Imágenes",
-     "credit": "deviantart.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.aAbdAGi8hkOBSKaMkLixcwHaFj&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/1b/0f/71/1b0f7189f99f76a8b8283263f85b1a6e.jpg",
-     "page": "https://toughguyfernsehturm.blogspot.com/2023/08/air-force-basic-training.html",
-     "via": "Bing Imágenes",
-     "credit": "toughguyfernsehturm.blogspot.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.JPl0UURhdLEOC69jvV6kswHaFj&pid=15.1"
-    },
-    {
-     "url": "https://data.docslib.org/img/24edd8a48da354de404a458d38a03dd4-1.webp",
-     "page": "https://docslib.org/doc/13694747/jrotc-cadet-creed",
-     "via": "Bing Imágenes",
-     "credit": "docslib.org",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.JwklpAq5LFRg_lfp17W6UwHaKe&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/FTb1eMp5pMM/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgXCgRMA8=&rs=AOn4CLDX9kkCzBHjw7ClJuFV4od8eWLDDw",
-     "page": "https://www.youtube.com/watch?v=FTb1eMp5pMM",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.H6Wzt9F4dzLiyflFIqNl8wHaEK&pid=15.1"
-    },
-    {
-     "url": "https://imgv2-1-f.scribdassets.com/img/document/133250419/original/f2f1653d20/1590166095?v=1",
-     "page": "https://www.scribd.com/document/133250419/Afjrotc-Creed",
-     "via": "Bing Imágenes",
-     "credit": "scribd.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.t15xPZgHbWvbOEcWPiQTfgHaJl&pid=15.1"
-    },
-    {
-     "url": "https://imgv2-2-f.scribdassets.com/img/document/640347817/original/075b79c2db/1697525847?v=1",
-     "page": "https://www.scribd.com/document/640347817/JROTC-Creed-1",
-     "via": "Bing Imágenes",
-     "credit": "scribd.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.ZRXOrCt0dmqwvSW7S1PnewHaJ4&pid=15.1"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Universe 2026 official portraits swimsuit Giannina Azar",
-   "extra_images": [
-    {
-     "url": "https://beautifulquiltfabric.net/cdn/shop/products/air_jr_rotc_w_flag_and_creed_web_1024x1024.jpg?v=1581544051",
-     "page": "https://beautifulquiltfabric.net/products/rotc-fabric-air-force-junior-rotc-cadet-creed-panel-2186",
-     "via": "Bing Imágenes",
-     "credit": "beautifulquiltfabric.net",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.Vyy8uBauEZIBIONaEyZB3QHaHa&pid=15.1"
-    },
-    {
-     "url": "https://image4.slideserve.com/8862972/air-force-junior-rotc-cadet-creed-l.jpg",
-     "page": "https://www.slideserve.com/amalone/communications-social-media-powerpoint-ppt-presentation",
-     "via": "Bing Imágenes",
-     "credit": "slideserve.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.cE3cm1fkpJ_cpmgjzn4FywHaEK&pid=15.1"
-    },
-    {
-     "url": "https://imgv2-2-f.scribdassets.com/img/document/74974573/original/3134303123/1?v=1",
-     "page": "https://www.scribd.com/doc/74974573/Army-JROTC-Cadet-Creed",
-     "via": "Bing Imágenes",
-     "credit": "scribd.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.IU4g-MdwsMkuATI-Kq0anwHaJl&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/originals/b7/bc/90/b7bc909e8990af962866eafb0a5792ea.jpg",
-     "page": "https://valleyacademyus.blogspot.com/2021/07/civic-leadership-academy-civil-air.html",
-     "via": "Bing Imágenes",
-     "credit": "valleyacademyus.blogspot.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.KcMJB3Ftd6DNanAPaPtsbwHaFS&pid=15.1"
-    },
-    {
-     "url": "http://cdn.quotesgram.com/small/3/72/869619909-cadet_creed.jpg",
-     "page": "https://quotesgram.com/jrotc-army-inspirational-quotes/",
-     "via": "Bing Imágenes",
-     "credit": "quotesgram.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.XOXvgJZrgnNsQyv53cjxgAAAAA&pid=15.1"
-    },
-    {
-     "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/8aa30fa8-134b-477f-9f23-aca87354bcb5/d9dne8c-d5012619-4d5b-4f10-be6c-25f93a4c889d.jpg/v1/fill/w_1024,h_768,q_75,strp/jrotc_creed_by_doofreedee_d9dne8c-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzY4IiwicGF0aCI6IlwvZlwvOGFhMzBmYTgtMTM0Yi00NzdmLTlmMjMtYWNhODczNTRiY2I1XC9kOWRuZThjLWQ1MDEyNjE5LTRkNWItNGYxMC1iZTZjLTI1ZjkzYTRjODg5ZC5qcGciLCJ3aWR0aCI6Ijw9MTAyNCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.Aci8awlgKsekjYlrh_4v6vaR0M3f70k857FPWp5_vNg",
-     "page": "https://www.deviantart.com/doofreedee/art/JROTC-Creed-567122124",
-     "via": "Bing Imágenes",
-     "credit": "deviantart.com",
-     "alt": "https://ts3.mm.bing.net/th?id=OIP.aAbdAGi8hkOBSKaMkLixcwHaFj&pid=15.1"
-    },
-    {
-     "url": "https://i.pinimg.com/736x/1b/0f/71/1b0f7189f99f76a8b8283263f85b1a6e.jpg",
-     "page": "https://toughguyfernsehturm.blogspot.com/2023/08/air-force-basic-training.html",
-     "via": "Bing Imágenes",
-     "credit": "toughguyfernsehturm.blogspot.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.JPl0UURhdLEOC69jvV6kswHaFj&pid=15.1"
-    },
-    {
-     "url": "https://data.docslib.org/img/24edd8a48da354de404a458d38a03dd4-1.webp",
-     "page": "https://docslib.org/doc/13694747/jrotc-cadet-creed",
-     "via": "Bing Imágenes",
-     "credit": "docslib.org",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.JwklpAq5LFRg_lfp17W6UwHaKe&pid=15.1"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/FTb1eMp5pMM/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgXCgRMA8=&rs=AOn4CLDX9kkCzBHjw7ClJuFV4od8eWLDDw",
-     "page": "https://www.youtube.com/watch?v=FTb1eMp5pMM",
-     "via": "Bing Imágenes",
-     "credit": "youtube.com",
-     "alt": "https://ts2.mm.bing.net/th?id=OIP.H6Wzt9F4dzLiyflFIqNl8wHaEK&pid=15.1"
-    },
-    {
-     "url": "https://imgv2-1-f.scribdassets.com/img/document/133250419/original/f2f1653d20/1590166095?v=1",
-     "page": "https://www.scribd.com/document/133250419/Afjrotc-Creed",
-     "via": "Bing Imágenes",
-     "credit": "scribd.com",
-     "alt": "https://ts1.mm.bing.net/th?id=OIP.t15xPZgHbWvbOEcWPiQTfgHaJl&pid=15.1"
-    },
-    {
-     "url": "https://imgv2-2-f.scribdassets.com/img/document/640347817/original/075b79c2db/1697525847?v=1",
-     "page": "https://www.scribd.com/document/640347817/JROTC-Creed-1",
-     "via": "Bing Imágenes",
-     "credit": "scribd.com",
-     "alt": "https://ts4.mm.bing.net/th?id=OIP.ZRXOrCt0dmqwvSW7S1PnewHaJ4&pid=15.1"
-    }
-   ],
-   "extra_at": "2026-12-16T17:51:16.869751+00:00",
+   "extra_images": [],
+   "extra_at": "2026-12-16T20:55:32.779117+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3016,13 +2980,13 @@
      "vid": "-X1qzRohu5c",
      "title": "MGI ALL STARS (2nd Edition) | FINAL COMPETITION — OPENING SHOW",
      "channel": "GrandTV",
-     "views": 29352,
+     "views": 29373,
      "likes": 321,
      "published": "2026-12-12T21:15:42+00:00",
      "official": true
     }
    ],
-   "views_total": 29352,
+   "views_total": 29373,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/-X1qzRohu5c/maxresdefault.jpg",
@@ -3694,7 +3658,7 @@
    "social_urls": [],
    "image_query": "Miss Earth 2026 Judging Day",
    "extra_images": [],
-   "extra_at": "2026-12-16T20:47:32.402161+00:00",
+   "extra_at": "2026-12-16T20:55:32.779117+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3852,6 +3816,97 @@
      "page": "https://rpp.pe/famosos/farandula/luciana-fuster-vuelve-al-miss-grand-international-all-stars-2026-como-conductora-y-jurado-noticia-1722113",
      "via": "RPP Noticias",
      "credit": "RPP Noticias"
+    },
+    {
+     "url": "https://s1.ppllstatics.com/elcorreo/www/multimedia/201802/22/media/MM-cafe-nicaragua-robusta/cafeteros (1).jpg",
+     "page": "https://www.elcorreo.com/sociedad/cafe-robusta-contra-embates-clima-20180223004414-ga.html",
+     "via": "Bing Imágenes",
+     "credit": "elcorreo.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.uJRFY-OoUXcfoPwLbgwsaAHaFc&pid=15.1"
+    },
+    {
+     "url": "https://s3.ppllstatics.com/elcorreo/www/multimedia/201802/22/media/MM-cafe-nicaragua-robusta/cafeteros (2).jpg",
+     "page": "https://www.elcorreo.com/sociedad/cafe-robusta-contra-embates-clima-20180223004414-ga.html",
+     "via": "Bing Imágenes",
+     "credit": "elcorreo.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.JOl7weBB7_isNIfRfDk-KgHaEt&pid=15.1"
+    },
+    {
+     "url": "https://buonissimocafe.com/cdn/shop/files/IMG-1845.jpg?v=1769351474&width=1445",
+     "page": "https://buonissimocafe.com/products/cafe-en-grano-coffee-lab-nicaragua-finca-jorge-lagos-fine-robusta-200-gr",
+     "via": "Bing Imágenes",
+     "credit": "buonissimocafe.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.JHUfoDambK1z2xX97oCjsgHaHa&pid=15.1"
+    },
+    {
+     "url": "https://s3.ppllstatics.com/elcorreo/www/multimedia/201802/22/media/MM-cafe-nicaragua-robusta/cafeteros (11).jpg",
+     "page": "https://www.elcorreo.com/sociedad/cafe-robusta-contra-embates-clima-20180223004414-ga.html",
+     "via": "Bing Imágenes",
+     "credit": "elcorreo.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.DUsI--dVLNJujHzZSus0mwHaFO&pid=15.1"
+    },
+    {
+     "url": "https://caferobustanicaragua.com/assets/hero-hhr96IHJ.jpg",
+     "page": "https://caferobustanicaragua.com/",
+     "via": "Bing Imágenes",
+     "credit": "caferobustanicaragua.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.ksUbyE3AtRr21gtwI5MT5QHaDg&pid=15.1"
+    },
+    {
+     "url": "https://www.revistaeyn.com/binrepository/CAFEROBUSTA0_EN1023811_MG223861250.jpg",
+     "page": "https://www.revistaeyn.com/centroamericaymundo/nicaragua-amplia-area-de-produccion-de-cafe-robusta-LAEN1023811",
+     "via": "Bing Imágenes",
+     "credit": "revistaeyn.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.uV88MXafXN6JobLc2YrtZwHaFj&pid=15.1"
+    },
+    {
+     "url": "https://fittprotein.hu/img/77084/CIOK-CI662792/456x456,r/CIOK-CI662792.webp?time=1676360599",
+     "page": "https://fittprotein.hu/Caffe-Borbone-Nicaragua-Fine-Robusta-ESE-Pod-50-ka",
+     "via": "Bing Imágenes",
+     "credit": "fittprotein.hu",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.t68wQbJbVtUR9Fiiq4ULSAAAAA&pid=15.1"
+    },
+    {
+     "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=886111933515133",
+     "page": "https://www.facebook.com/bottegadelcaffegenova/photos/-fine-robusta-proveniente-dal-nicaragua-dove-si-coltivano-tra-le-migliori-variet/886111933515133/",
+     "via": "Bing Imágenes",
+     "credit": "facebook.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.VyyuCoO1ZRkzy9nAafLRYgHaHa&pid=15.1"
+    },
+    {
+     "url": "https://www.bloomberglinea.com/resizer/v2/3QD5CW7QDNH55GV5ZHPNDOXSQM.jpg?auth=dcc874f7e58ee8bc344676083c23c62a3fd94fe00f17f572ce164780ef64092a&width=1000&height=734&quality=80&smart=true",
+     "page": "https://www.bloomberglinea.com/2025/08/10/y-si-el-futuro-del-cafe-en-centroamerica-ya-no-estuviera-en-las-alturas/",
+     "via": "Bing Imágenes",
+     "credit": "bloomberglinea.com",
+     "alt": "https://ts4.explicit.bing.net/th?id=OIP.1OP89knZT9KpIIqP554CawHaFb&pid=15.1"
+    },
+    {
+     "url": "https://caferobustanicaragua.com/assets/process-2-woB4ilQJ.jpg",
+     "page": "https://caferobustanicaragua.com/",
+     "via": "Bing Imágenes",
+     "credit": "caferobustanicaragua.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.EQtttwp7VRYjpXEaC4pDcwHaJ4&pid=15.1"
+    },
+    {
+     "url": "https://www.el19digital.com/files/articulos/410418.jpg",
+     "page": "https://www.el19digital.com/articulos/ver/158534-cafe-robusta-alternativa-para-mejorar-los-ingresos-de-las-familias-productoras-en-la-costa-caribe-sur",
+     "via": "Bing Imágenes",
+     "credit": "el19digital.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.5wNRQAAcJLUS14E9XCnyNAHaEo&pid=15.1"
+    },
+    {
+     "url": "https://www.avxcafe.hu/img/43836/PK-ROB-0046/364x364,r,1776255268/PK-ROB-0046.webp",
+     "page": "https://www.avxcafe.hu/en/spl/438868/Robusta-Coffee",
+     "via": "Bing Imágenes",
+     "credit": "avxcafe.hu",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.vNe7ZfWbSJpuEZ9E7D2CXgAAAA&pid=15.1"
+    },
+    {
+     "url": "https://api.vivanicaragua.com.ni/contenido/archivos/2022/06/Cafe-Robusta-Bluefields-productores.jpg",
+     "page": "https://www.vivanicaragua.com.ni/2022/06/07/sociales/cafe-robusta-bluefields-productores/",
+     "via": "Bing Imágenes",
+     "credit": "vivanicaragua.com.ni",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.3B6YyOXDdyzp5-cYW10zfAHaDA&pid=15.1"
     }
    ],
    "social_urls": [
@@ -3859,8 +3914,107 @@
     "https://www.instagram.com/reel/DgsC-U7yF5H"
    ],
    "image_query": "Miss Grand International 2026 preliminary competition",
-   "extra_images": [],
-   "extra_at": "2026-12-16T20:47:32.402161+00:00",
+   "extra_images": [
+    {
+     "url": "https://s1.ppllstatics.com/elcorreo/www/multimedia/201802/22/media/MM-cafe-nicaragua-robusta/cafeteros (1).jpg",
+     "page": "https://www.elcorreo.com/sociedad/cafe-robusta-contra-embates-clima-20180223004414-ga.html",
+     "via": "Bing Imágenes",
+     "credit": "elcorreo.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.uJRFY-OoUXcfoPwLbgwsaAHaFc&pid=15.1"
+    },
+    {
+     "url": "https://s3.ppllstatics.com/elcorreo/www/multimedia/201802/22/media/MM-cafe-nicaragua-robusta/cafeteros (2).jpg",
+     "page": "https://www.elcorreo.com/sociedad/cafe-robusta-contra-embates-clima-20180223004414-ga.html",
+     "via": "Bing Imágenes",
+     "credit": "elcorreo.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.JOl7weBB7_isNIfRfDk-KgHaEt&pid=15.1"
+    },
+    {
+     "url": "https://buonissimocafe.com/cdn/shop/files/IMG-1845.jpg?v=1769351474&width=1445",
+     "page": "https://buonissimocafe.com/products/cafe-en-grano-coffee-lab-nicaragua-finca-jorge-lagos-fine-robusta-200-gr",
+     "via": "Bing Imágenes",
+     "credit": "buonissimocafe.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.JHUfoDambK1z2xX97oCjsgHaHa&pid=15.1"
+    },
+    {
+     "url": "https://s3.ppllstatics.com/elcorreo/www/multimedia/201802/22/media/MM-cafe-nicaragua-robusta/cafeteros (11).jpg",
+     "page": "https://www.elcorreo.com/sociedad/cafe-robusta-contra-embates-clima-20180223004414-ga.html",
+     "via": "Bing Imágenes",
+     "credit": "elcorreo.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.DUsI--dVLNJujHzZSus0mwHaFO&pid=15.1"
+    },
+    {
+     "url": "https://caferobustanicaragua.com/assets/hero-hhr96IHJ.jpg",
+     "page": "https://caferobustanicaragua.com/",
+     "via": "Bing Imágenes",
+     "credit": "caferobustanicaragua.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.ksUbyE3AtRr21gtwI5MT5QHaDg&pid=15.1"
+    },
+    {
+     "url": "https://www.revistaeyn.com/binrepository/CAFEROBUSTA0_EN1023811_MG223861250.jpg",
+     "page": "https://www.revistaeyn.com/centroamericaymundo/nicaragua-amplia-area-de-produccion-de-cafe-robusta-LAEN1023811",
+     "via": "Bing Imágenes",
+     "credit": "revistaeyn.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.uV88MXafXN6JobLc2YrtZwHaFj&pid=15.1"
+    },
+    {
+     "url": "https://fittprotein.hu/img/77084/CIOK-CI662792/456x456,r/CIOK-CI662792.webp?time=1676360599",
+     "page": "https://fittprotein.hu/Caffe-Borbone-Nicaragua-Fine-Robusta-ESE-Pod-50-ka",
+     "via": "Bing Imágenes",
+     "credit": "fittprotein.hu",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.t68wQbJbVtUR9Fiiq4ULSAAAAA&pid=15.1"
+    },
+    {
+     "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=886111933515133",
+     "page": "https://www.facebook.com/bottegadelcaffegenova/photos/-fine-robusta-proveniente-dal-nicaragua-dove-si-coltivano-tra-le-migliori-variet/886111933515133/",
+     "via": "Bing Imágenes",
+     "credit": "facebook.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.VyyuCoO1ZRkzy9nAafLRYgHaHa&pid=15.1"
+    },
+    {
+     "url": "https://www.bloomberglinea.com/resizer/v2/3QD5CW7QDNH55GV5ZHPNDOXSQM.jpg?auth=dcc874f7e58ee8bc344676083c23c62a3fd94fe00f17f572ce164780ef64092a&width=1000&height=734&quality=80&smart=true",
+     "page": "https://www.bloomberglinea.com/2025/08/10/y-si-el-futuro-del-cafe-en-centroamerica-ya-no-estuviera-en-las-alturas/",
+     "via": "Bing Imágenes",
+     "credit": "bloomberglinea.com",
+     "alt": "https://ts4.explicit.bing.net/th?id=OIP.1OP89knZT9KpIIqP554CawHaFb&pid=15.1"
+    },
+    {
+     "url": "https://caferobustanicaragua.com/assets/process-2-woB4ilQJ.jpg",
+     "page": "https://caferobustanicaragua.com/",
+     "via": "Bing Imágenes",
+     "credit": "caferobustanicaragua.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.EQtttwp7VRYjpXEaC4pDcwHaJ4&pid=15.1"
+    },
+    {
+     "url": "https://www.el19digital.com/files/articulos/410418.jpg",
+     "page": "https://www.el19digital.com/articulos/ver/158534-cafe-robusta-alternativa-para-mejorar-los-ingresos-de-las-familias-productoras-en-la-costa-caribe-sur",
+     "via": "Bing Imágenes",
+     "credit": "el19digital.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.5wNRQAAcJLUS14E9XCnyNAHaEo&pid=15.1"
+    },
+    {
+     "url": "https://www.avxcafe.hu/img/43836/PK-ROB-0046/364x364,r,1776255268/PK-ROB-0046.webp",
+     "page": "https://www.avxcafe.hu/en/spl/438868/Robusta-Coffee",
+     "via": "Bing Imágenes",
+     "credit": "avxcafe.hu",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.vNe7ZfWbSJpuEZ9E7D2CXgAAAA&pid=15.1"
+    },
+    {
+     "url": "https://api.vivanicaragua.com.ni/contenido/archivos/2022/06/Cafe-Robusta-Bluefields-productores.jpg",
+     "page": "https://www.vivanicaragua.com.ni/2022/06/07/sociales/cafe-robusta-bluefields-productores/",
+     "via": "Bing Imágenes",
+     "credit": "vivanicaragua.com.ni",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.3B6YyOXDdyzp5-cYW10zfAHaDA&pid=15.1"
+    },
+    {
+     "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=718422585014990",
+     "page": "https://www.facebook.com/palacio1958/posts/plantación-de-café-robusta-en-nueva-guinea-zelaya-central-en-su-etapa-de-llenado/718422831681632/",
+     "via": "Bing Imágenes",
+     "credit": "facebook.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.N7_YaPwOADkvlt-CXmuhmgHaJ4&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-16T20:55:32.779117+00:00",
    "social": [
     {
      "fetched": "2026-12-16T20:47:32.402161+00:00",
@@ -4708,7 +4862,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-16T20:47:32.402161+00:00",
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -4827,7 +4981,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-16T20:47:32.402161+00:00",
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -4836,11 +4990,195 @@
    "n_sources": 0,
    "videos": [],
    "views_total": 0,
-   "images": [],
+   "images": [
+    {
+     "url": "https://media.gettyimages.com/id/1167686417/photo/aerial-view-of-manabeshima-island-and-seto-inland-sea-okayama-japan.jpg?s=1024x1024&w=gi&k=20&c=c4XiqMxGek4jyD1A9NcVJ5No60PRP05sZPxLuE1f_uY=",
+     "page": "https://www.gettyimages.com/detail/photo/aerial-view-of-manabeshima-island-and-seto-inland-royalty-free-image/1167686417",
+     "via": "Bing Imágenes",
+     "credit": "gettyimages.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.qtwmIBG45x-UA3ttW3HuHwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://media.gettyimages.com/id/1167686414/photo/aerial-view-of-manabeshima-island-okayama-japan.jpg?s=1024x1024&w=gi&k=20&c=LPtBENGwZev6g2Csf7ORrFVerX13cConV6Qh55kKoaE=",
+     "page": "https://www.gettyimages.com/detail/photo/aerial-view-of-manabeshima-island-okayama-japan-royalty-free-image/1167686414",
+     "via": "Bing Imágenes",
+     "credit": "gettyimages.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.G_Xr6SCpZZjo2IKnR30YtgHaE7&pid=15.1"
+    },
+    {
+     "url": "https://media.gettyimages.com/id/1167686402/photo/aerial-view-of-manabeshima-island-and-seto-inland-sea-okayama-japan.jpg?s=612x612&w=gi&k=20&c=HE6DQFS10rkHE5D3Hy46MddqtGVDNz7eGfMAsdNj644=",
+     "page": "https://www.gettyimages.dk/photos/manabeshima",
+     "via": "Bing Imágenes",
+     "credit": "gettyimages.dk",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.zBrZe3fNTowavt16V0OyEgHaE8&pid=15.1"
+    },
+    {
+     "url": "https://media.gettyimages.com/id/1167686419/photo/aerial-view-of-manabeshima-island-okayama-japan.jpg?s=612x612&w=gi&k=20&c=mtMQtFMsnCyp-kQU7v6_bj-IP4VKuJPaIdw4czAHO28=",
+     "page": "https://www.gettyimages.com/photos/MANABESHIMA",
+     "via": "Bing Imágenes",
+     "credit": "gettyimages.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.qBCvN7XAiaz6eAfV5-njAwHaE8&pid=15.1"
+    },
+    {
+     "url": "https://www.japan47go.travel/_next/image?url=https:%2F%2Fjapan47go.g.kuroco-img.app%2Fv%3D1685775130%2Ffiles%2Ftopics%2F28416_ext_6_0.jpg&w=960&q=75",
+     "page": "https://www.japan47go.travel/en/detail/4d9ff7cb-5224-4b52-bf48-c43802f0f436",
+     "via": "Bing Imágenes",
+     "credit": "japan47go.travel",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.yn7Z-MD08UdfusRfWQ-u3QHaE3&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/originals/4b/88/98/4b889800a7fcc0771ba51dac7a135400.png",
+     "page": "https://www.pinterest.com/pin/manabeshima-island-japan-inspires-me-to-visit-japan-islands--364721269824207245/",
+     "via": "Bing Imágenes",
+     "credit": "pinterest.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.A6OVTx6vkYNoHL0Cxqv82QHaLG&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/ff/5d/92/ff5d9278b0f3a37d8a06fbebef64178f.jpg",
+     "page": "https://www.pinterest.com/pin/jordy-meow-on-instagram-view-of-the-town-of-manabeshima-after-a-little-hike-too-many-photos-to-share-follow-my-fb-page-jordy-meow--526499012688319178/",
+     "via": "Bing Imágenes",
+     "credit": "pinterest.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.7ojmt7SBfoh7A3-F6jCkEgHaHa&pid=15.1"
+    },
+    {
+     "url": "https://place.matcha-jp.com/resize/1280x2000/2024/02/16-17-06-39-100104a1299c422cc85a2aeae5c951d2fd65.webp?w=656",
+     "page": "https://www.okayama-japan.jp/en/spot/10689",
+     "via": "Bing Imágenes",
+     "credit": "okayama-japan.jp",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.6BOnq24YLFFg4jtl3vmTEQHaE8&pid=15.1"
+    },
+    {
+     "url": "https://resources.matcha-jp.com/resize/720x2000/2024/02/22-168241.webp",
+     "page": "https://matcha-jp.com/en/place-master/10689",
+     "via": "Bing Imágenes",
+     "credit": "matcha-jp.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.8wUJhlgg7XfZb78FceyljwHaE8&pid=15.1"
+    },
+    {
+     "url": "https://img1.digsty.com/2J3xUJjP4PlQ7dDiLuPdFo2VVPhFi0NGTwQUzpT83pQ/rs:fit:800:800:1/g:fp:0.5:0.5/czM6Ly9hcm91bmR1cy80OS8xNzk3ODE1MzUtYjAxYTZjZTUuanBn.jpg",
+     "page": "https://fr.aroundus.com/p/8302320-manabeshima",
+     "via": "Bing Imágenes",
+     "credit": "fr.aroundus.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.ubkNWdWcQ_cquHPZ9sE3VAHaFj&pid=15.1"
+    },
+    {
+     "url": "https://tzmedia.b-cdn.net/media/images/jp/place/max/4fb3ff3c918fddded682a453f656f10a.jpg?1582270511",
+     "page": "https://trek.zone/de/japan/orte/280541/manabeshima-setonaikai-nationalpark",
+     "via": "Bing Imágenes",
+     "credit": "trek.zone",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.dRtjP4-QblbcOo9_waN9ZgHaFi&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/35729164/pexels-photo-35729164.jpeg?cs=srgb&dl=pexels-mnmshakir-35729164.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/manabeshima,+japan/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.FUvbtAUTDahCAO-9Svc91wHaLH&pid=15.1"
+    }
+   ],
    "social_urls": [],
    "image_query": "Miss Earth 2026 Visita a Panglao, Bohol",
-   "extra_images": [],
-   "extra_at": "2026-12-16T20:47:32.402161+00:00",
+   "extra_images": [
+    {
+     "url": "https://media.gettyimages.com/id/1167686417/photo/aerial-view-of-manabeshima-island-and-seto-inland-sea-okayama-japan.jpg?s=1024x1024&w=gi&k=20&c=c4XiqMxGek4jyD1A9NcVJ5No60PRP05sZPxLuE1f_uY=",
+     "page": "https://www.gettyimages.com/detail/photo/aerial-view-of-manabeshima-island-and-seto-inland-royalty-free-image/1167686417",
+     "via": "Bing Imágenes",
+     "credit": "gettyimages.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.qtwmIBG45x-UA3ttW3HuHwHaEK&pid=15.1"
+    },
+    {
+     "url": "https://media.gettyimages.com/id/1167686414/photo/aerial-view-of-manabeshima-island-okayama-japan.jpg?s=1024x1024&w=gi&k=20&c=LPtBENGwZev6g2Csf7ORrFVerX13cConV6Qh55kKoaE=",
+     "page": "https://www.gettyimages.com/detail/photo/aerial-view-of-manabeshima-island-okayama-japan-royalty-free-image/1167686414",
+     "via": "Bing Imágenes",
+     "credit": "gettyimages.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.G_Xr6SCpZZjo2IKnR30YtgHaE7&pid=15.1"
+    },
+    {
+     "url": "https://media.gettyimages.com/id/1167686402/photo/aerial-view-of-manabeshima-island-and-seto-inland-sea-okayama-japan.jpg?s=612x612&w=gi&k=20&c=HE6DQFS10rkHE5D3Hy46MddqtGVDNz7eGfMAsdNj644=",
+     "page": "https://www.gettyimages.dk/photos/manabeshima",
+     "via": "Bing Imágenes",
+     "credit": "gettyimages.dk",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.zBrZe3fNTowavt16V0OyEgHaE8&pid=15.1"
+    },
+    {
+     "url": "https://media.gettyimages.com/id/1167686419/photo/aerial-view-of-manabeshima-island-okayama-japan.jpg?s=612x612&w=gi&k=20&c=mtMQtFMsnCyp-kQU7v6_bj-IP4VKuJPaIdw4czAHO28=",
+     "page": "https://www.gettyimages.com/photos/MANABESHIMA",
+     "via": "Bing Imágenes",
+     "credit": "gettyimages.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.qBCvN7XAiaz6eAfV5-njAwHaE8&pid=15.1"
+    },
+    {
+     "url": "https://www.japan47go.travel/_next/image?url=https:%2F%2Fjapan47go.g.kuroco-img.app%2Fv%3D1685775130%2Ffiles%2Ftopics%2F28416_ext_6_0.jpg&w=960&q=75",
+     "page": "https://www.japan47go.travel/en/detail/4d9ff7cb-5224-4b52-bf48-c43802f0f436",
+     "via": "Bing Imágenes",
+     "credit": "japan47go.travel",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.yn7Z-MD08UdfusRfWQ-u3QHaE3&pid=15.1"
+    },
+    {
+     "url": "https://www.japan47go.travel/_next/image?url=https:%2F%2Fjapan47go.g.kuroco-img.app%2Fv%3D1685635332%2Ffiles%2Ftopics%2F47105_ext_6_0.jpg&w=960&q=75",
+     "page": "https://www.japan47go.travel/en/detail/4d9ff7cb-5224-4b52-bf48-c43802f0f436",
+     "via": "Bing Imágenes",
+     "credit": "japan47go.travel",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.iyIPAywYJ9Eue7xDYUC2mAHaE3&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/originals/4b/88/98/4b889800a7fcc0771ba51dac7a135400.png",
+     "page": "https://www.pinterest.com/pin/manabeshima-island-japan-inspires-me-to-visit-japan-islands--364721269824207245/",
+     "via": "Bing Imágenes",
+     "credit": "pinterest.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.A6OVTx6vkYNoHL0Cxqv82QHaLG&pid=15.1"
+    },
+    {
+     "url": "https://i.pinimg.com/736x/ff/5d/92/ff5d9278b0f3a37d8a06fbebef64178f.jpg",
+     "page": "https://www.pinterest.com/pin/jordy-meow-on-instagram-view-of-the-town-of-manabeshima-after-a-little-hike-too-many-photos-to-share-follow-my-fb-page-jordy-meow--526499012688319178/",
+     "via": "Bing Imágenes",
+     "credit": "pinterest.com",
+     "alt": "https://ts4.mm.bing.net/th?id=OIP.7ojmt7SBfoh7A3-F6jCkEgHaHa&pid=15.1"
+    },
+    {
+     "url": "https://www.japan47go.travel/_next/image?url=https:%2F%2Fjapan47go.g.kuroco-img.app%2Fv%3D1686033983%2Ffiles%2Ftopics%2F36083_ext_6_0.jpg&w=640&q=75",
+     "page": "https://www.japan47go.travel/en/detail/4d9ff7cb-5224-4b52-bf48-c43802f0f436",
+     "via": "Bing Imágenes",
+     "credit": "japan47go.travel",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.7xFtGYm-48EBXHp3G2Sn4gHaE3&pid=15.1"
+    },
+    {
+     "url": "https://place.matcha-jp.com/resize/1280x2000/2024/02/16-17-06-39-100104a1299c422cc85a2aeae5c951d2fd65.webp?w=656",
+     "page": "https://www.okayama-japan.jp/en/spot/10689",
+     "via": "Bing Imágenes",
+     "credit": "okayama-japan.jp",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.6BOnq24YLFFg4jtl3vmTEQHaE8&pid=15.1"
+    },
+    {
+     "url": "https://resources.matcha-jp.com/resize/720x2000/2024/02/22-168241.webp",
+     "page": "https://matcha-jp.com/en/place-master/10689",
+     "via": "Bing Imágenes",
+     "credit": "matcha-jp.com",
+     "alt": "https://ts3.mm.bing.net/th?id=OIP.8wUJhlgg7XfZb78FceyljwHaE8&pid=15.1"
+    },
+    {
+     "url": "https://img1.digsty.com/2J3xUJjP4PlQ7dDiLuPdFo2VVPhFi0NGTwQUzpT83pQ/rs:fit:800:800:1/g:fp:0.5:0.5/czM6Ly9hcm91bmR1cy80OS8xNzk3ODE1MzUtYjAxYTZjZTUuanBn.jpg",
+     "page": "https://fr.aroundus.com/p/8302320-manabeshima",
+     "via": "Bing Imágenes",
+     "credit": "fr.aroundus.com",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.ubkNWdWcQ_cquHPZ9sE3VAHaFj&pid=15.1"
+    },
+    {
+     "url": "https://tzmedia.b-cdn.net/media/images/jp/place/max/4fb3ff3c918fddded682a453f656f10a.jpg?1582270511",
+     "page": "https://trek.zone/de/japan/orte/280541/manabeshima-setonaikai-nationalpark",
+     "via": "Bing Imágenes",
+     "credit": "trek.zone",
+     "alt": "https://ts1.mm.bing.net/th?id=OIP.dRtjP4-QblbcOo9_waN9ZgHaFi&pid=15.1"
+    },
+    {
+     "url": "https://images.pexels.com/photos/35729164/pexels-photo-35729164.jpeg?cs=srgb&dl=pexels-mnmshakir-35729164.jpg&fm=jpg",
+     "page": "https://www.pexels.com/search/manabeshima,+japan/",
+     "via": "Bing Imágenes",
+     "credit": "pexels.com",
+     "alt": "https://ts2.mm.bing.net/th?id=OIP.FUvbtAUTDahCAO-9Svc91wHaLH&pid=15.1"
+    }
+   ],
+   "extra_at": "2026-12-16T20:55:32.779117+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4860,7 +5198,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-16T20:47:32.402161+00:00",
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -4961,7 +5299,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-16T20:47:32.402161+00:00",
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -5234,7 +5572,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-16T20:47:32.402161+00:00",
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [],
@@ -5283,7 +5621,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-16T20:47:32.402161+00:00",
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -5338,7 +5676,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-16T20:47:32.402161+00:00",
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -5387,7 +5725,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-16T20:47:32.402161+00:00",
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -5420,7 +5758,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-16T20:47:32.402161+00:00",
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -5651,7 +5989,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-16T20:47:32.402161+00:00",
+   "first_seen": "2026-12-16T20:55:32.779117+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
