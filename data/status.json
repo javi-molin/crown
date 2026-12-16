@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T05:02:52.722244+00:00",
+ "run_at": "2026-12-16T05:10:52.418473+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -27,9 +27,9 @@
   },
   {
    "source": "Google News · Miss Universo looks traje típico",
-   "ok": true,
-   "items": 85,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · Miss Universe national costume gown",
@@ -40,7 +40,7 @@
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
    "ok": true,
-   "items": 98,
+   "items": 97,
    "error": null
   },
   {
@@ -82,7 +82,7 @@
   {
    "source": "Google News · Miss Earth Philippines December",
    "ok": true,
-   "items": 72,
+   "items": 71,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "source": "Google News · \"Miss Supranational\" 2027",
    "ok": true,
-   "items": 46,
+   "items": 47,
    "error": null
   },
   {
@@ -231,39 +231,39 @@
   },
   {
    "source": "Wikipedia · Miss_Universe_2026",
-   "ok": true,
-   "items": 150,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_International_2026",
-   "ok": true,
-   "items": 109,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_Earth_2026",
-   "ok": true,
-   "items": 79,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_World_2026",
-   "ok": true,
-   "items": 50,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_Grand_International_2026",
-   "ok": true,
-   "items": 36,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_Supranational_2026",
-   "ok": true,
-   "items": 19,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Artículos (imágenes y posts incrustados)",
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 2,
+   "items": 10,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -359,7 +359,7 @@
    "source": "Instagram · fotos y looks por candidata (filtradas)",
    "ok": true,
    "items": 1200,
-   "error": "94 candidatas · descartadas: 737 fuera de fecha, 43 no habla de ella ni del concurso, 0 hashtag / no oficial, 40 promoción / votación / afiche"
+   "error": "94 candidatas · descartadas: 736 fuera de fecha, 43 no habla de ella ni del concurso, 0 hashtag / no oficial, 40 promoción / votación / afiche"
   },
   {
    "source": "Espejo de imágenes (copias propias para mostrar y descargar)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1585,
+ "new_items": 1493,
  "total_items": 900
 }
