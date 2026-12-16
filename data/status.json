@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T06:54:53.760820+00:00",
+ "run_at": "2026-12-16T07:02:54.171692+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -40,7 +40,7 @@
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
    "ok": true,
-   "items": 98,
+   "items": 97,
    "error": null
   },
   {
@@ -57,9 +57,9 @@
   },
   {
    "source": "Google News · Miss Universe hot picks",
-   "ok": true,
-   "items": 90,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · \"Miss International 2026\"",
@@ -178,7 +178,7 @@
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null
   },
   {
@@ -214,7 +214,7 @@
   {
    "source": "Bing Noticias · Miss Universe 2026 runway fashion · en-US",
    "ok": true,
-   "items": 11,
+   "items": 12,
    "error": null
   },
   {
@@ -231,9 +231,9 @@
   },
   {
    "source": "Wikipedia · Miss_Universe_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "ok": true,
+   "items": 150,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_International_2026",
@@ -268,7 +268,7 @@
   {
    "source": "Artículos (imágenes y posts incrustados)",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 9,
+   "items": 16,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -326,7 +326,7 @@
    "error": "0 menciones revisadas en esta vuelta; 90 organizaciones nacionales"
   },
   {
-   "source": "Galería · Bing por candidata (27/834 celdas)",
+   "source": "Galería · Bing por candidata (27/711 celdas)",
    "ok": false,
    "items": 4,
    "error": "Bing no entrega resultados de imágenes por candidata a los servidores de GitHub; se usan prensa, YouTube e Instagram"
@@ -358,8 +358,8 @@
   {
    "source": "Instagram · fotos y looks por candidata (filtradas)",
    "ok": true,
-   "items": 1201,
-   "error": "94 candidatas · descartadas: 733 fuera de fecha, 43 no habla de ella ni del concurso, 0 hashtag / no oficial, 40 promoción / votación / afiche"
+   "items": 1115,
+   "error": "55 candidatas · descartadas: 731 fuera de fecha, 43 no habla de ella ni del concurso, 0 hashtag / no oficial, 40 promoción / votación / afiche"
   },
   {
    "source": "Espejo de imágenes (copias propias para mostrar y descargar)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1516,
+ "new_items": 1436,
  "total_items": 900
 }
