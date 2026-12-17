@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-17T05:43:45.997445+00:00",
+ "run_at": "2026-12-17T05:51:45.691952+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -58,7 +58,7 @@
   {
    "source": "Google News · Miss Universe hot picks",
    "ok": true,
-   "items": 90,
+   "items": 89,
    "error": null
   },
   {
@@ -117,15 +117,15 @@
   },
   {
    "source": "YouTube oficial search:Miss Universe official|miss universe",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 15,
+   "error": null
   },
   {
    "source": "YouTube oficial search:Miss International Beauty Pageant|miss international",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 15,
+   "error": null
   },
   {
    "source": "YouTube oficial search:Miss Earth official|miss earth",
@@ -178,7 +178,7 @@
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 20,
+   "items": 18,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 13,
+   "items": 15,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1500,
+ "new_items": 1507,
  "total_items": 900
 }
