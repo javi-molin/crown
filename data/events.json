@@ -1,7 +1,69 @@
 {
- "updated": "2026-12-17T06:15:45.636213+00:00",
+ "updated": "2026-12-17T06:23:45.484817+00:00",
  "count": 32,
  "events": [
+  {
+   "key": "t:me:Gala / cena:2026-12-15",
+   "id": "t-me-gala-cena-2026-12-15-49552",
+   "name": "Gala / cena · 15–17 dic",
+   "contest": "me",
+   "kind": "detectado",
+   "labels": [
+    "Gala / cena"
+   ],
+   "desc": null,
+   "refs": [],
+   "first_seen": "2026-12-16T16:47:17.085672+00:00",
+   "start": "2026-12-15T07:00:00+00:00",
+   "last_activity": "2026-12-17T06:16:08+00:00",
+   "item_ids": [
+    "a45bf0407ca7a2",
+    "aa558d777c8804",
+    "18bdb5ad004944",
+    "8aafb5f35b825a",
+    "dd3f00f9066dbd",
+    "5c005d7e3eeb32",
+    "ae4a019c91a663"
+   ],
+   "sources": [
+    "Diario Primicia",
+    "EBONY",
+    "Facebook",
+    "Howl.Link"
+   ],
+   "n_items": 7,
+   "n_sources": 4,
+   "videos": [],
+   "views_total": 0,
+   "images": [
+    {
+     "url": "http://www.bing.com/th?id=ONUT.NblDR1oJlwuXcw78Sd4MkQ&pid=News",
+     "page": "https://primicia.com.ve/placeres/tina-batson-top-12-miss-earth-2026/",
+     "via": "Bing (miniatura)",
+     "credit": "Diario Primicia"
+    }
+   ],
+   "social_urls": [
+    "https://www.instagram.com/reel/DhAl80hOXK4"
+   ],
+   "image_query": "Miss Earth 2026 gala dinner",
+   "extra_images": [],
+   "extra_at": "2026-12-17T06:23:45.484817+00:00",
+   "social": [
+    {
+     "fetched": "2026-12-17T05:35:45.681242+00:00",
+     "url": "https://www.instagram.com/reel/DhAl80hOXK4",
+     "platform": "Instagram"
+    }
+   ],
+   "social_totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "score": 15
+  },
   {
    "key": "t:?:Llegada / bienvenida:2026-12-15",
    "id": "t-llegada-bienvenida-2026-12-15-005c3",
@@ -242,67 +304,6 @@
    "score": 7
   },
   {
-   "key": "t:me:Gala / cena:2026-12-15",
-   "id": "t-me-gala-cena-2026-12-15-49552",
-   "name": "Gala / cena · 15–17 dic",
-   "contest": "me",
-   "kind": "detectado",
-   "labels": [
-    "Gala / cena"
-   ],
-   "desc": null,
-   "refs": [],
-   "first_seen": "2026-12-16T16:47:17.085672+00:00",
-   "start": "2026-12-15T07:00:00+00:00",
-   "last_activity": "2026-12-17T02:12:48+00:00",
-   "item_ids": [
-    "aa558d777c8804",
-    "18bdb5ad004944",
-    "8aafb5f35b825a",
-    "dd3f00f9066dbd",
-    "5c005d7e3eeb32",
-    "ae4a019c91a663"
-   ],
-   "sources": [
-    "Diario Primicia",
-    "EBONY",
-    "Facebook",
-    "Howl.Link"
-   ],
-   "n_items": 6,
-   "n_sources": 4,
-   "videos": [],
-   "views_total": 0,
-   "images": [
-    {
-     "url": "http://www.bing.com/th?id=ONUT.NblDR1oJlwuXcw78Sd4MkQ&pid=News",
-     "page": "https://primicia.com.ve/placeres/tina-batson-top-12-miss-earth-2026/",
-     "via": "Bing (miniatura)",
-     "credit": "Diario Primicia"
-    }
-   ],
-   "social_urls": [
-    "https://www.instagram.com/reel/DhAl80hOXK4"
-   ],
-   "image_query": "Miss Earth 2026 gala dinner",
-   "extra_images": [],
-   "extra_at": "2026-12-17T06:15:45.636213+00:00",
-   "social": [
-    {
-     "fetched": "2026-12-17T05:35:45.681242+00:00",
-     "url": "https://www.instagram.com/reel/DhAl80hOXK4",
-     "platform": "Instagram"
-    }
-   ],
-   "social_totals": {
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   "score": 14
-  },
-  {
    "key": "p:coronation night",
    "id": "p-coronation-night-c52af",
    "name": "Coronation Night",
@@ -336,14 +337,6 @@
      "official": false
     },
     {
-     "vid": "1BhbeTrKf6k",
-     "title": "🔴LIVE | MISS EARTH 2026 - CORONATION NIGHT",
-     "channel": "CharmViet",
-     "views": 103173,
-     "ago": "Transmitido hace 16 h",
-     "official": false
-    },
-    {
      "vid": "EjJ_jRPxW0Y",
      "title": "Pageant Trend is live! MISS EARTH 2026 GRAND CORONATION NIGHT",
      "channel": "Pageant Trend",
@@ -355,21 +348,36 @@
      "vid": "MphKPJr_K20",
      "title": "MISS EARTH 2026 FULL SHOW | Grand Coronation Night",
      "channel": "Arch’s POV",
-     "views": 27321,
+     "views": 27506,
      "ago": "hace 14 h",
      "official": false
     },
     {
+     "vid": "mtsmR8cNdRk",
+     "title": "Miss Earth 2026 Grand Coronation Night",
+     "channel": "Anton Eder Vlogs",
+     "views": 24128,
+     "ago": "Transmitido hace 19 h",
+     "official": false
+    },
+    {
+     "vid": "kmk7u2bmkJM",
+     "title": "MISS EARTH 2026 TOP 25 ANNOUNCEMENT | Grand Coronation Night",
+     "channel": "Arch’s POV",
+     "views": 20297,
+     "ago": "hace 18 h",
+     "official": false
+    },
+    {
      "vid": "JhRKWKyAEn8",
-     "title": "MISS EARTH 2026 CORONATION NIGHT TEASER",
+     "title": "TEASER DE LA NOCHE DE CORONACIÓN DE MISS EARTH 2026",
      "channel": "MISS EARTH Official",
-     "views": 4500,
-     "likes": 160,
-     "published": "2026-12-14T07:49:27+00:00",
-     "official": true
+     "views": 4498,
+     "ago": "hace 2 días",
+     "official": false
     }
    ],
-   "views_total": 1066837,
+   "views_total": 1008272,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/JhRKWKyAEn8/maxresdefault.jpg",
@@ -400,11 +408,18 @@
      "credit": "Pageant Trend"
     },
     {
-     "url": "https://i.ytimg.com/vi/1BhbeTrKf6k/maxresdefault.jpg",
-     "alt": "https://i.ytimg.com/vi/1BhbeTrKf6k/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=1BhbeTrKf6k",
+     "url": "https://i.ytimg.com/vi/kmk7u2bmkJM/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/kmk7u2bmkJM/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=kmk7u2bmkJM",
      "via": "YouTube (miniatura)",
-     "credit": "CharmViet"
+     "credit": "Arch’s POV"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/mtsmR8cNdRk/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/mtsmR8cNdRk/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=mtsmR8cNdRk",
+     "via": "YouTube (miniatura)",
+     "credit": "Anton Eder Vlogs"
     },
     {
      "url": "https://image.moge.ai/screen/impossible-images.jpg",
@@ -615,7 +630,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 65
+   "score": 62
   },
   {
    "key": "t:me:Tour / visita:2026-12-15",
@@ -2178,10 +2193,11 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T06:15:45.636213+00:00",
+   "first_seen": "2026-12-17T06:23:45.484817+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [
+    "a45bf0407ca7a2",
     "b6d5e12aaa2bc7",
     "aa558d777c8804",
     "18bdb5ad004944",
@@ -2247,7 +2263,7 @@
     "upi",
     "www.indiagazette.com"
    ],
-   "n_items": 42,
+   "n_items": 43,
    "n_sources": 20,
    "videos": [],
    "views_total": 0,
@@ -2280,7 +2296,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 85
+   "score": 86
   },
   {
    "key": "p:walk into the light",
@@ -2381,7 +2397,7 @@
    "social_urls": [],
    "image_query": "Miss Grand International 2026 challenge",
    "extra_images": [],
-   "extra_at": "2026-12-17T06:15:45.636213+00:00",
+   "extra_at": "2026-12-17T06:23:45.484817+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3945,7 +3961,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T06:15:45.636213+00:00",
+   "first_seen": "2026-12-17T06:23:45.484817+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -3994,7 +4010,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T06:15:45.636213+00:00",
+   "first_seen": "2026-12-17T06:23:45.484817+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -4225,10 +4241,11 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T06:15:45.636213+00:00",
+   "first_seen": "2026-12-17T06:23:45.484817+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
+    "a45bf0407ca7a2",
     "3188fe4e5d4f51",
     "a96ba91541a611",
     "b9301351d351ce",
@@ -4268,6 +4285,7 @@
     "El Telégrafo",
     "El Universo",
     "Extra",
+    "Facebook",
     "Infobae",
     "Metro Ecuador",
     "Metro Ecuador on MSN",
@@ -4283,8 +4301,8 @@
     "minuto60",
     "xeu noticias"
    ],
-   "n_items": 29,
-   "n_sources": 22,
+   "n_items": 30,
+   "n_sources": 23,
    "videos": [],
    "views_total": 0,
    "images": [
@@ -4498,7 +4516,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 76
+   "score": 79
   },
   {
    "key": "agenda:mu:final-y-coronacion",
@@ -4509,7 +4527,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T06:15:45.636213+00:00",
+   "first_seen": "2026-12-17T06:23:45.484817+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -4779,7 +4797,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T06:15:45.636213+00:00",
+   "first_seen": "2026-12-17T06:23:45.484817+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [],
@@ -4954,7 +4972,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T06:15:45.636213+00:00",
+   "first_seen": "2026-12-17T06:23:45.484817+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -5009,7 +5027,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T06:15:45.636213+00:00",
+   "first_seen": "2026-12-17T06:23:45.484817+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -5240,7 +5258,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T06:15:45.636213+00:00",
+   "first_seen": "2026-12-17T06:23:45.484817+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -5471,7 +5489,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T06:15:45.636213+00:00",
+   "first_seen": "2026-12-17T06:23:45.484817+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -5702,7 +5720,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T06:15:45.636213+00:00",
+   "first_seen": "2026-12-17T06:23:45.484817+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
