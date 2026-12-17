@@ -1,7 +1,48 @@
 {
- "updated": "2026-12-17T07:43:45.465263+00:00",
- "count": 32,
+ "updated": "2026-12-17T07:51:46.015639+00:00",
+ "count": 33,
  "events": [
+  {
+   "key": "t:me:Traje de baño:2026-12-15",
+   "id": "t-me-traje-de-bano-2026-12-15-91a49",
+   "name": "Traje de baño · 15–17 dic",
+   "contest": "me",
+   "kind": "detectado",
+   "labels": [
+    "Traje de baño"
+   ],
+   "desc": null,
+   "refs": [],
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
+   "start": "2026-12-16T12:17:43+00:00",
+   "last_activity": "2026-12-17T07:48:00+00:00",
+   "item_ids": [
+    "28e25a1bd765f1",
+    "b3ae546aad22c5",
+    "64c8afb58a3cf7"
+   ],
+   "sources": [
+    "ABS-CBN",
+    "Philstar Life"
+   ],
+   "n_items": 3,
+   "n_sources": 2,
+   "videos": [],
+   "views_total": 0,
+   "images": [],
+   "social_urls": [],
+   "image_query": "Miss Earth 2026 swimsuit",
+   "extra_images": [],
+   "extra_at": "2026-12-17T07:51:46.015639+00:00",
+   "social": [],
+   "social_totals": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   "score": 7
+  },
   {
    "key": "t:me:Gala / cena:2026-12-15",
    "id": "t-me-gala-cena-2026-12-15-49552",
@@ -358,57 +399,27 @@
      "vid": "EjJ_jRPxW0Y",
      "title": "Pageant Trend is live! MISS EARTH 2026 GRAND CORONATION NIGHT",
      "channel": "Pageant Trend",
-     "views": 74919,
-     "ago": "Transmitido hace 17 h",
+     "views": 74925,
+     "ago": "Transmitido hace 18 h",
      "official": false
     },
     {
      "vid": "MphKPJr_K20",
      "title": "MISS EARTH 2026 FULL SHOW | Grand Coronation Night",
      "channel": "Arch’s POV",
-     "views": 29565,
+     "views": 29731,
      "ago": "hace 15 h",
-     "official": false
-    },
-    {
-     "vid": "kmk7u2bmkJM",
-     "title": "MISS EARTH 2026 TOP 25 ANNOUNCEMENT | Grand Coronation Night",
-     "channel": "Arch’s POV",
-     "views": 20459,
-     "ago": "hace 20 h",
-     "official": false
-    },
-    {
-     "vid": "JhRKWKyAEn8",
-     "title": "TEASER DE LA NOCHE DE CORONACIÓN DE MISS EARTH 2026",
-     "channel": "MISS EARTH Official",
-     "views": 4484,
-     "ago": "hace 2 días",
      "official": false
     }
    ],
-   "views_total": 986419,
+   "views_total": 961648,
    "images": [
-    {
-     "url": "https://i.ytimg.com/vi/JhRKWKyAEn8/maxresdefault.jpg",
-     "alt": "https://i.ytimg.com/vi/JhRKWKyAEn8/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=JhRKWKyAEn8",
-     "via": "YouTube (miniatura)",
-     "credit": "MISS EARTH Official"
-    },
     {
      "url": "https://i.ytimg.com/vi/SeqtQTDqLuY/maxresdefault.jpg",
      "alt": "https://i.ytimg.com/vi/SeqtQTDqLuY/hqdefault.jpg",
      "page": "https://www.youtube.com/watch?v=SeqtQTDqLuY",
      "via": "YouTube (miniatura)",
      "credit": "Dwayne Onyekachi"
-    },
-    {
-     "url": "https://i.ytimg.com/vi/EjJ_jRPxW0Y/maxresdefault.jpg",
-     "alt": "https://i.ytimg.com/vi/EjJ_jRPxW0Y/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=EjJ_jRPxW0Y",
-     "via": "YouTube (miniatura)",
-     "credit": "Pageant Trend"
     },
     {
      "url": "https://i.ytimg.com/vi/MphKPJr_K20/maxresdefault.jpg",
@@ -418,11 +429,18 @@
      "credit": "Arch’s POV"
     },
     {
-     "url": "https://i.ytimg.com/vi/kmk7u2bmkJM/maxresdefault.jpg",
-     "alt": "https://i.ytimg.com/vi/kmk7u2bmkJM/hqdefault.jpg",
-     "page": "https://www.youtube.com/watch?v=kmk7u2bmkJM",
+     "url": "https://i.ytimg.com/vi/EjJ_jRPxW0Y/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/EjJ_jRPxW0Y/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=EjJ_jRPxW0Y",
      "via": "YouTube (miniatura)",
-     "credit": "Arch’s POV"
+     "credit": "Pageant Trend"
+    },
+    {
+     "url": "https://i.ytimg.com/vi/JhRKWKyAEn8/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/JhRKWKyAEn8/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=JhRKWKyAEn8",
+     "via": "YouTube (miniatura)",
+     "credit": "YouTube · MISS EARTH Official"
     },
     {
      "url": "https://image.moge.ai/screen/impossible-images.jpg",
@@ -633,7 +651,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 61
+   "score": 60
   },
   {
    "key": "t:me:Tour / visita:2026-12-15",
@@ -2336,7 +2354,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T07:43:45.465263+00:00",
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [
@@ -2839,7 +2857,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 official portraits swimsuit Giannina Azar",
    "extra_images": [],
-   "extra_at": "2026-12-17T07:43:45.465263+00:00",
+   "extra_at": "2026-12-17T07:51:46.015639+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3305,9 +3323,25 @@
    ],
    "n_items": 1,
    "n_sources": 1,
-   "videos": [],
-   "views_total": 0,
+   "videos": [
+    {
+     "vid": "gm8qXPb8Wug",
+     "title": "Miss Universe 2026, Opening Show ",
+     "channel": "SASH MEXICO ",
+     "views": 1959,
+     "ago": "hace 2 sem.",
+     "official": false
+    }
+   ],
+   "views_total": 1959,
    "images": [
+    {
+     "url": "https://i.ytimg.com/vi/gm8qXPb8Wug/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/gm8qXPb8Wug/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=gm8qXPb8Wug",
+     "via": "YouTube (miniatura)",
+     "credit": "SASH MEXICO "
+    },
     {
      "url": "https://i.ytimg.com/vi/-X1qzRohu5c/maxresdefault.jpg",
      "alt": "https://i.ytimg.com/vi/-X1qzRohu5c/hqdefault.jpg",
@@ -3319,7 +3353,7 @@
    "social_urls": [],
    "image_query": "Miss Grand International 2026 Opening Show",
    "extra_images": [],
-   "extra_at": "2026-12-17T07:43:45.465263+00:00",
+   "extra_at": "2026-12-17T07:51:46.015639+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3400,7 +3434,7 @@
    ],
    "image_query": "Miss Grand International 2026 gala dinner",
    "extra_images": [],
-   "extra_at": "2026-12-17T07:43:45.465263+00:00",
+   "extra_at": "2026-12-17T07:51:46.015639+00:00",
    "social": [
     {
      "fetched": "2026-12-17T07:43:45.465263+00:00",
@@ -3408,33 +3442,33 @@
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-17T06:47:45.303160+00:00",
+     "fetched": "2026-12-17T07:51:46.015639+00:00",
      "url": "https://www.instagram.com/p/Dg2RAyCzwwQ",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-17T06:47:45.303160+00:00",
+     "fetched": "2026-12-17T07:51:46.015639+00:00",
      "url": "https://www.instagram.com/p/Dg2Z89kzO3K",
      "platform": "Instagram",
      "error": "The read operation timed out"
     },
     {
-     "fetched": "2026-12-17T06:47:45.303160+00:00",
+     "fetched": "2026-12-17T07:51:46.015639+00:00",
      "url": "https://www.instagram.com/p/Dg2idLszJOo",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-17T06:47:45.303160+00:00",
+     "fetched": "2026-12-17T07:51:46.015639+00:00",
      "url": "https://www.instagram.com/p/Dg2lo7MzZQ2",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-17T06:47:45.303160+00:00",
+     "fetched": "2026-12-17T07:51:46.015639+00:00",
      "url": "https://www.instagram.com/p/Dg2o1HMTiYU",
      "platform": "Instagram"
     },
     {
-     "fetched": "2026-12-17T06:47:45.303160+00:00",
+     "fetched": "2026-12-17T07:51:46.015639+00:00",
      "url": "https://www.youtube.com/watch?v=ASxH-V9QxMc",
      "platform": "YouTube",
      "thumb": "https://i.ytimg.com/vi/ASxH-V9QxMc/hqdefault.jpg",
@@ -4374,7 +4408,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T07:43:45.465263+00:00",
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -4423,7 +4457,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T07:43:45.465263+00:00",
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -4654,7 +4688,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T07:43:45.465263+00:00",
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -4942,7 +4976,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T07:43:45.465263+00:00",
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -5128,7 +5162,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T07:43:45.465263+00:00",
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [],
@@ -5177,7 +5211,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T07:43:45.465263+00:00",
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -5232,7 +5266,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T07:43:45.465263+00:00",
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -5463,7 +5497,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T07:43:45.465263+00:00",
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -5694,7 +5728,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T07:43:45.465263+00:00",
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -5925,7 +5959,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-17T07:43:45.465263+00:00",
+   "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
