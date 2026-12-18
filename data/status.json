@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-18T03:12:22.455397+00:00",
+ "run_at": "2026-12-18T03:20:22.637105+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -99,9 +99,9 @@
   },
   {
    "source": "Google News · \"Miss Supranational\" 2027",
-   "ok": true,
-   "items": 46,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · certamen de belleza",
@@ -231,9 +231,9 @@
   },
   {
    "source": "Wikipedia · Miss_Universe_2026",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
+   "ok": true,
+   "items": 150,
+   "error": null
   },
   {
    "source": "Wikipedia · Miss_International_2026",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1494,
+ "new_items": 1454,
  "total_items": 900
 }
