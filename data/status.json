@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-18T02:00:22.431780+00:00",
+ "run_at": "2026-12-18T02:08:23.291549+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -99,9 +99,9 @@
   },
   {
    "source": "Google News · \"Miss Supranational\" 2027",
-   "ok": true,
-   "items": 46,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · certamen de belleza",
@@ -111,9 +111,9 @@
   },
   {
    "source": "Google News · beauty pageant",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "YouTube oficial search:Miss Universe official|miss universe",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1436,
+ "new_items": 1450,
  "total_items": 900
 }
