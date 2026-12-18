@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:32:22.381186+00:00",
+ "updated": "2026-12-18T02:40:22.573930+00:00",
  "count": 32,
  "events": [
   {
@@ -640,8 +640,9 @@
    "refs": [],
    "first_seen": "2026-12-17T07:51:46.015639+00:00",
    "start": "2026-12-16T12:17:43+00:00",
-   "last_activity": "2026-12-17T10:33:40+00:00",
+   "last_activity": "2026-12-17T12:20:00+00:00",
    "item_ids": [
+    "3d47f748d12ff4",
     "c3eddd4618ea0c",
     "8b8b61a158a06f",
     "28e25a1bd765f1",
@@ -652,23 +653,30 @@
    "sources": [
     "ABS-CBN",
     "GMA Network",
-    "Philstar Life"
+    "Philstar Life",
+    "Philstar.com"
    ],
-   "n_items": 6,
-   "n_sources": 3,
+   "n_items": 7,
+   "n_sources": 4,
    "videos": [],
    "views_total": 0,
    "images": [
     {
+     "url": "https://media.philstar.com/photos/2026/12/17/helena-ristevski-miss-earth-2026_2026-12-17_09-31-00.jpg",
+     "page": "https://www.philstar.com/lifestyle/fashion-and-beauty/2026/12/18/2577661/miss-earth-2026-swimsuit-competition-highlights-beauty-environmental-advocacy",
+     "via": "Philstar.com",
+     "credit": "Philstar.com"
+    },
+    {
+     "url": "http://www.bing.com/th?id=ONUT.SJOVLZhHBi_JGpMUx7duUw&pid=News",
+     "page": "https://www.philstar.com/lifestyle/fashion-and-beauty/2026/12/18/2577661/miss-earth-2026-swimsuit-competition-highlights-beauty-environmental-advocacy",
+     "via": "Bing (miniatura)",
+     "credit": "Philstar.com"
+    },
+    {
      "url": "https://od2-image-api.abs-cbn.com/prod/20261217071244/605f94133c8225aacfada9c56d2cc9fd1cc63f02857ab3d240ae56dd3dc3d280.jpg?w=1200&h=800",
      "page": "https://www.abs-cbn.com/lifestyle/pageants-beauty-queens/2026/12/17/chile-s-maria-paz-berrios-lobos-wins-swimsuit-competition-gold-at-miss-earth-2026-1548",
      "via": "ABS-CBN",
-     "credit": "ABS-CBN"
-    },
-    {
-     "url": "http://www.bing.com/th?id=ONUT.mV5dcPnNHWtdqoTo1o-M8Q&pid=News",
-     "page": "https://www.abs-cbn.com/lifestyle/pageants-beauty-queens/2026/12/17/chile-s-maria-paz-berrios-lobos-wins-swimsuit-competition-gold-at-miss-earth-2026-1548",
-     "via": "Bing (miniatura)",
      "credit": "ABS-CBN"
     },
     {
@@ -698,7 +706,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 12
+   "score": 15
   },
   {
    "key": "t:me:Gala / cena:2026-12-15",
@@ -1119,8 +1127,16 @@
      "vid": "SeqtQTDqLuY",
      "title": "🔴 MISS UNIVERSE 2026 GRAND FINALE LIVE | 75th Anniversary | Coronation Night",
      "channel": "Dwayne Onyekachi",
-     "views": 857081,
+     "views": 857101,
      "ago": "Transmitido hace 3 sem.",
+     "official": false
+    },
+    {
+     "vid": "1BhbeTrKf6k",
+     "title": "🔴LIVE | MISS EARTH 2026 - CORONATION NIGHT",
+     "channel": "CharmViet",
+     "views": 103711,
+     "ago": "Transmitido hace 1 día",
      "official": false
     },
     {
@@ -1135,7 +1151,7 @@
      "vid": "MphKPJr_K20",
      "title": "MISS EARTH 2026 FULL SHOW | Grand Coronation Night",
      "channel": "Arch’s POV",
-     "views": 42300,
+     "views": 42383,
      "ago": "hace 1 día",
      "official": false
     },
@@ -1149,7 +1165,7 @@
      "official": true
     }
    ],
-   "views_total": 979250,
+   "views_total": 1083064,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/JhRKWKyAEn8/maxresdefault.jpg",
@@ -1180,6 +1196,13 @@
      "credit": "Pageant Trend"
     },
     {
+     "url": "https://i.ytimg.com/vi/1BhbeTrKf6k/maxresdefault.jpg",
+     "alt": "https://i.ytimg.com/vi/1BhbeTrKf6k/hqdefault.jpg",
+     "page": "https://www.youtube.com/watch?v=1BhbeTrKf6k",
+     "via": "YouTube (miniatura)",
+     "credit": "CharmViet"
+    },
+    {
      "url": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=61573284830364",
      "page": "https://www.facebook.com/groups/1730407624045966/posts/2324865661266823/",
      "via": "Bing Imágenes",
@@ -1206,7 +1229,7 @@
     "comments": 0,
     "shares": 0
    },
-   "score": 60
+   "score": 66
   },
   {
    "key": "t:me:Tour / visita:2026-12-15",
@@ -1310,7 +1333,7 @@
    "social_urls": [],
    "image_query": "Miss Earth 2026 tour",
    "extra_images": [],
-   "extra_at": "2026-12-18T02:32:22.381186+00:00",
+   "extra_at": "2026-12-18T02:40:22.573930+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1677,7 +1700,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Creativity And Runway Talent",
    "extra_images": [],
-   "extra_at": "2026-12-18T02:32:22.381186+00:00",
+   "extra_at": "2026-12-18T02:40:22.573930+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -1726,12 +1749,97 @@
      "page": "https://www.youtube.com/watch?v=wHe2iVLMds0",
      "via": "YouTube (miniatura)",
      "credit": "GrandTV"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/OJ_C_202501572_of_2025_-_DA_Danish.pdf/page1-960px-OJ_C_202501572_of_2025_-_DA_Danish.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:OJ_C_202501572_of_2025_-_DA_Danish.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Publications Office of the European Union"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/OJ_C_202501572_of_2025_-_FI_Finnish.pdf/page1-960px-OJ_C_202501572_of_2025_-_FI_Finnish.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:OJ_C_202501572_of_2025_-_FI_Finnish.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Publications Office of the European Union"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/OJ_C_202501572_of_2025_-_LT_Lithuanian.pdf/page1-960px-OJ_C_202501572_of_2025_-_LT_Lithuanian.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:OJ_C_202501572_of_2025_-_LT_Lithuanian.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Publications Office of the European Union"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/OJ_C_202501572_of_2025_-_PT_Portuguese.pdf/page1-960px-OJ_C_202501572_of_2025_-_PT_Portuguese.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:OJ_C_202501572_of_2025_-_PT_Portuguese.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Publications Office of the European Union"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/State_Dinner_in_Honor_of_Prime_Minister_Pierre_Elliott_Trudeau_of_Canada%2C_2-21-77_-_DPLA_-_03699bc1049fbe5171d236ff4967de87.pdf/page1-960px-State_Dinner_in_Honor_of_Prime_Minister_Pierre_Elliott_Trudeau_of_Canada%2C_2-21-77_-_DPLA_-_03699bc1049fbe5171d236ff4967de87.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:State_Dinner_in_Honor_of_Prime_Minister_Pierre_Elliott_Trudeau_of_Canada,_2-21-77_-_DPLA_-_03699bc1049fbe5171d236ff4967de87.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1977-1981 : Carter). Office of the First Lady. Press Office. 1977-198"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/WHSF-_Returned%2C_46-23_-_DPLA_-_d8bb49d2322af1ea25452f17df522f63.pdf/page1-960px-WHSF-_Returned%2C_46-23_-_DPLA_-_d8bb49d2322af1ea25452f17df522f63.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_46-23_-_DPLA_-_d8bb49d2322af1ea25452f17df522f63.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
     }
    ],
    "social_urls": [],
    "image_query": "Miss Grand International 2026 Live Show Transitions",
-   "extra_images": [],
-   "extra_at": "2026-12-18T02:32:22.381186+00:00",
+   "extra_images": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/OJ_C_202501572_of_2025_-_DA_Danish.pdf/page1-960px-OJ_C_202501572_of_2025_-_DA_Danish.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:OJ_C_202501572_of_2025_-_DA_Danish.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Publications Office of the European Union"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/OJ_C_202501572_of_2025_-_FI_Finnish.pdf/page1-960px-OJ_C_202501572_of_2025_-_FI_Finnish.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:OJ_C_202501572_of_2025_-_FI_Finnish.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Publications Office of the European Union"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/OJ_C_202501572_of_2025_-_LT_Lithuanian.pdf/page1-960px-OJ_C_202501572_of_2025_-_LT_Lithuanian.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:OJ_C_202501572_of_2025_-_LT_Lithuanian.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Publications Office of the European Union"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/OJ_C_202501572_of_2025_-_PT_Portuguese.pdf/page1-960px-OJ_C_202501572_of_2025_-_PT_Portuguese.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:OJ_C_202501572_of_2025_-_PT_Portuguese.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Publications Office of the European Union"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/State_Dinner_in_Honor_of_Prime_Minister_Pierre_Elliott_Trudeau_of_Canada%2C_2-21-77_-_DPLA_-_03699bc1049fbe5171d236ff4967de87.pdf/page1-960px-State_Dinner_in_Honor_of_Prime_Minister_Pierre_Elliott_Trudeau_of_Canada%2C_2-21-77_-_DPLA_-_03699bc1049fbe5171d236ff4967de87.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:State_Dinner_in_Honor_of_Prime_Minister_Pierre_Elliott_Trudeau_of_Canada,_2-21-77_-_DPLA_-_03699bc1049fbe5171d236ff4967de87.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "President (1977-1981 : Carter). Office of the First Lady. Press Office. 1977-198"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/WHSF-_Returned%2C_46-23_-_DPLA_-_d8bb49d2322af1ea25452f17df522f63.pdf/page1-960px-WHSF-_Returned%2C_46-23_-_DPLA_-_d8bb49d2322af1ea25452f17df522f63.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:WHSF-_Returned,_46-23_-_DPLA_-_d8bb49d2322af1ea25452f17df522f63.pdf",
+     "via": "Wikimedia Commons",
+     "license": "Public domain",
+     "credit": "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)"
+    }
+   ],
+   "extra_at": "2026-12-18T02:40:22.573930+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -2070,7 +2178,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-18T02:32:22.381186+00:00",
+   "first_seen": "2026-12-18T02:40:22.573930+00:00",
    "start": "2026-12-16T19:00:00+08:00",
    "last_activity": "2026-12-16T19:00:00+08:00",
    "item_ids": [
@@ -2405,7 +2513,7 @@
      "vid": "FYwucqAZQJ0",
      "title": "Official Soundtrack | WALK INTO THE LIGHT (MARCH ON QUEEN) — SWIMSUIT COMPETITION | MGI ALL STARS",
      "channel": "GrandTV",
-     "views": 4895,
+     "views": 4902,
      "likes": 119,
      "published": "2026-12-16T09:16:50+00:00",
      "official": true
@@ -2414,13 +2522,13 @@
      "vid": "gE_BRHpm6NM",
      "title": "Official Soundtrack | WALK INTO THE LIGHT (MARCH ON QUEEN) — BATTLE VERSION | MGI ALL STARS",
      "channel": "GrandTV",
-     "views": 1503,
+     "views": 1504,
      "likes": 40,
      "published": "2026-12-16T09:48:34+00:00",
      "official": true
     }
    ],
-   "views_total": 6398,
+   "views_total": 6406,
    "images": [
     {
      "url": "https://i.ytimg.com/vi/gE_BRHpm6NM/maxresdefault.jpg",
@@ -3468,7 +3576,7 @@
    "social_urls": [],
    "image_query": "Miss Grand International 2026 Opening Show",
    "extra_images": [],
-   "extra_at": "2026-12-18T02:32:22.381186+00:00",
+   "extra_at": "2026-12-18T02:40:22.573930+00:00",
    "social": [],
    "social_totals": {
     "views": 0,
@@ -3624,7 +3732,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-18T02:32:22.381186+00:00",
+   "first_seen": "2026-12-18T02:40:22.573930+00:00",
    "start": "2026-12-09T18:00:00+08:00",
    "last_activity": "2026-12-09T18:00:00+08:00",
    "item_ids": [],
@@ -3673,7 +3781,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-18T02:32:22.381186+00:00",
+   "first_seen": "2026-12-18T02:40:22.573930+00:00",
    "start": "2026-12-07T09:00:00+08:00",
    "last_activity": "2026-12-07T09:00:00+08:00",
    "item_ids": [],
@@ -3904,7 +4012,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-18T02:32:22.381186+00:00",
+   "first_seen": "2026-12-18T02:40:22.573930+00:00",
    "start": "2026-11-25T18:00:00+09:00",
    "last_activity": "2026-11-25T18:00:00+09:00",
    "item_ids": [
@@ -3967,7 +4075,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 FINAL (Final Gala) — hora por confirmar",
    "extra_images": [],
-   "extra_at": "2026-12-18T02:32:22.381186+00:00",
+   "extra_at": "2026-12-18T02:40:22.573930+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -3987,7 +4095,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-18T02:32:22.381186+00:00",
+   "first_seen": "2026-12-18T02:40:22.573930+00:00",
    "start": "2026-11-24T20:00:00-04:00",
    "last_activity": "2026-11-24T20:00:00-04:00",
    "item_ids": [
@@ -4165,7 +4273,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-18T02:32:22.381186+00:00",
+   "first_seen": "2026-12-18T02:40:22.573930+00:00",
    "start": "2026-11-22T20:00:00-04:00",
    "last_activity": "2026-11-22T20:00:00-04:00",
    "item_ids": [],
@@ -4178,7 +4286,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Competencia Preliminar",
    "extra_images": [],
-   "extra_at": "2026-12-18T02:32:22.381186+00:00",
+   "extra_at": "2026-12-18T02:40:22.573930+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4198,7 +4306,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-18T02:32:22.381186+00:00",
+   "first_seen": "2026-12-18T02:40:22.573930+00:00",
    "start": "2026-11-21T20:00:00-04:00",
    "last_activity": "2026-11-21T20:00:00-04:00",
    "item_ids": [
@@ -4435,7 +4543,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-18T02:32:22.381186+00:00",
+   "first_seen": "2026-12-18T02:40:22.573930+00:00",
    "start": "2026-11-13T12:00:00+09:00",
    "last_activity": "2026-11-13T12:00:00+09:00",
    "item_ids": [],
@@ -4448,7 +4556,7 @@
    "social_urls": [],
    "image_query": "Miss International 2026 Ceremonia de apertura",
    "extra_images": [],
-   "extra_at": "2026-12-18T02:32:22.381186+00:00",
+   "extra_at": "2026-12-18T02:40:22.573930+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
@@ -4468,7 +4576,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-18T02:32:22.381186+00:00",
+   "first_seen": "2026-12-18T02:40:22.573930+00:00",
    "start": "2026-11-11T09:00:00-04:00",
    "last_activity": "2026-11-11T09:00:00-04:00",
    "item_ids": [],
@@ -4517,7 +4625,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-18T02:32:22.381186+00:00",
+   "first_seen": "2026-12-18T02:40:22.573930+00:00",
    "start": "2026-11-11T12:00:00+09:00",
    "last_activity": "2026-11-11T12:00:00+09:00",
    "item_ids": [],
@@ -4748,7 +4856,7 @@
    "labels": [],
    "desc": null,
    "refs": [],
-   "first_seen": "2026-12-18T02:32:22.381186+00:00",
+   "first_seen": "2026-12-18T02:40:22.573930+00:00",
    "start": "2026-11-08T12:00:00-04:00",
    "last_activity": "2026-11-08T12:00:00-04:00",
    "item_ids": [],
@@ -4761,7 +4869,7 @@
    "social_urls": [],
    "image_query": "Miss Universe 2026 Llegada de candidatas",
    "extra_images": [],
-   "extra_at": "2026-12-18T02:32:22.381186+00:00",
+   "extra_at": "2026-12-18T02:40:22.573930+00:00",
    "upcoming": false,
    "social": [],
    "social_totals": {
