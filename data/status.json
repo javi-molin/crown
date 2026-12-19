@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T15:29:47.442080+00:00",
+ "run_at": "2026-12-19T15:37:47.563242+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -172,20 +172,20 @@
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 19,
-   "error": null
-  },
-  {
-   "source": "YouTube búsqueda · Miss Earth 2026",
-   "ok": true,
    "items": 20,
    "error": null
   },
   {
-   "source": "YouTube búsqueda · Miss Universe 2026 national costume",
+   "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": false,
    "items": 0,
    "error": "sin ytInitialData"
+  },
+  {
+   "source": "YouTube búsqueda · Miss Universe 2026 national costume",
+   "ok": true,
+   "items": 20,
+   "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026 preliminary",
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 9,
+   "items": 15,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1516,
+ "new_items": 1513,
  "total_items": 900
 }
