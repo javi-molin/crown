@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T10:17:33.180477+00:00",
+ "run_at": "2026-12-19T10:25:32.901255+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -178,7 +178,7 @@
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 20,
+   "items": 19,
    "error": null
   },
   {
@@ -304,14 +304,8 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 18,
+   "items": 12,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
-  },
-  {
-   "source": "Instagram · hashtags oficiales (#missuniverse2026, #missuniverse…)",
-   "ok": true,
-   "items": 0,
-   "error": "#missuniverse2026: 400 {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this "
   },
   {
    "source": "Instagram · posts encontrados por búsqueda web",
@@ -398,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1495,
+ "new_items": 1498,
  "total_items": 900
 }
