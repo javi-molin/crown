@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T10:49:33.238216+00:00",
+ "run_at": "2026-12-19T10:57:32.676840+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -178,7 +178,7 @@
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 13,
+   "items": 14,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -347,13 +347,13 @@
    "source": "Fotos oficiales Miss Universe · galería de candidatas (El Nuevo Día, crédito Organización Miss Universe)",
    "ok": true,
    "items": 108,
-   "error": "108 fotos leídas en la galería"
+   "error": "en caché; se vuelve a leer cada 6 h"
   },
   {
    "source": "Instagram · retratos oficiales por candidata",
    "ok": true,
-   "items": 101,
-   "error": "sin país reconocido: Iraq, Macau, Poland, Romania, Saint-Martin, Uzbekistan "
+   "items": 100,
+   "error": "sin país reconocido: Iraq, Macau, Poland, Reunion Island, Romania, Saint-Martin, Uzbekistan "
   },
   {
    "source": "Instagram · fotos y looks por candidata (filtradas)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1494,
+ "new_items": 1492,
  "total_items": 900
 }
