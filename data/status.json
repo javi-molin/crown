@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-20T04:42:43.856293+00:00",
+ "run_at": "2026-12-20T04:50:43.621839+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -39,9 +39,9 @@
   },
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
-   "ok": true,
-   "items": 96,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · \"Dominga López\" Miss Universo",
@@ -70,7 +70,7 @@
   {
    "source": "Google News · \"Miss Internacional 2026\"",
    "ok": true,
-   "items": 76,
+   "items": 77,
    "error": null
   },
   {
@@ -117,9 +117,9 @@
   },
   {
    "source": "YouTube oficial search:Miss Universe official|miss universe",
-   "ok": true,
-   "items": 15,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube oficial search:Miss International Beauty Pageant|miss international",
@@ -141,9 +141,9 @@
   },
   {
    "source": "YouTube oficial search:GrandTV Miss Grand International|grand",
-   "ok": true,
-   "items": 15,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube oficial search:Miss Supranational|supranational",
@@ -153,9 +153,9 @@
   },
   {
    "source": "YouTube oficial search:Telemundo Miss Universo|telemundo",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "error": null
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026",
@@ -268,7 +268,7 @@
   {
    "source": "Artículos (imágenes y posts incrustados)",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 23,
+   "items": 12,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -327,9 +327,9 @@
   },
   {
    "source": "Galería · Bing por candidata (27/711 celdas)",
-   "ok": true,
-   "items": 7,
-   "error": null
+   "ok": false,
+   "items": 4,
+   "error": "Bing no entrega resultados de imágenes por candidata a los servidores de GitHub; se usan prensa, YouTube e Instagram"
   },
   {
    "source": "Galería · biblioteca oficial missuniverse.com",
@@ -346,8 +346,8 @@
   {
    "source": "Fotos oficiales Miss Universe · galería de candidatas (El Nuevo Día, crédito Organización Miss Universe)",
    "ok": true,
-   "items": 108,
-   "error": "en caché; se vuelve a leer cada 6 h"
+   "items": 109,
+   "error": "109 fotos leídas en la galería"
   },
   {
    "source": "Instagram · retratos oficiales por candidata",
@@ -370,7 +370,7 @@
   {
    "source": "Retratos oficiales (fondo neutro claro, verificados por color)",
    "ok": true,
-   "items": 108,
+   "items": 109,
    "error": null
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1454,
+ "new_items": 1371,
  "total_items": 900
 }
