@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-20T08:50:56.626535+00:00",
+ "run_at": "2026-12-20T08:58:56.730741+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -27,9 +27,9 @@
   },
   {
    "source": "Google News · Miss Universo looks traje típico",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 86,
+   "error": null
   },
   {
    "source": "Google News · Miss Universe national costume gown",
@@ -40,7 +40,7 @@
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
    "ok": true,
-   "items": 96,
+   "items": 99,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "source": "Google News · \"Miss Supranational\" 2027",
    "ok": true,
-   "items": 44,
+   "items": 45,
    "error": null
   },
   {
@@ -195,9 +195,9 @@
   },
   {
    "source": "Bing Noticias · Miss Universe 2026 · es-CL",
-   "ok": false,
-   "items": 0,
-   "error": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "items": 12,
+   "error": null
   },
   {
    "source": "Bing Noticias · Miss Universe 2026 · en-US",
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 22,
+   "items": 20,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1415,
+ "new_items": 1517,
  "total_items": 900
 }
