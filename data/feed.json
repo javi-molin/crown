@@ -1,8 +1,24 @@
 {
- "updated": "2026-12-20T22:43:37.508309+00:00",
+ "updated": "2026-12-20T22:51:37.422689+00:00",
  "new_this_run": 1524,
  "count": 900,
  "items": [
+  {
+   "id": "21c61cd2c0dec8",
+   "type": "news",
+   "title": "Este certamen de belleza internacional hizo desfilar sin maquillaje a las candidatas",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObVBkXy0tcE9tTHgxU3NwUTNRVklkNG9kNmxWcUJYVFBmNk53VDc1cVZaSjBHMGJxLWNyalFHdGpqOHlJdTMwY19Tb0Y1dkg0dlgyVi1lUl9qZ2h0MUhMX1c0am5ZN0RnNjZNNE11UGpINThsU2RMcEhVWXBmTlItUTkwUTU2akkzcjdmT0kzRTdlSFhNaF9VRXlSaUZjNlVoUWY5cUZIeGFzN1ZHNGRIV2ZETEZmVVdhaE52a0J3?oc=5",
+   "source": "MDZ Online",
+   "published": "2026-12-20T22:49:35+00:00",
+   "lang": "es",
+   "contests": [],
+   "tags": [
+    "looks"
+   ],
+   "query": "certamen de belleza",
+   "who": [],
+   "first_seen": "2026-12-20T22:51:37.422689+00:00"
+  },
   {
    "id": "c891a1cca61b06",
    "type": "news",
@@ -228,6 +244,23 @@
    "query": "beauty pageant",
    "who": [],
    "first_seen": "2026-12-20T16:27:25.192356+00:00"
+  },
+  {
+   "id": "2043683abee049",
+   "type": "news",
+   "title": "Miss Universe 2026 and Raúl Rocha humiliated on YouTube",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNODVVWDRqelhDSGIydXZFZjY1Y2J5bmV3ajkySVpVa3BjVm9nWWR1THVpRFpwZVFlSTdUT0lCMGVqYnAzWjNxckpVdGFkblM4V2pTLVpiUmpfQ1ZSelhjczk2em1odTl5OF83M2VJbFpiY2RDYVZNQ2lfVEphVVllbUJZQTYwT1hveDExN2tyLUt1NXZSSlFlbWRveUxkNTRxaUx3?oc=5",
+   "source": "Entrevue.fr",
+   "published": "2026-12-20T09:43:47+00:00",
+   "lang": "en",
+   "contests": [
+    "mgi",
+    "mu"
+   ],
+   "tags": [],
+   "query": "\"Miss Grand International\" 2026",
+   "who": [],
+   "first_seen": "2026-12-20T22:51:37.422689+00:00"
   },
   {
    "id": "74ecbe137f40a1",
@@ -6585,7 +6618,23 @@
    ],
    "tags": [],
    "query": "\"Miss Earth 2026\"",
-   "who": [],
+   "who": [
+    {
+     "contest": "me",
+     "country": "Australia",
+     "name": "Helena Ristevski"
+    },
+    {
+     "contest": "me",
+     "country": "Chile",
+     "name": "María Paz Berríos"
+    },
+    {
+     "contest": "me",
+     "country": "Ukraine",
+     "name": "Sofia Orel"
+    }
+   ],
    "first_seen": "2026-12-20T21:07:25.006431+00:00"
   },
   {
@@ -7301,7 +7350,13 @@
    ],
    "tags": [],
    "query": "Miss Earth Philippines December",
-   "who": [],
+   "who": [
+    {
+     "contest": "me",
+     "country": "Philippines",
+     "name": "Rina Delos Santos"
+    }
+   ],
    "first_seen": "2026-12-20T13:39:10.795412+00:00"
   },
   {
@@ -18171,43 +18226,6 @@
    "query": "\"Miss Grand International\" 2026",
    "who": [],
    "first_seen": "2026-12-13T11:08:40.689810+00:00"
-  },
-  {
-   "id": "14dcfead0d4735",
-   "type": "news",
-   "title": "Una concursante de Miss Universo sin dientes ni pelo desata la polémica.",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qUWJWTkZVUUFyYWVDODR5Sk5BNXQzQm1sakQzVTFtOUgwaEVMaEFvd1BwWFU5bHNodF9oc09yRmVpLXdLUXpzS3BVVVhVNFBZWVpJNjgwUlc5MDVCMEVNZC1qcE1hVlRqaE0tc2lsU1F2eG01?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-13T08:34:14+00:00",
-   "lang": "es",
-   "contests": [
-    "mu"
-   ],
-   "tags": [
-    "polemica"
-   ],
-   "query": "Miss Universo polémica",
-   "who": [],
-   "first_seen": "2026-12-13T11:48:40.773658+00:00"
-  },
-  {
-   "id": "a1f810eead65fb",
-   "type": "news",
-   "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-   "summary": "Naomi Whitehead of Greenville, Pennsylvania, who is 116 years old, has been confirmed the world's oldest person by LongeviQuest, a global research and database group that verifies ages. Whitehead is ...",
-   "link": "https://www.tpr.org/news/2026-12-13/a-116-year-old-pennsylvania-woman-has-been-named-the-worlds-oldest-person",
-   "direct": true,
-   "source": "Texas Public Radio",
-   "published": "2026-12-13T08:32:00+00:00",
-   "lang": "en",
-   "contests": [
-    "me"
-   ],
-   "tags": [],
-   "thumb": "http://www.bing.com/th?id=ONUT.gdIr82nEdLQML2CI4AuLoQ&pid=News",
-   "query": "Miss Earth 2026",
-   "who": [],
-   "first_seen": "2026-12-13T17:00:50.429975+00:00"
   }
  ]
 }
