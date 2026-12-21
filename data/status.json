@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-21T17:16:22.301297+00:00",
+ "run_at": "2026-12-21T17:24:22.740968+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -27,9 +27,9 @@
   },
   {
    "source": "Google News · Miss Universo looks traje típico",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 82,
+   "error": null
   },
   {
    "source": "Google News · Miss Universe national costume gown",
@@ -39,9 +39,9 @@
   },
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · \"Dominga López\" Miss Universo",
@@ -70,7 +70,7 @@
   {
    "source": "Google News · \"Miss Internacional 2026\"",
    "ok": true,
-   "items": 73,
+   "items": 74,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 22,
+   "items": 2,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -341,7 +341,7 @@
    "source": "Galería · missuniverseorg.com (oficial)",
    "ok": true,
    "items": 1,
-   "error": "9 imágenes encontradas en 4 páginas"
+   "error": "17 imágenes encontradas en 5 páginas"
   },
   {
    "source": "Fotos oficiales Miss Universe · galería de candidatas (El Nuevo Día, crédito Organización Miss Universe)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1361,
+ "new_items": 1538,
  "total_items": 900
 }
