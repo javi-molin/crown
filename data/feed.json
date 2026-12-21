@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T21:40:35.018729+00:00",
- "new_this_run": 1479,
+ "updated": "2026-12-21T21:48:34.963083+00:00",
+ "new_this_run": 1519,
  "count": 900,
  "items": [
   {
@@ -256,6 +256,20 @@
    "query": "beauty pageant",
    "who": [],
    "first_seen": "2026-12-21T16:28:23.038791+00:00"
+  },
+  {
+   "id": "76a0eb702dd3c9",
+   "type": "news",
+   "title": "Kenora performs well in national beauty contest",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT2hHb2pLNUVJaUlaMWhzSEcxTm5PVnpxSlVwV3FqVU16b3VLLTFmTDVVcXlkckJXMU1qRmZDZEZCdnRqSkZheHJvVzFNRUZiR0NGa3BubmpQLUN6a1VVU1FPSHRoWE9VZHc2SnRja3lzbkFsYzBma1FNbG1kS0xYWDFjQQ?oc=5",
+   "source": "Your Sunset Country",
+   "published": "2026-12-21T16:25:39+00:00",
+   "lang": "en",
+   "contests": [],
+   "tags": [],
+   "query": "beauty pageant",
+   "who": [],
+   "first_seen": "2026-12-21T21:48:34.963083+00:00"
   },
   {
    "id": "238ea1a03caaac",
@@ -9909,7 +9923,28 @@
     "resultados"
    ],
    "query": "\"Miss Earth 2026\"",
-   "who": [],
+   "who": [
+    {
+     "contest": "me",
+     "country": "Australia",
+     "name": "Helena Ristevski"
+    },
+    {
+     "contest": "me",
+     "country": "Chile",
+     "name": "María Paz Berríos"
+    },
+    {
+     "contest": "me",
+     "country": "Philippines",
+     "name": "Rina Delos Santos"
+    },
+    {
+     "contest": "me",
+     "country": "Ukraine",
+     "name": "Sofia Orel"
+    }
+   ],
    "first_seen": "2026-12-16T17:43:17.145975+00:00"
   },
   {
@@ -18210,26 +18245,6 @@
    "query": "\"Miss Earth 2026\"",
    "who": [],
    "first_seen": "2026-12-14T15:25:33.378255+00:00"
-  },
-  {
-   "id": "36aa0ac1e36ab1",
-   "type": "news",
-   "title": "15 Jane Austen adaptations you can't miss — and 7 to avoid at all costs",
-   "summary": "It is a truth universally acknowledged that any adaptation of a Jane Austen novel will cause that one dreaded word: discourse. The latest adaptation to be thrown to the internet wolves is Netflix's ...",
-   "link": "https://www.aol.com/articles/15-jane-austen-adaptations-cant-184249000.html",
-   "direct": true,
-   "source": "AOL",
-   "published": "2026-12-14T10:42:00+00:00",
-   "lang": "en",
-   "contests": [
-    "me",
-    "mi"
-   ],
-   "tags": [],
-   "thumb": "http://www.bing.com/th?id=ONUT.MqKM6RQfhLHLiO9ttywpzg&pid=News",
-   "query": "Miss Earth 2026",
-   "who": [],
-   "first_seen": "2026-12-14T19:57:44.810174+00:00"
   }
  ]
 }
