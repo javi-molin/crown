@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-21T05:55:53.733162+00:00",
+ "run_at": "2026-12-21T06:03:53.528803+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -21,9 +21,9 @@
   },
   {
    "source": "Google News · Miss Universe controversy",
-   "ok": true,
-   "items": 100,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · Miss Universo looks traje típico",
@@ -123,9 +123,9 @@
   },
   {
    "source": "YouTube oficial search:Miss International Beauty Pageant|miss international",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 15,
+   "error": null
   },
   {
    "source": "YouTube oficial search:Miss Earth official|miss earth",
@@ -135,15 +135,15 @@
   },
   {
    "source": "YouTube oficial @MissWorld",
-   "ok": true,
-   "items": 15,
-   "error": null
-  },
-  {
-   "source": "YouTube oficial search:GrandTV Miss Grand International|grand",
    "ok": false,
    "items": 0,
    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "YouTube oficial search:GrandTV Miss Grand International|grand",
+   "ok": true,
+   "items": 15,
+   "error": null
   },
   {
    "source": "YouTube oficial search:Miss Supranational|supranational",
@@ -153,9 +153,9 @@
   },
   {
    "source": "YouTube oficial search:Telemundo Miss Universo|telemundo",
-   "ok": false,
+   "ok": true,
    "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1422,
+ "new_items": 1336,
  "total_items": 900
 }
