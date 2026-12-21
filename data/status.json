@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-21T04:19:53.668053+00:00",
+ "run_at": "2026-12-21T04:27:53.481398+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -27,9 +27,9 @@
   },
   {
    "source": "Google News · Miss Universo looks traje típico",
-   "ok": true,
-   "items": 85,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · Miss Universe national costume gown",
@@ -129,15 +129,15 @@
   },
   {
    "source": "YouTube oficial search:Miss Earth official|miss earth",
-   "ok": true,
-   "items": 15,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube oficial @MissWorld",
-   "ok": true,
-   "items": 15,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube oficial search:GrandTV Miss Grand International|grand",
@@ -147,15 +147,15 @@
   },
   {
    "source": "YouTube oficial search:Miss Supranational|supranational",
-   "ok": true,
-   "items": 15,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube oficial search:Telemundo Miss Universo|telemundo",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "error": null
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026",
@@ -308,12 +308,6 @@
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
-   "source": "Instagram · hashtags oficiales (#missuniverse2026, #missuniverse…)",
-   "ok": true,
-   "items": 0,
-   "error": "#missuniverse2026: 400 {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this "
-  },
-  {
    "source": "Instagram · posts encontrados por búsqueda web",
    "ok": true,
    "items": 0,
@@ -398,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1500,
+ "new_items": 1389,
  "total_items": 900
 }
