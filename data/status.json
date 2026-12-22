@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-22T09:33:06.050242+00:00",
+ "run_at": "2026-12-22T09:41:05.409012+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -183,9 +183,9 @@
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026 national costume",
-   "ok": false,
-   "items": 0,
-   "error": "sin ytInitialData"
+   "ok": true,
+   "items": 20,
+   "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026 preliminary",
@@ -358,14 +358,14 @@
   {
    "source": "Instagram · fotos y looks por candidata (filtradas)",
    "ok": true,
-   "items": 1120,
+   "items": 1121,
    "error": "55 candidatas · descartadas: 571 fuera de fecha, 45 no habla de ella ni del concurso, 0 hashtag / no oficial, 40 promoción / votación / afiche"
   },
   {
    "source": "Espejo de imágenes (copias propias para mostrar y descargar)",
    "ok": true,
-   "items": 0,
-   "error": "5346 imágenes en el espejo"
+   "items": 1,
+   "error": "5347 imágenes en el espejo"
   },
   {
    "source": "Retratos oficiales (fondo neutro claro, verificados por color)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1518,
+ "new_items": 1520,
  "total_items": 900
 }
