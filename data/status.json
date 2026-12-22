@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-22T01:16:34.475420+00:00",
+ "run_at": "2026-12-22T01:24:35.034606+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -70,7 +70,7 @@
   {
    "source": "Google News · \"Miss Internacional 2026\"",
    "ok": true,
-   "items": 73,
+   "items": 71,
    "error": null
   },
   {
@@ -105,9 +105,9 @@
   },
   {
    "source": "Google News · certamen de belleza",
-   "ok": true,
-   "items": 100,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · beauty pageant",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1518,
+ "new_items": 1481,
  "total_items": 900
 }
