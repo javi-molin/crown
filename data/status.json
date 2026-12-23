@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-23T03:41:55.016248+00:00",
+ "run_at": "2026-12-23T03:49:54.439018+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -184,7 +184,7 @@
   {
    "source": "YouTube búsqueda · Miss Universe 2026 national costume",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null
   },
   {
@@ -231,15 +231,15 @@
   },
   {
    "source": "Wikipedia · Miss_Universe_2026",
-   "ok": true,
-   "items": 154,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_International_2026",
-   "ok": true,
-   "items": 109,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_Earth_2026",
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 14,
+   "items": 16,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -326,7 +326,7 @@
    "error": "0 menciones revisadas en esta vuelta; 90 organizaciones nacionales"
   },
   {
-   "source": "Galería · Bing por candidata (27/834 celdas)",
+   "source": "Galería · Bing por candidata (27/686 celdas)",
    "ok": false,
    "items": 4,
    "error": "Bing no entrega resultados de imágenes por candidata a los servidores de GitHub; se usan prensa, YouTube e Instagram"
@@ -352,14 +352,14 @@
   {
    "source": "Instagram · retratos oficiales por candidata",
    "ok": true,
-   "items": 107,
-   "error": null
+   "items": 101,
+   "error": "sin país reconocido: Iraq, Macau, Poland, Romania, Saint-Martin, Uzbekistan "
   },
   {
    "source": "Instagram · fotos y looks por candidata (filtradas)",
    "ok": true,
-   "items": 1206,
-   "error": "94 candidatas · descartadas: 562 fuera de fecha, 46 no habla de ella ni del concurso, 0 hashtag / no oficial, 40 promoción / votación / afiche"
+   "items": 1120,
+   "error": "55 candidatas · descartadas: 561 fuera de fecha, 46 no habla de ella ni del concurso, 0 hashtag / no oficial, 40 promoción / votación / afiche"
   },
   {
    "source": "Espejo de imágenes (copias propias para mostrar y descargar)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1537,
+ "new_items": 1539,
  "total_items": 900
 }
