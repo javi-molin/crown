@@ -1,16 +1,994 @@
 {
- "updated": "2026-12-24T07:59:07.152135+00:00",
- "channels": {},
- "official": [],
- "search": [
+ "updated": "2026-12-24T08:07:07.572120+00:00",
+ "channels": {
+  "mu": {
+   "handle": "search:Miss Universe official|miss universe",
+   "label": "Miss Universe (oficial)",
+   "contest": "mu",
+   "id": "UCTdxW3Si8aduSuZbzyR2jlw",
+   "title": "Miss Universe",
+   "subs": "3.81 M de suscriptores"
+  },
+  "mi": {
+   "handle": "search:Miss International Beauty Pageant|miss international",
+   "label": "Miss International (oficial)",
+   "contest": "mi",
+   "id": "UC8xpLuldChy_Ew39IV42ogg",
+   "title": "Miss International",
+   "subs": "125 k suscriptores"
+  },
+  "me": {
+   "handle": "search:Miss Earth official|miss earth",
+   "label": "Miss Earth (oficial)",
+   "contest": "me",
+   "id": "UCE1pSqpy3Avvl0z30rnEXvA",
+   "title": "MISS EARTH Official",
+   "subs": "44.1 k suscriptores"
+  },
+  "mw": {
+   "handle": "@MissWorld",
+   "label": "Miss World (oficial)",
+   "contest": "mw",
+   "id": "UCc68e8lhc1uFH5ht5DQsr8A",
+   "title": "Miss World"
+  },
+  "mgi": {
+   "handle": "search:GrandTV Miss Grand International|grand",
+   "label": "GrandTV / Miss Grand",
+   "contest": "mgi",
+   "id": "UCOuId57F0KOwFkLXCdTQSNw",
+   "title": "GrandTV",
+   "subs": "2.73 M de suscriptores"
+  },
+  "ms": {
+   "handle": "search:Miss Supranational|supranational",
+   "label": "Miss Supranational (oficial)",
+   "contest": "ms",
+   "id": "UC9ZzIkcAsxHU5vl1JoXZ5yg",
+   "title": "Miss & Mister Supranational Official",
+   "subs": "322 k suscriptores"
+  },
+  "mu_6": {
+   "handle": "search:Telemundo Miss Universo|telemundo",
+   "label": "Telemundo",
+   "contest": "mu",
+   "id": "UCqpbJDXYuoZsQxEHa6XM2CA",
+   "title": "Telemundo Entretenimiento",
+   "subs": "4.08 M de suscriptores"
+  }
+ },
+ "official": [
   {
    "vid": "ADqrSKUdIyc",
    "title": "You asked and Jennifer Barreto answers",
-   "channel": "Miss Universe",
-   "ago": "hace 6 h",
-   "views": "2,169 vistas",
-   "live": false,
+   "published": "2026-12-24T01:46:37+00:00",
+   "views_n": 2239,
+   "likes_n": 0,
    "thumb": "https://i.ytimg.com/vi/ADqrSKUdIyc/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "BVmtIsW4p_A",
+   "title": "The Continental Queens for Miss Universe 2026 are...",
+   "published": "2026-12-22T14:37:31+00:00",
+   "views_n": 11126,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/BVmtIsW4p_A/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "CumpRVSc5nU",
+   "title": "Happy Holidays to YOU, our Universe | Miss Universe",
+   "published": "2026-12-21T16:45:59+00:00",
+   "views_n": 15648,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/CumpRVSc5nU/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "LEroRSDkiyQ",
+   "title": "It’s her birthday, pa’que tú lo sepas. Feliz cumpleaños Jennifer Barreto 🪇 #missuniverse",
+   "published": "2026-12-18T01:44:23+00:00",
+   "views_n": 14308,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/LEroRSDkiyQ/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "s2n0q9ArTzA",
+   "title": "JENNIFER BARRETO CAPTURED BY THE MAGIC LENS OF FADIL | Miss Universe",
+   "published": "2026-12-11T14:35:40+00:00",
+   "views_n": 16144,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/s2n0q9ArTzA/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "MTIkxBkyHfk",
+   "title": "MISS UNIVERSE FROM FORMER YEARS JOIN THE 2026 STAGE | Miss Universe",
+   "published": "2026-12-10T18:41:54+00:00",
+   "views_n": 51882,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/MTIkxBkyHfk/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "OSchcK6LUmc",
+   "title": "Miss Universe 2026 Jennifer Barreto visits Hoy Dia in Telemundo | Miss Universe",
+   "published": "2026-12-07T17:46:24+00:00",
+   "views_n": 6992,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/OSchcK6LUmc/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "W22sJbCsUFY",
+   "title": "Jennifer Barreto's visit to Telemundo | Miss Universe",
+   "published": "2026-12-07T17:22:42+00:00",
+   "views_n": 15056,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/W22sJbCsUFY/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "E7Tj8zC5d14",
+   "title": "Jennifer Barreto visits Hoy Dia | Miss Universe",
+   "published": "2026-12-07T17:21:04+00:00",
+   "views_n": 71103,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/E7Tj8zC5d14/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "Z1Q_bu4tv9s",
+   "title": "Jennifer Barreto, Miss Universe 2026, in a New York State of Mind",
+   "published": "2026-12-07T16:58:03+00:00",
+   "views_n": 37613,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/Z1Q_bu4tv9s/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "vHbf1u445hU",
+   "title": "Top 30 Announcement Round 1: Meet the First Semi-Finalists!",
+   "published": "2026-12-07T16:54:16+00:00",
+   "views_n": 19585,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/vHbf1u445hU/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "xJ3G8XKbtJs",
+   "title": "Top 30 Announcement Round 2: Final Delegates Advance!",
+   "published": "2026-12-07T16:54:11+00:00",
+   "views_n": 22303,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/xJ3G8XKbtJs/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "9vHXojmiVKA",
+   "title": "Miss Universe 75th in NUMBERS | Miss Universe",
+   "published": "2026-12-03T19:52:37+00:00",
+   "views_n": 15022,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/9vHXojmiVKA/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "LScVbxLbZWs",
+   "title": "LIVE: Miss Universe’s Welcome Home Caravan in Puerto Rico 👑🇵🇷 (Spanish Audio)",
+   "published": "2026-12-02T21:38:02+00:00",
+   "views_n": 10610,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/LScVbxLbZWs/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "QI88joKzkNw",
+   "title": "Welcome Home, Miss Universe! 👑 LIVE Press Conference in Puerto Rico (Spanish Audio)",
+   "published": "2026-12-02T19:17:08+00:00",
+   "views_n": 22473,
+   "likes_n": 0,
+   "thumb": "https://i.ytimg.com/vi/QI88joKzkNw/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Miss Universe"
+  },
+  {
+   "vid": "X5vRHASOJIM",
+   "title": "Valentina Andreon - Miss International Peru 2026 | Road to the Crown",
+   "published": "2026-12-21T19:33:55+00:00",
+   "views_n": 418,
+   "likes_n": 6,
+   "thumb": "https://i.ytimg.com/vi/X5vRHASOJIM/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "sdWW9g752sQ",
+   "title": "Miss International Finland 2026 Embodies Poise in Every Step ✨ | The 64th Miss International 2026",
+   "published": "2026-12-19T15:42:56+00:00",
+   "views_n": 281,
+   "likes_n": 12,
+   "thumb": "https://i.ytimg.com/vi/sdWW9g752sQ/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "AeC2Bl-Z56A",
+   "title": "Miss International Welcome Dinner 2026: A Night of Elegance in Niigata! ✨ | Miss International 2026",
+   "published": "2026-12-17T17:59:44+00:00",
+   "views_n": 639,
+   "likes_n": 12,
+   "thumb": "https://i.ytimg.com/vi/AeC2Bl-Z56A/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "b-i4CpeJWno",
+   "title": "Alejandra Samira - Miss International U.S. Virgin Islands 2026 | Road to the Crown",
+   "published": "2026-12-17T17:57:25+00:00",
+   "views_n": 244,
+   "likes_n": 9,
+   "thumb": "https://i.ytimg.com/vi/b-i4CpeJWno/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "vGuBAmcwpP8",
+   "title": "The World Comes Together on One Stage 🌏✨ | Miss International 2026",
+   "published": "2026-12-16T10:00:34+00:00",
+   "views_n": 5126,
+   "likes_n": 76,
+   "thumb": "https://i.ytimg.com/vi/vGuBAmcwpP8/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "s4mSYRTNnB8",
+   "title": "A Taste of Japan’s Timeless Traditions 🍵 | Miss International 2026",
+   "published": "2026-12-13T04:00:21+00:00",
+   "views_n": 1396,
+   "likes_n": 13,
+   "thumb": "https://i.ytimg.com/vi/s4mSYRTNnB8/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "vQtmy7ffam8",
+   "title": "LIVE | Miss International 2026 Preliminary Evaluation",
+   "published": "2026-12-03T13:36:25+00:00",
+   "views_n": 4573,
+   "likes_n": 78,
+   "thumb": "https://i.ytimg.com/vi/vQtmy7ffam8/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "MHM0AWaa_M8",
+   "title": "Catalina Duque’s Farewell Comes With Special Gifts 🎁 | Miss International 2026",
+   "published": "2026-12-01T10:00:03+00:00",
+   "views_n": 8586,
+   "likes_n": 41,
+   "thumb": "https://i.ytimg.com/vi/MHM0AWaa_M8/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "UMAkC2Bf1Rs",
+   "title": "I  NATIONAL COSTUME FULL HIGHLIGHTS",
+   "published": "2026-11-30T21:04:04+00:00",
+   "views_n": 5296,
+   "likes_n": 17,
+   "thumb": "https://i.ytimg.com/vi/UMAkC2Bf1Rs/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "9rcigVd-bBQ",
+   "title": "LONG VERSION: The National Costume Show | Miss International 2026 in Yamanashi",
+   "published": "2026-11-30T21:01:50+00:00",
+   "views_n": 2359,
+   "likes_n": 21,
+   "thumb": "https://i.ytimg.com/vi/9rcigVd-bBQ/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "cnZFPrroU4k",
+   "title": "🔴 LIVE: The 64th Miss International 2026 Crowning Ceremony 👑✨🌏 | OFFICIAL CEREMONY",
+   "published": "2026-11-30T21:00:11+00:00",
+   "views_n": 17107,
+   "likes_n": 322,
+   "thumb": "https://i.ytimg.com/vi/cnZFPrroU4k/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "PMuU0GPG6fo",
+   "title": "The Most Beautiful Cultural Looks of the Night 🌎👑 | Miss International 2026",
+   "published": "2026-11-29T11:00:25+00:00",
+   "views_n": 1927,
+   "likes_n": 37,
+   "thumb": "https://i.ytimg.com/vi/PMuU0GPG6fo/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "be1tSxFsA6o",
+   "title": "The Crown Changes Hands: Catalina’s Farewell & the Crowning 👑 | Miss International 2026",
+   "published": "2026-11-29T02:00:36+00:00",
+   "views_n": 7059,
+   "likes_n": 39,
+   "thumb": "https://i.ytimg.com/vi/be1tSxFsA6o/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "OXZY9co9xRA",
+   "title": "A Celebration of Culture in Every Look ✨ | Miss International 2026",
+   "published": "2026-11-28T01:00:26+00:00",
+   "views_n": 3022,
+   "likes_n": 33,
+   "thumb": "https://i.ytimg.com/vi/OXZY9co9xRA/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "LHcbYckkIgs",
+   "title": "The 64th Miss International 2026 Crowning Ceremony 👑 | FULL SHOW",
+   "published": "2026-11-27T23:00:10+00:00",
+   "views_n": 88337,
+   "likes_n": 612,
+   "thumb": "https://i.ytimg.com/vi/LHcbYckkIgs/hqdefault.jpg",
+   "contest": "mi",
+   "channel": "Miss International"
+  },
+  {
+   "vid": "UyY_ceD0vtQ",
+   "title": "MISS EARTH 2026 CORONATION NIGHT | FULL SHOW",
+   "published": "2026-12-18T14:29:26+00:00",
+   "views_n": 8806,
+   "likes_n": 477,
+   "thumb": "https://i.ytimg.com/vi/UyY_ceD0vtQ/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "rlb4TEe3nnM",
+   "title": "MISS EARTH 2026: LOVE IN ACTION – GRAND CORONATION",
+   "published": "2026-12-16T13:59:57+00:00",
+   "views_n": 233697,
+   "likes_n": 4394,
+   "thumb": "https://i.ytimg.com/vi/rlb4TEe3nnM/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "7VjDPt85J5o",
+   "title": "MISS EARTH 2026: LOVE IN ACTION – GRAND CORONATION",
+   "published": "2026-12-16T11:43:11+00:00",
+   "views_n": 70754,
+   "likes_n": 1322,
+   "thumb": "https://i.ytimg.com/vi/7VjDPt85J5o/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "v5JUWK0BqY4",
+   "title": "MEET MISS EARTH WALES 2026 — SARANN JOHN!",
+   "published": "2026-12-14T13:30:38+00:00",
+   "views_n": 1280,
+   "likes_n": 17,
+   "thumb": "https://i.ytimg.com/vi/v5JUWK0BqY4/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "CjfEhELjKjU",
+   "title": "MEET MISS EARTH PUERTO RICO 2026 — CRISTINA MARIEL RIOS REYES!",
+   "published": "2026-12-14T13:15:22+00:00",
+   "views_n": 350,
+   "likes_n": 19,
+   "thumb": "https://i.ytimg.com/vi/CjfEhELjKjU/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "ocKRsFcSzJ4",
+   "title": "MEET MISS EARTH NICARAGUA 2026 — MARIAN SARAY RODRIGUEZ TIJERINO!",
+   "published": "2026-12-14T13:00:30+00:00",
+   "views_n": 274,
+   "likes_n": 15,
+   "thumb": "https://i.ytimg.com/vi/ocKRsFcSzJ4/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "Wypljkmoy34",
+   "title": "MEET MISS EARTH TANZANIA 2026 — CELINE EDSON!",
+   "published": "2026-12-14T13:00:19+00:00",
+   "views_n": 219,
+   "likes_n": 17,
+   "thumb": "https://i.ytimg.com/vi/Wypljkmoy34/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "QhR5QTT4bxc",
+   "title": "MEET MISS EARTH HONG KONG 2026 — ZHENLAN GE!",
+   "published": "2026-12-14T12:45:04+00:00",
+   "views_n": 94,
+   "likes_n": 6,
+   "thumb": "https://i.ytimg.com/vi/QhR5QTT4bxc/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "QarrTK_ARHY",
+   "title": "MEET MISS EARTH NORTHERN MARIANAS 2026 — MARIELLE JEON!",
+   "published": "2026-12-14T12:30:08+00:00",
+   "views_n": 105,
+   "likes_n": 10,
+   "thumb": "https://i.ytimg.com/vi/QarrTK_ARHY/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "FGMrLOOYc2E",
+   "title": "MEET MISS EARTH MOLDOVA 2026 — MARGARITA RUDCOVSCAIA!",
+   "published": "2026-12-14T12:15:38+00:00",
+   "views_n": 114,
+   "likes_n": 7,
+   "thumb": "https://i.ytimg.com/vi/FGMrLOOYc2E/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "oUbbl72SuF4",
+   "title": "MEET MISS EARTH BRAZIL 2026 — KARINE STELLA CARDOSO!",
+   "published": "2026-12-14T12:00:22+00:00",
+   "views_n": 128,
+   "likes_n": 8,
+   "thumb": "https://i.ytimg.com/vi/oUbbl72SuF4/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "JhRKWKyAEn8",
+   "title": "MISS EARTH 2026 CORONATION NIGHT TEASER",
+   "published": "2026-12-14T07:49:27+00:00",
+   "views_n": 5331,
+   "likes_n": 164,
+   "thumb": "https://i.ytimg.com/vi/JhRKWKyAEn8/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "ISfbmTq9gFg",
+   "title": "MEET MISS EARTH MONGOLIA 2026 — ZULSAR OTGONBAYAR!",
+   "published": "2026-12-13T14:00:08+00:00",
+   "views_n": 245,
+   "likes_n": 14,
+   "thumb": "https://i.ytimg.com/vi/ISfbmTq9gFg/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "94c9Kr-zWuU",
+   "title": "MEET MISS EARTH Belgium 2026 — KAYRA WOUTERS!",
+   "published": "2026-12-13T13:30:28+00:00",
+   "views_n": 127,
+   "likes_n": 7,
+   "thumb": "https://i.ytimg.com/vi/94c9Kr-zWuU/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "yxWwNB3O2OA",
+   "title": "MEET MISS EARTH KYRGYZSTAN 2026 — ARIET SANJAROVA!",
+   "published": "2026-12-13T13:00:10+00:00",
+   "views_n": 195,
+   "likes_n": 14,
+   "thumb": "https://i.ytimg.com/vi/yxWwNB3O2OA/hqdefault.jpg",
+   "contest": "me",
+   "channel": "MISS EARTH Official"
+  },
+  {
+   "vid": "VRK7Vrz7Ek4",
+   "title": "CROWN GALA 2026: MISS WORLD LIVE FROM TANZANIA \\ BEAUTY WITH PURPOSE",
+   "published": "2026-12-03T09:53:56+00:00",
+   "views_n": 5535,
+   "likes_n": 75,
+   "thumb": "https://i.ytimg.com/vi/VRK7Vrz7Ek4/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "YVvCNnxclE4",
+   "title": "Miss World 2027 - Tanzania Promo",
+   "published": "2026-10-20T14:44:20+00:00",
+   "views_n": 3498,
+   "likes_n": 67,
+   "thumb": "https://i.ytimg.com/vi/YVvCNnxclE4/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "AnDz3BU-Nrs",
+   "title": "Miss World 2026 Final – 75th Anniversary | Nha Trang, Vietnam - \"FULL SHOW\"",
+   "published": "2026-10-02T14:53:34+00:00",
+   "views_n": 235210,
+   "likes_n": 1386,
+   "thumb": "https://i.ytimg.com/vi/AnDz3BU-Nrs/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "s-f_TRoCNDM",
+   "title": "HELLO VIETNAM, HELLO WORLD - DANCES OF THE WORLD || MISS WORLD 2026",
+   "published": "2026-09-02T15:14:52+00:00",
+   "views_n": 822633,
+   "likes_n": 4412,
+   "thumb": "https://i.ytimg.com/vi/s-f_TRoCNDM/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "5n-1GokdjIs",
+   "title": "GUINEA BISSAU - Hernania NANTOTE - Contestant Introduction (73rd Miss World)",
+   "published": "2026-08-30T15:13:06+00:00",
+   "views_n": 11899,
+   "likes_n": 21,
+   "thumb": "https://i.ytimg.com/vi/5n-1GokdjIs/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "9epNNQL3I6k",
+   "title": "ZAMBIA - Dr Adah MUSHIBI - Contestants Introductions (73rd Miss World)",
+   "published": "2026-08-30T15:11:33+00:00",
+   "views_n": 4669,
+   "likes_n": 254,
+   "thumb": "https://i.ytimg.com/vi/9epNNQL3I6k/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "3uwlh5MPXoE",
+   "title": "SRI LANKA - Prathibha LIYANAARACHCHI - Contestant Introduction (73rd Miss World)",
+   "published": "2026-08-30T15:11:29+00:00",
+   "views_n": 57178,
+   "likes_n": 3089,
+   "thumb": "https://i.ytimg.com/vi/3uwlh5MPXoE/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "7hrRcWt2XR8",
+   "title": "UGANDA - Trivia Elle MUHOZA - Contestant Introdcution (73rd Miss World)",
+   "published": "2026-08-30T15:10:35+00:00",
+   "views_n": 2565,
+   "likes_n": 129,
+   "thumb": "https://i.ytimg.com/vi/7hrRcWt2XR8/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "hlIoFfc8lw8",
+   "title": "TANZANIA - Latricia Ian SAWE - Contestant Introduction (73rd Miss World)",
+   "published": "2026-08-30T15:09:31+00:00",
+   "views_n": 1529,
+   "likes_n": 26,
+   "thumb": "https://i.ytimg.com/vi/hlIoFfc8lw8/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "Mr82yrVvLZw",
+   "title": "SERBIA - Simona MANOJLOVIĆ - Contestant Introductions (73rd Miss World)",
+   "published": "2026-08-30T15:07:17+00:00",
+   "views_n": 1746,
+   "likes_n": 21,
+   "thumb": "https://i.ytimg.com/vi/Mr82yrVvLZw/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "1Jg3rpp8QVs",
+   "title": "SOUTH SUDAN - Nyandeng Kerubino Kuanyin BOL - Contestant Introduction (73rd Miss World)",
+   "published": "2026-08-30T15:06:15+00:00",
+   "views_n": 1725,
+   "likes_n": 31,
+   "thumb": "https://i.ytimg.com/vi/1Jg3rpp8QVs/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "eTf65CHeXHg",
+   "title": "SOUTH AFRICA - Romanda HOMBIR - Contestant Introduction (73rd Miss World)",
+   "published": "2026-08-30T15:00:28+00:00",
+   "views_n": 4541,
+   "likes_n": 134,
+   "thumb": "https://i.ytimg.com/vi/eTf65CHeXHg/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "3e5-LyG_Gpw",
+   "title": "SCOTLAND - Eilidh MACDONALD - Contestant Introduction (73rd Miss World)",
+   "published": "2026-08-30T14:58:57+00:00",
+   "views_n": 4402,
+   "likes_n": 18,
+   "thumb": "https://i.ytimg.com/vi/3e5-LyG_Gpw/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "51OCvsZIn0E",
+   "title": "SINGAPORE - Aishwarya Nicole TAN - Contestant Introduction (73rd Miss World)",
+   "published": "2026-08-30T14:56:20+00:00",
+   "views_n": 4838,
+   "likes_n": 43,
+   "thumb": "https://i.ytimg.com/vi/51OCvsZIn0E/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "DX2nuNXD_Es",
+   "title": "SIERRA LEONE - Maryam Lorba KONNEH - Contestant Introduction (73rd Miss World)",
+   "published": "2026-08-30T14:53:19+00:00",
+   "views_n": 1135,
+   "likes_n": 36,
+   "thumb": "https://i.ytimg.com/vi/DX2nuNXD_Es/hqdefault.jpg",
+   "contest": "mw",
+   "channel": "Miss World"
+  },
+  {
+   "vid": "rl0gB5br5Q8",
+   "title": "Happy Holidays from MGI ALL STARS! 🎄✨ | Top 10 Evening Gown Christmas Special",
+   "published": "2026-12-24T07:48:15+00:00",
+   "views_n": 103,
+   "likes_n": 13,
+   "thumb": "https://i.ytimg.com/vi/rl0gB5br5Q8/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "Ojbrgmev1JQ",
+   "title": "𝐖𝐇𝐄𝐍 𝐒𝐓𝐀𝐑𝐒 𝐔𝐍𝐈𝐓𝐄, 𝐓𝐇𝐄 𝐖𝐎𝐑𝐋𝐃 𝐓𝐀𝐊𝐄𝐒 𝐍𝐎𝐓𝐈𝐂𝐄 💫",
+   "published": "2026-12-23T15:21:27+00:00",
+   "views_n": 1547,
+   "likes_n": 57,
+   "thumb": "https://i.ytimg.com/vi/Ojbrgmev1JQ/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "w26SiD03CvA",
+   "title": "MISS GRAND SARABURI 2027 | GRAND FINAL",
+   "published": "2026-12-23T14:28:52+00:00",
+   "views_n": 79906,
+   "likes_n": 462,
+   "thumb": "https://i.ytimg.com/vi/w26SiD03CvA/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "kXMp4u9EYlI",
+   "title": "✨👑 GALA DINNER – MISS GRAND SARABURI 2027 👑✨",
+   "published": "2026-12-21T13:13:10+00:00",
+   "views_n": 17302,
+   "likes_n": 155,
+   "thumb": "https://i.ytimg.com/vi/kXMp4u9EYlI/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "IokwM2aNDLY",
+   "title": "What started on our stage has become a global phenomenon. 🌍✨From our All Stars to fans worldwide.",
+   "published": "2026-12-21T03:59:45+00:00",
+   "views_n": 6376,
+   "likes_n": 174,
+   "thumb": "https://i.ytimg.com/vi/IokwM2aNDLY/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "ZMjWsEZMmPM",
+   "title": "MISS GRAND KRABI / SUKHOTHAI / NAKHON SI THAMMARAT 2027 | GRAND FINAL",
+   "published": "2026-12-20T10:10:30+00:00",
+   "views_n": 56390,
+   "likes_n": 238,
+   "thumb": "https://i.ytimg.com/vi/ZMjWsEZMmPM/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "TOAL9ZnSae4",
+   "title": "MISS GRAND KHON KAEN 2027 | GRAND FINAL",
+   "published": "2026-12-18T16:17:48+00:00",
+   "views_n": 90773,
+   "likes_n": 400,
+   "thumb": "https://i.ytimg.com/vi/TOAL9ZnSae4/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "_6i52tVqZGc",
+   "title": "MISS GRAND SURAT THANI / SONGKHLA 2027 | GRAND FINAL",
+   "published": "2026-12-18T15:07:47+00:00",
+   "views_n": 46142,
+   "likes_n": 247,
+   "thumb": "https://i.ytimg.com/vi/_6i52tVqZGc/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "VdKsHpRQRw0",
+   "title": "Official Soundtrack | Announcement Theme (Drum Mix) — MGI2026",
+   "published": "2026-12-17T08:09:02+00:00",
+   "views_n": 5237,
+   "likes_n": 101,
+   "thumb": "https://i.ytimg.com/vi/VdKsHpRQRw0/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "zyomAEW7pas",
+   "title": "Official Soundtrack | Announcement Theme (Guitar Mix) — MGI2026",
+   "published": "2026-12-17T08:08:52+00:00",
+   "views_n": 4177,
+   "likes_n": 83,
+   "thumb": "https://i.ytimg.com/vi/zyomAEW7pas/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "9YdDOgnfgG8",
+   "title": "Official Soundtrack | TOP20 ANNOUNCEMENT — MGI ALL STARS",
+   "published": "2026-12-16T11:47:21+00:00",
+   "views_n": 5082,
+   "likes_n": 99,
+   "thumb": "https://i.ytimg.com/vi/9YdDOgnfgG8/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "wCFF5Arj-l8",
+   "title": "Official Soundtrack | TOP5 ANNOUNCEMENT — MGI ALL STARS",
+   "published": "2026-12-16T11:47:18+00:00",
+   "views_n": 3837,
+   "likes_n": 62,
+   "thumb": "https://i.ytimg.com/vi/wCFF5Arj-l8/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "wHe2iVLMds0",
+   "title": "Official Soundtrack | LIVE SHOW TRANSITIONS — MGI ALL STARS",
+   "published": "2026-12-16T11:47:14+00:00",
+   "views_n": 1920,
+   "likes_n": 26,
+   "thumb": "https://i.ytimg.com/vi/wHe2iVLMds0/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "gYqb1zNWKKM",
+   "title": "Official Soundtrack | FINAL TWO — THE MOMENT OF TRUTH | MGI ALL STARS",
+   "published": "2026-12-16T11:47:11+00:00",
+   "views_n": 2401,
+   "likes_n": 44,
+   "thumb": "https://i.ytimg.com/vi/gYqb1zNWKKM/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "xLv13zbAVew",
+   "title": "Official Soundtrack | ON AIR (LIVE SHOW INTRO) — MGI ALL STARS",
+   "published": "2026-12-16T11:47:07+00:00",
+   "views_n": 1908,
+   "likes_n": 29,
+   "thumb": "https://i.ytimg.com/vi/xLv13zbAVew/hqdefault.jpg",
+   "contest": "mgi",
+   "channel": "GrandTV"
+  },
+  {
+   "vid": "kHOX15swCZA",
+   "title": "Srinidhi Shetty's Miss Supranational 2016 Full Performance 🇮🇳 | 10 Year Anniversary",
+   "published": "2026-12-02T15:04:57+00:00",
+   "views_n": 8675,
+   "likes_n": 139,
+   "thumb": "https://i.ytimg.com/vi/kHOX15swCZA/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "2L_5Zrpsn-M",
+   "title": "Gabriel Castañeda Full Performance 🇲🇽 | Mister Supranational Mexico 2026 Fourth Runner-Up",
+   "published": "2026-11-29T16:00:08+00:00",
+   "views_n": 18389,
+   "likes_n": 186,
+   "thumb": "https://i.ytimg.com/vi/2L_5Zrpsn-M/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "6xw0hZn56qI",
+   "title": "Ramón Alcántara of Dominican Republic 🇩🇴 | Full Performance | Mister Supranational 2026",
+   "published": "2026-11-24T10:52:47+00:00",
+   "views_n": 973,
+   "likes_n": 12,
+   "thumb": "https://i.ytimg.com/vi/6xw0hZn56qI/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "rS4-35mu2FU",
+   "title": "Daniel Li Full Performance 🇨🇳 | Mister Supranational China 2026 Second Runner-Up",
+   "published": "2026-11-21T09:30:09+00:00",
+   "views_n": 660,
+   "likes_n": 9,
+   "thumb": "https://i.ytimg.com/vi/rS4-35mu2FU/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "VFBRShzI-Gg",
+   "title": "Marcel Roux of South Africa  🇿🇦  | Full Performance | Mister Supranational 2026",
+   "published": "2026-11-19T10:45:08+00:00",
+   "views_n": 777,
+   "likes_n": 9,
+   "thumb": "https://i.ytimg.com/vi/VFBRShzI-Gg/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "xbFucBfUkmc",
+   "title": "What 100 days as Miss Supranational looks like 👑",
+   "published": "2026-11-09T10:12:54+00:00",
+   "views_n": 2016,
+   "likes_n": 88,
+   "thumb": "https://i.ytimg.com/vi/xbFucBfUkmc/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "0YmCRJMizFQ",
+   "title": "Mister Supranational 2026 Winner 🇪🇸 Full Performance | Pedro Cordero",
+   "published": "2026-11-09T08:52:23+00:00",
+   "views_n": 1752,
+   "likes_n": 22,
+   "thumb": "https://i.ytimg.com/vi/0YmCRJMizFQ/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "A1szRIN8tKI",
+   "title": "Karolína Gorylová Full Performance 🇨🇿 | Miss Supranational 2026 Fourth Runner-Up",
+   "published": "2026-11-04T12:00:07+00:00",
+   "views_n": 1316,
+   "likes_n": 21,
+   "thumb": "https://i.ytimg.com/vi/A1szRIN8tKI/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "QfJqsNuv1yA",
+   "title": "Some nights deserve a second look. 💙 #MisterSupranational",
+   "published": "2026-11-02T12:27:33+00:00",
+   "views_n": 8274,
+   "likes_n": 171,
+   "thumb": "https://i.ytimg.com/vi/QfJqsNuv1yA/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "tA--oJG9P0g",
+   "title": "Miss Supranational Thailand 2027 Press Conference",
+   "published": "2026-10-29T15:01:26+00:00",
+   "views_n": 2069,
+   "likes_n": 25,
+   "thumb": "https://i.ytimg.com/vi/tA--oJG9P0g/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "I0RQfpFe2_w",
+   "title": "Kat Llegado arrives in Thailand 🇹🇭 | Miss Supranational 2026",
+   "published": "2026-10-26T15:08:35+00:00",
+   "views_n": 1809,
+   "likes_n": 35,
+   "thumb": "https://i.ytimg.com/vi/I0RQfpFe2_w/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "3SEGd0X5Y6Y",
+   "title": "Ndah Eno Full Performance | Nigeria 🇳🇬 | Miss Supranational 2026",
+   "published": "2026-10-26T08:49:15+00:00",
+   "views_n": 1917,
+   "likes_n": 83,
+   "thumb": "https://i.ytimg.com/vi/3SEGd0X5Y6Y/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "3LxBlEWZumE",
+   "title": "⚡⚡⚡MISTER RNB SPAIN 2026. FINAL SHOW. LIVE",
+   "published": "2026-10-24T23:52:59+00:00",
+   "views_n": 24678,
+   "likes_n": 361,
+   "thumb": "https://i.ytimg.com/vi/3LxBlEWZumE/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "jRCAyX-ZOeA",
+   "title": "Kat Llegado in Elie Saab x H&M 💜 #MissSupranational",
+   "published": "2026-10-20T10:30:08+00:00",
+   "views_n": 3429,
+   "likes_n": 46,
+   "thumb": "https://i.ytimg.com/vi/jRCAyX-ZOeA/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "5u1t5qRgwWY",
+   "title": "Lara Marina Full Performance | Brazil 🇧🇷 | Miss Supranational 2026",
+   "published": "2026-10-20T10:13:37+00:00",
+   "views_n": 1677,
+   "likes_n": 29,
+   "thumb": "https://i.ytimg.com/vi/5u1t5qRgwWY/hqdefault.jpg",
+   "contest": "ms",
+   "channel": "Miss & Mister Supranational Official"
+  },
+  {
+   "vid": "fhDHoxDWTMM",
+   "title": "Erika Guerrero fuerza el relevo y Kevyn Rúa corona el triunfo azul | Exatlón EE.UU. Arena Extrema",
+   "published": "2026-12-24T02:20:43+00:00",
+   "views_n": 9553,
+   "likes_n": 97,
+   "thumb": "https://i.ytimg.com/vi/fhDHoxDWTMM/hqdefault.jpg",
+   "contest": "mu",
+   "channel": "Telemundo Entretenimiento"
+  }
+ ],
+ "search": [
+  {
+   "vid": "AWuAmEIUezs",
+   "title": "Miss Universe 2026 FINAL! [FULL SHOW - DIRECTORS CUT]",
+   "channel": "Miss Universe",
+   "ago": "hace 3 sem.",
+   "views": "1,730,127 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/AWuAmEIUezs/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universe 2026"
+  },
+  {
+   "vid": "vwYGBiS3mjA",
+   "title": "¡Miss Puerto Rico, Jennifer Barreto, se corona en Miss Universo 2026! | Telemundo Entretenimiento",
+   "channel": "Telemundo Entretenimiento y Telemundo",
+   "ago": "hace 4 sem.",
+   "views": "113,772 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/vwYGBiS3mjA/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026"
   },
@@ -19,9 +997,20 @@
    "title": "MISS UNIVERSE 2026",
    "channel": "The Queen",
    "ago": "hace 3 sem.",
-   "views": "10,208 vistas",
+   "views": "10,220 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/WcH-HhWlN5w/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universe 2026"
+  },
+  {
+   "vid": "5IQsAcUnKQY",
+   "title": "MISS UNIVERSE 2026 - EN VIVO - GRAN FINAL",
+   "channel": "Nicateleradio",
+   "ago": "Transmitido hace 4 sem.",
+   "views": "76,995 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/5IQsAcUnKQY/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026"
   },
@@ -37,72 +1026,6 @@
    "query": "Miss Universe 2026"
   },
   {
-   "vid": "XZNhYb1qiXE",
-   "title": "Miss Universe 2026 | Top 30 - Top 12 - Top 5 - Ganadora",
-   "channel": "Queen's Realm",
-   "ago": "hace 2 días",
-   "views": "24,891 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/XZNhYb1qiXE/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026"
-  },
-  {
-   "vid": "CumpRVSc5nU",
-   "title": "Happy Holidays to YOU, our Universe | Miss Universe",
-   "channel": "Miss Universe",
-   "ago": "hace 2 días",
-   "views": "15,640 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/CumpRVSc5nU/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026"
-  },
-  {
-   "vid": "ArTA51Hy6g4",
-   "title": "MISS UNIVERSE 2026 WITH LA DIVAZA 👑",
-   "channel": "LA DIVAZA",
-   "ago": "hace 3 sem.",
-   "views": "2,452,824 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/ArTA51Hy6g4/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026"
-  },
-  {
-   "vid": "pOqiWZCxjWk",
-   "title": "Lo que nadie te contó del Miss Universo 2026 con Osmel Sousa EN VIVO",
-   "channel": "Rodner Figueroa",
-   "ago": "Transmitido hace 4 sem.",
-   "views": "851,405 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/pOqiWZCxjWk/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026"
-  },
-  {
-   "vid": "OIXfNgrfVVc",
-   "title": "Competencia de Traje de Noche de Miss Universe 2026",
-   "channel": "Vin Cernal",
-   "ago": "hace 4 sem.",
-   "views": "714,004 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/OIXfNgrfVVc/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026"
-  },
-  {
-   "vid": "wNJIVrkkuxI",
-   "title": "THE NEW MISS UNIVERSE IS... | Miss Universe",
-   "channel": "Miss Universe",
-   "ago": "hace 3 sem.",
-   "views": "101,227 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/wNJIVrkkuxI/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026"
-  },
-  {
    "vid": "o-iNBE8C7cU",
    "title": "MISS UNIVERSE 2026 FULL SHOW ",
    "channel": "Zimply Xity",
@@ -114,35 +1037,57 @@
    "query": "Miss Universe 2026"
   },
   {
-   "vid": "XtuUJ02JcxA",
-   "title": "¿Qué país ganó el 2026? El resumen definitivo del año en los certámenes de belleza",
-   "channel": "The Pageant Nerd",
-   "ago": "hace 19 h",
-   "views": "12,587 vistas",
+   "vid": "Wn145BPBP3k",
+   "title": "75th MISS UNIVERSE 2026 GRAND FINALE LIVE 🔴 | Full Show & Crowning Moment",
+   "channel": "sukay",
+   "ago": "Transmitido hace 4 sem.",
+   "views": "720,750 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/XtuUJ02JcxA/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Wn145BPBP3k/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026"
   },
   {
-   "vid": "IH-2ga-aS1I",
-   "title": "En exclusiva: Jennifer Barreto comparte que su triunfo es familiar | En Casa Con Telemundo",
-   "channel": "En Casa Con Telemundo",
-   "ago": "hace 4 sem.",
-   "views": "33,352 vistas",
+   "vid": "5uzrcUYR5DE",
+   "title": "⁠⁠Bea Millan-Windorski on What Miss Universe Doesn't Show You with Kylie Verzosa",
+   "channel": "Almost Honest",
+   "ago": "hace 20 h",
+   "views": "32,673 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/IH-2ga-aS1I/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/5uzrcUYR5DE/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026"
   },
   {
-   "vid": "R_jSlgu_L6Y",
-   "title": "Bea Millan-Windorski, tercera finalista de MU26, anunciada como Miss Universo Asia 2026 | Balitan...",
-   "channel": "GMA News",
-   "ago": "hace 2 días",
-   "views": "22,133 vistas",
+   "vid": "ADqrSKUdIyc",
+   "title": "You asked and Jennifer Barreto answers",
+   "channel": "Miss Universe",
+   "ago": "hace 6 h",
+   "views": "2,239 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/R_jSlgu_L6Y/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/ADqrSKUdIyc/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universe 2026"
+  },
+  {
+   "vid": "IXgUopUGfHQ",
+   "title": "Misbah Arshad | Presentación completa en Miss Universo 2026 | Miss Universo Pakistán 2026",
+   "channel": "Bella Voguish",
+   "ago": "hace 1 m",
+   "views": "45,695 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/IXgUopUGfHQ/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universe 2026"
+  },
+  {
+   "vid": "EeH0AN8JMkI",
+   "title": "PLAYTIME ENTERTAINMENT PRESENTA: DESFILE DE TRAJES TÍPICOS DE MISS UNIVERSE 2026 | ¡EN VIVO Y GRA...",
+   "channel": "PlayTime Entertainment",
+   "ago": "Transmitido hace 1 m",
+   "views": "978,621 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/EeH0AN8JMkI/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026"
   },
@@ -158,35 +1103,24 @@
    "query": "Miss Universe 2026"
   },
   {
-   "vid": "7WQ6C5jjjC8",
-   "title": "Miss Universo 2026 TOP 12 en Traje de Gala: Puerto Rico, Venezuela y más | Telemundo Entretenimiento",
-   "channel": "Telemundo Entretenimiento y Telemundo",
+   "vid": "qvdnNMGEKjI",
+   "title": "Miss Universe 2026 |FROM 116 → TOP 30 → TOP 12 → TOP 5 → Winner | Full Compilation #missuniverse",
+   "channel": "The Filmy Folk",
    "ago": "hace 4 sem.",
-   "views": "92,536 vistas",
+   "views": "802,455 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/7WQ6C5jjjC8/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/qvdnNMGEKjI/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026"
   },
   {
-   "vid": "M1L8BGYDZDI",
-   "title": "FINAL FIVE| Miss Universe 2026",
-   "channel": "Miss Universe",
-   "ago": "hace 3 sem.",
-   "views": "380,304 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/M1L8BGYDZDI/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026"
-  },
-  {
-   "vid": "5IQsAcUnKQY",
-   "title": "MISS UNIVERSE 2026 - EN VIVO - GRAN FINAL",
-   "channel": "Nicateleradio",
+   "vid": "6lrptgi6nrc",
+   "title": "Miss Universe 2026 Live Stream | 75th Miss Universe 2026 Grand Final Full Competition",
+   "channel": "Miss Universe 2026 Grand Final",
    "ago": "Transmitido hace 4 sem.",
-   "views": "76,992 vistas",
+   "views": "177,712 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/5IQsAcUnKQY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/6lrptgi6nrc/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026"
   },
@@ -202,35 +1136,68 @@
    "query": "Miss Universe 2026"
   },
   {
-   "vid": "gm8qXPb8Wug",
-   "title": "Miss Universe 2026, Opening Show ",
-   "channel": "SASH MEXICO ",
-   "ago": "hace 3 sem.",
-   "views": "3,394 vistas",
+   "vid": "S4XeFwA1d0w",
+   "title": "The Arrivals. The Looks. The Big Night. | Miss Universe 2026 Red Carpet LIVE!",
+   "channel": "Miss Universe",
+   "ago": "Transmitido hace 4 sem.",
+   "views": "8,587,178 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/gm8qXPb8Wug/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/S4XeFwA1d0w/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026"
   },
   {
-   "vid": "KO5iJ11-2qo",
-   "title": "Miss Universe 2026 FULL SHOW (HD)",
-   "channel": "CdBI - Beauty Pageants",
-   "ago": "hace 3 sem.",
-   "views": "3,346 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/KO5iJ11-2qo/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026"
-  },
-  {
-   "vid": "vwYGBiS3mjA",
-   "title": "¡Miss Puerto Rico, Jennifer Barreto, se corona en Miss Universo 2026! | Telemundo Entretenimiento",
-   "channel": "Telemundo Entretenimiento y Telemundo",
+   "vid": "tCALDVzpHQE",
+   "title": "Official TOP 12 Announced | Miss Universe 2026 #missuniverse",
+   "channel": "The Filmy Folk",
    "ago": "hace 4 sem.",
-   "views": "113,772 vistas",
+   "views": "228,355 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/vwYGBiS3mjA/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/tCALDVzpHQE/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universe 2026"
+  },
+  {
+   "vid": "XZNhYb1qiXE",
+   "title": "Miss Universe 2026 | Top 30 - Top 12 - Top 5 - Ganadora",
+   "channel": "Queen's Realm",
+   "ago": "hace 2 días",
+   "views": "24,929 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/XZNhYb1qiXE/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universe 2026"
+  },
+  {
+   "vid": "SeqtQTDqLuY",
+   "title": "🔴 MISS UNIVERSE 2026 GRAND FINALE LIVE | 75th Anniversary | Coronation Night",
+   "channel": "Dwayne Onyekachi",
+   "ago": "Transmitido hace 4 sem.",
+   "views": "857,677 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/SeqtQTDqLuY/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universe 2026"
+  },
+  {
+   "vid": "qYkGZLXw5ro",
+   "title": "𝐌𝐢𝐬𝐬 𝐔𝐧𝐢𝐯𝐞𝐫𝐬𝐞 𝟐𝟎𝟐𝟔 |  Swimsuit Competition",
+   "channel": "Be Extra With Dell",
+   "ago": "hace 4 sem.",
+   "views": "81,689 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/qYkGZLXw5ro/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universe 2026"
+  },
+  {
+   "vid": "pOqiWZCxjWk",
+   "title": "Lo que nadie te contó del Miss Universo 2026 con Osmel Sousa EN VIVO",
+   "channel": "Rodner Figueroa",
+   "ago": "Transmitido hace 4 sem.",
+   "views": "851,405 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/pOqiWZCxjWk/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universo 2026"
   },
@@ -279,6 +1246,17 @@
    "query": "Miss Universo 2026"
   },
   {
+   "vid": "ArTA51Hy6g4",
+   "title": "MISS UNIVERSO 2026 CON LA DIVAZA 👑",
+   "channel": "LA DIVAZA",
+   "ago": "hace 3 sem.",
+   "views": "2,452,841 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/ArTA51Hy6g4/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universo 2026"
+  },
+  {
    "vid": "v3JfqXFJXmA",
    "title": "Vimos MISS UNIVERSO 2026 y NO PODÍAMOS CREERLO 😭👑 | Nuestras reacciones",
    "channel": "Andrea Rubio",
@@ -308,17 +1286,6 @@
    "views": "2,863,037 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/40AG68yuKpM/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universo 2026"
-  },
-  {
-   "vid": "op_FTbqbfJg",
-   "title": "MISS COSMO 2026: LOS MEJORES MOMENTOS DEL DÍA 1",
-   "channel": "Aitor Marín",
-   "ago": "Transmitido hace 12 h",
-   "views": "6,275 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/op_FTbqbfJg/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universo 2026"
   },
@@ -367,17 +1334,6 @@
    "query": "Miss Universo 2026"
   },
   {
-   "vid": "Wn145BPBP3k",
-   "title": "75th MISS UNIVERSE 2026 GRAND FINALE LIVE 🔴 | Full Show & Crowning Moment",
-   "channel": "sukay",
-   "ago": "Transmitido hace 4 sem.",
-   "views": "720,750 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/Wn145BPBP3k/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universo 2026"
-  },
-  {
    "vid": "LHcbYckkIgs",
    "title": "The 64th Miss International 2026 Crowning Ceremony 👑 | FULL SHOW",
    "channel": "Miss International",
@@ -385,6 +1341,28 @@
    "views": "88,259 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/LHcbYckkIgs/hqdefault.jpg",
+   "contest": "mi",
+   "query": "Miss International 2026"
+  },
+  {
+   "vid": "sgQV0FtvV8c",
+   "title": "Miss Celebrity International 2026 | Momento de la Coronación",
+   "channel": "Queen's Realm",
+   "ago": "hace 1 día",
+   "views": "28,602 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/sgQV0FtvV8c/hqdefault.jpg",
+   "contest": "mi",
+   "query": "Miss International 2026"
+  },
+  {
+   "vid": "J6Pord5kBZM",
+   "title": "Presentación completa | Dawn Salas de Filipinas es coronada Miss Celebrity International 2026",
+   "channel": "MAKULIT PH",
+   "ago": "hace 1 día",
+   "views": "22,170 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/J6Pord5kBZM/hqdefault.jpg",
    "contest": "mi",
    "query": "Miss International 2026"
   },
@@ -400,24 +1378,13 @@
    "query": "Miss International 2026"
   },
   {
-   "vid": "sgQV0FtvV8c",
-   "title": "Miss Celebrity International 2026 | Momento de la Coronación",
-   "channel": "Queen's Realm",
-   "ago": "hace 1 día",
-   "views": "28,587 vistas",
+   "vid": "P9sbCNViR90",
+   "title": "Miss International 2026 Crowning Moment held on 25 November ",
+   "channel": "Natasha Bali",
+   "ago": "hace 4 sem.",
+   "views": "16,176 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/sgQV0FtvV8c/hqdefault.jpg",
-   "contest": "mi",
-   "query": "Miss International 2026"
-  },
-  {
-   "vid": "J6Pord5kBZM",
-   "title": "Presentación completa | Dawn Salas de Filipinas es coronada Miss Celebrity International 2026",
-   "channel": "MAKULIT PH",
-   "ago": "hace 1 día",
-   "views": "22,148 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/J6Pord5kBZM/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/P9sbCNViR90/hqdefault.jpg",
    "contest": "mi",
    "query": "Miss International 2026"
   },
@@ -426,20 +1393,9 @@
    "title": "[LIVETREAM] GRAND FINAL MISS & MISTER CELEBRITY INTERNATIONAL 2026",
    "channel": "MISS & MISTER CELEBRITY INTERNATIONAL",
    "ago": "Transmitido hace 1 día",
-   "views": "69,818 vistas",
+   "views": "69,828 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/-pXeGvIcUkI/hqdefault.jpg",
-   "contest": "mi",
-   "query": "Miss International 2026"
-  },
-  {
-   "vid": "Eu008i6RNxU",
-   "title": "Mister Celebrity International 2026 | Anuncio de los ganadores",
-   "channel": "Queen's Realm",
-   "ago": "hace 1 día",
-   "views": "19,777 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/Eu008i6RNxU/hqdefault.jpg",
    "contest": "mi",
    "query": "Miss International 2026"
   },
@@ -455,13 +1411,13 @@
    "query": "Miss International 2026"
   },
   {
-   "vid": "P9sbCNViR90",
-   "title": "Miss International 2026 Crowning Moment held on 25 November ",
-   "channel": "Natasha Bali",
-   "ago": "hace 4 sem.",
-   "views": "16,176 vistas",
+   "vid": "Eu008i6RNxU",
+   "title": "Mister Celebrity International 2026 | Anuncio de los ganadores",
+   "channel": "Queen's Realm",
+   "ago": "hace 1 día",
+   "views": "19,812 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/P9sbCNViR90/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Eu008i6RNxU/hqdefault.jpg",
    "contest": "mi",
    "query": "Miss International 2026"
   },
@@ -473,6 +1429,17 @@
    "views": "2,406,852 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/-jNYQX8PmHc/hqdefault.jpg",
+   "contest": "mi",
+   "query": "Miss International 2026"
+  },
+  {
+   "vid": "SgvqgsTKGaw",
+   "title": "🌟 MOMENTOS DE LA CORONACIÓN DE MISS INTERNATIONAL 2026 🌟",
+   "channel": "OMG Pageant & Glamour",
+   "ago": "hace 4 sem.",
+   "views": "15,863 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/SgvqgsTKGaw/hqdefault.jpg",
    "contest": "mi",
    "query": "Miss International 2026"
   },
@@ -499,6 +1466,28 @@
    "query": "Miss International 2026"
   },
   {
+   "vid": "ASxH-V9QxMc",
+   "title": "The 2nd MGI ALL STARS  | Final Competition",
+   "channel": "GrandTV",
+   "ago": "Transmitido hace 11 días",
+   "views": "7,207,251 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/ASxH-V9QxMc/hqdefault.jpg",
+   "contest": "mi",
+   "query": "Miss International 2026"
+  },
+  {
+   "vid": "sBc2cmDSTWE",
+   "title": "MISS INTERNATIONAL 2026 👑 || NEXT LEVEL! 💫 THE MOST STUNNING LATINAS IN NATIONAL COSTUME 💫",
+   "channel": "SNOW SIN FILTRO",
+   "ago": "hace 1 m",
+   "views": "4,631 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/sBc2cmDSTWE/hqdefault.jpg",
+   "contest": "mi",
+   "query": "Miss International 2026"
+  },
+  {
    "vid": "wH2HToLjU5I",
    "title": "MISS INTERNATIONAL QUEEN 2026 I THE CROWNING FINALE",
    "channel": "Miss International Queen®",
@@ -510,46 +1499,24 @@
    "query": "Miss International 2026"
   },
   {
-   "vid": "ASxH-V9QxMc",
-   "title": "The 2nd MGI ALL STARS  | Final Competition",
-   "channel": "GrandTV",
-   "ago": "Transmitido hace 11 días",
-   "views": "7,207,212 vistas",
+   "vid": "jDOwa6v2C4Q",
+   "title": "MISS Y MISTER CELEBRITY INTERNATIONAL 2026 #missymistercelebrity #miss",
+   "channel": "Mr. Erik Ruíz",
+   "ago": "hace 1 día",
+   "views": "1,364 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/ASxH-V9QxMc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/jDOwa6v2C4Q/hqdefault.jpg",
    "contest": "mi",
    "query": "Miss International 2026"
   },
   {
-   "vid": "2zCYbc8Pcv4",
-   "title": "Dawn Salas 🇵🇭 Miss Celebrity International 2026 | Jaycee Lopez 🇵🇭 1st Runner-Up – Full Performance",
-   "channel": "Melo Valena",
-   "ago": "hace 23 h",
-   "views": "13,034 vistas",
+   "vid": "9_kqGl80tGY",
+   "title": "PRESENTACIÓN COMPLETA DE LA GANADORA | Elizaveta Cuznetova | Miss International 2026 | ¿Merecía E...",
+   "channel": "The Pageantry Archive",
+   "ago": "hace 3 sem.",
+   "views": "1,176 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/2zCYbc8Pcv4/hqdefault.jpg",
-   "contest": "mi",
-   "query": "Miss International 2026"
-  },
-  {
-   "vid": "SgvqgsTKGaw",
-   "title": "🌟 MOMENTOS DE LA CORONACIÓN DE MISS INTERNATIONAL 2026 🌟",
-   "channel": "OMG Pageant & Glamour",
-   "ago": "hace 4 sem.",
-   "views": "15,863 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/SgvqgsTKGaw/hqdefault.jpg",
-   "contest": "mi",
-   "query": "Miss International 2026"
-  },
-  {
-   "vid": "KULjRrTHB_c",
-   "title": "¡LO LOGRÓ! 🇰🇭 Chouri Laorhours gana Miss Teen Icon International 2026 👑 | Presentación completa",
-   "channel": "Beauty Pageant Tube",
-   "ago": "hace 1 m",
-   "views": "62,441 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/KULjRrTHB_c/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/9_kqGl80tGY/hqdefault.jpg",
    "contest": "mi",
    "query": "Miss International 2026"
   },
@@ -561,17 +1528,6 @@
    "views": "22,513 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/xjeXl0zMIes/hqdefault.jpg",
-   "contest": "mi",
-   "query": "Miss International 2026"
-  },
-  {
-   "vid": "I3S1DcXCN44",
-   "title": "Miss Grand International 2026 - Full Show 1080p",
-   "channel": "Pageantology",
-   "ago": "hace 2 m",
-   "views": "101,235 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/I3S1DcXCN44/hqdefault.jpg",
    "contest": "mi",
    "query": "Miss International 2026"
   },
@@ -613,7 +1569,7 @@
    "title": "Miss Earth 2026 Recap: The Final Results!",
    "channel": "Dani Walker",
    "ago": "hace 1 día",
-   "views": "6,399 vistas",
+   "views": "6,411 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/5kCKAsYIGO8/hqdefault.jpg",
    "contest": "me",
@@ -631,22 +1587,11 @@
    "query": "Miss Earth 2026"
   },
   {
-   "vid": "1BhbeTrKf6k",
-   "title": "🔴LIVE | MISS EARTH 2026 - CORONATION NIGHT",
-   "channel": "CharmViet",
-   "ago": "Transmitido hace 7 días",
-   "views": "110,486 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/1BhbeTrKf6k/hqdefault.jpg",
-   "contest": "me",
-   "query": "Miss Earth 2026"
-  },
-  {
    "vid": "WkuPVleAxPE",
    "title": "Miss Earth 2026 | Top 25 - Top 12 - Top 8 - Top 4 - Ganadora",
    "channel": "Queen's Realm",
    "ago": "hace 5 días",
-   "views": "11,422 vistas",
+   "views": "11,430 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/WkuPVleAxPE/hqdefault.jpg",
    "contest": "me",
@@ -675,6 +1620,28 @@
    "query": "Miss Earth 2026"
   },
   {
+   "vid": "XtuUJ02JcxA",
+   "title": "¿Qué país ganó el 2026? El resumen definitivo del año en los certámenes de belleza",
+   "channel": "The Pageant Nerd",
+   "ago": "hace 19 h",
+   "views": "12,716 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/XtuUJ02JcxA/hqdefault.jpg",
+   "contest": "me",
+   "query": "Miss Earth 2026"
+  },
+  {
+   "vid": "yQ7kxFySSxk",
+   "title": "REVIEW | Why Miss Earth Stands The Test Of Time",
+   "channel": "Hey Adam G",
+   "ago": "Transmitido hace 4 días",
+   "views": "5,893 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/yQ7kxFySSxk/hqdefault.jpg",
+   "contest": "me",
+   "query": "Miss Earth 2026"
+  },
+  {
    "vid": "Mx-gmQnKxno",
    "title": "Miss Earth 2026 Grand Finale",
    "channel": "Anton Eder Vlogs",
@@ -697,11 +1664,22 @@
    "query": "Miss Earth 2026"
   },
   {
+   "vid": "1BhbeTrKf6k",
+   "title": "🔴LIVE | MISS EARTH 2026 - CORONATION NIGHT",
+   "channel": "CharmViet",
+   "ago": "Transmitido hace 7 días",
+   "views": "110,486 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/1BhbeTrKf6k/hqdefault.jpg",
+   "contest": "me",
+   "query": "Miss Earth 2026"
+  },
+  {
    "vid": "MphKPJr_K20",
    "title": "MISS EARTH 2026 FULL SHOW | Grand Coronation Night",
    "channel": "Arch’s POV",
    "ago": "hace 7 días",
-   "views": "74,243 vistas",
+   "views": "74,254 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/MphKPJr_K20/hqdefault.jpg",
    "contest": "me",
@@ -730,17 +1708,6 @@
    "query": "Miss Earth 2026"
   },
   {
-   "vid": "IC7SvQoODZ0",
-   "title": "Nourhane Ouitis at Miss Earth 2026, show your support for Algeria!",
-   "channel": "نبض الجزائر 🇩🇿",
-   "ago": "hace 7 días",
-   "views": "16,924 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/IC7SvQoODZ0/hqdefault.jpg",
-   "contest": "me",
-   "query": "Miss Earth 2026"
-  },
-  {
    "vid": "4inUzie3Udg",
    "title": "TOP 4 Q&A Miss Earth 2026 (Miss Australia Wins)",
    "channel": "Pageant Pulse Ph",
@@ -752,13 +1719,13 @@
    "query": "Miss Earth 2026"
   },
   {
-   "vid": "tSlktb849K0",
-   "title": "VICTORIA para Filipinas | Presentación completa en MISS EARTH 2026 | Rina Delos Santos coronada M...",
-   "channel": "MAKULIT PH",
+   "vid": "IC7SvQoODZ0",
+   "title": "Nourhane Ouitis at Miss Earth 2026, show your support for Algeria!",
+   "channel": "نبض الجزائر 🇩🇿",
    "ago": "hace 7 días",
-   "views": "39,601 vistas",
+   "views": "16,924 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/tSlktb849K0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/IC7SvQoODZ0/hqdefault.jpg",
    "contest": "me",
    "query": "Miss Earth 2026"
   },
@@ -770,17 +1737,6 @@
    "views": "2,154,930 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/UDILgaOsKGQ/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026 national costume"
-  },
-  {
-   "vid": "EeH0AN8JMkI",
-   "title": "PLAYTIME ENTERTAINMENT PRESENTA: DESFILE DE TRAJES TÍPICOS DE MISS UNIVERSE 2026 | ¡EN VIVO Y GRA...",
-   "channel": "PlayTime Entertainment",
-   "ago": "Transmitido hace 1 m",
-   "views": "978,621 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/EeH0AN8JMkI/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026 national costume"
   },
@@ -910,7 +1866,7 @@
    "title": "Traje nacional de Miss Universe India 2026",
    "channel": "Glamanand",
    "ago": "hace 1 m",
-   "views": "266,537 vistas",
+   "views": "266,551 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/4vNAavKiUvM/hqdefault.jpg",
    "contest": "mu",
@@ -965,7 +1921,7 @@
    "title": "Miss Universe 2026: Swimsuit & Evening Gown | Full Preliminary Show",
    "channel": "Miss Universe",
    "ago": "hace 4 sem.",
-   "views": "466,058 vistas",
+   "views": "466,065 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/8L0YenwOSww/hqdefault.jpg",
    "contest": "mu",
@@ -983,17 +1939,6 @@
    "query": "Miss Universe 2026 preliminary"
   },
   {
-   "vid": "AWuAmEIUezs",
-   "title": "Miss Universe 2026 FINAL! [FULL SHOW - DIRECTORS CUT]",
-   "channel": "Miss Universe",
-   "ago": "hace 3 sem.",
-   "views": "1,730,088 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/AWuAmEIUezs/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026 preliminary"
-  },
-  {
    "vid": "CSWjSg84c4c",
    "title": "Competencia preliminar de traje de noche de Miss Universe 2026 | Show completo (Parte 1)",
    "channel": "Beauty POV PH",
@@ -1005,13 +1950,13 @@
    "query": "Miss Universe 2026 preliminary"
   },
   {
-   "vid": "oBOyXLSDna8",
-   "title": "MISS UNIVERSE 2026 – ALL DELEGATES INTRODUCTION | 75th Miss Universe Preliminary Competition ✨",
-   "channel": "Universall Edits",
-   "ago": "hace 1 m",
-   "views": "109,170 vistas",
+   "vid": "eaKYfSwmhVM",
+   "title": "Presentación de las candidatas a Miss Universe 2026",
+   "channel": "Vin Cernal",
+   "ago": "hace 4 sem.",
+   "views": "420,352 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/oBOyXLSDna8/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/eaKYfSwmhVM/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026 preliminary"
   },
@@ -1027,13 +1972,24 @@
    "query": "Miss Universe 2026 preliminary"
   },
   {
-   "vid": "Rrun4KRn71Q",
-   "title": "RUNWAY TO THE UNIVERSE⭐️ Miss Universe",
+   "vid": "Fi-ZAOBtyls",
+   "title": "TOP 12 AND THEIR LITTLE SISTERS | Miss Universe 2026",
    "channel": "Miss Universe",
-   "ago": "Transmitido hace 1 m",
-   "views": "1,224,074 vistas",
+   "ago": "hace 3 sem.",
+   "views": "148,663 vistas",
    "live": false,
-   "thumb": "https://i.ytimg.com/vi/Rrun4KRn71Q/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Fi-ZAOBtyls/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universe 2026 preliminary"
+  },
+  {
+   "vid": "xsGJ5bt0mjY",
+   "title": "Anuncio del Top 30 de Miss Universo 2026: Parte 1",
+   "channel": "Vin Cernal",
+   "ago": "hace 4 sem.",
+   "views": "262,500 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/xsGJ5bt0mjY/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026 preliminary"
   },
@@ -1049,6 +2005,17 @@
    "query": "Miss Universe 2026 preliminary"
   },
   {
+   "vid": "vUA4OLikvso",
+   "title": "Anuncio del Top 12 de Miss Universo 2026",
+   "channel": "Vin Cernal",
+   "ago": "hace 4 sem.",
+   "views": "174,255 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/vUA4OLikvso/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universe 2026 preliminary"
+  },
+  {
    "vid": "teegivyQmDY",
    "title": "Presentación de Miss Universo 2026",
    "channel": "The Crowning Quest",
@@ -1060,35 +2027,24 @@
    "query": "Miss Universe 2026 preliminary"
   },
   {
-   "vid": "NFHMLLUhPY0",
-   "title": "MISS USA 2026 PRELIMINARY COMPETITION",
-   "channel": "The Queen",
-   "ago": "hace 3 m",
-   "views": "10,982 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/NFHMLLUhPY0/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026 preliminary"
-  },
-  {
-   "vid": "qrR9b5-ymD0",
-   "title": "LIVE 🔴 SWIMSUIT SHOW | Miss Universe 2026",
-   "channel": "The Qrown Philippines",
-   "ago": "Transmitido hace 1 m",
-   "views": "453,584 vistas",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/qrR9b5-ymD0/hqdefault.jpg",
-   "contest": "mu",
-   "query": "Miss Universe 2026 preliminary"
-  },
-  {
    "vid": "F2gkPxMLDII",
    "title": "COMPETENCIA PRELIMINAR DE TRAJE DE NOCHE | Miss Universe",
    "channel": "Ron Nasis",
    "ago": "hace 1 m",
-   "views": "304,223 vistas",
+   "views": "304,232 vistas",
    "live": false,
    "thumb": "https://i.ytimg.com/vi/F2gkPxMLDII/hqdefault.jpg",
+   "contest": "mu",
+   "query": "Miss Universe 2026 preliminary"
+  },
+  {
+   "vid": "M1L8BGYDZDI",
+   "title": "FINAL FIVE| Miss Universe 2026",
+   "channel": "Miss Universe",
+   "ago": "hace 3 sem.",
+   "views": "380,304 vistas",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/M1L8BGYDZDI/hqdefault.jpg",
    "contest": "mu",
    "query": "Miss Universe 2026 preliminary"
   },
