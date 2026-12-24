@@ -1,10 +1,4 @@
 {
- "https://www.sacbee.com/news/california/article318302978.html": {
-  "fetched": "2026-11-29T13:45:45.436674+00:00",
-  "images": [],
-  "social": [],
-  "error": "The read operation timed out"
- },
  "https://www.elvocero.com/escenario/miss-filipinas-se-despide-de-puerto-rico-al-ritmo-de-bad-bunny-tras-miss-universe/article_09a2fd0e-06f0-4bbc-9fdf-acc6ff6fe8b8.html": {
   "fetched": "2026-11-29T15:29:45.517295+00:00",
   "images": [
@@ -13947,5 +13941,14 @@
   "images": [],
   "social": [],
   "error": "HTTP Error 401: HTTP Forbidden"
+ },
+ "https://sports.yahoo.com/f1/articles/why-laurent-mekies-never-regret-092849065.html": {
+  "fetched": "2026-12-24T20:47:34.946170+00:00",
+  "images": [
+   "https://s.yimg.com/lo/mysterio/api/aecc6cadf2f3a7bb4499414f5d56cce1093c2dc9ff84390b178977e7a27e0a8f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsport_articles_445%2Fb24de572894e9d2ff7fa8d07f8a1fc88.jpg_up.jpg",
+   "https://s.yimg.com/lo/mysterio/api/e23798326816919e6128f68a0f6e240caa0cdfd3cceca711295a4dcfb07f726a/lightyear_networkapi/resizefill_w1000_h667%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsport_articles_445%2F77b20aeaa567697b9741d9bb1028c53d.jpg"
+  ],
+  "social": [],
+  "title": "Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise"
  }
 }
