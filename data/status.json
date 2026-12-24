@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-24T08:47:07.269405+00:00",
+ "run_at": "2026-12-24T08:55:07.301073+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · Miss Universo looks traje típico",
    "ok": true,
-   "items": 83,
+   "items": 84,
    "error": null
   },
   {
@@ -159,9 +159,9 @@
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026",
-   "ok": true,
-   "items": 20,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "sin ytInitialData"
   },
   {
    "source": "YouTube búsqueda · Miss Universo 2026",
@@ -172,7 +172,7 @@
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 18,
+   "items": 17,
    "error": null
   },
   {
@@ -183,9 +183,9 @@
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026 national costume",
-   "ok": false,
-   "items": 0,
-   "error": "sin ytInitialData"
+   "ok": true,
+   "items": 19,
+   "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026 preliminary",
@@ -231,9 +231,9 @@
   },
   {
    "source": "Wikipedia · Miss_Universe_2026",
-   "ok": true,
-   "items": 154,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reportin"
   },
   {
    "source": "Wikipedia · Miss_International_2026",
@@ -268,7 +268,7 @@
   {
    "source": "Artículos (imágenes y posts incrustados)",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "error": null
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1549,
+ "new_items": 1544,
  "total_items": 900
 }
