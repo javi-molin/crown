@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T12:00:14.143256+00:00",
+ "run_at": "2026-12-25T12:08:14.222234+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -81,9 +81,9 @@
   },
   {
    "source": "Google News · Miss Earth Philippines December",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 74,
+   "error": null
   },
   {
    "source": "Google News · \"Miss World\" Joheirry Mola",
@@ -172,7 +172,7 @@
   {
    "source": "YouTube búsqueda · Miss International 2026",
    "ok": true,
-   "items": 18,
+   "items": 20,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 22,
+   "items": 17,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -359,7 +359,7 @@
    "source": "Instagram · fotos y looks por candidata (filtradas)",
    "ok": true,
    "items": 1128,
-   "error": "55 candidatas · descartadas: 528 fuera de fecha, 46 no habla de ella ni del concurso, 0 hashtag / no oficial, 41 promoción / votación / afiche"
+   "error": "55 candidatas · descartadas: 527 fuera de fecha, 46 no habla de ella ni del concurso, 0 hashtag / no oficial, 41 promoción / votación / afiche"
   },
   {
    "source": "Espejo de imágenes (copias propias para mostrar y descargar)",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1519,
+ "new_items": 1571,
  "total_items": 900
 }
