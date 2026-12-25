@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T23:20:38.027333+00:00",
+ "run_at": "2026-12-25T23:28:38.090035+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -75,9 +75,9 @@
   },
   {
    "source": "Google News · \"Miss Earth 2026\"",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · Miss Earth Philippines December",
@@ -159,9 +159,9 @@
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026",
-   "ok": true,
-   "items": 20,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "sin ytInitialData"
   },
   {
    "source": "YouTube búsqueda · Miss Universo 2026",
@@ -178,13 +178,13 @@
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026 national costume",
    "ok": true,
-   "items": 18,
+   "items": 20,
    "error": null
   },
   {
@@ -286,7 +286,7 @@
   {
    "source": "Eventos detectados",
    "ok": true,
-   "items": 30,
+   "items": 31,
    "error": null
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1547,
+ "new_items": 1582,
  "total_items": 900
 }
