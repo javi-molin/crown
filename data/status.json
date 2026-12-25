@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T22:08:26.260320+00:00",
+ "run_at": "2026-12-25T22:16:25.336308+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · Miss Universo looks traje típico",
    "ok": true,
-   "items": 85,
+   "items": 87,
    "error": null
   },
   {
@@ -195,15 +195,15 @@
   },
   {
    "source": "Bing Noticias · Miss Universe 2026 · es-CL",
-   "ok": false,
-   "items": 0,
-   "error": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "items": 12,
+   "error": null
   },
   {
    "source": "Bing Noticias · Miss Universe 2026 · en-US",
-   "ok": false,
-   "items": 0,
-   "error": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "items": 12,
+   "error": null
   },
   {
    "source": "Bing Noticias · Miss Universo 2026 sesión de fotos · es-CL",
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1566,
+ "new_items": 1585,
  "total_items": 900
 }
