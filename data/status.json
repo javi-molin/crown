@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-26T14:33:06.018430+00:00",
+ "run_at": "2026-12-26T14:41:06.157352+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -28,7 +28,7 @@
   {
    "source": "Google News · Miss Universo looks traje típico",
    "ok": true,
-   "items": 87,
+   "items": 86,
    "error": null
   },
   {
@@ -45,9 +45,9 @@
   },
   {
    "source": "Google News · \"Dominga López\" Miss Universo",
-   "ok": true,
-   "items": 100,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · Miss Universo favoritas",
@@ -100,7 +100,7 @@
   {
    "source": "Google News · \"Miss Supranational\" 2027",
    "ok": true,
-   "items": 44,
+   "items": 43,
    "error": null
   },
   {
@@ -171,9 +171,9 @@
   },
   {
    "source": "YouTube búsqueda · Miss International 2026",
-   "ok": false,
-   "items": 0,
-   "error": "sin ytInitialData"
+   "ok": true,
+   "items": 20,
+   "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Earth 2026",
@@ -184,7 +184,7 @@
   {
    "source": "YouTube búsqueda · Miss Universe 2026 national costume",
    "ok": true,
-   "items": 16,
+   "items": 19,
    "error": null
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1572,
+ "new_items": 1520,
  "total_items": 900
 }
