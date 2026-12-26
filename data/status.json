@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-26T17:37:19.945708+00:00",
+ "run_at": "2026-12-26T17:45:19.769801+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -39,9 +39,9 @@
   },
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · \"Dominga López\" Miss Universo",
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1500,
+ "new_items": 1580,
  "total_items": 900
 }
