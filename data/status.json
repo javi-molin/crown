@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-26T07:36:51.232227+00:00",
+ "run_at": "2026-12-26T07:44:50.402196+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -39,9 +39,9 @@
   },
   {
    "source": "Google News · Miss Universe Puerto Rico preliminary",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 100,
+   "error": null
   },
   {
    "source": "Google News · \"Dominga López\" Miss Universo",
@@ -184,7 +184,7 @@
   {
    "source": "YouTube búsqueda · Miss Universe 2026 national costume",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 22,
+   "items": 12,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -328,7 +328,7 @@
   {
    "source": "Galería · Bing por candidata (133/711 celdas)",
    "ok": true,
-   "items": 5,
+   "items": 4,
    "error": null
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1424,
+ "new_items": 1503,
  "total_items": 900
 }
