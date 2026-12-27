@@ -18,14 +18,16 @@ def _limpio(s):
 def missinternational(anio, _cs):
     """La única web que publica el Instagram de todas: una ventana emergente por candidata."""
     url = f"https://www.miss-international.org/en/{anio}/contestants/"
-    out = []
-    for b in re.split(r'data-remodal-id="pro_\d+"', red.texto(url))[1:]:
+    pagina, out = red.texto(url), []
+    for b in re.split(r'data-remodal-id="pro_\d+"', pagina)[1:]:
         foto, p, n = re.search(r'class="clPop_L"><img[^>]+src="([^"]+)"', b), re.search(r'clPop_01">(.*?)</h2>', b, re.S), re.search(r'clPop_02">(.*?)</dt>', b, re.S)
         if not (foto and p and n):
             continue
+        # el sitio prohíbe algunas fotos grandes (403); la de la lista, algo menor, sí se puede ver
+        lista = re.search(rf'src="([^"]+/prof/{anio}374{re.escape(foto[1].split(f"{anio}400")[-1])})"', pagina)
         ig = re.search(r'instagram\.com/([\w.]+)', b.split('class="clClose"')[0])
         dato = lambda k: next((_limpio(x) for x in re.findall(rf'clPop_03">\s*{k}\s*</dt>\s*<dd[^>]*>(.*?)</dd>', b, re.S)), None)
-        out.append({"pais": _limpio(p[1]), "nombre": _limpio(n[1]), "foto": urllib.parse.urljoin(url, foto[1]), "pagina": url,
+        out.append({"pais": _limpio(p[1]), "nombre": _limpio(n[1]), "foto": urllib.parse.urljoin(url, foto[1]), "foto2": lista and urllib.parse.urljoin(url, lista[1]), "pagina": url,
                     "ocupacion": dato("Occupation"), "alto": (re.search(r"\d{3}", dato("Height") or "") or [None])[0],
                     "instagram": ig[1].lower().strip(".") if ig else None})
     return out

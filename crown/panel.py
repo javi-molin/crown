@@ -20,12 +20,12 @@ def post(p, imp, texto=2200):
     return {**d, "texto": p["texto"][:texto], "media": [_media(m) for m in p["media"]], "visto": p.get("visto"), **({"imp": imp[p["id"]]} if imp.get(p["id"], 0) >= 1.5 else {})}
 
 
-def foto(c):
+def foto(rb, c):
     f = c.get("fotos") or {}
     for tipo in ("oficial", "wikimedia", "perfil"):
         if (f.get(tipo) or {}).get("f"):
             return {"f": f[tipo]["f"], "m": f[tipo]["m"], "tipo": tipo}
-    web = (c.get("oficial") or {}).get("foto")  # mientras se archiva la copia propia
+    web = rb.foto_web(c)  # mientras se archiva la copia propia
     return {"web": web, "tipo": "oficial"} if web else {"web": c["wm"], "tipo": "wikimedia"} if c.get("wm") else None
 
 
@@ -71,7 +71,7 @@ def armar(rb):
             r = redes(c, cuentas)
             propios = [p for p in mios if p["rol"] == "candidata"]
             corta = {k: c.get(k) for k in ("id", "edicion", "slug", "pais", "es", "iso", "region", "nombre", "edad", "ciudad", "puesto", "lugar", "alto", "ocupacion") if c.get(k)}
-            corta.update(foto=foto(c), redes=r, pub=len(mios), videos=sum(any(m.get("v") for m in p["media"]) for p in mios), ultimo=propios[0]["fecha"] if propios else None)
+            corta.update(foto=foto(rb, c), redes=r, pub=len(mios), videos=sum(any(m.get("v") for m in p["media"]) for p in mios), ultimo=propios[0]["fecha"] if propios else None)
             cortas.append(corta)
             of = c.get("oficial") or {}
             almacen.guardar(f"c/{c['id']}.json", {**corta, "idiomas": c.get("idiomas"), "bio": c.get("bio"), "perfil": {k: v for k, v in (c.get("perfil") or {}).items() if k != "foto_src"},

@@ -11,7 +11,7 @@ import urllib.request
 # Wikimedia bloquea a los robots que se disfrazan de navegador; hay que identificarse como robot.
 UA_ROBOT = "PageantResearchBot/2.0 (python-urllib)"
 UA_WEB = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-PAUSA = {"wikipedia.org": 1.0, "wikidata.org": 1.0, "news.google.com": 2.5, "tiktok.com": 2.0, "youtube.com": 0.6,
+PAUSA = {"wikipedia.org": 1.0, "wikidata.org": 1.0, "wikimedia.org": 1.0, "news.google.com": 2.5, "tiktok.com": 2.0, "youtube.com": 0.6,
          "missworld.com": 0.4, "misssupranational.com": 0.4}
 
 _ultimo, _candado = {}, threading.Lock()

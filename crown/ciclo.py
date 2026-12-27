@@ -93,7 +93,7 @@ class Robot:
             n = self.unir_lista(e, lista)
             nuevas += n
             if n:  # hay alguien nueva: se buscan sus redes y su foto en esta misma vuelta
-                for k in ("wikidata", "oficial:" + e["id"]):
+                for k in ("wikidata", "ficha:" + e["id"]):
                     self.est["hechas"].pop(k, None)
         self.indexar()
         self.nota("Wikipedia · candidatas, fechas y resultados", leidas == len(cambiadas), len(self.por_id),
@@ -124,14 +124,14 @@ class Robot:
             lector = self.conc[self.eds[e]["concurso"]].get("oficial")
             cs = self.cands[e]
             faltan = sum("oficial" not in c for c in cs)
-            if not lector or not self.toca("oficial:" + e, 12 if faltan and self.dias(e) > -30 else 96):
+            if not lector or not self.toca("ficha:" + e, 12 if faltan and self.dias(e) > -30 else 96):
                 continue
             try:
                 fichas = oficial.LECTORES[lector](self.eds[e]["anio"], cs)
             except Exception as x:
                 pronto = getattr(x, "codigo", 0) == 404
                 if pronto:
-                    self.hecha("oficial:" + e)
+                    self.hecha("ficha:" + e)
                 self.nota(f"Fotos oficiales · {self.eds[e]['nombre']}", pronto, detalle="la web oficial aún no publica esta edición" if pronto else x)
                 continue
             n, fuera = oficial.cruzar(cs, fichas)
@@ -142,7 +142,7 @@ class Robot:
                         c[k] = f[k]
                 if f.get("instagram"):
                     self.poner_red(c, "instagram", f["instagram"], "oficial")
-            self.hecha("oficial:" + e)
+            self.hecha("ficha:" + e)
             self.nota(f"Fotos oficiales · {self.eds[e]['nombre']}", True, n, f"{n} de {len(cs)} candidatas" + (f" · a revisar: {'; '.join(fuera[:4])}" if fuera else ""))
 
     # -------------------------------------------------------------- 3. redes
@@ -275,7 +275,7 @@ class Robot:
             v.update(quien=p["quien"], ed=p["ed"], rol=p["rol"], cats=p["cats"], texto=p["texto"])
             if len(v["media"]) == len(p["media"]):  # enlaces frescos para lo que quedó sin archivar
                 for a, b in zip(v["media"], p["media"]):
-                    a.update({k: b[k] for k in ("src", "src_mini") if b.get(k)})
+                    a.update({k: b[k] for k in ("src", "src_mini") if k in b and (b[k] or not a.get(k))})
             else:
                 v["media"] = p["media"]
             return False
@@ -430,13 +430,18 @@ class Robot:
             self.nota("Google Noticias", mal < min(4, len(consultas)), n, f"{len(consultas)} búsquedas en rotación" + (f" · {mal} rechazadas" if mal else ""))
 
     # -------------------------------------------------------------- 5. archivo
+    def foto_web(self, c):
+        """Dirección de la foto oficial; si el sitio niega la principal, su versión alternativa."""
+        o = c.get("oficial") or {}
+        return o["foto2"] if o.get("foto2") and self.est["fotos_mal"].get(o.get("foto")) else o.get("foto")
+
     def retratos(self):
         """Foto de ficha: la oficial del concurso manda; si no hay, Wikimedia; si no, la foto de perfil."""
         ped = []
         for e in self.vigentes():
             for c in self.cands[e]:
                 f = c.setdefault("fotos", {})
-                for tipo, src in (("oficial", (c.get("oficial") or {}).get("foto")), ("wikimedia", c.get("wm")), ("perfil", (c.get("perfil") or {}).get("foto_src"))):
+                for tipo, src in (("oficial", self.foto_web(c)), ("wikimedia", c.get("wm")), ("perfil", (c.get("perfil") or {}).get("foto_src"))):
                     act = f.get(tipo) or {}
                     if not src or (act.get("f") and (tipo == "perfil" and not instagram.vencida(act.get("cuando"), 30, self.ahora) or act.get("src") == src)):
                         continue
@@ -471,14 +476,17 @@ class Robot:
         if not self.publicar:
             return False
         corte = (self.ahora - timedelta(days=self.aj["archivar_video_dias"])).isoformat()
-        ped, sin_archivo = [], 0
+        ped, sin_archivo, sin_leer = [], 0, 0
         for p in self.posts.values():
             if p["red"] != "instagram" or p["fecha"] < corte:
                 continue
             for i, m in enumerate(p["media"]):
                 if m["t"] != "video" or m.get("v") or m.get("omitido"):
                     continue
-                if not m.get("src"):  # Meta no entrega el archivo si el reel usa música con derechos
+                if "src" not in m:  # viene de la carga inicial: falta releer la cuenta
+                    sin_leer += 1
+                    continue
+                if not m["src"]:  # Meta no entrega el archivo si el reel usa música con derechos
                     sin_archivo += 1
                     continue
                 c = self.por_id.get(p["quien"][0]) if p["quien"] else None
@@ -488,7 +496,7 @@ class Robot:
         ok = mal = 0
         if ped:
             ok, mal = archivo.videos([x for _, x in ped], self.est["releases"], mb=self.aj["video_max_mb"])
-        self.nota("Archivo de videos", ok or not mal, ok, f"{len(ped) - ok} pendientes" + (f" · {mal} fallaron" if mal else "") + (f" · {sin_archivo} con música protegida: Instagram no entrega el archivo, queda el enlace" if sin_archivo else ""))
+        self.nota("Archivo de videos", ok or not mal, ok, f"{len(ped) - ok} pendientes" + (f" · {mal} fallaron" if mal else "") + (f" · {sin_archivo} con música protegida: Instagram no entrega el archivo, queda el enlace" if sin_archivo else "") + (f" · {sin_leer} esperan que se lea su cuenta" if sin_leer else ""))
         return ok > 0
 
     def limpieza(self):

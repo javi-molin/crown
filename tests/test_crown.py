@@ -151,15 +151,32 @@ class Vuelta(unittest.TestCase):
 
     def test_candidata_nueva_se_busca_en_la_misma_vuelta(self):
         rb = self.rb
-        rb.hecha("wikidata"); rb.hecha("oficial:mu-2026")
+        rb.hecha("wikidata"); rb.hecha("ficha:mu-2026")
         rb.cands["mu-2026"] = [c for c in rb.cands["mu-2026"] if c["slug"] != "chile"]
         with mock.patch("crown.wiki.versiones", return_value={"Miss Universe 2026": 1}), mock.patch("crown.wiki.bajar", return_value=pagina("Miss_Universe_2026")):
             rb.candidatas()
-        self.assertTrue(rb.toca("wikidata", 24) and rb.toca("oficial:mu-2026", 96))
+        self.assertTrue(rb.toca("wikidata", 24) and rb.toca("ficha:mu-2026", 96))
         rb.hecha("wikidata"); rb.est["wiki"].clear()
         with mock.patch("crown.wiki.versiones", return_value={"Miss Universe 2026": 2}), mock.patch("crown.wiki.bajar", return_value=pagina("Miss_Universe_2026")):
             rb.candidatas()
         self.assertFalse(rb.toca("wikidata", 24))  # nadie nueva: no se repite
+
+    def test_foto_oficial_prohibida_usa_la_alternativa(self):
+        c = {"oficial": {"foto": "http://a", "foto2": "http://b"}}
+        self.assertEqual(self.rb.foto_web(c), "http://a")
+        self.rb.est["fotos_mal"]["http://a"] = 1
+        self.assertEqual(self.rb.foto_web(c), "http://b")
+
+    def test_releer_da_enlace_a_lo_importado(self):
+        rb = self.rb
+        base = {"id": "ig_Z", "red": "instagram", "url": "u", "de": "x", "tipo": "video", "fecha": AHORA.isoformat(), "texto": ""}
+        rb.sumar({**base, "media": [{"t": "video", "f": "ig/Z.jpg"}]}, "oficial")
+        self.assertNotIn("src", rb.posts["ig_Z"]["media"][0])
+        rb.sumar({**base, "media": [{"t": "video", "src": None, "src_mini": "m"}]}, "oficial")
+        self.assertIsNone(rb.posts["ig_Z"]["media"][0]["src"])
+        rb.sumar({**base, "media": [{"t": "video", "src": "v", "src_mini": "m"}]}, "oficial")
+        rb.sumar({**base, "media": [{"t": "video", "src": None, "src_mini": None}]}, "oficial")
+        self.assertEqual(rb.posts["ig_Z"]["media"][0], {"t": "video", "f": "ig/Z.jpg", "src": "v", "src_mini": "m"})
 
     def test_wikipedia_vandalizada(self):
         e, l = wiki.leer(CONC["mu"], 2026, pagina("Miss_Universe_2026"))
