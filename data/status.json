@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-27T06:57:48.245093+00:00",
+ "run_at": "2026-12-27T07:05:47.523074+00:00",
  "sources": [
   {
    "source": "Google News · \"Miss Universo 2026\"",
@@ -27,9 +27,9 @@
   },
   {
    "source": "Google News · Miss Universo looks traje típico",
-   "ok": true,
-   "items": 85,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · Miss Universe national costume gown",
@@ -57,9 +57,9 @@
   },
   {
    "source": "Google News · Miss Universe hot picks",
-   "ok": true,
-   "items": 85,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Google News · \"Miss International 2026\"",
@@ -153,9 +153,9 @@
   },
   {
    "source": "YouTube oficial search:Telemundo Miss Universo|telemundo",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 1,
+   "error": null
   },
   {
    "source": "YouTube búsqueda · Miss Universe 2026",
@@ -268,7 +268,7 @@
   {
    "source": "Artículos (imágenes y posts incrustados)",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "error": null
   },
   {
@@ -304,7 +304,7 @@
   {
    "source": "Instagram · Graph API oficial (cuentas leídas)",
    "ok": true,
-   "items": 15,
+   "items": 19,
    "error": "77 cuentas sincronizadas en total · 46 candidatas · 90 organizaciones"
   },
   {
@@ -392,6 +392,6 @@
    "error": null
   }
  ],
- "new_items": 1514,
+ "new_items": 1347,
  "total_items": 900
 }
