@@ -35,7 +35,7 @@ select{background:var(--panel);border:1px solid var(--linea);border-radius:99px;
 .carta{position:relative;display:flex;flex-direction:column;min-width:0;text-align:left;background:none;border:0;padding:0;cursor:pointer;text-decoration:none}
 .img{position:relative;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--panel2);display:grid;place-items:center;font-size:2.4rem;border-bottom:4px solid var(--c,var(--linea))}
 .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
-.sello{position:absolute;left:8px;top:8px;display:flex;gap:4px;flex-wrap:wrap;font-size:.74rem;font-weight:700}
+.sello{padding-right:44px;position:absolute;left:8px;top:8px;display:flex;gap:4px;flex-wrap:wrap;font-size:.74rem;font-weight:700}
 .sello span{background:rgba(0,0,0,.72);color:#fff;padding:3px 8px;border-radius:99px}
 .sello .listo{background:#0f6b3c}
 .sello .sube{background:#f0c75e;color:#1a1400}
