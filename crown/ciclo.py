@@ -343,7 +343,15 @@ class Robot:
             return 0
         if self.ig.quedan <= 0 or self.ig.uso >= self.ig.uso_maximo:
             return 0
-        pag = self.ig.perfil(u, 50, cursor)
+        try:
+            pag = self.ig.perfil(u, 50, cursor)
+        except instagram.SinCupo:
+            return 0
+        except Exception as e:  # lo reciente ya se leyó bien: la cuenta no se marca como caída
+            x.pop("cursor", None)
+            x["completa"] = True
+            self.nota("Instagram · publicaciones antiguas", False, detalle=f"@{u}: {e}")
+            return 0
         n = self.sumar_pagina(u, x, pag)
         viejo, sigue = fondo(pag)
         if sigue and viejo >= meta:

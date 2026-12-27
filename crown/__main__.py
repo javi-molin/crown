@@ -34,7 +34,9 @@ def revisar():
         d = c.perfil("missuniverse", 12)
         ps = [p for p in (instagram.a_post(m, "missuniverse") for m in d["media"]["data"]) if p]
         v = [m for p in ps for m in p["media"] if m["t"] == "video"]
-        return f"{len(ps)} publicaciones · {sum(bool(m['src']) for m in v)} de {len(v)} videos descargables · cupo {c.uso}%"
+        sig = c.perfil("missuniverse", 12, d["media"]["paging"]["cursors"]["after"])["media"]["data"]
+        atras = sig[0]["timestamp"] <= d["media"]["data"][-1]["timestamp"] and not {m["permalink"] for m in sig} & {m["permalink"] for m in d["media"]["data"]}
+        return f"retrocede {'bien' if atras else 'MAL'} ({len(sig)} más) · {len(ps)} publicaciones · {sum(bool(m['src']) for m in v)} de {len(v)} videos descargables · cupo {c.uso}%"
     def oficiales():
         c, mal = instagram.Cliente(15, 95), []
         for k in almacen.config("concursos.json")["concursos"]:
