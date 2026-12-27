@@ -1,0 +1,243 @@
+"""Pruebas sin internet: python -m unittest"""
+import json
+import os
+import subprocess
+import tempfile
+import unittest
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from unittest import mock
+
+from crown import almacen, archivo, github, instagram, oficial, panel, red, wiki
+from crown.ciclo import Robot
+from crown.texto import categorias, pais, patron_nombre, patron_titulo, norm
+
+AQUI = os.path.dirname(__file__)
+AHORA = datetime(2026, 12, 27, 22, tzinfo=timezone.utc)
+CONC = {c["id"]: c for c in almacen.config("concursos.json")["concursos"]}
+
+
+def pagina(n):
+    with open(f"{AQUI}/fixtures/{n}.wiki", encoding="utf-8") as f:
+        return f.read()
+
+
+class Wikipedia(unittest.TestCase):
+    def test_miss_universe(self):
+        e, cs = wiki.leer(CONC["mu"], 2026, pagina("Miss_Universe_2026"))
+        self.assertEqual((e["id"], e["final"], len(cs)), ("mu-2026", "2026-11-24", 116))
+        pr = next(c for c in cs if c["slug"] == "puerto-rico")
+        self.assertEqual((pr["nombre"], pr["lugar"], pr["wp"], pr["iso"]), ("Jennifer Barreto", "Ganadora", "Jennifer Barreto", "PR"))
+        self.assertEqual(len({c["id"] for c in cs}), 116)
+        self.assertTrue(all(c["iso"] and c["nombre"] and "[" not in c["nombre"] for c in cs))
+
+    def test_rowspan_y_corte_elemental(self):
+        _, cs = wiki.leer(CONC["me"], 2026, pagina("Miss_Earth_2026"))
+        self.assertEqual(len(cs), 72)
+        self.assertEqual({c["slug"]: c["lugar"] for c in cs if c.get("puesto", 9) <= 2}, {"australia": "Ganadora", "chile": "Miss Air"})
+
+    def test_tabla_con_cabeceras_por_fila(self):
+        _, cs = wiki.leer(CONC["rh"], 2026, pagina("Reina_Hispanoamericana_2026"))
+        self.assertEqual(sorted((c["puesto"], c["slug"]) for c in cs if c.get("puesto", 9) < 4), [(1, "curacao"), (2, "colombia"), (3, "dominican-republic")])
+
+    def test_excluye_menores_de_edad(self):
+        t = '==Contestants==\n{| class="wikitable"\n! Country !! Contestant !! Age\n|-\n| {{flagu|Kosovo}} || Ana Uno || 17\n|-\n| {{flagu|Chile}} || Eva Dos || 18\n|}\n'
+        self.assertEqual([c["slug"] for c in wiki.candidatas(t)], ["chile"])
+
+
+class Texto(unittest.TestCase):
+    def test_paises(self):
+        self.assertEqual(pais("USA")["slug"], pais("United States")["slug"])
+        self.assertEqual((pais("KOREA")["iso"], pais("Turkiye")["iso"], pais("England")["iso"]), ("KR", "TR", "gbeng"))
+
+    def test_reconocer_nombre(self):
+        rx = patron_nombre("Beatrice Millan-Windorski")
+        self.assertTrue(rx.search(norm("La gran Beatrice Luigi Millan-Windorski hoy")))
+        self.assertFalse(rx.search(norm("Beatrice Gomez")))
+        c = {"pais": "Niger", "es": "Níger"}
+        self.assertFalse(patron_titulo(c).search("miss nigeria"))
+        self.assertTrue(patron_titulo(c).search("#missuniverseniger"))
+
+    def test_categorias(self):
+        self.assertEqual(categorias("Her National Costume at rehearsals"), ["tipico", "ensayo"])
+
+
+class Oficial(unittest.TestCase):
+    def test_no_mezcla_personas(self):
+        cs = [{**pais("Chile"), "nombre": "Dominga López"}, {**pais("Peru"), "nombre": "Ana Ruiz"}]
+        n, fuera = oficial.cruzar(cs, [{"pais": "CHILE", "nombre": "LOPEZ Dominga", "foto": "a"}, {"pais": "Peru", "nombre": "Carla Soto", "foto": "b"}, {"pais": "Cuba", "foto": "c"}])
+        self.assertEqual((n, len(fuera)), (1, 2))
+        self.assertNotIn("oficial", cs[1])
+
+
+class Instagram(unittest.TestCase):
+    def perfil(self, u, n, b=""):
+        return {"username": u, "name": n, "biography": b}
+
+    def test_es_ella(self):
+        c = {**pais("Chile"), "nombre": "Dominga López"}
+        self.assertTrue(instagram.es_ella(self.perfil("dominga.lopez", "Dominga López", "Miss Universe Chile"), c))
+        self.assertFalse(instagram.es_ella(self.perfil("dominga.lopez", "Dominga López", "Abogada en Madrid"), c))
+        self.assertFalse(instagram.es_ella(self.perfil("domingalopez.fanpage", "Dominga López fan page", "Miss Chile"), c))
+        self.assertFalse(instagram.es_ella(self.perfil("ana.lopez", "Ana López", "Miss Chile"), c))
+
+    def test_agenda_no_abandona_a_nadie(self):
+        """El robot anterior releía siempre las mismas 14 cuentas. Aquí todas deben leerse en pocas vueltas."""
+        eds = {"mu-2026": {"final": "2027-01-10", "seguir": 120, "prioridad": 1}}
+        cu = {f"u{i}": {"tipo": "candidata", "ediciones": ["mu-2026"]} for i in range(150)}
+        t, leidas = AHORA, []
+        for _ in range(12):  # dos horas a 24 cuentas por vuelta
+            for u in instagram.agenda(cu, eds, t)[:24]:
+                cu[u]["leida"] = t.isoformat()
+                leidas.append(u)
+            t += timedelta(minutes=10)
+        self.assertEqual(len(set(leidas)), 150)
+        self.assertLessEqual(max(leidas.count(u) for u in cu), 2)
+
+    def test_prioridad_y_retiro(self):
+        ed = lambda f: {"final": f, "seguir": 120, "prioridad": 1}
+        x, hoy = {"tipo": "candidata"}, date(2026, 12, 27)
+        self.assertLess(instagram.intervalo(x, ed("2027-01-05"), hoy), instagram.intervalo(x, ed("2027-08-01"), hoy))
+        self.assertIsNone(instagram.intervalo(x, ed("2026-05-01"), hoy))
+
+    def test_limite_de_meta(self):
+        c = instagram.Cliente(5, token="EAAsecreto", yo="1")
+        err = red.ErrorHTTP(403, json.dumps({"error": {"code": 4, "message": "Application request limit reached"}}), {"x-app-usage": '{"call_count":100}'})
+        with mock.patch.object(red, "pedir", side_effect=err), self.assertRaises(instagram.SinCupo):
+            c.perfil("x")
+        with mock.patch.object(red, "pedir") as p, self.assertRaises(instagram.SinCupo):
+            c.perfil("y")
+        p.assert_not_called()
+
+    def test_token_nunca_sale(self):
+        self.assertNotIn("secreto", red.limpiar("https://x?access_token=EAAsecreto123&a=1 EAAsecreto"))
+
+
+def api_post(cod, tipo="IMAGE", **k):
+    return {"permalink": f"https://www.instagram.com/p/{cod}/", "timestamp": "2026-12-26T10:00:00+0000", "media_type": tipo, "caption": "Hola", "media_url": f"http://m/{cod}", "like_count": 10, **k}
+
+
+class Vuelta(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.TemporaryDirectory()
+        self.addCleanup(self.dir.cleanup)
+        p = mock.patch.object(almacen, "DATA", self.dir.name)
+        p.start()
+        self.addCleanup(p.stop)
+        self.rb = self.robot()
+        self.rb.unir_lista(*wiki.leer(CONC["mu"], 2026, pagina("Miss_Universe_2026")))
+        self.rb.indexar()
+        self.pr = self.rb.por_id["mu-2026/puerto-rico"]
+        self.rb.poner_red(self.pr, "instagram", "jenniferbarretopr", "wikidata")
+
+    def robot(self):
+        return Robot(False, AHORA)
+
+    def test_confianza_de_cuentas(self):
+        rb, c = self.rb, self.pr
+        rb.poner_red(c, "instagram", "otra", "api")
+        self.assertEqual(c["redes"]["instagram"]["u"], "jenniferbarretopr")
+        rb.poner_red(c, "instagram", "correcta", "mano")
+        rb.quitar_red(c, "instagram")
+        rb.poner_red(c, "instagram", "correcta", "oficial")
+        self.assertNotIn("instagram", c["redes"])
+
+    def test_reemplazo_no_hereda_cuentas(self):
+        e, l = wiki.leer(CONC["mu"], 2026, pagina("Miss_Universe_2026"))
+        next(c for c in l if c["slug"] == "puerto-rico")["nombre"] = "Sofía Marrero"
+        self.rb.unir_lista(e, l)
+        self.rb.indexar()
+        self.assertNotIn("redes", self.rb.por_id["mu-2026/puerto-rico"])
+
+    def test_wikipedia_vandalizada(self):
+        e, l = wiki.leer(CONC["mu"], 2026, pagina("Miss_Universe_2026"))
+        self.rb.unir_lista(e, l[:10])
+        self.assertEqual(len(self.rb.cands["mu-2026"]), 116)
+
+    def test_publicaciones_de_punta_a_punta(self):
+        rb = self.rb
+        rb.cuentas()
+        d = {"username": "jenniferbarretopr", "followers_count": 5, "media": {"data": [
+            api_post("AAA", "VIDEO", thumbnail_url="http://m/t"), api_post("BBB", "CAROUSEL_ALBUM", children={"data": [{"media_type": "IMAGE", "media_url": "http://m/1"}, {"media_type": "VIDEO", "media_url": "http://m/2", "thumbnail_url": "http://m/3"}]})]}}
+        with mock.patch.object(rb.ig, "perfil", return_value=d):
+            self.assertEqual(rb.leer_cuenta("jenniferbarretopr"), 2)
+            self.assertEqual(rb.leer_cuenta("jenniferbarretopr"), 0)  # no duplica
+            oficial_ = {**d, "media": {"data": [api_post("CCC", caption="Our queen Jennifer Barreto with Miss Universe Chile")]}}
+            with mock.patch.object(rb.ig, "perfil", return_value=oficial_):
+                rb.leer_cuenta("missuniverse")
+        self.assertEqual(rb.posts["ig_CCC"]["quien"], ["mu-2026/chile", "mu-2026/puerto-rico"])
+        self.assertEqual([m["t"] for m in rb.posts["ig_BBB"]["media"]], ["foto", "video"])
+        rb.guardar()
+        ficha = almacen.leer("c/mu-2026/puerto-rico.json")
+        self.assertEqual(len(ficha["posts"]), 3)
+        self.assertNotIn("http://m/", json.dumps(ficha))  # los enlaces que caducan no llegan al panel
+        self.assertEqual(len(self.robot().posts), 3)
+
+    def test_archivo_con_fallas(self):
+        from io import BytesIO
+        from PIL import Image
+        b = BytesIO()
+        Image.new("RGB", (2000, 2500)).save(b, "PNG")
+        bien, mal, subidas = {}, {}, {}
+
+        def pedir(u, **_):
+            if "mal" in u:
+                raise red.ErrorHTTP(403)
+            return b.getvalue(), {}
+        with mock.patch.object(red, "pedir", pedir):
+            r = archivo.fotos([("http://ok", "mu-2026/x/a_1", bien), ("http://mal", "mu-2026/x/b_1", mal)], publicar=subidas.update)
+        self.assertEqual((r, bien["f"], mal), ((1, 1), "f/mu-2026/x/a_1.jpg", {}))
+        self.assertEqual(sorted(subidas), ["f/mu-2026/x/a_1.jpg", "m/mu-2026/x/a_1.jpg"])
+
+    def test_videos(self):
+        a, b = {}, {}
+        with mock.patch.object(red, "pedir", lambda u, **_: ((b"\0\0\0\x18ftypmp42" if "ok" in u else b"<html>"), {})):
+            r = archivo.videos([("ok", "2026-12", "a.mp4", a), ("no", "2026-12", "b.mp4", b)], {}, subir=lambda e, m, n, d: f"videos-{m}/{n}")
+        self.assertEqual((r, a["v"], b), ((1, 0), "videos-2026-12/a.mp4", {"omitido": "sin archivo"}))
+
+    def test_edicion_de_una_publicacion_oficial(self):
+        t = pagina("Miss_Universe_2026")
+        self.rb.unir_lista(*wiki.leer(CONC["mu"], 2027, t.replace("24 November 2026", "20 November 2027")))
+        self.rb.indexar()
+        self.assertEqual([self.rb.edicion_de("mu", f) for f in ("2026-11-01", "2026-12-20", "2027-02-01")], ["mu-2026", "mu-2026", "mu-2027"])
+
+    def test_json_roto_no_se_pisa(self):
+        with open(os.path.join(self.dir.name, "candidatas.json"), "w") as f:
+            f.write('{"mu-')
+        with self.assertRaises(ValueError):
+            self.robot()
+
+    def test_impulso(self):
+        ps = [{"id": str(i), "red": "ig", "de": "a", "likes": 100} for i in range(6)] + [{"id": "x", "red": "ig", "de": "a", "likes": 400}]
+        self.assertEqual(panel.impulso(ps)["x"], 4.0)
+
+
+class Git(unittest.TestCase):
+    def test_ramas_de_datos_y_fotos(self):
+        """Contra un repositorio real local: `data` no acumula historial y `media` conserva lo que ya tenía."""
+        with tempfile.TemporaryDirectory() as d:
+            sh = lambda *a, cwd=d: subprocess.run(a, cwd=cwd, check=True, capture_output=True, text=True).stdout.strip()
+            sh("git", "init", "-q", "--bare", "o.git")
+            sh("git", "-C", "o.git", "config", "uploadpack.allowFilter", "true")
+            sh("git", "clone", "-q", "file://" + d + "/o.git", "r")
+            datos, r = d + "/datos", d + "/r"
+            os.makedirs(r + "/datos")
+            Path(r + "/datos/a.json").write_text("semilla")
+            with mock.patch.object(almacen, "RAIZ", r), mock.patch.object(almacen, "DATA", datos):
+                github.traer_datos()
+                self.assertEqual(Path(datos + "/a.json").read_text(), "semilla")
+                for i in range(3):
+                    Path(datos + "/a.json").write_text(str(i))
+                    github.publicar_datos("v")
+                    Path(d + "/x").write_text(f"foto{i}")
+                    github.publicar_fotos({f"f/{i}.jpg": d + "/x"})
+                Path(datos + "/a.json").write_text("viejo")
+                github.traer_datos()
+            self.assertEqual(Path(datos + "/a.json").read_text(), "2")
+            self.assertEqual(sh("git", "-C", "o.git", "rev-list", "--count", "data"), "1")
+            self.assertEqual(sh("git", "-C", "o.git", "ls-tree", "-r", "--name-only", "media").split(), ["f/0.jpg", "f/1.jpg", "f/2.jpg"])
+            self.assertEqual(sh("git", "-C", "o.git", "show", "media:f/1.jpg"), "foto1")
+
+
+if __name__ == "__main__":
+    unittest.main()

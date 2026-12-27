@@ -1,31 +1,69 @@
-# 👑 CROWN
+# CROWN
 
-Panel en vivo para una cuenta de TikTok/Instagram sobre concursos de belleza.
+Panel y robot para publicar rápido sobre certámenes de belleza. El robot busca a las candidatas, sus fotos oficiales, sus datos y sus redes, y guarda lo que publican. El panel lo muestra ordenado y listo para descargar.
 
-**Ver el panel:** https://javi-molin.github.io/crown/
+**Panel:** https://javi-molin.github.io/crown/
 
-## Qué hay adentro
+## Qué hay en el panel
 
-| Pestaña | Para qué sirve |
+| Sección | Para qué sirve |
 |---|---|
-| En vivo | Cuenta regresiva, agenda en hora Chile, feed de noticias etiquetado (concurso, candidata, polémica, looks, resultados), resultados en vivo desde Wikipedia, candidatas más mencionadas |
-| Concursos | Ficha de cada concurso 2026: sede, fechas, formato, dónde verlo, ganadoras, polémicas con fuente |
-| Candidatas | Todas las candidatas de Miss Universe y Miss International por país, con accesos a IG, TikTok, looks, YouTube, noticias, X y Pinterest. Favoritas y ranking propio |
-| Looks y videos | Últimos videos de canales oficiales y de YouTube en general, transmisión en vivo, TikTok oficial, accesos a hashtags |
-| Polémicas | Polémicas documentadas + las detectadas automáticamente en noticias |
-| Estudio del nicho | Auditoría de cuentas de concursos (qué publican, qué funciona) |
-| Contenido | Calendario, banco de ideas con guion, y guiones automáticos con las noticias del día |
-| Grabar | Teleprompter (velocidad, tamaño, espejo, pantalla completa) |
-| Fuentes | Estado de cada fuente consultada por el robot |
+| Novedades | Lo último publicado. Filtra por concurso, videos, "Para descargar", tema o lo que más reacción genera. |
+| Candidatas | Ficha de cada una: foto oficial, edad, ciudad, estatura, ocupación, redes y todas sus publicaciones. |
+| Concursos | Días que faltan para cada final y cuánto falta por conectar. |
+| Mi lista | Lo que marcaste con la estrella: por editar → listo → publicado. Se guarda solo en ese teléfono. |
+| Noticias | Titulares de certámenes por concurso. |
+| Grabar | Teleprompter e ideas de guion. |
+| Estado | Qué fuente funciona y cuál falló en la última vuelta. |
 
-## Cómo se actualiza
+## Cómo está armado
 
-- `scripts/update.py` corre en **GitHub Actions cada ~10 minutos** (`.github/workflows/update.yml`) y escribe los JSON de `data/`.
-- El panel vuelve a leer `data/` cada 60 segundos.
-- Para forzar una actualización: **Actions → Actualizar datos CROWN → Run workflow**.
+```
+config/      lo que tú puedes cambiar: concursos, límites, cuentas a mano, países
+crown/       el robot
+  wiki.py        candidatas, fechas y resultados (Wikipedia)
+  oficial.py     fotos y fichas de las webs oficiales
+  wikidata.py    redes registradas en Wikidata
+  instagram.py   API oficial de Instagram: descubre cuentas y lee publicaciones
+  otras.py       TikTok, YouTube y Google Noticias
+  archivo.py     guarda fotos y videos
+  github.py      publica los datos y los archivos
+  panel.py       prepara los archivos que lee el panel
+  ciclo.py       una vuelta completa, en orden
+assets/      el panel (index.html, app.js, styles.css)
+datos/       datos iniciales; el panel los usa solo si el robot aún no publicó
+data/        datos del sistema anterior; ya no se usan
+tests/       pruebas
+```
 
-## Editar datos a mano
+Dónde queda cada cosa:
 
-- `data/pageants.json`: concursos, fechas, polémicas.
-- `data/contestants.json`: candidatas. Para agregar el Instagram de una candidata, añade `"ig": "usuario"` en su ficha.
-- `data/estudio.json` y `data/contenido.json`: estudio del nicho e ideas de contenido.
+- **Rama `data`**: los datos. Es un solo commit que se reemplaza, así el repositorio no crece.
+- **Rama `media`**: las fotos.
+- **Releases `videos-AAAA-MM`**: los videos. Se borran a los 60 días.
+
+## Tareas comunes
+
+**Corregir o agregar el Instagram de una candidata.** Abre su ficha y toca "Corregir Instagram" (o "Agregar Instagram"). Se abre un aviso en GitHub ya escrito; envíalo y el robot lo aplica en la siguiente vuelta. También puedes escribirlo en `config/cuentas.json`.
+
+**Agregar un concurso.** Copia un bloque en `config/concursos.json` y cambia el nombre, la página de Wikipedia (`{y}` es el año) y sus cuentas. Las candidatas aparecen solas.
+
+**Cambiar límites** (días que se guarda un video, tamaño máximo, frecuencia): `config/ajustes.json`.
+
+## Límites que no dependen del robot
+
+- La API de Instagram solo deja leer cuentas de creador o empresa. Las personales aparecen en la ficha, pero hay que abrirlas a mano.
+- No entrega historias, ni el archivo de los reels con música protegida. Esos quedan con portada, texto y enlace.
+- De TikTok y YouTube se guarda la ficha y el enlace, no el video.
+- El repositorio es público: lo archivado también. El material es de sus autoras; "Copiar texto con crédito" agrega la mención.
+
+## Desarrollo
+
+```bash
+python -m unittest            # pruebas sin internet
+python -m crown revisar       # lee una muestra de cada fuente, sin escribir nada
+python -m crown vuelta --sin-publicar
+python -m http.server 8000    # panel en http://localhost:8000
+```
+
+El robot necesita los secretos `IG_TOKEN` e `IG_USER_ID` en Settings → Secrets → Actions.

@@ -1,210 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CROWN · Panel de concursos de belleza</title>
-<meta name="description" content="Panel en vivo de concursos de belleza: Miss Universe, Miss International, Miss Earth y más.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CROWN</title>
+<meta name="theme-color" content="#121316">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#faf7f2">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="CROWN">
+<link rel="icon" href="assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
 <header class="top">
-  <div class="brand"><span class="crown">♛</span><div><b>CROWN</b><small>tu cerebro de concursos</small></div></div>
-  <div class="topr">
-    <div class="nextchip" id="nextChip"></div>
-    <div class="pulse" id="pulse"><span class="dot"></span><span id="pulseText">cargando…</span></div>
-  </div>
+  <a class="marca" href="#/novedades">CROWN</a>
+  <label class="busca"><span class="sr">Buscar candidata, país o texto</span>
+    <input id="q" type="search" placeholder="Candidata, país o texto" autocomplete="off"></label>
+  <a id="pulso" class="pulso" href="#/estado">Cargando</a>
 </header>
-
-<nav class="tabs" id="tabs" aria-label="Secciones">
-  <button data-tab="vivo" class="on"><i>🏠</i><span>Hoy</span></button>
-  <button data-tab="galeria"><i>👗</i><span>Looks</span></button>
-  <button data-tab="candidatas"><i>👑</i><span>Candidatas</span></button>
-  <button data-tab="eventos"><i>✨</i><span>Eventos</span></button>
-  <button data-tab="contenido"><i>🎬</i><span>Crear</span></button>
-  <div class="more">
-    <button id="moreBtn" aria-haspopup="true"><i>⋯</i><span>Más</span></button>
-    <div class="moremenu" id="moreMenu" hidden>
-      <button data-tab="grabar">🎙 Grabar (teleprompter)</button>
-      <button data-tab="concursos">🏆 Concursos y redes oficiales</button>
-      <button data-tab="polemicas">🔥 Polémicas</button>
-      <button data-tab="estudio">📊 Estudio del nicho</button>
-      <button data-tab="fuentes">🛰 Fuentes y robot</button>
-      <button id="installBtn" hidden>📲 Instalar como app</button>
-      <button id="refreshBtn">↻ Actualizar ahora</button>
-    </div>
-  </div>
+<nav class="nav" aria-label="Secciones">
+  <a href="#/novedades">Novedades</a><a href="#/candidatas">Candidatas</a><a href="#/concursos">Concursos</a><a href="#/lista">Mi lista <b id="nLista"></b></a><a href="#/noticias">Noticias</a><a href="#/grabar">Grabar</a><a href="#/estado">Estado</a>
 </nav>
-
-<main>
-  <!-- HOY -->
-  <section id="vivo" class="tab on">
-    <div class="hero" id="hero"></div>
-    <div class="tiles" id="tiles"></div>
-    <div class="grid2">
-      <div>
-        <div class="sechead"><div><h2>Lo último</h2><p class="lead">Noticias y videos etiquetados automáticamente. Marca con ☆ lo que quieras usar.</p></div></div>
-        <div class="filters">
-          <input id="q" type="search" placeholder="Buscar nombre, país o tema…">
-          <div class="chips" id="chipsContest"></div>
-          <div class="chips" id="chipsTag"></div>
-          <label class="switch"><input type="checkbox" id="notif"> Avisarme de polémicas</label>
-        </div>
-        <div id="feed" class="feed"></div>
-        <button class="more ghost" id="more">Ver más</button>
-      </div>
-      <aside>
-        <div class="card"><h3>Agenda <small>hora Chile</small></h3><ol id="agenda" class="agenda"></ol></div>
-        <div class="card"><h3>Las más mencionadas</h3><ol id="buzz" class="buzz"></ol></div>
-        <details class="card"><summary><h3>Resultados en vivo · Wikipedia</h3></summary><div id="wiki" class="wiki"></div></details>
-      </aside>
-    </div>
-  </section>
-
-  <!-- GALERÍA -->
-  <section id="galeria" class="tab">
-    <div class="sechead"><div><h2>Looks</h2><p class="lead">Solo fotos oficiales: Miss Universe, su organización nacional y el Instagram de cada candidata.</p></div>
-      <div class="seg" id="galMode"><button data-gm="dias" class="on">Por día</button><button data-gm="fotos">Por categoría</button><button data-gm="videos">Videos</button></div></div>
-
-    <div id="galDias">
-      <div class="filters sticky"><select id="dContest"></select><input id="dQ" type="search" placeholder="País o nombre…"><label class="switch"><input type="checkbox" id="dOnly" checked> Solo con fotos</label></div>
-      <div class="chips daybar" id="dBar"></div>
-      <div id="dHead"></div>
-      <div id="dGrid" class="pgrid"></div>
-    </div>
-
-    <div id="galFotos" hidden>
-      <div class="filters sticky">
-        <select id="gContest"></select>
-        <div class="seg" id="gCat"></div>
-        <input id="gQ" type="search" placeholder="País o nombre…">
-        <label class="switch"><input type="checkbox" id="gFav"> Solo favoritas</label>
-      </div>
-      <div class="chips" id="gStyle" style="margin:-4px 0 6px"></div>
-      <p class="hint" id="gStyleDesc" style="margin:0 0 8px;max-width:900px"></p>
-      <p class="hint" id="gInfo"></p>
-      <div id="gGrid" class="pgrid"></div>
-    </div>
-
-    <div id="galIg" hidden>
-      <div class="filters">
-        <select id="iContest"></select>
-        <div class="seg" id="iCat"></div>
-        <input id="iQ" type="search" placeholder="País, nombre o texto…">
-      </div>
-      <div class="callout" id="igCallout"></div>
-      <div id="iGrid" class="iggrid"></div>
-    </div>
-
-    <div id="galVideos" hidden>
-      <div class="quick" id="quickLooks"></div>
-      <h3 class="sub">Canales oficiales · lo último</h3>
-      <div id="vOfficial" class="vgrid"></div>
-      <h3 class="sub">Lo más nuevo en YouTube</h3>
-      <div id="vSearch" class="vgrid"></div>
-      <div class="grid2 eq">
-        <div class="card"><h3>En vivo · YouTube Miss Universe</h3><div id="live" class="ratio"></div><p class="hint">En Chile la final va por Mega/MegaGO.</p></div>
-        <div class="card"><h3>TikTok @missuniverse</h3><div id="tt"></div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CANDIDATAS -->
-  <section id="candidatas" class="tab">
-    <div class="sechead"><div><h2>Candidatas</h2><p class="lead">Toca una tarjeta para ver su perfil: fotos por categoría, Instagram, noticias y enlaces.</p></div>
-      <button id="exportRank" class="ghost">Copiar mi top como guion</button></div>
-    <div class="filters sticky">
-      <select id="cContest"></select>
-      <select id="cRegion"><option value="">Todas las regiones</option></select>
-      <input id="cQ" type="search" placeholder="País o nombre…">
-      <label class="switch"><input type="checkbox" id="cFav"> Solo favoritas</label>
-    </div>
-    <div id="clist" class="pgrid"></div>
-  </section>
-
-  <!-- EVENTOS -->
-  <section id="eventos" class="tab">
-    <div class="sechead"><div><h2>Eventos y campañas</h2><p class="lead">Se detectan solos: agenda oficial, campañas, sesiones de fotos, desfiles y micro-eventos que aparecen en varios medios.</p></div>
-      <button class="ghost" id="evNew">+ Crear evento</button></div>
-    <div class="filters">
-      <input id="evQ" type="search" placeholder="Buscar evento…">
-      <div class="chips" id="evChipsC"></div>
-      <div class="chips" id="evChipsK"></div>
-    </div>
-    <div id="evList" class="evgrid"></div>
-  </section>
-
-  <section id="concursos" class="tab"><div class="sechead"><div><h2>Concursos 2026</h2><p class="lead">Fechas, sedes, formato, dónde verlos y polémicas con fuente.</p></div></div><div id="pageants" class="pageants"></div></section>
-
-  <section id="polemicas" class="tab">
-    <div class="sechead"><div><h2>Polémicas</h2><p class="lead">Las documentadas con fuente, más las que el robot detecta en las noticias.</p></div></div>
-    <div id="polCurated" class="pol"></div>
-    <h3 class="sub">Detectadas en noticias</h3>
-    <div id="polFeed" class="feed"></div>
-  </section>
-
-  <section id="estudio" class="tab"><div id="estudioBody"></div></section>
-  <section id="contenido" class="tab"><div id="contenidoBody"></div></section>
-
-  <section id="grabar" class="tab">
-    <div class="sechead"><div><h2>Grabar</h2><p class="lead">Elige un guion, ajusta la velocidad y presiona Iniciar. Espacio = pausa · ↑↓ = velocidad.</p></div></div>
-    <div class="filters">
-      <select id="tpPick"><option value="">Elegir guion…</option></select>
-      <label class="rng">Velocidad <input type="range" id="tpSpeed" min="1" max="12" value="4"></label>
-      <label class="rng">Tamaño <input type="range" id="tpSize" min="24" max="80" value="44"></label>
-      <label class="switch"><input type="checkbox" id="tpMirror"> Espejo</label>
-      <button id="tpGo">▶ Iniciar</button><button id="tpFull" class="ghost">Pantalla completa</button>
-    </div>
-    <textarea id="tpText" placeholder="Pega o escribe tu guion aquí, o elige uno de la lista."></textarea>
-    <div id="tp" class="tp"><div id="tpInner"></div></div>
-  </section>
-
-  <section id="fuentes" class="tab">
-    <div class="sechead"><div><h2>Fuentes y robot</h2><p class="lead">Estado de cada fuente en la última corrida.</p></div></div>
-    <div class="card how" id="igguide">
-      <h3>Conectar Instagram (API oficial) · 20–30 min, una sola vez</h3>
-      <p class="hint">Con esto el robot trae fotos, carruseles, likes y comentarios de @missuniverse y de las candidatas con cuenta profesional, y los ordena en la Galería.</p>
-      <ol>
-        <li><b>Tu Instagram debe ser profesional</b> (Creador o Empresa): Instagram → Configuración → Tipo de cuenta. Puede ser la cuenta nueva de concursos.</li>
-        <li><b>Vincúlalo a una Página de Facebook</b> (crea una página simple si no tienes): en la página, Configuración → Cuentas vinculadas → Instagram.</li>
-        <li>Entra a <a href="https://developers.facebook.com/apps" target="_blank">developers.facebook.com/apps</a> → <b>Crear app</b> → tipo <b>Empresa/Business</b> → agrega el producto <b>Instagram</b> (API con inicio de sesión de Facebook).</li>
-        <li>Abre el <a href="https://developers.facebook.com/tools/explorer/" target="_blank">Explorador de la API Graph</a>, elige tu app y marca los permisos <code>instagram_basic</code>, <code>instagram_manage_insights</code>, <code>pages_read_engagement</code> y <code>pages_show_list</code> → <b>Generate Access Token</b>.</li>
-        <li>En el mismo explorador consulta <code>me/accounts?fields=instagram_business_account</code>: el número dentro de <code>instagram_business_account</code> es tu <b>IG_USER_ID</b>.</li>
-        <li>Haz que el token dure 60 días: en <a href="https://developers.facebook.com/tools/debug/accesstoken/" target="_blank">Depurador de tokens</a> pega el token → <b>Extend Access Token</b>. Ese es tu <b>IG_TOKEN</b>.</li>
-        <li>En GitHub: <a href="https://github.com/javi-molin/crown/settings/secrets/actions" target="_blank">crown → Settings → Secrets and variables → Actions</a> → <b>New repository secret</b>: crea <code>IG_TOKEN</code> y <code>IG_USER_ID</code>.</li>
-        <li>Listo: en la próxima corrida aparece "Instagram · Graph API oficial (cuentas leídas)" en esta pestaña. Repite el paso 6 cada ~60 días.</li>
-      </ol>
-      <p class="hint">Para que el robot siga cuentas extra (otras organizaciones o candidatas), agrégalas en <a href="https://github.com/javi-molin/crown/edit/main/data/instagram.json" target="_blank">data/instagram.json</a> como <code>{"handle": "usuario", "contest": "mu"}</code>. Solo funciona con cuentas profesionales públicas.</p>
-    </div>
-    <div id="status"></div>
-    <div class="card how">
-      <h3>Cómo funciona</h3>
-      <ul>
-        <li><b>El robot</b> (GitHub Actions) corre cada ~10 min: Google y Bing Noticias, YouTube, Wikipedia, artículos, Bing Imágenes, posts públicos de Instagram encontrados por búsqueda y, si la conectas, la Graph API oficial de Instagram.</li>
-        <li><b>El panel</b> vuelve a leer los datos cada 60 s.</li>
-        <li><b>Forzar una actualización:</b> GitHub → Actions → "Actualizar datos CROWN" → Run workflow.</li>
-        <li><b>Instagram con estadísticas (opcional):</b> conecta una cuenta profesional de Instagram a una app de Meta y guarda <code>IG_TOKEN</code> e <code>IG_USER_ID</code> en GitHub → Settings → Secrets → Actions. Con eso el robot lee fotos, likes y comentarios de @missuniverse y de las candidatas con cuenta profesional.</li>
-      </ul>
-    </div>
-  </section>
-</main>
-
-<aside id="drawer" class="drawer" hidden aria-modal="true" role="dialog"><div class="dpanel"><button class="x" id="dx" aria-label="Cerrar">✕</button><div id="dbody"></div></div></aside>
-<div id="selbar" class="selbar" hidden><span id="selN"></span><button id="selZip">⬇ Descargar ZIP</button><button class="ghost" id="selMark">★ Marcar</button><button class="ghost" id="selClear">Limpiar</button><span class="prog" id="selProg"></span></div>
-<button id="basketBtn" class="basket">★ Mi selección <b id="basketN">0</b></button>
-<div id="modal" class="modal" hidden><div class="mbox"><button class="x" id="mx">✕</button><div id="mbody"></div></div></div>
-<footer>Datos públicos: Wikipedia, Google/Bing Noticias, YouTube, Instagram (embeds oficiales) y prensa. Uso editorial; respeta los créditos.</footer>
-<div id="toast" class="toast" hidden></div>
-<script src="assets/app.js"></script>
+<main id="vista" tabindex="-1"></main>
+<dialog id="ficha" aria-label="Detalle"></dialog>
+<div id="aviso" role="status" hidden></div>
+<script type="module" src="assets/app.js"></script>
 </body>
 </html>
