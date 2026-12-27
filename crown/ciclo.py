@@ -90,7 +90,11 @@ class Robot:
                 continue
             leidas += 1
             vistas[t] = v
-            nuevas += self.unir_lista(e, lista)
+            n = self.unir_lista(e, lista)
+            nuevas += n
+            if n:  # hay alguien nueva: se buscan sus redes y su foto en esta misma vuelta
+                for k in ("wikidata", "oficial:" + e["id"]):
+                    self.est["hechas"].pop(k, None)
         self.indexar()
         self.nota("Wikipedia · candidatas, fechas y resultados", leidas == len(cambiadas), len(self.por_id),
                   f"{leidas} de {len(cambiadas)} páginas con cambios · {nuevas} candidatas nuevas o reemplazadas" + (f" · {fallo}" if fallo else ""))
@@ -516,10 +520,20 @@ class Robot:
         almacen.guardar("candidatas.json", self.cands)
         almacen.guardar("ediciones.json", list(self.eds.values()))
         almacen.guardar("noticias.json", self.noticias)
-        almacen.guardar("estado.json", self.est)
         panel.armar(self)
+        almacen.guardar("estado.json", self.est)
         if self.publicar:
             github.publicar_datos(f"datos {self.ahora:%Y-%m-%d %H:%M}Z")
+
+    def fuentes(self):
+        """Último resultado de cada fuente (varias se consultan solo cada 12-24 h). Primero lo que falla."""
+        f = self.est.setdefault("fuentes", {})
+        for x in self.informe:
+            f[x["fuente"]] = {**x, "cuando": self.ahora.isoformat()}
+        corte = (self.ahora - timedelta(days=7)).isoformat()
+        for k in [k for k, x in f.items() if x["cuando"] < corte]:
+            del f[k]
+        return sorted(f.values(), key=lambda x: (x["ok"], x["fuente"]))
 
     def vuelta(self):
         for nombre, f in (("Candidatas", self.candidatas), ("Fichas oficiales", self.oficiales), ("Wikidata", self.redes_wikidata), ("Correcciones", self.redes_a_mano),

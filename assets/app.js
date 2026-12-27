@@ -232,7 +232,7 @@ V.noticias = async () => {
 V.estado = () => {
   const falta = vigentes().flatMap(e => D.idx.candidatas.filter(c => c.edicion === e.id && (!c.redes.instagram)));
   return `<h1>Estado del robot</h1><p class="nota">Última vuelta: ${fecha(D.idx.actualizado, { dateStyle: "medium", timeStyle: "short" }).replace(/\.$/, "")}. ${D.base === "datos/" ? "Mostrando los datos iniciales: el robot nuevo todavía no ha publicado." : ""}</p>
-    <div class="lineas">${D.idx.informe.map(x => `<div class="linea"><div><b class="${x.ok ? "ok" : "no"}">${x.ok ? "Funciona" : "Falla"}</b> ${esc(x.fuente)}<small>${esc(x.detalle || "")}</small></div><b>${x.n}</b></div>`).join("")}</div>
+    <div class="lineas">${D.idx.informe.map(x => `<div class="linea"><div><b class="${x.ok ? "ok" : "no"}">${x.ok ? "Funciona" : "Falla"}</b> ${esc(x.fuente)}<small>${esc([x.detalle, x.cuando && hace(x.cuando)].filter(Boolean).join(" · "))}</small></div><b>${x.n}</b></div>`).join("")}</div>
     <h2 class="bloque">Sin Instagram (${falta.length})</h2><p class="nota">El robot sigue probando solo. Si ya sabes la cuenta, agrégala y la leerá en la próxima vuelta.</p>
     <div class="lineas">${falta.slice(0, 60 * pagina).map(c => `<div class="linea"><div><a href="#/c/${c.id}">${bandera(c)} ${esc(c.nombre)}</a><small>${esc(D.ed[c.edicion].nombre)} · ${esc(c.es)}</small></div><div class="btns" style="flex:0 1 auto"><a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(`${c.nombre} ${D.ed[c.edicion].nombre} ${c.pais} instagram`)}" target="_blank" rel="noopener">Buscar</a><button class="btn" data-corregir="${c.id}">Agregar</button></div></div>`).join("")}</div>${falta.length > 60 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}`;
 };

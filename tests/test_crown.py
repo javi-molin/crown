@@ -149,6 +149,18 @@ class Vuelta(unittest.TestCase):
         self.rb.indexar()
         self.assertNotIn("redes", self.rb.por_id["mu-2026/puerto-rico"])
 
+    def test_candidata_nueva_se_busca_en_la_misma_vuelta(self):
+        rb = self.rb
+        rb.hecha("wikidata"); rb.hecha("oficial:mu-2026")
+        rb.cands["mu-2026"] = [c for c in rb.cands["mu-2026"] if c["slug"] != "chile"]
+        with mock.patch("crown.wiki.versiones", return_value={"Miss Universe 2026": 1}), mock.patch("crown.wiki.bajar", return_value=pagina("Miss_Universe_2026")):
+            rb.candidatas()
+        self.assertTrue(rb.toca("wikidata", 24) and rb.toca("oficial:mu-2026", 96))
+        rb.hecha("wikidata"); rb.est["wiki"].clear()
+        with mock.patch("crown.wiki.versiones", return_value={"Miss Universe 2026": 2}), mock.patch("crown.wiki.bajar", return_value=pagina("Miss_Universe_2026")):
+            rb.candidatas()
+        self.assertFalse(rb.toca("wikidata", 24))  # nadie nueva: no se repite
+
     def test_wikipedia_vandalizada(self):
         e, l = wiki.leer(CONC["mu"], 2026, pagina("Miss_Universe_2026"))
         self.rb.unir_lista(e, l[:10])

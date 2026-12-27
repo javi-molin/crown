@@ -83,4 +83,4 @@ def armar(rb):
     almacen.guardar("indice.json", {
         "actualizado": rb.ahora.isoformat(), "base_foto": github.BASE_FOTO, "base_video": github.BASE_VIDEO, "repo": github.REPO,
         "concursos": [{k: c.get(k) for k in ("id", "nombre", "corto", "color", "ig", "tiktok", "youtube", "web")} for c in rb.conc.values()],
-        "ediciones": eds, "candidatas": cortas, "categorias": [{"id": a, "nombre": b} for a, b, _ in CATEGORIAS], "informe": rb.informe})
+        "ediciones": eds, "candidatas": cortas, "categorias": [{"id": a, "nombre": b} for a, b, _ in CATEGORIAS], "informe": rb.fuentes()})
