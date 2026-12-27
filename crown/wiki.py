@@ -4,7 +4,7 @@ import re
 import urllib.parse
 from datetime import date, datetime, timezone
 
-from . import red
+from . import agenda, red
 from .texto import pais, slug
 
 MESES = {m: i for i, m in enumerate("january february march april may june july august september october november december".split(), 1)}
@@ -234,6 +234,7 @@ def paginas(concursos, hoy=None):
 def leer(conc, anio, t):
     """→ (edición, [candidatas]) de una página."""
     e, cs, res = edicion(conc, anio, t), candidatas(t), resultados(t)
+    e["agenda"] = agenda.de_wiki(t, e["final"])
     for x in cs:
         x.update(id=f"{e['id']}/{x['slug']}", edicion=e["id"], **res.get(x["slug"], {}))
     return e, cs

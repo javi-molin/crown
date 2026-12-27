@@ -159,3 +159,27 @@ a.chip{display:inline-flex;align-items:center;text-decoration:none}.quieta{color
   .filtros{gap:10px}
 }
 @media (prefers-reduced-motion:no-preference){.medios{scroll-behavior:smooth}}
+
+.encurso p{margin:6px 0 0}.encurso p b{display:inline}
+.delDia{margin:2px 0 0;font-weight:600;color:var(--acento)}
+.hists{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:8px}
+.hist{display:flex;gap:12px;align-items:center;text-decoration:none;background:var(--panel);border-radius:var(--r);padding:10px 12px;min-width:0}
+.hist b,.hist small{display:block;line-height:1.3;overflow-wrap:anywhere}.hist small{color:var(--suave);font-size:.84rem}
+.hist .ava{outline:3px solid #d6336c;outline-offset:2px;margin:3px}.hist.vista .ava{outline-color:var(--linea)}
+.lcab h1{font-size:1.6rem}
+.resumen{font-size:1.05rem;max-width:68ch;margin:16px 0 0}
+.dosCol{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0 48px;align-items:start}
+.agenda,.etapas{list-style:none;margin:0 0 20px;padding:0}
+.agenda li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--linea)}
+.agenda .cuando{text-align:center}.agenda .cuando b{display:block;font-size:1.4rem;line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap}
+.agenda small{display:block;color:var(--suave);font-size:.86rem}
+.agenda .paso .evento>b,.agenda .paso .cuando{color:var(--suave)}
+.agenda .ahora{background:var(--panel);border-radius:var(--r);border:2px solid var(--c)}.agenda .ahora+li{border-top:0}
+.agenda .ahora>div{padding-right:12px}.agenda .lugar{margin-bottom:6px}
+.evento+.evento{margin-top:10px}.evento.voto>b{font-weight:500}
+.etapas li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start;padding:10px 0;border-top:1px solid var(--linea)}
+.etapas span{font-size:1.4rem;font-weight:800;text-align:center;line-height:1.2;font-variant-numeric:tabular-nums}
+.etapas small{display:block;color:var(--suave);font-size:.9rem}
+.pases{margin:0}.pases>div{padding:10px 0;border-top:1px solid var(--linea)}.pases dt{display:flex;justify-content:space-between;gap:12px;font-weight:600}.pases dt span{color:var(--acento);text-align:right}.pases dd{margin:2px 0 0;color:var(--suave);font-size:.92rem}
+.dosCol li+li{margin-top:0}.dosCol ul{padding-left:20px}
+@media (max-width:760px){.dosCol{grid-template-columns:minmax(0,1fr)}.agenda li{grid-template-columns:74px minmax(0,1fr);gap:10px}.agenda .cuando b{font-size:1.2rem}}

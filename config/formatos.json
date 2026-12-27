@@ -1,0 +1,369 @@
+{
+ "nota": "Cómo funciona cada concurso y su calendario. 'concursos': etapas, criterios y pases directos de la última edición conocida. 'ediciones': fechas confirmadas a mano ('d' día, 'h' último día si dura varios, 'cuando' hora exacta en UTC). El robot agrega solo lo que anuncia la cuenta oficial y Wikipedia.",
+ "concursos": {
+  "mcosmo": {
+   "edicion": 2026,
+   "resumen": "23 días de gira por Vietnam. La Jury Session del 13 de enero y la final del 16 de enero deciden; tres pases directos se ganan antes.",
+   "etapas": [
+    {"n": "82", "nombre": "Todas las candidatas", "que": "Pruebas durante la gira y Jury Session. Si hubiera más de 85, una selección previa dejaría 25."},
+    {"n": "21", "nombre": "Top 21", "que": "Incluye a la ganadora del Cosmo Green Summit y a la Cosmo Social Ambassador."},
+    {"n": "10", "nombre": "Top 10", "que": "Uno de los cupos es de la más votada en Cosmo People’s Choice. La votación cierra después del desfile en traje de baño."},
+    {"n": "5", "nombre": "Top 5", "que": "En 2025 pasaron a la ronda de entrevista."},
+    {"n": "2", "nombre": "Top 2", "que": "En 2025 fue un debate sobre su plan de acción."},
+    {"n": "1", "nombre": "Miss Cosmo 2026", "que": ""}
+   ],
+   "criterios": {
+    "publicado": "parcial",
+    "texto": "El concurso no ha publicado cuánto pesa cada prueba en la nota del jurado. Sí publicó cómo se cuentan los votos del público:",
+    "lista": [
+     "Cosmo Social Ambassador (Instagram): me gusta 4 puntos, comentario 3, compartir 3. Solo cuenta si sigues la cuenta oficial.",
+     "Best Introduction (Facebook): reacción 4 puntos, comentario 3.",
+     "Cosmo People’s Choice: votos en misscosmo.1voting.com."
+    ]
+   },
+   "pases": [
+    {"nombre": "Cosmo Green Summit", "a": "Top 21", "como": "La ganadora entra directo."},
+    {"nombre": "Cosmo Social Ambassador", "a": "Top 21", "como": "La que suma más puntos en la ronda 1. Las 25 mejores siguen a la ronda 2."},
+    {"nombre": "Cosmo People’s Choice", "a": "Top 10", "como": "La más votada por el público."}
+   ],
+   "fuentes": [
+    ["Miss Cosmo: lanzamiento 2026", "https://misscosmo.com/?p=7834"],
+    ["Miss Cosmo: competencia", "https://misscosmo.com/competition/"],
+    ["Social Ambassador, reglas", "https://www.instagram.com/p/Dhc_BgYgUJ6/"],
+    ["People’s Choice, votación", "https://www.instagram.com/p/DhczFJqCZFg/"],
+    ["Formato 2025", "https://misscosmo.com/miss-cosmo-usa-yolina-lindquist-officially-crowned-miss-cosmo-2025"],
+    ["Wikipedia: Miss Cosmo 2025", "https://en.wikipedia.org/wiki/Miss_Cosmo_2025"]
+   ]
+  },
+  "mu": {
+   "edicion": 2026,
+   "resumen": "La preliminar y la entrevista eligen a 29 semifinalistas; el público elige a una más.",
+   "etapas": [
+    {"n": "116", "nombre": "Todas las candidatas", "que": "Entrevista a puertas cerradas, traje típico y preliminar en traje de baño y gala."},
+    {"n": "30", "nombre": "Top 30", "que": "29 elegidas por el jurado y 1 por voto del público (People’s Choice). Desfilan en traje de baño."},
+    {"n": "12", "nombre": "Top 12", "que": "Vestido de gala."},
+    {"n": "5", "nombre": "Top 5", "que": "Ronda de preguntas."},
+    {"n": "1", "nombre": "Miss Universe", "que": ""}
+   ],
+   "criterios": {
+    "publicado": "no",
+    "texto": "No hay porcentajes publicados. La organización dijo en 2025 que el jurado solo evalúa cuatro instancias:",
+    "lista": ["Entrevista", "Traje típico", "Vestido de gala", "Traje de baño"]
+   },
+   "pases": [{"nombre": "People’s Choice", "a": "Top 30", "como": "La más votada por el público."}],
+   "fuentes": [
+    ["Wikipedia: Miss Universe 2026", "https://en.wikipedia.org/wiki/Miss_Universe_2026"],
+    ["Daily Tribune: criterios de evaluación", "https://tribune.net.ph/2025/11/04/miss-universe-clarifies-judging-criteria-amid-voting-issue"]
+   ]
+  },
+  "mw": {
+   "edicion": 2026,
+   "resumen": "Compiten por continente. Ganar un desafío (fast-track) asegura cupo en la final.",
+   "etapas": [
+    {"n": "111", "nombre": "Todas las candidatas", "que": "Desafíos fast-track y evaluación del jurado, en cuatro grupos continentales."},
+    {"n": "40", "nombre": "Top 40", "que": "10 por continente. Aquí entran las ganadoras de los desafíos, también las de Talento y Deportes."},
+    {"n": "20", "nombre": "Top 20", "que": "5 por continente: 5 cupos son de fast-track y 15 del jurado."},
+    {"n": "12", "nombre": "Top 12", "que": "2 por continente, 2 de Beauty With a Purpose y 2 por voto del público. Primera ronda de preguntas."},
+    {"n": "6", "nombre": "Top 6", "que": "1 por continente, 1 de Beauty With a Purpose y 1 por voto del público. Pregunta final."},
+    {"n": "1", "nombre": "Miss World", "que": "Con primera y segunda finalista."}
+   ],
+   "criterios": {"publicado": "no", "texto": "El concurso anuncia los cupos de cada ronda, pero no porcentajes ni puntajes del jurado.", "lista": []},
+   "pases": [
+    {"nombre": "Beauty With a Purpose", "a": "Top 20", "como": "2 cupos directos."},
+    {"nombre": "Head-to-Head", "a": "Top 20", "como": "La ganadora general. Las ganadoras de cada continente van al Top 40."},
+    {"nombre": "Top Model", "a": "Top 20", "como": "La ganadora general. Las ganadoras de cada continente van al Top 40."},
+    {"nombre": "Multimedia", "a": "Top 20", "como": "La ganadora general. Las ganadoras de cada continente van al Top 40."},
+    {"nombre": "Talento", "a": "Top 40", "como": "La ganadora."},
+    {"nombre": "Deportes", "a": "Top 40", "como": "La ganadora."},
+    {"nombre": "People’s Choice", "a": "Top 12", "como": "2 cupos por voto del público."}
+   ],
+   "fuentes": [
+    ["Daily Tribune: del Top 40 a la corona", "https://tribune.net.ph/2026/08/20/miss-world-2026-unveils-road-from-top-40-to-the-crown"],
+    ["Daily Tribune: formato final", "https://tribune.net.ph/2026/09/05/miss-world-2026-unveils-new-road-to-the-crown"],
+    ["Wikipedia: Miss World 2026", "https://en.wikipedia.org/wiki/Miss_World_2026"]
+   ]
+  },
+  "mi": {
+   "edicion": 2026,
+   "resumen": "Desde 2026 no hay traje de baño en la competencia: hay ropa deportiva, y pesan más las entrevistas y el proyecto de cada una para los Objetivos de Desarrollo Sostenible (ODS).",
+   "etapas": [
+    {"n": "73", "nombre": "Todas las candidatas", "que": "Traje típico, presentación de proyectos ODS y evaluación preliminar."},
+    {"n": "20", "nombre": "Top 20", "que": "Incluye a Miss Sustainable Beauty."},
+    {"n": "10", "nombre": "Top 10", "que": "Incluye a la más votada por el público (Ambassador of Goodwill)."},
+    {"n": "5", "nombre": "Top 5", "que": "Preguntas finales."},
+    {"n": "1", "nombre": "Miss International", "que": ""}
+   ],
+   "criterios": {
+    "publicado": "no",
+    "texto": "No hay puntajes publicados. El concurso explicó qué cambió de peso en 2026:",
+    "lista": ["Más peso: entrevistas en el escenario y proyectos ODS.", "Menos peso: vestido de gala.", "Reemplazado: traje de baño por ropa deportiva."]
+   },
+   "pases": [
+    {"nombre": "Miss Sustainable Beauty", "a": "Top 20", "como": "La ganadora entra directo."},
+    {"nombre": "Voto del público", "a": "Top 10", "como": "La más votada, con el título Ambassador of Goodwill."}
+   ],
+   "fuentes": [
+    ["Wikipedia: Miss International 2026", "https://en.wikipedia.org/wiki/Miss_International_2026"],
+    ["Daily Tribune: sin traje de baño", "https://tribune.net.ph/2026/06/16/miss-international-2026-drops-swimsuit-competition"]
+   ]
+  },
+  "me": {
+   "edicion": 2026,
+   "resumen": "Dos jornadas de evaluación previa deciden quién llega a la final. Las cuatro finalistas reciben un título: Earth, Air, Water y Fire.",
+   "etapas": [
+    {"n": "72", "nombre": "Todas las candidatas", "que": "Medallas por grupo (talento, trajes, ropa reciclada) y dos evaluaciones previas."},
+    {"n": "25", "nombre": "Top 25", "que": "24 por las evaluaciones previas y 1 por voto (World’s Choice). Compiten en traje de baño."},
+    {"n": "12", "nombre": "Top 12", "que": "Vestido de gala."},
+    {"n": "8", "nombre": "Top 8", "que": "Entrevista “hashtag”."},
+    {"n": "4", "nombre": "Top 4", "que": "Pregunta final. Se reparten los títulos de los elementos."},
+    {"n": "1", "nombre": "Miss Earth", "que": ""}
+   ],
+   "criterios": {
+    "publicado": "parcial",
+    "texto": "Se conocen las categorías, no cuánto vale cada una:",
+    "lista": ["Rostro, estado físico, figura y porte (Face, Fitness, Form, Poise)", "Inteligencia y conciencia ambiental"]
+   },
+   "pases": [{"nombre": "World’s Choice Award", "a": "Top 25", "como": "La más votada."}],
+   "fuentes": [["Wikipedia: Miss Earth 2026", "https://en.wikipedia.org/wiki/Miss_Earth_2026"]]
+  },
+  "mgi": {
+   "edicion": 2026,
+   "resumen": "El público decide cupos en todos los cortes, no solo en el primero.",
+   "etapas": [
+    {"n": "77", "nombre": "Todas las candidatas", "que": "Traje típico, preliminar y votaciones previas."},
+    {"n": "25", "nombre": "Top 25", "que": "Jurado, más las ganadoras de Grand Talent, Country’s Power of the Year y Miss Popular Vote. Traje de baño."},
+    {"n": "11", "nombre": "Top 11", "que": "10 del jurado y 1 por voto en línea. Vestido de gala y discurso “Stop the War”."},
+    {"n": "5", "nombre": "Top 5", "que": "4 del jurado y 1 por voto en línea. Pregunta final."},
+    {"n": "1", "nombre": "Miss Grand International", "que": ""}
+   ],
+   "criterios": {
+    "publicado": "no",
+    "texto": "No encontré porcentajes publicados para el concurso principal. En el MGI All Stars 2026, otro concurso de la misma organización, fue 70% jurado y 30% público.",
+    "lista": []
+   },
+   "pases": [
+    {"nombre": "Grand Talent", "a": "Top 25", "como": "La ganadora."},
+    {"nombre": "Country’s Power of the Year", "a": "Top 25", "como": "El país más votado."},
+    {"nombre": "Miss Popular Vote", "a": "Top 25", "como": "La más votada."},
+    {"nombre": "Voto en línea", "a": "Top 11 y Top 5", "como": "1 cupo en cada corte."}
+   ],
+   "fuentes": [
+    ["Wikipedia: Miss Grand International 2026", "https://en.wikipedia.org/wiki/Miss_Grand_International_2026"],
+    ["GMA News: puntajes de All Stars", "https://www.gmanetwork.com/news/lifestyle/content/988237/miss-grand-international-all-stars-judges-scoring/story/"]
+   ]
+  },
+  "ms": {
+   "edicion": 2026,
+   "resumen": "Parte en línea semanas antes, con los Supra Chat. Después, los desafíos entregan cupos para la final.",
+   "etapas": [
+    {"n": "67", "nombre": "Todas las candidatas", "que": "Supra Chat en grupos, desafíos y preliminar."},
+    {"n": "24", "nombre": "Top 24", "que": "Incluye a las ganadoras de los desafíos (fast-track)."},
+    {"n": "12", "nombre": "Top 12", "que": "Incluye a la ganadora del voto del público."},
+    {"n": "5", "nombre": "Top 5", "que": ""},
+    {"n": "1", "nombre": "Miss Supranational", "que": ""}
+   ],
+   "criterios": {
+    "publicado": "no",
+    "texto": "No hay porcentajes publicados. Según Euronews, la presencia digital, la comunicación y la conexión con el público pesan tanto como la pasarela.",
+    "lista": []
+   },
+   "pases": [{"nombre": "Desafíos fast-track", "a": "Top 24", "como": "Supra Chat y otros desafíos."}, {"nombre": "Fan Vote", "a": "Top 12", "como": "La más votada."}],
+   "fuentes": [
+    ["Wikipedia: Miss Supranational 2026", "https://en.wikipedia.org/wiki/Miss_Supranational_2026"],
+    ["Euronews: el formato", "https://www.euronews.com/2026/07/31/miss-supranational-the-young-pretender-challenging-the-old-guards-in-beauty-pageant"]
+   ]
+  },
+  "mcharm": {
+   "edicion": 2026,
+   "resumen": "Combina jurado y voto del público, con votaciones de repechaje entre un corte y otro.",
+   "etapas": [
+    {"n": "45", "nombre": "Todas las candidatas", "que": "Entrevista a puertas cerradas y preliminar."},
+    {"n": "22", "nombre": "Top 22", "que": "Jurado, votación de repechaje y Miss Tourism. Traje de baño."},
+    {"n": "11", "nombre": "Top 11", "que": "Jurado y votación de repechaje."},
+    {"n": "6", "nombre": "Top 6", "que": "Incluye a Miss People’s Choice."},
+    {"n": "4", "nombre": "Top 4", "que": ""},
+    {"n": "1", "nombre": "Miss Charm", "que": ""}
+   ],
+   "criterios": {"publicado": "no", "texto": "No hay porcentajes publicados: solo se sabe que el corte combina jurado y votos.", "lista": []},
+   "pases": [
+    {"nombre": "Miss People’s Choice", "a": "Top 6", "como": "La más votada."},
+    {"nombre": "Comeback Voting", "a": "Top 22 y Top 11", "como": "1 cupo por votación en cada corte."},
+    {"nombre": "Miss Tourism", "a": "Top 22", "como": "La ganadora."}
+   ],
+   "fuentes": [
+    ["Wikipedia: Miss Charm 2026", "https://en.wikipedia.org/wiki/Miss_Charm_2026"],
+    ["Báo Văn hóa: la final", "https://baovanhoa.vn/philippines-dang-quang-miss-charm-2026-viet-nam-dung-chan-o-top-22.html"]
+   ]
+  },
+  "rh": {
+   "edicion": 2026,
+   "resumen": "Concurso de Bolivia para países de herencia hispana, con votación en su propia aplicación.",
+   "etapas": [
+    {"n": "28", "nombre": "Todas las candidatas", "que": "Mejor traje típico, sesión con el jurado y votación en la app."},
+    {"n": "13", "nombre": "Top 13", "que": "Incluye a la más votada en la app."},
+    {"n": "7", "nombre": "Finalistas", "que": "Se nombra a la ganadora, la virreina y las finalistas."},
+    {"n": "1", "nombre": "Reina Hispanoamericana", "que": ""}
+   ],
+   "criterios": {"publicado": "no", "texto": "No encontré criterios ni puntajes publicados.", "lista": []},
+   "pases": [{"nombre": "Votación en la app", "a": "Semifinal", "como": "La más votada pasa directo. Cada usuario tiene 1 voto gratis; los demás se pagan."}],
+   "fuentes": [
+    ["Wikipedia: Reina Hispanoamericana 2026", "https://en.wikipedia.org/wiki/Reina_Hispanoamericana_2026"],
+    ["Los Tiempos: la edición 2026", "https://www.lostiempos.com/oh/actualidad/20260209/reina-hispanoamericana-2026-bolivia-abre-sus-puertas-belleza-cultura"]
+   ]
+  },
+  "meco": {
+   "edicion": 2026,
+   "resumen": "Concurso de Egipto con foco ambiental. El mejor traje típico asegura cupo en la semifinal.",
+   "etapas": [
+    {"n": "45", "nombre": "Todas las candidatas", "que": "Preliminar, traje típico y traje ecológico."},
+    {"n": "21", "nombre": "Top 21", "que": "Incluye a la ganadora del mejor traje típico."},
+    {"n": "10", "nombre": "Top 10", "que": ""},
+    {"n": "5", "nombre": "Top 5", "que": ""},
+    {"n": "1", "nombre": "Miss Eco International", "que": ""}
+   ],
+   "criterios": {"publicado": "no", "texto": "No encontré criterios ni puntajes publicados.", "lista": []},
+   "pases": [{"nombre": "Mejor traje típico", "a": "Top 21", "como": "La ganadora entra directo."}],
+   "fuentes": [["Wikipedia: Miss Eco International 2026", "https://en.wikipedia.org/wiki/Miss_Eco_International_2026"]]
+  },
+  "mglobal": {
+   "edicion": 2026,
+   "resumen": "En 2026 se hizo junto con Mister Global, en Tailandia.",
+   "etapas": [
+    {"n": "72", "nombre": "Todas las candidatas", "que": ""},
+    {"n": "25", "nombre": "Top 25", "que": ""},
+    {"n": "12", "nombre": "Top 12", "que": "Incluye a Miss People’s Choice."},
+    {"n": "5", "nombre": "Top 5", "que": ""},
+    {"n": "1", "nombre": "Miss Global", "que": ""}
+   ],
+   "criterios": {"publicado": "no", "texto": "No encontré criterios ni puntajes publicados.", "lista": []},
+   "pases": [{"nombre": "Miss People’s Choice", "a": "Top 12", "como": "La más votada."}],
+   "fuentes": [["Wikipedia: Miss Global 2026", "https://en.wikipedia.org/wiki/Miss_Global_2026"]]
+  },
+  "mglobe": {
+   "edicion": 2026,
+   "resumen": "Dos semanas con una actividad por día. Los desafíos y las redes dan pases directos.",
+   "etapas": [
+    {"n": "51", "nombre": "Todas las candidatas", "que": "Head-to-Head, talento, traje de baño, preliminar y traje típico."},
+    {"n": "21", "nombre": "Top 21", "que": "Incluye a la más votada en línea y a Miss Social Media."},
+    {"n": "11", "nombre": "Top 11", "que": "Incluye a People’s Choice."},
+    {"n": "5", "nombre": "Top 5", "que": ""},
+    {"n": "1", "nombre": "The Miss Globe", "que": ""}
+   ],
+   "criterios": {"publicado": "no", "texto": "No encontré criterios ni puntajes publicados.", "lista": []},
+   "pases": [
+    {"nombre": "Votación en línea", "a": "Top 21", "como": "La más votada."},
+    {"nombre": "Miss Social Media", "a": "Top 21", "como": "La ganadora del desafío en Instagram."},
+    {"nombre": "People’s Choice", "a": "Top 11", "como": "La más votada."}
+   ],
+   "fuentes": [["Wikipedia: The Miss Globe 2026", "https://en.wikipedia.org/wiki/The_Miss_Globe_2026"]]
+  }
+ },
+ "ediciones": {
+  "mcosmo-2026": {
+   "agenda": [
+    {"d": "2026-12-25", "h": "2026-12-26", "titulo": "Llegada, fotos y grabaciones", "nota": "Ho Chi Minh"},
+    {"d": "2026-12-27", "titulo": "13.º torneo benéfico de golf y cena de gala", "nota": "Royal Long An Golf"},
+    {"d": "2027-01-13", "titulo": "Jury Session", "nota": "World Tea Resort, Nha Trang"},
+    {"d": "2027-01-16", "titulo": "Final", "nota": "Hoa Tra Square, isla Tri Nguyen, Nha Trang", "cuando": "2027-01-16T12:00:00+00:00"}
+   ],
+   "sin_fecha": ["Visitas a Tây Ninh y Cà Mau"]
+  },
+  "mu-2026": {
+   "agenda": [
+    {"d": "2026-11-19", "titulo": "Entrevista a puertas cerradas", "nota": "Según lo publicado por ellas"},
+    {"d": "2026-11-21", "titulo": "Traje típico"},
+    {"d": "2026-11-22", "titulo": "Preliminar: traje de baño y vestido de gala"},
+    {"d": "2026-11-24", "titulo": "Final"}
+   ]
+  },
+  "mw-2026": {
+   "agenda": [
+    {"d": "2026-08-09", "titulo": "Inicio de la competencia"},
+    {"d": "2026-08-12", "titulo": "Ceremonia de apertura", "nota": "Hạ Long"},
+    {"d": "2026-08-18", "titulo": "Top Model, primera ronda", "nota": "Hải Phòng"},
+    {"d": "2026-08-19", "titulo": "Desafío deportivo", "nota": "Hải Phòng"},
+    {"d": "2026-08-22", "titulo": "Head-to-Head, primera jornada", "nota": "Nha Trang"},
+    {"d": "2026-08-24", "titulo": "Head-to-Head, segunda jornada", "nota": "Nha Trang"},
+    {"d": "2026-08-27", "titulo": "Top Model, segunda ronda", "nota": "Nha Trang"},
+    {"d": "2026-09-05", "titulo": "Final", "nota": "Nha Trang"}
+   ]
+  },
+  "mi-2026": {
+   "agenda": [
+    {"d": "2026-11-11", "titulo": "Llegada"},
+    {"d": "2026-11-13", "titulo": "Ceremonia de apertura"},
+    {"d": "2026-11-14", "titulo": "Traje típico"},
+    {"d": "2026-11-15", "h": "2026-11-21", "titulo": "Gira por Japón"},
+    {"d": "2026-11-22", "titulo": "Presentación de proyectos ODS"},
+    {"d": "2026-11-23", "titulo": "Evaluación preliminar"},
+    {"d": "2026-11-25", "titulo": "Final"}
+   ]
+  },
+  "me-2026": {
+   "agenda": [
+    {"d": "2026-12-02", "titulo": "Talento, primer grupo"},
+    {"d": "2026-12-03", "titulo": "Ropa casual reciclada"},
+    {"d": "2026-12-04", "titulo": "Talento, segundo grupo"},
+    {"d": "2026-12-06", "titulo": "Talento, tercer grupo"},
+    {"d": "2026-12-07", "titulo": "Traje de baño", "nota": "Batangas"},
+    {"d": "2026-12-09", "titulo": "Traje de baño", "nota": "Bohol"},
+    {"d": "2026-12-11", "titulo": "Evaluación previa: rostro, figura y porte"},
+    {"d": "2026-12-12", "titulo": "Evaluación previa: inteligencia y conciencia ambiental"},
+    {"d": "2026-12-16", "titulo": "Final"}
+   ]
+  },
+  "mgi-2026": {
+   "agenda": [
+    {"d": "2026-09-18", "titulo": "Inicio de la competencia"},
+    {"d": "2026-09-24", "titulo": "Grand Talent, preliminar"},
+    {"d": "2026-10-07", "titulo": "Traje típico"},
+    {"d": "2026-10-10", "titulo": "Final"}
+   ]
+  },
+  "mcharm-2026": {
+   "agenda": [
+    {"d": "2026-11-16", "h": "2026-11-17", "titulo": "Llegada, registro y pruebas de vestuario"},
+    {"d": "2026-11-18", "h": "2026-11-19", "titulo": "Fotos y grabaciones"},
+    {"d": "2026-11-20", "titulo": "Conferencia de prensa y cena"},
+    {"d": "2026-11-21", "titulo": "Viaje a Đà Lạt"},
+    {"d": "2026-11-22", "titulo": "Show The Soul of Vietnam", "nota": "Lam Vien Square"},
+    {"d": "2026-11-23", "titulo": "Turismo"},
+    {"d": "2026-11-24", "titulo": "Museo de cerámica Minh Long"},
+    {"d": "2026-11-25", "h": "2026-11-27", "titulo": "Ensayos y Loa Loa Show"},
+    {"d": "2026-11-28", "titulo": "Desfile de moda"},
+    {"d": "2026-11-29", "titulo": "Promoción turística"},
+    {"d": "2026-11-30", "titulo": "Entrevista a puertas cerradas"},
+    {"d": "2026-12-01", "titulo": "Ensayos"},
+    {"d": "2026-12-02", "titulo": "Preliminar"},
+    {"d": "2026-12-03", "h": "2026-12-04", "titulo": "Ensayos"},
+    {"d": "2026-12-05", "titulo": "Final"}
+   ]
+  },
+  "mglobe-2026": {
+   "agenda": [
+    {"d": "2026-10-24", "h": "2026-10-25", "titulo": "Llegada y registro"},
+    {"d": "2026-10-26", "titulo": "Entrega de bandas"},
+    {"d": "2026-10-27", "titulo": "Desfile de moda Peranakan"},
+    {"d": "2026-10-28", "titulo": "Día de playa"},
+    {"d": "2026-10-29", "titulo": "Talento, audiciones"},
+    {"d": "2026-10-30", "titulo": "Head-to-Head, primera ronda"},
+    {"d": "2026-10-31", "titulo": "Cena de gala"},
+    {"d": "2026-11-01", "titulo": "Finales de Talento y Head-to-Head"},
+    {"d": "2026-11-02", "titulo": "Show Siam Niramit"},
+    {"d": "2026-11-03", "titulo": "Traje de baño"},
+    {"d": "2026-11-04", "titulo": "Ensayo"},
+    {"d": "2026-11-05", "titulo": "Preliminar y traje típico"},
+    {"d": "2026-11-06", "titulo": "Final"}
+   ]
+  },
+  "mglobal-2026": {"agenda": [{"d": "2026-09-29", "titulo": "Inicio de la competencia"}, {"d": "2026-10-11", "titulo": "Final"}]},
+  "ms-2026": {"agenda": [{"d": "2026-06-13", "titulo": "Comienzan los Supra Chat, en línea"}, {"d": "2026-07-31", "titulo": "Final"}]},
+  "rh-2026": {
+   "agenda": [
+    {"d": "2026-02-05", "titulo": "Inicio de actividades"},
+    {"d": "2026-02-08", "titulo": "Mejor traje típico", "nota": "Porongo"},
+    {"d": "2026-02-21", "titulo": "Final", "nota": "Wikipedia indica el 22 de febrero"}
+   ]
+  }
+ }
+}

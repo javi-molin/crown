@@ -1,7 +1,7 @@
 """Instagram por la API oficial de Meta (Business Discovery).
 
 Lo que esta vía permite: fotos, carruseles, reels, textos y cifras de cualquier cuenta profesional (creador o empresa).
-Lo que no: cuentas personales y privadas, y las historias. No hay forma autorizada de leerlas, y el panel lo dice.
+Lo que no: cuentas personales y privadas, y las historias ajenas (ver historias.py).
 
 La API da un presupuesto por hora. `Agenda` lo reparte: siempre se lee primero la cuenta más atrasada respecto de su
 ritmo, así que ninguna queda abandonada aunque haya cientos."""

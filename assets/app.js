@@ -15,10 +15,11 @@ const NOM_RED = { instagram: "Instagram", tiktok: "TikTok", youtube: "YouTube", 
 const URL_RED = { instagram: u => `https://www.instagram.com/${u}/`, tiktok: u => `https://www.tiktok.com/@${u}`, youtube: u => `https://www.youtube.com/channel/${u}`, x: u => `https://x.com/${u}` };
 const ETAPAS = [["editar", "Por editar"], ["listo", "Listo para subir"], ["publicado", "Publicado"]];
 
-const D = { idx: null, rec: [], prensa: null, base: null, cand: {}, ed: {}, conc: {}, post: {}, ficha: {}, looks: {} };
+const D = { idx: null, rec: [], prensa: null, base: null, cand: {}, ed: {}, conc: {}, post: {}, ficha: {}, looks: {}, det: {}, hist: {} };
 let lista = guardado("lista", {});       // {id: {p: publicación, etapa, cuando}}
 let vistos = new Set(guardado("vistos", []));   // descartadas
 const F = { conc: "", tipo: "", cat: "", rol: "", orden: "nuevo", edicion: "", region: "", ordenC: "pais", usadas: false, ordenL: "pais", ...guardado("filtros", {}) };
+let ronda = guardado("ronda", {});         // {usuario de Instagram: cuándo abriste sus historias}
 let pruebaMia = guardado("pruebas", {});  // {id de publicación: prueba que tú le asignaste, "" = ninguna}
 const abiertos = new Set();               // bloques desplegados en Novedades
 let pagina = 1;
@@ -42,7 +43,7 @@ async function cargar() {
   D.ed = Object.fromEntries(idx.ediciones.map(e => [e.id, e]));
   D.conc = Object.fromEntries(idx.concursos.map(c => [c.id, c]));
   for (const p of D.rec) D.post[p.id] = p;
-  if (nuevo) D.ficha = {}, D.looks = {};
+  if (nuevo) D.ficha = {}, D.looks = {}, D.det = {}, D.hist = {}, D.formatos = null;
   pulso();
   return nuevo;
 }
@@ -59,6 +60,13 @@ async function looksDe(ed) {
     if (l) { D.looks[ed] = l; for (const p of l.items) D.post[p.id] ??= p; }
   }
   return D.looks[ed];
+}
+const detalleDe = async ed => D.det[ed] ??= await traer(`concursos/${ed}.json`);   // calendario del concurso
+async function historiasDe(ed, d) {
+  if (!D.idx.historias?.dias[ed]?.[d]) return [];
+  D.hist[ed + d] ??= (await traer(`historias/${ed}/${d}.json`))?.items;
+  for (const p of D.hist[ed + d] || []) D.post[p.id] ??= p;
+  return D.hist[ed + d] || [];
 }
 function pulso() {
   const m = (Date.now() - new Date(D.idx.actualizado)) / 60000, el = $("#pulso");
@@ -132,6 +140,7 @@ function carta(p) {
   const c = duena(p), s = [];
   if (conVideo(p)) s.push('<span class="listo">▶ para descargar</span>'); else if (esVideo(p)) s.push("<span>▶ video</span>"); else if (p.media.length > 1) s.push(`<span>${p.media.length} fotos</span>`);
   if (p.imp) s.push(`<span class="sube" title="Veces que supera los me gusta habituales de la cuenta">×${String(p.imp).replace(".", ",")}</span>`);
+  if (p.tipo === "historia") s.unshift("<span>Historia</span>");
   const titulo = c ? `${bandera(c)} ${c.nombre}` : p.red === "youtube" ? p.de : "@" + p.de;
   return `<article class="carta ${lista[p.id]?.etapa === "publicado" || vistos.has(p.id) ? "usada" : ""}">
     <a class="carta" href="#/p/${esc(p.id)}" data-p="${esc(p.id)}"><div class="img" style="--c:${color(p.ed)}">${c ? bandera(c) : "👑"}${img(cubierta(p))}<div class="sello">${s.join("")}</div></div>
@@ -169,7 +178,7 @@ function deQueVa(p) {   // una línea que diga qué es: la prueba, el tema o el 
   const cat = D.idx.categorias.find(c => p.cats?.includes(c.id))?.nombre;
   return p.prueba || cat || (p.texto || "").replace(/[#@][^\s]+|\S*_\S*|\bmiss[a-z_.]{5,}\b|\/\/.*?\/\//gi, "").replace(/\s+/g, " ").trim().slice(0, 60) || (esVideo(p) ? "Video" : "Foto");
 }
-const marca = p => conVideo(p) ? '<span class="listo">▶ Bajar</span>' : esVideo(p) ? "<span>▶ Video</span>" : p.media.length > 1 ? `<span>${p.media.length} fotos</span>` : "<span>Foto</span>";
+const marca = p => p.tipo === "historia" ? `<span class="${conVideo(p) ? "listo" : ""}">Historia${conVideo(p) ? " ▶ Bajar" : ""}</span>` : conVideo(p) ? '<span class="listo">▶ Bajar</span>' : esVideo(p) ? "<span>▶ Video</span>" : p.media.length > 1 ? `<span>${p.media.length} fotos</span>` : "<span>Foto</span>";
 const estrella = p => `<button class="estrella" data-guardar="${esc(p.id)}" aria-pressed="${!!lista[p.id]}" aria-label="Guardar en mi lista">${lista[p.id] ? "★" : "☆"}</button>`;
 const abre = p => `href="#/p/${esc(p.id)}" data-p="${esc(p.id)}"`;
 function mini(p) {
@@ -199,9 +208,10 @@ function porDias(ps) {
 }
 function avisoConcentracion() {
   return vigentes().filter(enCurso).filter(e => !F.conc || e.concurso === F.conc).map(e => {
-    const c = e.conc, hoy = hoyEn(c), f = dias(e);
-    return `<section class="encurso" style="--c:${color(e.id)}"><div><b>${esc(e.nombre)}: día ${entre(c.inicio, hoy) + 1} de la concentración</b><small>${f > 1 ? `Faltan ${f} días para la final` : f === 1 ? "La final es mañana" : "La final es hoy"}</small></div>
-      <div class="btns"><a class="btn fuerte" href="#/looks/${e.id}">Looks por día</a><a class="btn" href="#/looks/${e.id}/prueba">Looks por prueba</a></div></section>`;
+    const c = e.conc, hoy = hoyEn(c), f = dias(e), ag = (e.prox || []).filter(x => x.h >= hoy), ya = ag.filter(x => x.d <= hoy), sig = ag.find(x => x.d > hoy);
+    return `<section class="encurso" style="--c:${color(e.id)}"><div><b>${esc(e.nombre)}: día ${entre(c.inicio, hoy) + 1} de la concentración</b><small>${f > 1 ? `Faltan ${f} días para la final` : f === 1 ? "La final es mañana" : "La final es hoy"}</small>
+      ${ya.length ? `<p><b>Hoy:</b> ${esc(ya.map(x => x.titulo).join(", "))}</p>` : ""}${sig ? `<p><b>${entre(hoy, sig.d) === 1 ? "Mañana" : mayus(diaCorto(sig.d))}:</b> ${esc(sig.titulo)}</p>` : ""}</div>
+      <div class="btns"><a class="btn fuerte" href="#/looks/${e.id}">Looks por día</a><a class="btn" href="#/historias/${e.id}">Historias</a><a class="btn" href="#/concursos/${e.id}">Calendario</a></div></section>`;
   }).join("");
 }
 V.novedades = () => {
@@ -272,11 +282,13 @@ V.looks = async ruta => {
   if (modo === "dia") {
     const fin = [hoy, sumaDias(c.fin, 1)].sort()[0], ds = Array.from({ length: Math.max(1, entre(c.inicio, fin) + 1) }, (_, i) => sumaDias(c.inicio, i));
     const cuantas = d => new Set(its.filter(p => p.dia === d && sola(p)).map(p => p.quien[0])).size;
-    const d = ds.includes(val) ? val : [...ds].reverse().find(cuantas) || ds.at(-1), i = ds.indexOf(d), xs = its.filter(p => p.dia === d), g = grillaLooks(xs.filter(sola), { dia: 1 });
+    const d = ds.includes(val) ? val : [...ds].reverse().find(cuantas) || ds.at(-1), i = ds.indexOf(d), deHoy = its.filter(p => p.dia === d),
+      xs = deHoy.concat((await historiasDe(e.id, d)).filter(p => !deHoy.some(x => x.id === p.id) && (!q || buscarEn(q, p.texto, ...(p.quien || []).flatMap(i => [D.cand[i]?.nombre, D.cand[i]?.es]))))), g = grillaLooks(xs.filter(sola), { dia: 1 });
+    const oficial = ((await detalleDe(e.id))?.agenda || []).filter(x => x.tipo === "evento" && x.via !== "visto" && x.d <= d && d <= x.h).map(x => x.titulo);
     const evs = L.pruebas.map(x => [x, xs.filter(p => pruebasDe(p).includes(x.id)).length]).filter(([x, n]) => n || x.dia === d);
     return `${cab}<nav class="dias" aria-label="Días">${ds.map((x, k) => `<a href="${base}/dia/${x}" ${x === d ? 'aria-current="true"' : ""}><small>Día ${k + 1}</small><b>${esc(diaCorto(x))}</b><small>${plural(cuantas(x), "look", "looks")}</small></a>`).join("")}</nav>
-      <div class="lbarra"><div><h2>${esc(mayus(fecha(d, { weekday: "long", day: "numeric", month: "long" })))}</h2><p class="nota">${g.n} de ${total.length} candidatas con look</p></div>${ordenar}</div>
-      ${evs.length ? `<div class="fila evs"><span>Ese día:</span>${evs.map(([x, n]) => `<a class="chip" href="${base}/prueba/${x.id}">${esc(x.nombre)}${n ? ` · ${n}` : ""}</a>`).join("")}</div>` : ""}
+      <div class="lbarra"><div><h2>${esc(mayus(fecha(d, { weekday: "long", day: "numeric", month: "long" })))}</h2>${oficial.length ? `<p class="delDia">${esc(oficial.join(" · "))}</p>` : ""}<p class="nota">${g.n} de ${total.length} candidatas con look</p></div>${ordenar}</div>
+      ${evs.length ? `<div class="fila evs"><span>Ver solo:</span>${evs.map(([x, n]) => `<a class="chip" href="${base}/prueba/${x.id}">${esc(x.nombre)}${n ? ` · ${n}` : ""}</a>`).join("")}</div>` : ""}
       ${g.n ? bajarLooks(g.lote) + g.html : '<p class="vacio">Todavía no hay looks de este día.</p>'}${grupales(xs.filter(p => !sola(p)))}${faltan(g.ids)}
       <div class="btns antsig">${i > 0 ? `<a class="btn" href="${base}/dia/${ds[i - 1]}">← ${esc(diaCorto(ds[i - 1]))}</a>` : "<span></span>"}${i < ds.length - 1 ? `<a class="btn" href="${base}/dia/${ds[i + 1]}">${esc(diaCorto(ds[i + 1]))} →</a>` : ""}</div>`;
   }
@@ -321,6 +333,7 @@ V.c = async id => {
     <h1>${bandera(c)} ${esc(c.nombre)}</h1><p class="nota">${esc(c.es)}${c.lugar ? ` <span class="lugar">${esc(c.lugar)}</span>` : ""}</p>
     <dl class="datos">${datos.map(([k, v, h]) => `<dt>${k}</dt><dd>${h ? v : esc(v)}</dd>`).join("")}</dl>
     <div class="btns">${Object.entries(c.redes).map(([k, r]) => `<a class="btn" href="${esc(URL_RED[k](r.u))}" target="_blank" rel="noopener">${NOM_RED[k]}${k === "youtube" ? "" : " @" + esc(r.u)}</a>`).join("")}
+      ${ig ? `<a class="btn" data-historia="${esc(ig.u)}" href="${urlHistoria(ig.u)}" target="_blank" rel="noopener">Ver historias</a>` : ""}
       ${c.foto ? `<button class="btn fuerte" data-retrato="${c.id}">Descargar foto ${c.foto.tipo === "oficial" ? "oficial" : ""}</button>` : ""}
       <button class="btn" data-copiarficha="${c.id}">Copiar ficha</button>${c.pagina_oficial ? `<a class="btn" href="${esc(c.pagina_oficial)}" target="_blank" rel="noopener">Página oficial</a>` : ""}
       <button class="btn" data-corregir="${c.id}">${ig ? "Corregir Instagram" : "Agregar Instagram"}</button></div>
@@ -331,7 +344,68 @@ V.c = async id => {
     <h2 class="bloque">Publicaciones (${c.posts.length})</h2><div class="filtros"><div class="fila">${chip("tipo", "", "Todo")}${chip("tipo", "video", "Videos")}${chip("tipo", "descarga", "Para descargar")}${chip("tipo", "foto", "Fotos")}</div>
     ${cats.length ? `<div class="fila">${chip("cat", "", "Todos los temas")}${cats.map(k => chip("cat", k.id, k.nombre)).join("")}</div>` : ""}</div>${grillaPosts(ps)}`;
 };
-V.concursos = () => {
+/* ------------------------------------------------------------ historias */
+const urlHistoria = u => `https://www.instagram.com/stories/${encodeURIComponent(u)}/`;
+const vistaHoy = u => ronda[u] && diaDe(ronda[u]) === diaDe(new Date());
+V.historias = async ruta => {
+  const [ed, dia] = ruta.split("/"), H = D.idx.historias || { dias: {} };
+  const de = e => D.idx.candidatas.filter(c => c.edicion === e.id && c.redes.instagram), eds = vigentes().filter(e => de(e).length);
+  if (!eds.length) return '<h1>Historias</h1><p class="vacio">Todavía no hay candidatas con Instagram conectado.</p>';
+  const e = eds.find(x => x.id === ed) || eds.find(enCurso) || eds[0], k = D.conc[e.concurso], q = consulta();
+  const todas = [{ u: k.ig, t: "Cuenta oficial", s: k.nombre, ava: "👑" }, ...de(e).sort((a, b) => a.es.localeCompare(b.es, "es")).map(c => ({ u: c.redes.instagram.u, t: `${bandera(c)} ${c.es}`, s: c.nombre, ava: bandera(c), f: foto(c.foto), c }))].filter(x => !q || buscarEn(q, x.u, x.t, x.s));
+  const faltan = todas.filter(x => !vistaHoy(x.u)), hechas = todas.filter(x => vistaHoy(x.u)).sort((a, b) => ronda[b.u].localeCompare(ronda[a.u])), sig = faltan[0], sin = D.idx.candidatas.filter(c => c.edicion === e.id && !c.redes.instagram).length;
+  const enl = (x, cls, t) => `<a class="${cls}" data-historia="${esc(x.u)}" href="${esc(urlHistoria(x.u))}" target="_blank" rel="noopener">${t}</a>`;
+  const caja = x => enl(x, `hist ${vistaHoy(x.u) ? "vista" : ""}`, `<span class="ava">${x.ava}${img(x.f)}</span><span><b>${esc(x.t)}</b><small>${esc(x.s)}</small>${vistaHoy(x.u) ? `<small>Vista ${hace(ronda[x.u])}</small>` : ""}</span>`);
+  const ds = Object.keys(H.dias[e.id] || {}).sort().reverse(), d = ds.includes(dia) ? dia : ds[0];
+  let guardadas = "";
+  if (d) {
+    const ps = (await historiasDe(e.id, d)).filter(p => !q || buscarEn(q, p.texto, p.de, ...(p.quien || []).flatMap(i => [D.cand[i]?.nombre, D.cand[i]?.es])));
+    const gs = [...agrupar([...ps].sort((a, b) => b.fecha.localeCompare(a.fecha)), p => p.quien?.length === 1 ? p.quien[0] : "@" + p.de).values()];
+    guardadas = `<h2 class="bloque">Guardadas por el robot</h2><nav class="dias" aria-label="Días">${ds.map(x => `<a href="#/historias/${e.id}/${x}" ${x === d ? 'aria-current="true"' : ""}><b>${esc(diaCorto(x))}</b><small>${plural(H.dias[e.id][x], "historia", "historias")}</small></a>`).join("")}</nav><div class="personas">${gs.map(persona).join("")}</div>`;
+  }
+  return `<h1 class="sr">Historias</h1><div class="fila eleg">${eds.map(x => `<a class="chip" href="#/historias/${x.id}" ${x === e ? 'aria-current="true"' : ""}><i style="--c:${color(x.id)}"></i>${esc(D.conc[x.concurso].corto)} ${x.anio}</a>`).join("")}</div>
+    <section class="encurso" style="--c:${color(e.id)}"><div><b>${sig ? `Ronda de hoy: ${hechas.length} de ${todas.length}` : "Ronda de hoy completa"}</b><small>${sig ? "Abre la siguiente en Instagram, vuelve aquí y sigue. Queda marcada sola." : "Las historias duran 24 horas: con una ronda al día no se te pasa ninguna."}</small></div>
+      <div class="btns">${sig ? enl(sig, "btn fuerte", `Ver ${esc(sig.t)}`) : ""}${hechas.length ? `<button class="btn" data-ronda="${e.id}">Empezar otra ronda</button>` : ""}</div></section>
+    ${H.activas || d ? guardadas || '<p class="nota">El guardado automático está activo. Las historias aparecerán aquí después de la próxima lectura.</p>' : ""}
+    ${faltan.length ? `<h2 class="bloque">Por ver (${faltan.length})</h2><div class="hists">${faltan.map(caja).join("")}</div>` : ""}${hechas.length ? `<h2 class="bloque">Vistas hoy (${hechas.length})</h2><div class="hists">${hechas.map(caja).join("")}</div>` : ""}
+    ${sin ? `<p class="nota" style="margin-top:20px">Faltan ${sin} candidatas sin Instagram conectado. El robot las sigue buscando; también puedes agregarlas en <a href="#/estado">Estado</a>.</p>` : ""}
+    ${H.activas ? "" : `<details style="margin-top:20px"><summary>Que el robot las guarde solo</summary><p>Instagram no entrega por su vía oficial las historias de otras cuentas. El robot puede leerlas con HikerAPI, un servicio externo que se paga por uso y que Instagram no autoriza. No usa tu cuenta ni tu contraseña, y solo lee cuentas públicas.</p>
+      <ol><li>Crea una cuenta en <a href="https://hikerapi.com" target="_blank" rel="noopener">hikerapi.com</a> y copia tu clave de acceso.</li><li><a href="https://github.com/${REPO}/settings/secrets/actions/new" target="_blank" rel="noopener">Abre los secretos del repositorio</a>, escribe <b>HIKER_KEY</b> como nombre y pega la clave como valor.</li></ol><p>Desde la siguiente vuelta larga del robot (unas 6 horas como máximo), las historias quedan aquí por día y también en Looks. Las copias son públicas, como el resto del archivo.</p></details>`}`;
+};
+
+/* ------------------------------------------------------------ concursos */
+const VIAS = { mano: "", oficial: "Anunciado por la cuenta oficial", afiche: "Fecha del afiche oficial", wikipedia: "Según Wikipedia", visto: "Según lo que publicaron ellas" };
+function horas(x, e) {
+  if (!x.cuando) return "";
+  const h = z => new Date(x.cuando).toLocaleTimeString("es-CL", { timeZone: z, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }), otro = diaDe(x.cuando) !== x.d;
+  return `${h(TZ)} en Chile${otro ? ` (${diaCorto(diaDe(x.cuando))})` : ""}${e.conc ? ` · ${h(e.conc.zona)} en la sede` : ""}`;
+}
+function calendario(e, det) {
+  const hoy = e.conc ? hoyEn(e.conc) : diaDe(new Date()), g = [...agrupar(det.agenda, x => x.d + x.h).values()], prox = g.findIndex(xs => xs[0].h >= hoy);
+  return `<ol class="agenda" style="--c:${color(e.id)}">${g.map((xs, i) => {
+    const { d, h } = xs[0], ahora = d <= hoy && hoy <= h, pasado = h < hoy, otroMes = d.slice(0, 7) !== h.slice(0, 7);
+    return `<li class="${pasado ? "paso" : ""} ${ahora ? "ahora" : ""}"><div class="cuando"><small>${d === h ? esc(fecha(d, { weekday: "short" }).replace(".", "")) : "Del"}</small><b>${+d.slice(8)}${d === h ? "" : otroMes ? "" : ` al ${+h.slice(8)}`}</b><small>${esc(fecha(d, { month: "short" }).replace(".", ""))}${otroMes ? ` al ${esc(fecha(h, { day: "numeric", month: "short" }).replace(".", ""))}` : ""}</small></div>
+      <div>${ahora ? '<span class="lugar">Hoy</span>' : i === prox ? '<span class="lugar">Lo próximo</span>' : ""}${xs.map(x => `<div class="evento ${x.tipo}"><b>${esc(x.titulo)}</b>${[horas(x, e), x.nota].filter(Boolean).map(t => `<small>${esc(t)}</small>`).join("")}${VIAS[x.via] || x.url ? `<small>${esc(VIAS[x.via])}${x.url ? ` <a href="${esc(x.url)}" target="_blank" rel="noopener">Ver publicación</a>` : ""}</small>` : ""}</div>`).join("")}
+      ${e.conc?.n && d <= hoy && d >= e.conc.inicio ? `<a class="btn chico" href="#/looks/${e.id}/dia/${d}">Ver looks${d === h ? "" : " desde ese día"}</a>` : ""}</div></li>`;
+  }).join("")}</ol>`;
+}
+async function concurso(id) {
+  const e = D.ed[id], k = D.conc[e.concurso], det = await detalleDe(id); D.formatos ??= await traer("formatos.json");
+  if (!det) return '<p class="vacio">No se pudo cargar este concurso. Revisa tu conexión e inténtalo de nuevo.</p>';
+  const f = D.formatos?.[e.concurso], d = dias(e), podio = D.idx.candidatas.filter(c => c.edicion === id && c.puesto).sort((a, b) => a.puesto - b.puesto).slice(0, 6);
+  return `<a class="volver" href="#/concursos">← Concursos</a><header class="lcab" style="--c:${k.color}"><div><h1>${esc(e.nombre)}</h1><p>${esc([e.final && "Final: " + fecha(e.final, { weekday: "long", day: "numeric", month: "long", year: "numeric" }), e.sede].filter(Boolean).join(" · ")) || "Sin fecha ni sede anunciadas"}</p></div>
+    <div class="cuenta">${d == null ? "" : d > 1 ? `Faltan ${d} días` : d === 1 ? "Mañana" : d === 0 ? "Es hoy" : "Terminado"}</div></header>
+    <div class="btns">${e.conc?.n ? `<a class="btn fuerte" href="#/looks/${id}">Looks</a>` : ""}${e.sigue && e.n ? `<button class="btn" data-ver="${id}">Candidatas</button><a class="btn" href="#/historias/${id}">Historias</a>` : ""}<a class="btn" href="${URL_RED.instagram(k.ig)}" target="_blank" rel="noopener">Instagram</a><a class="btn" href="${esc(k.web)}" target="_blank" rel="noopener">Web</a></div>
+    ${f ? `<p class="resumen">${esc(f.resumen)}</p>` : ""}<div class="dosCol"><section><h2 class="bloque">Calendario</h2>${det.agenda.length ? calendario(e, det) : '<p class="nota">Aún no se anuncian fechas. Aparecerán aquí cuando el concurso las publique.</p>'}
+      ${det.sin_fecha.length ? `<h3>Anunciado, sin fecha todavía</h3><p class="fila envuelve" style="margin-top:8px">${det.sin_fecha.map(x => `<span class="chip quieta">${esc(x)}</span>`).join("")}</p>` : ""}</section>
+    ${f ? `<section><h2 class="bloque">Etapas</h2>${f.edicion !== e.anio ? `<p class="nota">Así fue en ${f.edicion}. El formato de ${e.anio} puede cambiar.</p>` : ""}<ol class="etapas" style="--c:${k.color}">${f.etapas.map(x => `<li><span>${esc(x.n)}</span><div><b>${esc(x.nombre)}</b>${x.que ? `<small>${esc(x.que)}</small>` : ""}</div></li>`).join("")}</ol>
+      <h2 class="bloque">Pases directos</h2><dl class="pases">${f.pases.map(x => `<div><dt>${esc(x.nombre)}<span>${esc(x.a)}</span></dt><dd>${esc(x.como)}</dd></div>`).join("")}</dl>
+      <h2 class="bloque">Puntajes</h2><p>${esc(f.criterios.texto)}</p>${f.criterios.lista.length ? `<ul>${f.criterios.lista.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+      ${podio.length ? `<h2 class="bloque">Resultado</h2><ol class="podio">${podio.map(c => `<li>${bandera(c)} <a href="#/c/${c.id}">${esc(c.nombre)}</a>, ${esc(c.lugar)}</li>`).join("")}</ol>` : ""}
+      <details style="margin-top:24px"><summary>Fuentes</summary><ul>${f.fuentes.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join("")}</ul></details></section>` : ""}</div>`;
+}
+V.concursos = async ruta => {
+  if (D.ed[ruta]) return concurso(ruta);
   const una = e => {
     const k = D.conc[e.concurso], cs = D.idx.candidatas.filter(c => c.edicion === e.id), d = dias(e), con = f => cs.filter(f).length;
     const barra = (t, n) => `<div>${t}: ${n} de ${cs.length}<div class="barra"><i style="width:${cs.length ? n / cs.length * 100 : 0}%"></i></div></div>`;
@@ -340,11 +414,15 @@ V.concursos = () => {
       <div class="cuenta">${d == null ? "Fecha por confirmar" : d > 1 ? `Faltan ${d} días` : d === 1 ? "Mañana" : d === 0 ? "Es hoy" : `Terminó hace ${-d} días`}</div>
       <div>${esc([e.final && fecha(e.final, { weekday: "long", day: "numeric", month: "long", year: "numeric" }), e.sede].filter(Boolean).join(" · "))}</div>
       ${podio.length ? `<ol class="podio">${podio.map(c => `<li>${bandera(c)} <a href="#/c/${c.id}">${esc(c.nombre)}</a>, ${esc(c.lugar)}</li>`).join("")}</ol>` : ""}
+      ${d >= 0 && e.prox?.length > 1 ? `<ul class="podio">${e.prox.filter(x => !e.conc || x.h >= hoyEn(e.conc)).slice(0, 3).map(x => `<li><b>${esc(mayus(diaCorto(x.d)))}</b> ${esc(x.titulo)}</li>`).join("")}</ul>` : ""}
       <div class="cob">${barra("Con foto", con(c => c.foto))}${barra("Con Instagram", con(c => c.redes.instagram))}</div>
-      <div class="btns"><button class="btn fuerte" data-ver="${e.id}">Ver candidatas</button><a class="btn" href="${URL_RED.instagram(k.ig)}" target="_blank" rel="noopener">Instagram</a><a class="btn" href="${esc(k.web)}" target="_blank" rel="noopener">Web</a><a class="btn" href="https://en.wikipedia.org/wiki/${esc(e.wiki)}" target="_blank" rel="noopener">Wikipedia</a></div></article>`;
+      <div class="btns"><a class="btn fuerte" href="#/concursos/${e.id}">Fechas y formato</a>${e.n ? `<button class="btn" data-ver="${e.id}">Candidatas</button>` : ""}</div></article>`;
   };
   const v = vigentes(), prox = v.filter(e => (dias(e) ?? 1) >= 0), pas = v.filter(e => (dias(e) ?? 1) < 0);
-  return `<h1 class="sr">Concursos</h1><h2 class="bloque" style="margin-top:0">Próximos</h2><div class="eds">${prox.map(una).join("")}</div><h2 class="bloque">Recién terminados</h2><div class="eds">${pas.map(una).join("")}</div>`;
+  // los que no están en temporada: su última edición, para consultar el formato
+  const otros = Object.keys(D.conc).filter(k => !v.some(e => e.concurso === k)).map(k => D.idx.ediciones.filter(e => e.concurso === k).at(-1)).filter(Boolean);
+  return `<h1 class="sr">Concursos</h1><h2 class="bloque" style="margin-top:0">Próximos</h2><div class="eds">${prox.map(una).join("")}</div><h2 class="bloque">Recién terminados</h2><div class="eds">${pas.map(una).join("")}</div>
+    ${otros.length ? `<h2 class="bloque">Fuera de temporada</h2><div class="lineas">${otros.map(e => `<a class="linea" href="#/concursos/${e.id}"><div><b>${esc(e.nombre)}</b><small>${esc([e.final && fecha(e.final, { day: "numeric", month: "long", year: "numeric" }), e.sede].filter(Boolean).join(" · "))}</small></div><span>Fechas y formato</span></a>`).join("")}</div>` : ""}`;
 };
 V.lista = () => {
   const xs = Object.values(lista).sort((a, b) => b.cuando.localeCompare(a.cuando));
@@ -450,9 +528,11 @@ $("#ficha").addEventListener("close", () => { $("#ficha").innerHTML = ""; if (lo
 $("#ficha").addEventListener("click", e => { if (e.target.id === "ficha") e.target.close(); });
 
 document.addEventListener("click", e => {
-  const b = e.target.closest("button,[data-p]"); if (!b) return;
+  const b = e.target.closest("button,[data-p],[data-historia]"); if (!b) return;
   const x = b.dataset, p = i => D.post[i] || lista[i]?.p;
   if (x.p) { e.preventDefault(); history.pushState({ dentro: 1 }, "", b.hash); return abrirPost(x.p); }
+  if (x.historia) { ronda[x.historia] = new Date().toISOString(); guardar("ronda", ronda); if (fondo.startsWith("#/historias")) setTimeout(pintar, 400); return; }   // el enlace sigue su curso
+  if (x.ronda) { for (const u of [D.conc[D.ed[x.ronda].concurso].ig, ...D.idx.candidatas.filter(c => c.edicion === x.ronda).map(c => c.redes.instagram?.u)]) delete ronda[u]; guardar("ronda", ronda); return pintar(); }
   if ("f" in x) { F[x.f] = x.v; guardar("filtros", F); pagina = 1; return pintar(); }
   if ("usadas" in x) { F.usadas = !F.usadas; guardar("filtros", F); return pintar(); }
   if ("mas" in x) { pagina++; return pintar(); }
@@ -493,7 +573,7 @@ document.addEventListener("change", e => {
   if (x.etapa) { enLista(D.post[x.etapa] || lista[x.etapa].p, e.target.value || null); pintar(); }
 });
 document.addEventListener("input", e => {
-  if (e.target.id === "q") { clearTimeout(ir.t); ir.t = setTimeout(() => { pagina = 1; if (!/^#\/(novedades|candidatas|noticias|looks)/.test(fondo)) location.hash = "#/candidatas"; else pintar(); }, 180); }
+  if (e.target.id === "q") { clearTimeout(ir.t); ir.t = setTimeout(() => { pagina = 1; if (!/^#\/(novedades|candidatas|noticias|looks|historias)/.test(fondo)) location.hash = "#/candidatas"; else pintar(); }, 180); }
   if (e.target.id === "guion") { guardar("guion", e.target.value); pintarTele(); }
   if (e.target.id === "teleTam") { guardar("tam", +e.target.value); pintarTele(); }
   if (e.target.id === "teleVel") guardar("vel", +e.target.value);

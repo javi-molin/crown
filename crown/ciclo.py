@@ -8,9 +8,10 @@ Archivos (en CROWN_DATA):
 Lo que lee el panel lo arma `panel.py` a partir de esto."""
 import time
 import traceback
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
-from . import almacen, archivo, github, instagram, looks, oficial, otras, panel, wiki, wikidata
+from . import agenda, almacen, archivo, github, historias, instagram, looks, oficial, otras, panel, wiki, wikidata
 from .red import limpiar
 from .texto import BELLEZA, PROMO, categorias, norm, paises_por_bandera, patron_nombre, patron_titulo
 
@@ -80,7 +81,7 @@ class Robot:
     def candidatas(self):
         """Pregunta qué páginas cambiaron (un pedido) y baja solo esas."""
         pags, vistas = wiki.paginas(list(self.conc.values()), self.hoy), self.est.setdefault("wiki", {})
-        cambiadas = {t: v for t, v in wiki.versiones(list(pags)).items() if t in pags and vistas.get(t) != v}
+        cambiadas = {t: v for t, v in wiki.versiones(list(pags)).items() if t in pags and (vistas.get(t) != v or "agenda" not in self.eds.get("{0[id]}-{1}".format(*pags[t]), {"agenda": 0}))}
         nuevas = leidas = 0
         fallo = None
         for t, v in cambiadas.items():
@@ -399,6 +400,49 @@ class Robot:
         con = sum(1 for e in self.vigentes() for c in self.cands[e] if (c.get("redes") or {}).get("instagram"))
         self.nota("Instagram · búsqueda de cuentas", True, r["hallados"], f"{r['probados']} usuarios probados · {con} de {sum(len(self.cands[e]) for e in self.vigentes())} candidatas con Instagram")
 
+    def historias(self):
+        if not historias.clave():
+            return
+        mes = self.est.setdefault("historias_mes", {})
+        uso = mes.get(f"{self.hoy:%Y-%m}", 0)
+        cola = historias.cola(self.est["cuentas"], self.dias, self.ahora, self.aj["historias_cada_horas"])
+        lote, n, mal, corte = cola[:max(0, min(60, self.aj["historias_consultas_mes"] - uso))], 0, 0, None
+        with ThreadPoolExecutor(4) as ex:
+            fut = [(u, ex.submit(historias.leer, u)) for u in lote]
+            for u, f in fut:
+                x = self.est["cuentas"][u]
+                try:
+                    ps = f.result()
+                except historias.Detener as e:
+                    corte = str(e)
+                    continue
+                except Exception:
+                    mal += 1
+                    continue
+                x["historias"] = self.ahora.isoformat()
+                n += sum(self.sumar(p, x["tipo"], x["ids"], self.eds[x["ediciones"][0]]["concurso"]) for p in ps)
+        self.est["historias_mes"] = {f"{self.hoy:%Y-%m}": uso + len(lote)}
+        self.nota("Instagram · historias", not corte and (mal < len(lote) or not lote), n, f"{len(lote)} cuentas consultadas · {uso + len(lote)} de {self.aj['historias_consultas_mes']} consultas del mes" + (f" · {mal} fallaron" if mal else "") + (f" · {corte}" if corte else ""))
+
+    def afiches(self):
+        """Lee las fechas escritas en los afiches oficiales de la concentración en curso o próxima."""
+        n = fechas = 0
+        for e in self.vigentes():
+            if not self.eds[e].get("final"):
+                continue
+            for p in agenda.pendientes_de_leer([p for p in self.posts.values() if p.get("ed") == e], self.eds[e]["final"], self.hoy)[:max(0, 12 - n)]:
+                try:
+                    b = agenda.imagen(p, github.BASE_FOTO)
+                    r = agenda.leer_afiche(b) if b else []
+                except Exception:
+                    r = []
+                if r is None:
+                    return self.nota("Afiches oficiales · fechas", False, detalle="falta el programa tesseract")
+                p["afiche"] = r
+                n, fechas = n + 1, fechas + len(r)
+        if n:
+            self.nota("Afiches oficiales · fechas", True, fechas, f"{n} imágenes leídas")
+
     def leer_cola(self, cola, r, reserva):
         for u in cola:
             if self.ig.quedan <= reserva or r["corte"]:
@@ -461,19 +505,19 @@ class Robot:
                     cuentas.setdefault(r["tiktok"]["u"], ("candidata", [], k["id"]))[1].append(c["id"])
         leidas = self.est.setdefault("tiktok", {})
         cola = sorted((u for u in cuentas if self.toca("tt:" + u, 3)), key=lambda u: leidas.get(u, ""))[:8]
-        n = mal = 0
+        n, mal = 0, []
         for u in cola:
             leidas[u] = self.ahora.isoformat()
             tipo, ids, conc = cuentas[u]
             try:
                 nombre, posts = otras.tiktok(u)
             except Exception:
-                mal += 1
+                mal.append("@" + u)
                 continue
             self.hecha("tt:" + u)
             n += sum(self.sumar(p, tipo, ids, conc) for p in posts if p["fecha"] >= (self.ahora - timedelta(days=self.aj["guardar_publicaciones_dias"])).isoformat())
         if cola:
-            self.nota("TikTok · publicaciones nuevas", mal < len(cola), n, f"{len(cola) - mal} de {len(cola)} cuentas leídas · {len(cuentas)} en seguimiento")
+            self.nota("TikTok · publicaciones nuevas", len(mal) < len(cola), n, f"{len(cola) - len(mal)} de {len(cola)} cuentas leídas · {len(cuentas)} en seguimiento" + (f" · no respondió: {', '.join(mal[:4])}" if mal else ""))
 
     def youtube(self):
         n = mal = tot = 0
@@ -538,9 +582,7 @@ class Robot:
         ped = self.retratos()
         fichas = list(ped)
         corte_f = (self.ahora - timedelta(days=self.aj["archivar_foto_dias"])).isoformat()
-        for p in sorted(self.posts.values(), key=lambda p: p["fecha"], reverse=True):
-            if p["fecha"] < corte_f:
-                break
+        for p in sorted((p for p in self.posts.values() if p["fecha"] >= corte_f), key=lambda p: (p["tipo"] == "historia", p["fecha"]), reverse=True):  # las historias vencen en un día: van primero
             for i, m in enumerate(p["media"]):
                 if m.get("src_mini") and not m.get("f") and self.est["fotos_mal"].get(p["id"], 0) < 3:
                     ped.append((m["src_mini"], archivo.ruta_post(p, (p["quien"] or [None])[0], i), m))
@@ -574,7 +616,7 @@ class Robot:
                 c = self.por_id.get(p["quien"][0]) if p["quien"] else None
                 ped.append((p, (m["src"], p["fecha"][:7], archivo.nombre_video(p, c, i), m)))
         # primero lo de las candidatas, lo más nuevo antes
-        ped.sort(key=lambda x: (x[0]["rol"] == "candidata", x[0]["fecha"]), reverse=True)
+        ped.sort(key=lambda x: (x[0]["tipo"] == "historia", x[0]["rol"] == "candidata", x[0]["fecha"]), reverse=True)
         ok = mal = 0
         if ped:
             ok, mal = archivo.videos([x for _, x in ped], self.est["releases"], mb=self.aj["video_max_mb"])
@@ -583,7 +625,8 @@ class Robot:
 
     def limpieza(self):
         corte = (self.ahora - timedelta(days=self.aj["guardar_publicaciones_dias"])).isoformat()
-        self.posts = {k: p for k, p in self.posts.items() if p["fecha"] >= corte}
+        corte_h = (self.ahora - timedelta(days=self.aj["guardar_historias_dias"])).isoformat()
+        self.posts = {k: p for k, p in self.posts.items() if p["fecha"] >= (corte_h if p["tipo"] == "historia" else corte)}
         if not self.publicar or not self.toca("limpieza", 24):
             return
         limite = f"{self.hoy - timedelta(days=self.aj['guardar_video_dias'] + 31):%Y-%m}"
@@ -627,8 +670,8 @@ class Robot:
 
     def vuelta(self):
         for nombre, f in (("Candidatas", self.candidatas), ("Fichas oficiales", self.oficiales), ("Wikidata", self.redes_wikidata), ("Correcciones", self.redes_a_mano),
-                          ("Quién sale", self.reatribuir), ("Etiquetas", self.etiquetas), ("Cuentas", self.cuentas), ("Instagram", self.instagram), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
-                          ("Fotos", self.fotos), ("Limpieza", self.limpieza)):
+                          ("Quién sale", self.reatribuir), ("Etiquetas", self.etiquetas), ("Cuentas", self.cuentas), ("Instagram", self.instagram), ("Historias", self.historias), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
+                          ("Fotos", self.fotos), ("Afiches", self.afiches), ("Limpieza", self.limpieza)):
             self.etapa(nombre, f)
         self.guardar()  # el panel ya muestra lo nuevo mientras suben los videos
         subidos = []

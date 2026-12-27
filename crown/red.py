@@ -1,6 +1,7 @@
 """HTTP: un solo lugar con identificación, ritmo por sitio y reintentos."""
 import gzip
 import json
+import os
 import re
 import threading
 import time
@@ -25,7 +26,11 @@ class ErrorHTTP(Exception):
 
 def limpiar(txt):
     """Nunca dejar un token en un mensaje de error: los datos son públicos."""
-    return re.sub(r"(access_token=|EAA)[\w%.-]+", r"\1***", str(txt))
+    txt = str(txt)
+    for k in ("HIKER_KEY", "IG_TOKEN"):
+        if len(os.environ.get(k) or "") > 5:
+            txt = txt.replace(os.environ[k], "***")
+    return re.sub(r"(access_token=|EAA)[\w%.-]+", r"\1***", txt)
 
 
 def _turno(host):

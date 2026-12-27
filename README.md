@@ -10,8 +10,9 @@ Panel y robot para publicar rápido sobre certámenes de belleza. El robot busca
 |---|---|
 | Novedades | Lo último, ordenado por día, luego por concurso y luego por persona. La concentración en curso va siempre arriba. |
 | Looks | Los looks de cada concentración, una tarjeta por candidata: por día o por prueba (traje típico, gala, entrevista…). |
+| Historias | Ronda diaria: abre una por una las historias de las candidatas y recuerda cuáles ya viste. Con HikerAPI activado, también las guarda. |
 | Candidatas | Ficha de cada una: foto oficial, edad, ciudad, estatura, ocupación, redes y todas sus publicaciones. |
-| Concursos | Días que faltan para cada final y cuánto falta por conectar. |
+| Concursos | Calendario día a día, etapas, pases directos y puntajes de cada concurso, con sus fuentes. |
 | Mi lista | Lo que marcaste con la estrella: por editar → listo → publicado. Se guarda solo en ese teléfono. |
 | Noticias | Titulares de certámenes por concurso. |
 | Grabar | Teleprompter e ideas de guion. |
@@ -27,6 +28,8 @@ crown/       el robot
   wikidata.py    redes registradas en Wikidata
   instagram.py   API oficial de Instagram: descubre cuentas y lee publicaciones
   looks.py       día y prueba de cada look de una concentración
+  agenda.py      calendario de cada concurso: anuncios, afiches, Wikipedia y lo que se publica
+  historias.py   historias de Instagram (opcional, con HikerAPI)
   otras.py       TikTok, YouTube y Google Noticias
   archivo.py     guarda fotos y videos
   github.py      publica los datos y los archivos
@@ -52,12 +55,16 @@ Dónde queda cada cosa:
 
 **Ajustar una concentración.** En `config/pruebas.json` están las pruebas comunes y las palabras que las delatan. En `ediciones` puedes fijar la fecha de inicio y agregar eventos propios, como está hecho con Miss Cosmo 2026. Si un look quedó en la prueba equivocada, cámbialo al abrirlo (se guarda en ese dispositivo).
 
+**Corregir el calendario o el formato de un concurso.** Está en `config/formatos.json`. Lo escrito ahí manda sobre lo que el robot encuentra solo.
+
+**Guardar historias automáticamente.** La API oficial no entrega historias de otras cuentas. El robot puede leerlas con [HikerAPI](https://hikerapi.com), un servicio externo de pago por uso que Instagram no autoriza. Agrega tu clave como secreto `HIKER_KEY` en Settings → Secrets → Actions. Solo lee las concentraciones en curso, cada 8 horas y con tope mensual (`config/ajustes.json`). Sin ese secreto, esta parte queda apagada.
+
 **Cambiar límites** (días que se guarda un video, tamaño máximo, frecuencia): `config/ajustes.json`.
 
 ## Límites que no dependen del robot
 
 - La API de Instagram solo deja leer cuentas de creador o empresa. Las personales aparecen en la ficha, pero hay que abrirlas a mano.
-- No entrega historias, ni el archivo de los reels con música protegida. Esos quedan con portada, texto y enlace.
+- No entrega historias de otras cuentas, ni el archivo de los reels con música protegida. Esos quedan con portada, texto y enlace.
 - De TikTok y YouTube se guarda la ficha y el enlace, no el video.
 - El repositorio es público: lo archivado también. El material es de sus autoras; "Copiar texto con crédito" agrega la mención.
 

@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
-from crown import almacen, archivo, github, instagram, looks, oficial, panel, red, wiki, texto
+from crown import agenda, almacen, archivo, github, historias, instagram, looks, oficial, panel, red, wiki, texto
 from crown.ciclo import Robot
 from crown.texto import categorias, pais, patron_nombre, patron_titulo, norm
 
@@ -72,6 +72,62 @@ class Looks(unittest.TestCase):
         self.assertEqual(f("📍 Yamanashi, Japan 🇯🇵\nNational Costume Show\nJapan 🇯🇵", "JP"), ["JP"])
         self.assertEqual(f("To Yamanashi! 🇯🇵 what a day", "JP"), [])
         self.assertEqual(f("England 🏴\U000E0067\U000E0062\U000E0065\U000E006E\U000E0067\U000E007F", "JP"), ["gbeng"])
+
+
+class Agenda(unittest.TestCase):
+    ED = {"id": "mcosmo-2026", "concurso": "mcosmo", "anio": 2026, "final": "2027-01-16", "sede": "Nha Trang, Vietnam"}
+
+    def post(self, texto, **k):
+        return {"id": "1", "red": "instagram", "url": "u", "de": "o", "tipo": "foto", "rol": "oficial", "quien": [], "fecha": "2026-12-26T10:00:00+00:00", "texto": texto, "media": [], **k}
+
+    def test_fechas_escritas(self):
+        self.assertEqual(agenda.fechas("DECEMBER 29TH, 2026 * JANUARY 4™, 2027 * 5 January 2027 * SUMMIT 2026 * February 31, 2027"), ["2026-12-29", "2027-01-04", "2027-01-05"])
+
+    def test_anuncio_con_hora_de_la_sede(self):
+        x, y = agenda.de_texto(self.post("COSMO AMBASSADOR | OFFICIAL\nVoting rules\nOpens: 8:00 PM, December 30, 2026 (GMT+7)\nCloses: 8:00 PM, January 5, 2027\nWe met on January 1, 2026"), "Asia/Ho_Chi_Minh")
+        self.assertEqual((x["d"], x["titulo"], x["cuando"], y["d"]), ("2026-12-30", "Abre: Cosmo Ambassador", "2026-12-30T13:00:00+00:00", "2027-01-05"))
+
+    def test_tabla_de_wikipedia_cruza_el_anio(self):
+        t = '{| class="wikitable"\n! Date !! Event\n|-\n| 30 December – 2 January || Arrival\n|-\n| January 5 || National Costume\n|}\n'
+        self.assertEqual([(x["d"], x["h"]) for x in agenda.de_wiki(t, "2027-01-16")], [("2026-12-30", "2027-01-02"), ("2027-01-05", "2027-01-05")])
+
+    def test_afiche_y_prioridades(self):
+        ps = [self.post("COSMO GREEN SUMMIT | JUDGES", afiche=["2026-12-29"]), self.post("COSMO GREEN SUMMIT | HOST", id="2", afiche=["2026-12-29", "2020-01-01"]), self.post("GRAND FINALE", id="3", afiche=["2027-01-15"])]
+        r = agenda.armar(self.ED, ps)
+        por = {x["prueba"]: x for x in r["agenda"] if x.get("prueba")}
+        self.assertEqual((por["verde"]["d"], por["verde"]["via"]), ("2026-12-29", "afiche"))
+        self.assertEqual([(x["d"], x["via"]) for x in r["agenda"] if x.get("prueba") == "final"], [("2027-01-16", "mano")])  # lo confirmado manda
+        self.assertNotIn("Cosmo Green Summit", r["sin_fecha"])
+
+    def test_formatos_completos(self):
+        cfg, conc = almacen.config("formatos.json"), {c["id"] for c in almacen.config("concursos.json")["concursos"]}
+        self.assertEqual(set(cfg["concursos"]), conc)
+        for e in cfg["ediciones"].values():
+            for x in e["agenda"]:
+                self.assertLessEqual(date.fromisoformat(x["d"]), date.fromisoformat(x.get("h", x["d"])))
+
+
+class Historias(unittest.TestCase):
+    CRUDA = {"pk": "77", "taken_at": "2026-12-27T10:00:00Z", "media_type": 2, "video_url": "https://v/1.mp4", "thumbnail_url": "https://v/1.jpg",
+             "mentions": [{"user": {"username": "misscosmo"}}], "hashtags": [], "locations": [{"location": {"name": "Long An"}}]}
+
+    def test_convierte(self):
+        p = historias.a_post(self.CRUDA, "ana")
+        self.assertEqual((p["id"], p["tipo"], p["texto"], p["media"][0]["src"]), ("st_77", "historia", "📍 Long An @misscosmo", "https://v/1.mp4"))
+
+    def test_errores(self):
+        for codigo, espera in ((402, historias.Detener), (404, [])):
+            with mock.patch.object(red, "pedir", side_effect=red.ErrorHTTP(codigo, "x")):
+                if espera == []:
+                    self.assertEqual(historias.leer("ana"), [])
+                else:
+                    self.assertRaises(espera, historias.leer, "ana")
+
+    def test_solo_concentraciones_y_sin_repetir(self):
+        ahora = datetime(2026, 12, 27, 12, tzinfo=timezone.utc)
+        cs = {"a": {"tipo": "candidata", "ediciones": ["x"]}, "b": {"tipo": "candidata", "ediciones": ["x"], "historias": "2026-12-27T10:00:00+00:00"},
+              "o": {"tipo": "oficial", "ediciones": ["x"]}, "n": {"tipo": "organizacion", "ediciones": ["x"]}, "z": {"tipo": "candidata", "ediciones": ["y"]}}
+        self.assertEqual(historias.cola(cs, {"x": 20, "y": 200}.get, ahora, 8), ["o", "a"])
 
 
 class Wikipedia(unittest.TestCase):
@@ -283,6 +339,27 @@ class Vuelta(unittest.TestCase):
         self.assertEqual(len(ficha["posts"]), 3)
         self.assertNotIn("http://m/", json.dumps(ficha))  # los enlaces que caducan no llegan al panel
         self.assertEqual(len(self.robot().posts), 3)
+
+    def test_historias_de_punta_a_punta(self):
+        rb = self.rb
+        rb.cuentas()
+        with mock.patch.dict(os.environ, {"HIKER_KEY": "secreta123"}), mock.patch.object(rb, "dias", lambda e: 5), \
+             mock.patch.object(historias, "leer", lambda u: [historias.a_post({**Historias.CRUDA, "taken_at": "2026-11-22T15:00:00Z"}, u)] if u == "jenniferbarretopr" else []):
+            rb.historias()
+            n = sum(rb.est["historias_mes"].values())
+            rb.historias()  # recién leídas: no vuelve a gastar consultas
+            self.assertEqual(sum(rb.est["historias_mes"].values()), n)
+            self.assertNotIn("secreta123", red.limpiar("clave secreta123"))
+            rb.guardar()
+        self.assertEqual(rb.posts["st_77"]["quien"], [self.pr["id"]])
+        self.assertNotIn("st_77", [p["id"] for p in almacen.leer("recientes.json")["posts"]])
+        dias = almacen.leer("indice.json")["historias"]
+        self.assertTrue(dias["activas"])
+        (d, n), = dias["dias"]["mu-2026"].items()
+        self.assertEqual((n, almacen.leer(f"historias/mu-2026/{d}.json")["items"][0]["id"]), (1, "st_77"))
+        rb.ahora += timedelta(days=60)
+        rb.limpieza()
+        self.assertNotIn("st_77", rb.posts)
 
     def test_archivo_con_fallas(self):
         from io import BytesIO

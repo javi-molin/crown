@@ -82,23 +82,27 @@ def clasificar(p, ed_pruebas, z):
     return d, [e for e in ev if not any(x["id"] == e and x.get("dia") and d.isoformat() < x["dia"] for x in ed_pruebas)]
 
 
-def armar(ed, posts):
+def armar(ed, posts, anunciadas=None):
     """Todo lo publicado durante la concentración, ya fechado. None si la edición no tiene fecha de final."""
     z = zona(ed)
     ini, como = inicio(ed, posts, z)
     if not ini:
         return None
     fin, ps, out = date.fromisoformat(ed["final"]), pruebas(ed), []
+    for x in ps:
+        if not x.get("dia") and (anunciadas or {}).get(x["id"]):
+            x["dia"] = anunciadas[x["id"]]
     for p in posts:
         if p["red"] == "youtube" and p["quien"]:
             continue  # videos de presentación: no son un look del día
         d, ev = clasificar(p, ps, z)
         if ini <= d <= fin + timedelta(days=1):
             out.append((p, d.isoformat(), ev))
-    dias = {}
+    dias, cuentas = {}, {}
     for x in ps:  # el día fuerte de cada prueba, y el segundo solo si pesa de verdad
         top = Counter(d for p, d, ev in out if x["id"] in ev and not p.get("promo")).most_common(2)
         dias[x["id"]] = [d for d, n in top if n >= 0.4 * top[0][1]]
+        cuentas[x["id"]] = len({p["de"] for p, d, ev in out if x["id"] in ev and not p.get("promo") and d == top[0][0]}) if top else 0
     return {"id": ed["id"], "inicio": ini.isoformat(), "fin": fin.isoformat(), "como": como, "zona": z, "madrugada": MADRUGADA,
-            "pruebas": [{"id": x["id"], "nombre": x["nombre"], **({"dia": x["dia"]} if x.get("dia") else {}), "dias": dias[x["id"]]} for x in ps],
+            "pruebas": [{"id": x["id"], "nombre": x["nombre"], **({"dia": x["dia"]} if x.get("dia") else {}), "dias": dias[x["id"]], "cuentas": cuentas[x["id"]]} for x in ps],
             "items": out}

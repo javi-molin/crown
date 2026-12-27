@@ -29,6 +29,7 @@ jobs:
       GITHUB_TOKEN: ${{ github.token }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      HIKER_KEY: ${{ secrets.HIKER_KEY }}   # opcional: historias
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,6 +37,7 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -q -r requirements.txt
+      - run: sudo apt-get install -y -q tesseract-ocr || (sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr) || true   # lee afiches
       - run: python -m crown bucle 335
       - name: Lanzar la siguiente
         if: ${{ success() }}   # si algo falla no se relanza en bucle: retoma el horario

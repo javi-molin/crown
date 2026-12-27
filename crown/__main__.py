@@ -3,7 +3,7 @@ import sys
 import time
 from datetime import datetime, timezone
 
-from . import almacen, github, instagram, otras, red, wiki
+from . import agenda, almacen, github, historias, instagram, otras, red, wiki
 from .ciclo import Robot
 
 
@@ -45,9 +45,12 @@ def revisar():
             except instagram.NoVisible:
                 mal.append(f"{k['nombre']} @{k['ig']}")
         return "todas existen" if not mal else "NO existen: " + ", ".join(mal)
+    def afiche():
+        d = agenda.leer_afiche(red.pedir("https://i.ytimg.com/vi/yKsiFDRmmdk/maxresdefault.jpg")[0])
+        return "no hay lector de imágenes aquí" if d is None else f"fechas leídas: {d} (esperado 2027-01-04)"
     pruebas = {"Wikipedia": lambda: f"{len(wiki.candidatas(wiki.bajar('Miss Universe 2026')))} candidatas",
                "Instagram": ig, "Cuentas oficiales": oficiales, "TikTok": lambda: f"{len(otras.tiktok('missuniverse', 3)[1])} videos",
-               "YouTube": lambda: f"{len(otras.youtube('UCTdxW3Si8aduSuZbzyR2jlw', 'mu'))} videos", "Noticias": lambda: f"{len(otras.noticias('Miss Universe', 'es'))} titulares"}
+               "YouTube": lambda: f"{len(otras.youtube('UCTdxW3Si8aduSuZbzyR2jlw', 'mu'))} videos", "Historias": lambda: f"{len(historias.leer('missuniverse'))} historias" if historias.clave() else "apagadas (no hay HIKER_KEY)", "Afiches": afiche, "Noticias": lambda: f"{len(otras.noticias('Miss Universe', 'es'))} titulares"}
     for n, f in pruebas.items():
         try:
             print(f"ok   {n}: {f()}")
