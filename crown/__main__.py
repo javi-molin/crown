@@ -35,8 +35,16 @@ def revisar():
         ps = [p for p in (instagram.a_post(m, "missuniverse") for m in d["media"]["data"]) if p]
         v = [m for p in ps for m in p["media"] if m["t"] == "video"]
         return f"{len(ps)} publicaciones · {sum(bool(m['src']) for m in v)} de {len(v)} videos descargables · cupo {c.uso}%"
+    def oficiales():
+        c, mal = instagram.Cliente(15, 95), []
+        for k in almacen.config("concursos.json")["concursos"]:
+            try:
+                c.perfil(k["ig"])
+            except instagram.NoVisible:
+                mal.append(f"{k['nombre']} @{k['ig']}")
+        return "todas existen" if not mal else "NO existen: " + ", ".join(mal)
     pruebas = {"Wikipedia": lambda: f"{len(wiki.candidatas(wiki.bajar('Miss Universe 2026')))} candidatas",
-               "Instagram": ig, "TikTok": lambda: f"{len(otras.tiktok('missuniverse', 3)[1])} videos",
+               "Instagram": ig, "Cuentas oficiales": oficiales, "TikTok": lambda: f"{len(otras.tiktok('missuniverse', 3)[1])} videos",
                "YouTube": lambda: f"{len(otras.youtube('UCTdxW3Si8aduSuZbzyR2jlw', 'mu'))} videos", "Noticias": lambda: f"{len(otras.noticias('Miss Universe', 'es'))} titulares"}
     for n, f in pruebas.items():
         try:

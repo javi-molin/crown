@@ -1,0 +1,33 @@
+{
+ "nota": "Pruebas y eventos del panel Looks. 'palabras' son las que delatan la prueba en el texto de una publicación (separadas por |, sin tildes, en minúscula). En 'ediciones' puedes fijar el inicio de una concentración, agregar eventos propios de ese concurso o renombrar uno común repitiendo su id. 'dia' es la fecha anunciada.",
+ "comunes": [
+  {"id": "llegada", "nombre": "Viaje y llegada", "palabras": "arrival look|arrived in|just landed|touch ?down|airport look|departure look|transit look|send.?off|checked in(to)?|aterri[cz]|llegue a|llegada a"},
+  {"id": "fotos", "nombre": "Sesión de fotos oficial", "palabras": "glam ?shots?|glam ?shoot|head ?shots?|official (portrait|photo ?shoot)|sesion (de fotos )?oficial|foto oficial"},
+  {"id": "bienvenida", "nombre": "Bienvenida y bandas", "palabras": "welcome (dinner|gala|ceremony|party|parade|event|reception|cocktail)|sashing|opening ceremony|(cena|fiesta|gala|desfile) de bienvenida|entrega de bandas|ceremonia de apertura"},
+  {"id": "cena", "nombre": "Cena de gala", "palabras": "gala dinner|charity (auction|gala|dinner)|cena de gala|gala benefica|gala night|noche de gala"},
+  {"id": "solidaria", "nombre": "Actividad solidaria", "palabras": "charity (visit|activity|event|work)|school tour|outreach|orphanage|children.?s home|visita solidaria|obra benefica"},
+  {"id": "deporte", "nombre": "Deportes", "palabras": "sports? (challenge|competition|day|event)|charity golf|golf (charity|tournament|challenge|day)|beach games|fitness (challenge|competition)|prueba deportiva"},
+  {"id": "moda", "nombre": "Desfile de moda", "palabras": "fashion show|runway show|desfile de modas?|fashion event"},
+  {"id": "talento", "nombre": "Talento", "palabras": "talent (competition|show|round|night)|competencia de talento|show de talentos?"},
+  {"id": "tipico", "nombre": "Traje típico", "palabras": "national costumes?|nat ?cos(tume)?|nationalcostume(show)?|traje (tipico|nacional)|traje de fantasia"},
+  {"id": "entrevista", "nombre": "Entrevista con el jurado", "palabras": "closed.?door|interview (day|round|look|competition)|preliminary interview|(judges|jury)(.s)? interview|jury session|interview with the (judges|jury)|dia de entrevistas?|entrevista (preliminar|privada|con el jurado|a puertas? cerradas?)"},
+  {"id": "bano", "nombre": "Traje de baño", "palabras": "swim ?suits?|swimwear (competition|round|segment|show)|bikini|traje de bano|preliminary swim"},
+  {"id": "gala", "nombre": "Vestido de gala", "palabras": "evening (gown|wear)s?|gown (competition|round|segment)|preliminary (evening|gown)|traje de (gala|noche)|vestido de (gala|noche)"},
+  {"id": "preliminar", "nombre": "Preliminar", "palabras": "preliminar(y|ies|es)?|preliminarycompetition|prelims?"},
+  {"id": "final", "nombre": "Final", "palabras": "final show|(grand|the|universe|world|earth|international|cosmo) finals?|finale|coronation night|final night|noche (de la )?final|gran final|finals night"}
+ ],
+ "ediciones": {
+  "mcosmo-2026": {
+   "inicio": "2026-12-25",
+   "fuente": "https://www.vietnamplus.vn/miss-cosmo-2026-23-ngay-de-the-gioi-song-cung-viet-nam-post1131106.vnp",
+   "pruebas": [
+    {"id": "tipico", "nombre": "Traje típico (Traditional Costume)", "palabras": "traditional costume"},
+    {"id": "verde", "nombre": "Cosmo Green Summit", "palabras": "green summit"},
+    {"id": "hello", "nombre": "Desfile Hello Cosmo From Vietnam", "palabras": "hello cosmo from vietnam|cosmo mui dinh"},
+    {"id": "aodai", "nombre": "Desfile de áo dài (Best of Vietnam)", "palabras": "best of vietnam|ao dai"},
+    {"id": "te", "nombre": "World T.E.A. Fest", "palabras": "world t\\.?e\\.?a\\.? fest"},
+    {"id": "entrevista", "nombre": "Jury Session", "dia": "2027-01-13"}
+   ]
+  }
+ }
+}

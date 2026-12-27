@@ -10,11 +10,14 @@ import time
 import traceback
 from datetime import date, datetime, timedelta, timezone
 
-from . import almacen, archivo, github, instagram, oficial, otras, panel, wiki, wikidata
+from . import almacen, archivo, github, instagram, looks, oficial, otras, panel, wiki, wikidata
 from .red import limpiar
-from .texto import BELLEZA, PROMO, categorias, norm, patron_nombre, patron_titulo
+from .texto import BELLEZA, PROMO, categorias, norm, paises_por_bandera, patron_nombre, patron_titulo
 
 CONFIANZA = {"mano": 5, "oficial": 4, "wikidata": 3, "api": 2, "mencionada": 1}
+
+
+REGLAS = 2  # subir al cambiar quien_sale: reasigna una vez todo lo oficial ya guardado
 
 
 class Robot:
@@ -258,7 +261,20 @@ class Robot:
         for c, rn, rt, u in self.patrones().get(conc, []):
             if (rn and rn.search(t)) or (u and len(u) > 5 and u in t) or (c["edicion"] == p.get("ed") and rt and rt.search(t)):
                 hallada.append(c["id"])
+        if not hallada and p.get("rol") == "oficial" and p.get("ed") in self.cands:  # "National Costume Show · Spain 🇪🇸"
+            isos = paises_por_bandera(p["texto"], looks.anfitrion(self.eds[p["ed"]]))
+            if 1 <= len(isos) <= 6:
+                hallada = [c["id"] for i in isos for c in self.cands[p["ed"]] if c["iso"] == i]
         return hallada[:12]
+
+    def reatribuir(self):
+        """Cuando mejoran las reglas para reconocer a cada una, se aplican una vez a lo ya guardado."""
+        if self.est.get("reglas") == REGLAS:
+            return
+        for p in self.posts.values():
+            if p.get("rol") == "oficial" and p.get("ed") in self.cands:
+                p["quien"] = self.quien_sale(p, self.eds[p["ed"]]["concurso"])
+        self.est["reglas"] = REGLAS
 
     def sumar(self, p, tipo, ids=(), conc=None):
         """Agrega o refresca una publicación. Devuelve True si es nueva."""
@@ -290,82 +306,124 @@ class Robot:
         x.update(leida=self.ahora.isoformat(), seguidores=d.get("followers_count"), nombre=d.get("name"), pub=d.get("media_count"))
         x.pop("fallos", None)
         x.pop("error", None)
-        conc = self.eds[x["ediciones"][0]]["concurso"]
-        n = 0
-        for m in (d.get("media") or {}).get("data", []):
-            p = instagram.a_post(m, u)
-            if p and p["fecha"] >= (self.ahora - timedelta(days=self.aj["guardar_publicaciones_dias"])).isoformat():
-                n += self.sumar(p, x["tipo"], x["ids"], conc)
-                x["ultimo_post"] = max(x.get("ultimo_post", ""), p["fecha"][:10])
+        n = self.sumar_pagina(u, x, d)
+        n += self.retroceder(u, x, d)
         for i in x["ids"] if x["tipo"] == "candidata" else ():
             self.por_id[i]["perfil"] = {"bio": (d.get("biography") or "")[:400], "web": d.get("website"), "seguidores": d.get("followers_count"), "foto_src": d.get("profile_picture_url")}
+        return n
+
+    def sumar_pagina(self, u, x, d):
+        conc, n = self.eds[x["ediciones"][0]]["concurso"], 0
+        corte = (self.ahora - timedelta(days=self.aj["guardar_publicaciones_dias"])).isoformat()
+        for m in (d.get("media") or {}).get("data", []):
+            p = instagram.a_post(m, u)
+            if p and p["fecha"] >= corte:
+                n += self.sumar(p, x["tipo"], x["ids"], conc)
+                x["ultimo_post"] = max(x.get("ultimo_post", ""), p["fecha"][:10])
+        return n
+
+    def retroceder(self, u, x, d):
+        """Una página más atrás por lectura, hasta cubrir la concentración completa y las fotos que nunca se guardaron."""
+        if x.get("completa"):
+            return 0
+        desde = [p["fecha"][:10] for p in self.posts.values() if p["de"] == u and p["red"] == "instagram" and any(not m.get("f") and "src_mini" not in m for m in p["media"])]
+        for e in x["ediciones"]:
+            i, _ = looks.inicio(self.eds[e], [], "UTC")
+            if i and i <= self.hoy:
+                desde.append(i.isoformat())
+        meta = max(min(desde, default="9"), (self.hoy - timedelta(days=self.aj["archivar_foto_dias"])).isoformat())
+        def fondo(pag):
+            datos = (pag.get("media") or {}).get("data", [])
+            return min((m["timestamp"][:10] for m in datos), default="0"), ((pag["media"].get("paging") or {}).get("cursors") or {}).get("after") if datos else None
+        viejo, cursor = fondo(d)
+        if x.get("cursor"):
+            viejo, cursor = "9", x["cursor"]
+        if not cursor or viejo < meta:
+            x["completa"] = True
+            return 0
+        if self.ig.quedan <= 0 or self.ig.uso >= self.ig.uso_maximo:
+            return 0
+        pag = self.ig.perfil(u, 50, cursor)
+        n = self.sumar_pagina(u, x, pag)
+        viejo, sigue = fondo(pag)
+        if sigue and viejo >= meta:
+            x["cursor"] = sigue
+        else:
+            x["completa"] = True
+            x.pop("cursor", None)
         return n
 
     def instagram(self):
         if not self.ig.listo:
             return self.nota("Instagram · API oficial", False, detalle="faltan los secretos IG_TOKEN e IG_USER_ID")
-        cola, leidas, nuevas, corte = instagram.agenda(self.est["cuentas"], self.eds, self.ahora), 0, 0, None
-        reserva = min(8, self.ig.quedan // 4)  # llamadas guardadas para encontrar cuentas nuevas
+        cola = instagram.agenda(self.est["cuentas"], self.eds, self.ahora)
+        activas = [e for e in self.vigentes() if self.dias(e) is not None and -4 <= self.dias(e) <= 25]
+        urgente = [u for u in cola if set(self.est["cuentas"][u]["ediciones"]) & set(activas)]
+        r = {"leidas": 0, "nuevas": 0, "corte": None, "hallados": 0, "probados": 0}
+        # 1. la concentración en curso: leer lo que publican y encontrar a las que faltan
+        self.leer_cola(urgente, r, 8)
+        self.descubrir(activas, r, 8)
+        # 2. el resto, dejando siempre cupo para que la próxima vuelta alcance a la concentración
+        if activas:
+            self.ig.uso_maximo = min(self.ig.uso_maximo, 65)
+        resto = [u for u in cola if u not in set(urgente)]
+        self.leer_cola(resto, r, min(8, self.ig.quedan // 4))
+        self.descubrir(self.vigentes(), r, self.ig.quedan)
+        vis = [x for x in self.est["cuentas"].values() if x.get("leida") and not x.get("fallos")]
+        self.nota("Instagram · publicaciones nuevas", not r["corte"] or r["leidas"], r["nuevas"],
+                  f"{r['leidas']} cuentas leídas, {max(0, len(cola) - r['leidas'])} en espera · {len(vis)} de {len(self.est['cuentas'])} cuentas visibles · cupo usado {self.ig.uso}%" + (f" · pausa: {r['corte']}" if r["corte"] else ""))
+        con = sum(1 for e in self.vigentes() for c in self.cands[e] if (c.get("redes") or {}).get("instagram"))
+        self.nota("Instagram · búsqueda de cuentas", True, r["hallados"], f"{r['probados']} usuarios probados · {con} de {sum(len(self.cands[e]) for e in self.vigentes())} candidatas con Instagram")
+
+    def leer_cola(self, cola, r, reserva):
         for u in cola:
-            if self.ig.quedan <= reserva:
+            if self.ig.quedan <= reserva or r["corte"]:
                 break
+            x = self.est["cuentas"][u]
             try:
-                nuevas += self.leer_cuenta(u)
-                leidas += 1
+                r["nuevas"] += self.leer_cuenta(u)
+                r["leidas"] += 1
             except instagram.SinCupo as e:
-                corte = str(e)
-                break
+                r["corte"] = str(e)
             except instagram.NoVisible as e:
-                x = self.est["cuentas"][u]
                 x.update(leida=self.ahora.isoformat(), fallos=x.get("fallos", 0) + 1, error=str(e)[:120])
             except Exception as e:
-                x = self.est["cuentas"][u]
                 x.update(leida=self.ahora.isoformat(), fallos=x.get("fallos", 0) + 1, error=limpiar(e)[:120])
                 self.nota(f"Instagram · @{u}", False, detalle=e)
-        vis = [x for x in self.est["cuentas"].values() if x.get("leida") and not x.get("fallos")]
-        self.nota("Instagram · publicaciones nuevas", not corte or leidas, nuevas,
-                  f"{leidas} cuentas leídas, {max(0, len(cola) - leidas)} en espera · {len(vis)} de {len(self.est['cuentas'])} cuentas visibles · cupo usado {self.ig.uso}%" + (f" · pausa: {corte}" if corte else ""))
-        if not corte:
-            self.descubrir()
 
-    def descubrir(self):
+    def descubrir(self, eds, r, tope):
         """Prueba usuarios probables de las candidatas sin Instagram. Solo acepta los que la API confirma."""
-        hallados = probados = 0
+        if r["corte"] or not eds:
+            return
         por_cand = {}
         for p in self.posts.values():
             if p["rol"] != "candidata" and len(p["quien"]) <= 3:
                 for i in p["quien"]:
                     por_cand.setdefault(i, []).append(p)
-        cola = [c for e in self.vigentes() for c in self.cands[e] if (c.get("redes") or {}).get("instagram", {}).get("conf", "mencionada") == "mencionada"]
-        planes = [[(c, u) for u in dict.fromkeys(instagram.menciones(c, por_cand.get(c["id"], []))[:4] + instagram.adivinar(c))
-                   if instagram.vencida(self.est["probadas"].get(c["id"], {}).get(u), 45, self.ahora) and u not in (c.get("redes") or {}).get("no", [])] for c in cola]
-        planes = [p for p in planes if p]
-        ronda = 0
-        while planes and self.ig.quedan > 0:  # una prueba por candidata y vuelta, para avanzar parejo
-            for plan in list(planes):
-                if ronda >= len(plan):
-                    planes.remove(plan)
-                    continue
-                c, u = plan[ronda]
-                try:
-                    d = self.ig.perfil(u)
-                except instagram.SinCupo:
-                    planes = []
-                    break
-                except Exception:
-                    d = None
-                probados += 1
-                self.est["probadas"].setdefault(c["id"], {})[u] = self.ahora.isoformat()
-                if d and instagram.es_ella(d, c):
-                    self.poner_red(c, "instagram", u, "api")
-                    hallados += 1
-                    planes.remove(plan)
-                if self.ig.quedan <= 0:
-                    break
-            ronda += 1
-        con = sum(1 for e in self.vigentes() for c in self.cands[e] if (c.get("redes") or {}).get("instagram"))
-        tot = sum(len(self.cands[e]) for e in self.vigentes())
-        self.nota("Instagram · búsqueda de cuentas", True, hallados, f"{probados} usuarios probados · {con} de {tot} candidatas con Instagram")
+        cola = [c for e in eds for c in self.cands[e] if (c.get("redes") or {}).get("instagram", {}).get("conf", "mencionada") == "mencionada"]
+        planes = []
+        for c in cola:
+            men = instagram.menciones(c, por_cand.get(c["id"], []))[:4]
+            us = [u for u in dict.fromkeys(men + instagram.adivinar(c)) if instagram.vencida(self.est["probadas"].get(c["id"], {}).get(u), 45, self.ahora) and u not in (c.get("redes") or {}).get("no", [])]
+            if us:  # primero las que alguien ya etiquetó, después las menos probadas
+                planes.append((us[0] not in men, len(self.est["probadas"].get(c["id"], {})), len(planes), c, us))
+        for *_, c, us in sorted(planes, key=lambda x: x[:3]):
+            if tope <= 0 or self.ig.quedan <= 0:
+                break
+            u, d = us[0], None  # una prueba por candidata y vuelta, para avanzar parejo
+            try:
+                d = self.ig.perfil(u)
+            except instagram.SinCupo as e:
+                r["corte"] = str(e)
+                break
+            except Exception:
+                pass
+            tope -= 1
+            r["probados"] += 1
+            self.est["probadas"].setdefault(c["id"], {})[u] = self.ahora.isoformat()
+            if d and instagram.es_ella(d, c):
+                self.poner_red(c, "instagram", u, "api")
+                r["hallados"] += 1
 
     def tiktok(self):
         cuentas = {}
@@ -545,7 +603,7 @@ class Robot:
 
     def vuelta(self):
         for nombre, f in (("Candidatas", self.candidatas), ("Fichas oficiales", self.oficiales), ("Wikidata", self.redes_wikidata), ("Correcciones", self.redes_a_mano),
-                          ("Cuentas", self.cuentas), ("Instagram", self.instagram), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
+                          ("Cuentas", self.cuentas), ("Quién sale", self.reatribuir), ("Instagram", self.instagram), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
                           ("Fotos", self.fotos), ("Limpieza", self.limpieza)):
             self.etapa(nombre, f)
         self.guardar()  # el panel ya muestra lo nuevo mientras suben los videos

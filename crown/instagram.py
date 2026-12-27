@@ -37,13 +37,13 @@ class Cliente:
     def listo(self):
         return bool(self.token and self.yo)
 
-    def perfil(self, usuario, posts=0):
-        """Datos de la cuenta y, si se pide, sus últimas publicaciones."""
+    def perfil(self, usuario, posts=0, desde=None):
+        """Datos de la cuenta y, si se pide, sus últimas publicaciones (o las que siguen al cursor `desde`)."""
         if not self.listo or self.quedan <= 0 or self.uso >= self.uso_maximo:
             raise SinCupo("sin credenciales" if not self.listo else f"uso {self.uso}%")
         self.quedan -= 1
         self.hechas += 1
-        campos = PERFIL + (f",media.limit({posts}){{{CAMPOS_POST}}}" if posts else "")
+        campos = PERFIL + (f",media{f'.after({desde})' if desde else ''}.limit({posts}){{{CAMPOS_POST}}}" if posts else "")
         q = urllib.parse.urlencode({"fields": f"business_discovery.username({usuario}){{{campos}}}", "access_token": self.token})
         try:
             cuerpo, h = red.pedir(f"{API}{self.yo}?{q}", timeout=40, intentos=2)

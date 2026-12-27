@@ -8,7 +8,8 @@ Panel y robot para publicar rápido sobre certámenes de belleza. El robot busca
 
 | Sección | Para qué sirve |
 |---|---|
-| Novedades | Lo último publicado. Filtra por concurso, videos, "Para descargar", tema o lo que más reacción genera. |
+| Novedades | Lo último, ordenado por día, luego por concurso y luego por persona. La concentración en curso va siempre arriba. |
+| Looks | Los looks de cada concentración, una tarjeta por candidata: por día o por prueba (traje típico, gala, entrevista…). |
 | Candidatas | Ficha de cada una: foto oficial, edad, ciudad, estatura, ocupación, redes y todas sus publicaciones. |
 | Concursos | Días que faltan para cada final y cuánto falta por conectar. |
 | Mi lista | Lo que marcaste con la estrella: por editar → listo → publicado. Se guarda solo en ese teléfono. |
@@ -25,6 +26,7 @@ crown/       el robot
   oficial.py     fotos y fichas de las webs oficiales
   wikidata.py    redes registradas en Wikidata
   instagram.py   API oficial de Instagram: descubre cuentas y lee publicaciones
+  looks.py       día y prueba de cada look de una concentración
   otras.py       TikTok, YouTube y Google Noticias
   archivo.py     guarda fotos y videos
   github.py      publica los datos y los archivos
@@ -47,6 +49,8 @@ Dónde queda cada cosa:
 **Corregir o agregar el Instagram de una candidata.** Abre su ficha y toca "Corregir Instagram" (o "Agregar Instagram"). Se abre un aviso en GitHub ya escrito; envíalo y el robot lo aplica en la siguiente vuelta. También puedes escribirlo en `config/cuentas.json`.
 
 **Agregar un concurso.** Copia un bloque en `config/concursos.json` y cambia el nombre, la página de Wikipedia (`{y}` es el año) y sus cuentas. Las candidatas aparecen solas.
+
+**Ajustar una concentración.** En `config/pruebas.json` están las pruebas comunes y las palabras que las delatan. En `ediciones` puedes fijar la fecha de inicio y agregar eventos propios, como está hecho con Miss Cosmo 2026. Si un look quedó en la prueba equivocada, cámbialo al abrirlo (se guarda en ese dispositivo).
 
 **Cambiar límites** (días que se guarda un video, tamaño máximo, frecuencia): `config/ajustes.json`.
 

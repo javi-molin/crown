@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
-from crown import almacen, archivo, github, instagram, oficial, panel, red, wiki
+from crown import almacen, archivo, github, instagram, looks, oficial, panel, red, wiki, texto
 from crown.ciclo import Robot
 from crown.texto import categorias, pais, patron_nombre, patron_titulo, norm
 
@@ -20,6 +20,48 @@ CONC = {c["id"]: c for c in almacen.config("concursos.json")["concursos"]}
 def pagina(n):
     with open(f"{AQUI}/fixtures/{n}.wiki", encoding="utf-8") as f:
         return f.read()
+
+
+class Looks(unittest.TestCase):
+    ED = {"id": "mi-2026", "concurso": "mi", "sede": "Tokyo, Japan", "final": "2026-11-25"}
+
+    def post(self, texto, fecha, de="a", **k):
+        return {"id": texto[:20] + de, "red": "instagram", "rol": "candidata", "de": de, "quien": ["mi-2026/chile"], "texto": texto, "fecha": fecha, **k}
+
+    def clas(self, texto, fecha="2026-11-15T12:00:00+00:00"):
+        d, ev = looks.clasificar(self.post(texto, fecha), looks.pruebas(self.ED), "Asia/Tokyo")
+        return d.isoformat(), ev
+
+    def test_prueba_por_texto(self):
+        self.assertEqual(self.clas("National Costume Show")[1], ["tipico"])
+        self.assertEqual(self.clas("Noche de traje de baño y traje de gala")[1], ["bano", "gala"])
+        self.assertEqual(self.clas("Closed-door interview look")[1], ["entrevista"])
+        self.assertEqual(self.clas("Buenos días Tokio")[1], [])
+
+    def test_dia_en_la_hora_de_la_sede(self):
+        self.assertEqual(self.clas("x", "2026-11-15T17:41:00+00:00")[0], "2026-11-15")  # 02:41 del 16 en Tokio: sigue siendo la noche del 15
+        self.assertEqual(self.clas("x", "2026-11-15T22:00:00+00:00")[0], "2026-11-16")
+        self.assertEqual(self.clas("Last night at the gala dinner", "2026-11-16T03:00:00+00:00"), ("2026-11-15", ["cena"]))
+
+    def test_la_final_no_se_adelanta(self):
+        self.assertEqual(self.clas("Getting ready for the grand finale")[1], [])
+
+    def test_inicio_contado_por_ellas(self):
+        ps = [self.post("Day 3!", "2026-11-14T03:00:00+00:00", "a"), self.post("Día 5", "2026-11-16T03:00:00+00:00", "b"), self.post("Day 1", "2026-11-20T03:00:00+00:00", "c")]
+        self.assertEqual(looks.inicio(self.ED, ps, "Asia/Tokyo"), (date(2026, 11, 12), "contado por ellas"))
+        self.assertEqual(looks.inicio(self.ED, [], "Asia/Tokyo")[1], "estimado")
+
+    def test_concentracion_anunciada(self):
+        ed = {"id": "mcosmo-2026", "concurso": "mcosmo", "sede": "Nha Trang, Vietnam", "final": "2027-01-16"}
+        self.assertEqual(looks.inicio(ed, [], "UTC"), (date(2026, 12, 25), "anunciado"))
+        self.assertEqual({x["id"]: x.get("dia") for x in looks.pruebas(ed)}["entrevista"], "2027-01-13")
+
+    def test_candidata_por_bandera(self):
+        f = texto.paises_por_bandera
+        self.assertEqual(f("📍 Yamanashi, Japan 🇯🇵\nNational Costume Show\nSpain 🇪🇸", "JP"), ["ES"])
+        self.assertEqual(f("📍 Yamanashi, Japan 🇯🇵\nNational Costume Show\nJapan 🇯🇵", "JP"), ["JP"])
+        self.assertEqual(f("To Yamanashi! 🇯🇵 what a day", "JP"), [])
+        self.assertEqual(f("England 🏴\U000E0067\U000E0062\U000E0065\U000E006E\U000E0067\U000E007F", "JP"), ["gbeng"])
 
 
 class Wikipedia(unittest.TestCase):
@@ -177,6 +219,36 @@ class Vuelta(unittest.TestCase):
         rb.sumar({**base, "media": [{"t": "video", "src": "v", "src_mini": "m"}]}, "oficial")
         rb.sumar({**base, "media": [{"t": "video", "src": None, "src_mini": None}]}, "oficial")
         self.assertEqual(rb.posts["ig_Z"]["media"][0], {"t": "video", "f": "ig/Z.jpg", "src": "v", "src_mini": "m"})
+
+    def test_la_concentracion_en_curso_va_primero(self):
+        rb = self.rb
+        rb.eds["mu-2026"]["final"] = "2027-01-10"   # en concentración
+        rb.cuentas()
+        leidas, probadas = [], []
+        rb.ig = mock.Mock(listo=True, quedan=20, uso=10, uso_maximo=80)
+        def perfil(u, posts=0):
+            rb.ig.quedan -= 1
+            (leidas if posts else probadas).append(u)
+            return {"username": u, "media": {"data": []}}
+        rb.ig.perfil = perfil
+        rb.instagram()
+        self.assertEqual(leidas[0], "missuniverse")
+        self.assertGreaterEqual(len(probadas), 8)
+        self.assertEqual(rb.ig.uso_maximo, 65)
+
+    def test_retrocede_hasta_cubrir_lo_que_falta(self):
+        rb = self.rb
+        rb.cuentas()
+        rb.eds["mu-2026"]["final"] = "2027-01-10"
+        def pagina_(cod, dia, sigue):
+            return {"media": {"data": [{**api_post(cod), "timestamp": f"{dia}T10:00:00+0000"}], "paging": {"cursors": {"after": sigue}}}}
+        pags = [pagina_("A", "2026-12-27", "c1"), pagina_("B", "2026-12-23", "c2"), pagina_("A", "2026-12-27", "c1"), pagina_("C", "2026-12-15", "c3")]
+        with mock.patch.object(rb.ig, "perfil", side_effect=pags) as f:
+            rb.leer_cuenta("missuniverse")
+            rb.leer_cuenta("missuniverse")
+        self.assertEqual([c.args[2] for c in f.call_args_list if len(c.args) > 2], ["c1", "c2"])
+        self.assertTrue(rb.est["cuentas"]["missuniverse"]["completa"])
+        self.assertIn("ig_C", rb.posts)
 
     def test_wikipedia_vandalizada(self):
         e, l = wiki.leer(CONC["mu"], 2026, pagina("Miss_Universe_2026"))

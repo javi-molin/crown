@@ -87,6 +87,25 @@ def patron_titulo(c):
     return re.compile(rf"miss[\W_]*(?:univers[eo]|world|mundo|interna[ct]ional|earth|grand(?:[\W_]*international)?|supranational|cosmo|charm)?[\W_]*(?:{ts})(?![a-z])") if ts else None
 
 
+BANDERA = re.compile("[\U0001F1E6-\U0001F1FF]{2}|\U0001F3F4[\U000E0061-\U000E007A]+")
+
+
+def paises_por_bandera(texto, anfitrion=None):
+    """ISO de los países cuya bandera aparece en el texto. La del anfitrión suele marcar el lugar ("📍 Tokyo, Japan 🇯🇵"),
+    así que solo cuenta si está sola en su línea junto al nombre del país."""
+    vistos, local = [], False
+    for linea in texto.splitlines():
+        if "📍" in linea:
+            continue
+        for b in BANDERA.findall(linea):
+            iso = "".join(chr(ord(x) - 0x1F1E6 + 65) for x in b) if len(b) == 2 else "".join(chr(ord(x) - 0xE0000) for x in b[1:])
+            if iso == anfitrion:
+                local = local or (pais(BANDERA.sub("", linea).strip(" -|:•")) or {}).get("iso") == iso
+            elif iso not in vistos:
+                vistos.append(iso)
+    return vistos or ([anfitrion] if local else [])
+
+
 # ------------------------------------------------------------------ categorías
 CATEGORIAS = [
     ("retrato", "Retrato oficial", r"official (portrait|photo|headshot)|headshot|retratos? oficial|fotos? oficial|glamshot"),

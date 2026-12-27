@@ -2,10 +2,11 @@
   indice.json            concursos, ediciones y candidatas en versión corta (se carga al abrir)
   recientes.json         últimas publicaciones de todas
   prensa.json            noticias
+  looks/<edición>.json   publicaciones de la concentración con su día y su prueba (se carga al abrir Looks)
   c/<edición>/<país>.json ficha completa de una candidata con todas sus publicaciones (se carga al tocarla)"""
 import statistics
 
-from . import almacen, github
+from . import almacen, github, looks
 from .texto import CATEGORIAS
 
 RECIENTES = 900
@@ -62,10 +63,21 @@ def armar(rb):
             por_c.setdefault(i, []).append(p)
     imp = impulso(orden)
     org = {i: u for u, x in cuentas.items() if x["tipo"] == "organizacion" for i in x["ids"]}
-    vig, eds, cortas = set(rb.vigentes()), [], []
+    vig, eds, cortas, prueba = set(rb.vigentes()), [], [], {}
+    por_ed = {}
+    for p in orden:
+        por_ed.setdefault(p.get("ed"), []).append(p)
     for e in sorted(rb.eds.values(), key=lambda e: e["final"] or "9"):
-        cs = rb.cands.get(e["id"], [])
-        eds.append({**{k: v for k, v in e.items() if k not in ("prioridad", "seguir")}, "sigue": e["id"] in vig, "n": len(cs)})
+        cs, conc = rb.cands.get(e["id"], []), None
+        lk = looks.armar(e, por_ed.get(e["id"], [])) if e["id"] in vig else None
+        if lk:
+            nombres = {x["id"]: x["nombre"] for x in lk["pruebas"]}
+            for p, _, ev in lk["items"]:
+                if ev:
+                    prueba[p["id"]] = nombres[ev[0]]
+            conc = {**{k: lk[k] for k in ("inicio", "fin", "como", "zona", "madrugada")}, "n": sum(len(p["quien"]) == 1 for p, *_ in lk["items"])}
+            almacen.guardar(f"looks/{e['id']}.json", {**lk, "items": [{**post(p, imp, 500), "dia": d, "ev": ev} for p, d, ev in lk["items"]]})
+        eds.append({**{k: v for k, v in e.items() if k not in ("prioridad", "seguir")}, "sigue": e["id"] in vig, "n": len(cs), **({"conc": conc} if conc else {})})
         for c in cs if e["id"] in vig else ():
             mios = por_c.get(c["id"], [])
             r = redes(c, cuentas)
@@ -78,7 +90,7 @@ def armar(rb):
                                                   "org": org.get(c["id"]), "wp": c.get("wp"), "pagina_oficial": of.get("pagina"),
                                                   "fotos": {k: {"f": f["f"], "m": f["m"]} for k, f in (c.get("fotos") or {}).items() if f.get("f")},
                                                   "posts": [post(p, imp) for p in mios[:400]]})
-    almacen.guardar("recientes.json", {"posts": [post(p, imp, 600) for p in orden[:RECIENTES]]})
+    almacen.guardar("recientes.json", {"posts": [{**post(p, imp, 600), **({"prueba": prueba[p["id"]]} if p["id"] in prueba else {})} for p in orden[:RECIENTES]]})
     almacen.guardar("prensa.json", {"noticias": [{k: v for k, v in x.items() if k != "visto"} for x in rb.noticias[:400]]})
     almacen.guardar("indice.json", {
         "actualizado": rb.ahora.isoformat(), "base_foto": github.BASE_FOTO, "base_video": github.BASE_VIDEO, "repo": github.REPO,
