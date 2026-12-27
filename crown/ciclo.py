@@ -1,0 +1,549 @@
+"""Una vuelta completa del robot. Cada etapa falla por separado: si una fuente cae, las demás siguen y queda anotado.
+
+Archivos (en CROWN_DATA):
+  candidatas.json      {edición: [candidata]}             lista maestra con ficha, redes y fotos
+  posts/AAAA-MM.json   {id: publicación}                  todo lo publicado, por mes
+  noticias.json        [noticia]
+  estado.json          memoria del robot (cuándo leyó qué, cuentas probadas, releases)
+Lo que lee el panel lo arma `panel.py` a partir de esto."""
+import time
+import traceback
+from datetime import date, datetime, timedelta, timezone
+
+from . import almacen, archivo, github, instagram, oficial, otras, panel, wiki, wikidata
+from .red import limpiar
+from .texto import BELLEZA, PROMO, categorias, norm, patron_nombre, patron_titulo
+
+CONFIANZA = {"mano": 5, "oficial": 4, "wikidata": 3, "api": 2, "mencionada": 1}
+
+
+class Robot:
+    def __init__(self, publicar=True, ahora=None):
+        self.ahora = ahora or datetime.now(timezone.utc)
+        self.hoy = self.ahora.date()
+        self.publicar = publicar
+        self.conc = {c["id"]: c for c in almacen.config("concursos.json")["concursos"]}
+        self.aj = almacen.config("ajustes.json")
+        self.est = almacen.leer("estado.json", {})
+        for k in ("cuentas", "probadas", "hechas", "releases", "fotos_mal"):
+            self.est.setdefault(k, {})
+        self.cands = almacen.leer("candidatas.json", {})
+        self.eds = {e["id"]: e for e in almacen.leer("ediciones.json", [])}
+        self.noticias = almacen.leer("noticias.json", [])
+        self.posts = {}
+        for mes in self.est.get("meses", []):
+            self.posts.update(almacen.leer(f"posts/{mes}.json", {}))
+        self.informe = []
+        self.ig = instagram.Cliente(self.aj["ig_llamadas_por_vuelta"], self.aj["ig_uso_maximo_pct"])
+        self.indexar()
+
+    # -------------------------------------------------------------- utilidades
+    def indexar(self):
+        self.por_id = {c["id"]: c for l in self.cands.values() for c in l}
+        for e in self.eds.values():
+            e["prioridad"], e["seguir"] = self.conc[e["concurso"]]["prioridad"], self.aj["seguir_tras_final_dias"]
+
+    def dias(self, ed):
+        """Días que faltan para la final (negativo si ya pasó). Sin fecha: se asume lejana."""
+        f = self.eds[ed].get("final")
+        return (date.fromisoformat(f) - self.hoy).days if f else 200
+
+    def vigentes(self):
+        """Ediciones que se siguen, de la más urgente a la menos."""
+        v = [e for e in self.eds if self.dias(e) >= -self.aj["seguir_tras_final_dias"] and self.cands.get(e)]
+        return sorted(v, key=lambda e: (abs(self.dias(e)), self.eds[e]["prioridad"]))
+
+    def toca(self, clave, horas):
+        """True si pasaron `horas` desde la última vez que salió bien."""
+        ult = self.est["hechas"].get(clave)
+        return not ult or self.ahora - datetime.fromisoformat(ult) >= timedelta(hours=horas)
+
+    def hecha(self, clave):
+        self.est["hechas"][clave] = self.ahora.isoformat()
+
+    def nota(self, fuente, ok, n=0, detalle=None):
+        self.informe.append({"fuente": fuente, "ok": bool(ok), "n": n, "detalle": limpiar(detalle)[:240] if detalle else None})
+
+    def etapa(self, nombre, f):
+        t = time.monotonic()
+        try:
+            f()
+        except Exception as e:
+            self.nota(nombre, False, detalle=f"{type(e).__name__}: {e}")
+            print(limpiar(traceback.format_exc()))
+        print(f"  {nombre}: {time.monotonic() - t:.0f}s", flush=True)
+
+    # -------------------------------------------------------------- 1. candidatas
+    def candidatas(self):
+        """Pregunta qué páginas cambiaron (un pedido) y baja solo esas."""
+        pags, vistas = wiki.paginas(list(self.conc.values()), self.hoy), self.est.setdefault("wiki", {})
+        cambiadas = {t: v for t, v in wiki.versiones(list(pags)).items() if t in pags and vistas.get(t) != v}
+        nuevas = leidas = 0
+        fallo = None
+        for t, v in cambiadas.items():
+            try:
+                e, lista = wiki.leer(*pags[t], wiki.bajar(t))
+            except Exception as x:
+                fallo = x
+                if getattr(x, "codigo", 0) == 429:  # pide pausa: el resto queda para la próxima vuelta
+                    break
+                continue
+            leidas += 1
+            vistas[t] = v
+            n = self.unir_lista(e, lista)
+            nuevas += n
+            if n:  # hay alguien nueva: se buscan sus redes y su foto en esta misma vuelta
+                for k in ("wikidata", "oficial:" + e["id"]):
+                    self.est["hechas"].pop(k, None)
+        self.indexar()
+        self.nota("Wikipedia · candidatas, fechas y resultados", leidas == len(cambiadas), len(self.por_id),
+                  f"{leidas} de {len(cambiadas)} páginas con cambios · {nuevas} candidatas nuevas o reemplazadas" + (f" · {fallo}" if fallo else ""))
+
+    def unir_lista(self, e, lista):
+        antes, nuevas = {c["id"]: c for c in self.cands.get(e["id"], [])}, 0
+        if len(antes) >= 5 and len(lista) < 0.6 * len(antes):  # vandalismo o cambio de formato en Wikipedia
+            self.nota(f"Candidatas · {e['nombre']}", False, len(lista), f"la página bajó de {len(antes)} a {len(lista)}: se conserva la lista anterior")
+            return 0
+        for c in lista:
+            a = antes.get(c["id"])
+            if a and oficial.misma_persona(a["nombre"], c["nombre"]):
+                for k in ("redes", "fotos", "oficial", "alto", "ocupacion", "idiomas", "bio", "perfil", "wm", "vista"):
+                    if k in a:
+                        c[k] = a[k]
+            else:  # nueva, o reemplazo de la representante: empieza sin redes ni fotos de la anterior
+                c["vista"] = self.ahora.isoformat()
+                nuevas += 1
+                if a:
+                    self.est["probadas"].pop(c["id"], None)
+        self.eds[e["id"]], self.cands[e["id"]] = e, lista
+        return nuevas
+
+    # -------------------------------------------------------------- 2. fichas oficiales
+    def oficiales(self):
+        for e in self.vigentes():
+            lector = self.conc[self.eds[e]["concurso"]].get("oficial")
+            cs = self.cands[e]
+            faltan = sum("oficial" not in c for c in cs)
+            if not lector or not self.toca("oficial:" + e, 12 if faltan and self.dias(e) > -30 else 96):
+                continue
+            try:
+                fichas = oficial.LECTORES[lector](self.eds[e]["anio"], cs)
+            except Exception as x:
+                pronto = getattr(x, "codigo", 0) == 404
+                if pronto:
+                    self.hecha("oficial:" + e)
+                self.nota(f"Fotos oficiales · {self.eds[e]['nombre']}", pronto, detalle="la web oficial aún no publica esta edición" if pronto else x)
+                continue
+            n, fuera = oficial.cruzar(cs, fichas)
+            for c in cs:
+                f = c.get("oficial") or {}
+                for k in ("alto", "ocupacion", "idiomas", "bio"):
+                    if f.get(k):
+                        c[k] = f[k]
+                if f.get("instagram"):
+                    self.poner_red(c, "instagram", f["instagram"], "oficial")
+            self.hecha("oficial:" + e)
+            self.nota(f"Fotos oficiales · {self.eds[e]['nombre']}", True, n, f"{n} de {len(cs)} candidatas" + (f" · a revisar: {'; '.join(fuera[:4])}" if fuera else ""))
+
+    # -------------------------------------------------------------- 3. redes
+    def poner_red(self, c, red_, usuario, conf, **extra):
+        r = c.setdefault("redes", {})
+        act = r.get(red_)
+        if act and act.get("u") == usuario:
+            if CONFIANZA[conf] > CONFIANZA[act["conf"]]:
+                act["conf"] = conf
+            act.update(extra)
+        elif not act or CONFIANZA[conf] > CONFIANZA[act["conf"]]:
+            if usuario in r.get("no", []) and conf != "mano":
+                return
+            r[red_] = {"u": usuario, "conf": conf, **extra}
+
+    def quitar_red(self, c, red_):
+        r = c.setdefault("redes", {})
+        if red_ in r:
+            r.setdefault("no", []).append(r.pop(red_)["u"])
+
+    def redes_wikidata(self):
+        if not self.toca("wikidata", 24):
+            return
+        quien = {}
+        for e in self.vigentes():
+            for c in self.cands[e]:
+                if c.get("wp"):
+                    quien.setdefault(c["wp"], []).append(c)
+        n = 0
+        for t, d in wikidata.redes(quien).items():
+            for c in quien.get(t, []):
+                for k in ("instagram", "tiktok"):
+                    if d.get(k):
+                        self.poner_red(c, k, d[k].lower(), "wikidata")
+                        n += 1
+                for k in ("youtube", "x"):
+                    if d.get(k):
+                        c.setdefault("redes", {})[k] = {"u": d[k], "conf": "wikidata"}
+                if d.get("alto"):
+                    c.setdefault("alto", d["alto"])
+                if d.get("foto"):
+                    c["wm"] = d["foto"].replace("http://", "https://") + "?width=1200"
+        self.hecha("wikidata")
+        self.nota("Wikidata · redes verificadas", True, n, f"{len(quien)} candidatas con artículo propio")
+
+    def redes_a_mano(self):
+        pedidos = [(None, i, r, u) for i, x in almacen.config("cuentas.json")["cuentas"].items() for r, u in x.items()]
+        if self.publicar:
+            try:
+                pedidos += github.correcciones()
+            except Exception as x:
+                self.nota("Correcciones enviadas desde el panel", False, detalle=x)
+        n = 0
+        for num, i, r, u in pedidos:
+            c = self.por_id.get(i)
+            if c:
+                if u:
+                    self.poner_red(c, r, u.lower().lstrip("@"), "mano")
+                    c["redes"][r] = {**c["redes"][r], "u": u.lower().lstrip("@")}
+                    if u in c["redes"].get("no", []):
+                        c["redes"]["no"].remove(u)
+                    self.est["cuentas"].get(u, {}).pop("fallos", None)
+                elif r in c.get("redes", {}):
+                    self.quitar_red(c, r)
+                n += 1
+            if num:
+                github.cerrar_issue(num)
+        if n:
+            self.nota("Correcciones a mano", True, n)
+
+    def cuentas(self):
+        """Tabla de cuentas a leer: oficiales, organizaciones nacionales y candidatas con Instagram encontrado."""
+        nueva, vig = {}, set(self.vigentes())
+        for e in self.vigentes():
+            u = self.conc[self.eds[e]["concurso"]].get("ig")
+            if u:
+                nueva.setdefault(u, {"tipo": "oficial", "ediciones": [], "ids": []})["ediciones"].append(e)
+        for u, dest in self.est.get("organizaciones", {}).items():  # "mu/chile"
+            conc, pais = dest.split("/")
+            ids = [f"{e}/{pais}" for e in vig if self.eds[e]["concurso"] == conc and f"{e}/{pais}" in self.por_id]
+            if ids:
+                nueva.setdefault(u, {"tipo": "organizacion", "ediciones": [i.split("/")[0] for i in ids], "ids": ids})
+        for c in self.por_id.values():
+            r = (c.get("redes") or {}).get("instagram")
+            if r and c["edicion"] in vig and r["conf"] != "mencionada" and nueva.get(r["u"], {}).get("tipo") != "oficial":
+                x = nueva.get(r["u"])
+                if not x or x["tipo"] != "candidata":
+                    x = nueva[r["u"]] = {"tipo": "candidata", "ediciones": [], "ids": []}
+                x["ediciones"].append(c["edicion"])
+                x["ids"].append(c["id"])
+        viejas = self.est["cuentas"]
+        self.est["cuentas"] = {u: {**{k: v for k, v in viejas.get(u, {}).items() if k not in ("tipo", "ediciones", "ids")}, **x} for u, x in nueva.items()}
+
+    # -------------------------------------------------------------- 4. publicaciones
+    def patrones(self):
+        if not hasattr(self, "_pat"):
+            self._pat = {}
+            for e in self.vigentes():
+                for c in self.cands[e]:
+                    u = (c.get("redes") or {}).get("instagram", {}).get("u")
+                    self._pat.setdefault(self.eds[e]["concurso"], []).append((c, patron_nombre(c["nombre"]), patron_titulo(c), u))
+        return self._pat
+
+    def edicion_de(self, conc, fecha):
+        """Edición a la que corresponde una publicación oficial: la próxima final, con 45 días de cola tras cada una."""
+        d = date.fromisoformat(fecha[:10])
+        cand = [e for e in self.eds if self.eds[e]["concurso"] == conc and self.cands.get(e)]
+        cand.sort(key=lambda e: self.eds[e]["final"] or f"{self.eds[e]['anio']}-12-31")
+        return next((e for e in cand if date.fromisoformat(self.eds[e]["final"] or f"{self.eds[e]['anio']}-12-31") + timedelta(days=45) >= d), cand[-1] if cand else None)
+
+    def quien_sale(self, p, conc):
+        t, hallada = norm(p["texto"]), []
+        for c, rn, rt, u in self.patrones().get(conc, []):
+            if (rn and rn.search(t)) or (u and len(u) > 5 and u in t) or (c["edicion"] == p.get("ed") and rt and rt.search(t)):
+                hallada.append(c["id"])
+        return hallada[:12]
+
+    def sumar(self, p, tipo, ids=(), conc=None):
+        """Agrega o refresca una publicación. Devuelve True si es nueva."""
+        p["rol"], p["ed"] = tipo, ids[0].split("/")[0] if ids else self.edicion_de(conc, p["fecha"]) if conc else None
+        p["quien"] = list(ids) if tipo == "candidata" else sorted(set(ids) | set(self.quien_sale(p, conc)))
+        p["cats"] = categorias(p["texto"])
+        if PROMO.search(p["texto"]):
+            p["promo"] = True
+        v = self.posts.get(p["id"])
+        if v:
+            for k in ("likes", "coment", "vistas"):
+                if p.get(k) is not None:
+                    v[k] = p[k]
+            v.update(quien=p["quien"], ed=p["ed"], rol=p["rol"], cats=p["cats"], texto=p["texto"])
+            if len(v["media"]) == len(p["media"]):  # enlaces frescos para lo que quedó sin archivar
+                for a, b in zip(v["media"], p["media"]):
+                    a.update({k: b[k] for k in ("src", "src_mini") if b.get(k)})
+            else:
+                v["media"] = p["media"]
+            return False
+        p["visto"] = self.ahora.isoformat()
+        self.posts[p["id"]] = p
+        return True
+
+    def leer_cuenta(self, u):
+        x = self.est["cuentas"][u]
+        # primera lectura: más historia; después basta con lo último
+        d = self.ig.perfil(u, 50 if not x.get("leida") else 15)
+        x.update(leida=self.ahora.isoformat(), seguidores=d.get("followers_count"), nombre=d.get("name"), pub=d.get("media_count"))
+        x.pop("fallos", None)
+        x.pop("error", None)
+        conc = self.eds[x["ediciones"][0]]["concurso"]
+        n = 0
+        for m in (d.get("media") or {}).get("data", []):
+            p = instagram.a_post(m, u)
+            if p and p["fecha"] >= (self.ahora - timedelta(days=self.aj["guardar_publicaciones_dias"])).isoformat():
+                n += self.sumar(p, x["tipo"], x["ids"], conc)
+                x["ultimo_post"] = max(x.get("ultimo_post", ""), p["fecha"][:10])
+        for i in x["ids"] if x["tipo"] == "candidata" else ():
+            self.por_id[i]["perfil"] = {"bio": (d.get("biography") or "")[:400], "web": d.get("website"), "seguidores": d.get("followers_count"), "foto_src": d.get("profile_picture_url")}
+        return n
+
+    def instagram(self):
+        if not self.ig.listo:
+            return self.nota("Instagram · API oficial", False, detalle="faltan los secretos IG_TOKEN e IG_USER_ID")
+        cola, leidas, nuevas, corte = instagram.agenda(self.est["cuentas"], self.eds, self.ahora), 0, 0, None
+        reserva = min(8, self.ig.quedan // 4)  # llamadas guardadas para encontrar cuentas nuevas
+        for u in cola:
+            if self.ig.quedan <= reserva:
+                break
+            try:
+                nuevas += self.leer_cuenta(u)
+                leidas += 1
+            except instagram.SinCupo as e:
+                corte = str(e)
+                break
+            except instagram.NoVisible as e:
+                x = self.est["cuentas"][u]
+                x.update(leida=self.ahora.isoformat(), fallos=x.get("fallos", 0) + 1, error=str(e)[:120])
+            except Exception as e:
+                x = self.est["cuentas"][u]
+                x.update(leida=self.ahora.isoformat(), fallos=x.get("fallos", 0) + 1, error=limpiar(e)[:120])
+                self.nota(f"Instagram · @{u}", False, detalle=e)
+        vis = [x for x in self.est["cuentas"].values() if x.get("leida") and not x.get("fallos")]
+        self.nota("Instagram · publicaciones nuevas", not corte or leidas, nuevas,
+                  f"{leidas} cuentas leídas, {max(0, len(cola) - leidas)} en espera · {len(vis)} de {len(self.est['cuentas'])} cuentas visibles · cupo usado {self.ig.uso}%" + (f" · pausa: {corte}" if corte else ""))
+        if not corte:
+            self.descubrir()
+
+    def descubrir(self):
+        """Prueba usuarios probables de las candidatas sin Instagram. Solo acepta los que la API confirma."""
+        hallados = probados = 0
+        por_cand = {}
+        for p in self.posts.values():
+            if p["rol"] != "candidata" and len(p["quien"]) <= 3:
+                for i in p["quien"]:
+                    por_cand.setdefault(i, []).append(p)
+        cola = [c for e in self.vigentes() for c in self.cands[e] if (c.get("redes") or {}).get("instagram", {}).get("conf", "mencionada") == "mencionada"]
+        planes = [[(c, u) for u in dict.fromkeys(instagram.menciones(c, por_cand.get(c["id"], []))[:4] + instagram.adivinar(c))
+                   if instagram.vencida(self.est["probadas"].get(c["id"], {}).get(u), 45, self.ahora) and u not in (c.get("redes") or {}).get("no", [])] for c in cola]
+        planes = [p for p in planes if p]
+        ronda = 0
+        while planes and self.ig.quedan > 0:  # una prueba por candidata y vuelta, para avanzar parejo
+            for plan in list(planes):
+                if ronda >= len(plan):
+                    planes.remove(plan)
+                    continue
+                c, u = plan[ronda]
+                try:
+                    d = self.ig.perfil(u)
+                except instagram.SinCupo:
+                    planes = []
+                    break
+                except Exception:
+                    d = None
+                probados += 1
+                self.est["probadas"].setdefault(c["id"], {})[u] = self.ahora.isoformat()
+                if d and instagram.es_ella(d, c):
+                    self.poner_red(c, "instagram", u, "api")
+                    hallados += 1
+                    planes.remove(plan)
+                if self.ig.quedan <= 0:
+                    break
+            ronda += 1
+        con = sum(1 for e in self.vigentes() for c in self.cands[e] if (c.get("redes") or {}).get("instagram"))
+        tot = sum(len(self.cands[e]) for e in self.vigentes())
+        self.nota("Instagram · búsqueda de cuentas", True, hallados, f"{probados} usuarios probados · {con} de {tot} candidatas con Instagram")
+
+    def tiktok(self):
+        cuentas = {}
+        for e in self.vigentes():
+            k = self.conc[self.eds[e]["concurso"]]
+            if k.get("tiktok"):
+                cuentas[k["tiktok"]] = ("oficial", [], k["id"])
+            for c in self.cands[e]:
+                r = c.get("redes") or {}
+                if r.get("tiktok"):
+                    cuentas.setdefault(r["tiktok"]["u"], ("candidata", [], k["id"]))[1].append(c["id"])
+        leidas = self.est.setdefault("tiktok", {})
+        cola = sorted((u for u in cuentas if self.toca("tt:" + u, 3)), key=lambda u: leidas.get(u, ""))[:8]
+        n = mal = 0
+        for u in cola:
+            leidas[u] = self.ahora.isoformat()
+            tipo, ids, conc = cuentas[u]
+            try:
+                nombre, posts = otras.tiktok(u)
+            except Exception:
+                mal += 1
+                continue
+            self.hecha("tt:" + u)
+            n += sum(self.sumar(p, tipo, ids, conc) for p in posts if p["fecha"] >= (self.ahora - timedelta(days=self.aj["guardar_publicaciones_dias"])).isoformat())
+        if cola:
+            self.nota("TikTok · publicaciones nuevas", mal < len(cola), n, f"{len(cola) - mal} de {len(cola)} cuentas leídas · {len(cuentas)} en seguimiento")
+
+    def youtube(self):
+        n = mal = tot = 0
+        for k in self.conc.values():
+            if k.get("youtube") and self.toca("yt:" + k["id"], 1) and any(self.eds[e]["concurso"] == k["id"] for e in self.vigentes()):
+                tot += 1
+                try:
+                    n += sum(self.sumar(p, "oficial", (), k["id"]) for p in otras.youtube(k["youtube"], k["nombre"]) if p["fecha"] >= (self.ahora - timedelta(days=self.aj["guardar_publicaciones_dias"])).isoformat())
+                    self.hecha("yt:" + k["id"])
+                except Exception:
+                    mal += 1
+        if tot:
+            self.nota("YouTube · canales oficiales", mal < tot, n, f"{tot - mal} de {tot} canales leídos")
+
+    def prensa(self):
+        """Cuatro búsquedas por vuelta, rotando: Google bloquea a quien pide todo junto."""
+        consultas = [(e, q.format(y=self.eds[e]["anio"]), i) for e in self.vigentes() for q in self.conc[self.eds[e]["concurso"]]["noticias"] for i in ("es", "en")]
+        ult = self.est.setdefault("prensa", {})
+        consultas.sort(key=lambda x: ult.get(f"{x[1]}|{x[2]}", ""))
+        ya, n, mal = {x["id"]: x for x in self.noticias}, 0, 0
+        for e, q, idi in consultas[:4]:
+            ult[f"{q}|{idi}"] = self.ahora.isoformat()
+            try:
+                for x in otras.noticias(q, idi):
+                    if x["id"] in ya:
+                        continue
+                    p = {"texto": x["titulo"], "ed": e}
+                    x.update(ed=e, quien=self.quien_sale(p, self.eds[e]["concurso"])[:4], visto=self.ahora.isoformat())
+                    ya[x["id"]] = x
+                    n += 1
+            except Exception:
+                mal += 1
+        corte = (self.ahora - timedelta(days=21)).isoformat()
+        self.noticias = sorted((x for x in ya.values() if x["fecha"] >= corte and (x["quien"] or BELLEZA.search(x["titulo"]))), key=lambda x: x["fecha"], reverse=True)[:800]
+        if consultas:
+            self.nota("Google Noticias", mal < min(4, len(consultas)), n, f"{len(consultas)} búsquedas en rotación" + (f" · {mal} rechazadas" if mal else ""))
+
+    # -------------------------------------------------------------- 5. archivo
+    def retratos(self):
+        """Foto de ficha: la oficial del concurso manda; si no hay, Wikimedia; si no, la foto de perfil."""
+        ped = []
+        for e in self.vigentes():
+            for c in self.cands[e]:
+                f = c.setdefault("fotos", {})
+                for tipo, src in (("oficial", (c.get("oficial") or {}).get("foto")), ("wikimedia", c.get("wm")), ("perfil", (c.get("perfil") or {}).get("foto_src"))):
+                    act = f.get(tipo) or {}
+                    if not src or (act.get("f") and (tipo == "perfil" and not instagram.vencida(act.get("cuando"), 30, self.ahora) or act.get("src") == src)):
+                        continue
+                    if self.est["fotos_mal"].get(src, 0) >= 3:
+                        continue
+                    ped.append((src, f"{e}/{c['slug']}/ficha_{tipo}" + (f"_{self.hoy:%Y%m%d}" if act.get("f") else ""), {"_c": f, "_t": tipo, "src": src, "cuando": self.ahora.isoformat()}))
+        return ped
+
+    def fotos(self):
+        if not self.publicar:
+            return
+        ped = self.retratos()
+        fichas = list(ped)
+        corte_f = (self.ahora - timedelta(days=self.aj["archivar_foto_dias"])).isoformat()
+        for p in sorted(self.posts.values(), key=lambda p: p["fecha"], reverse=True):
+            if p["fecha"] < corte_f:
+                break
+            for i, m in enumerate(p["media"]):
+                if m.get("src_mini") and not m.get("f") and self.est["fotos_mal"].get(p["id"], 0) < 3:
+                    ped.append((m["src_mini"], archivo.ruta_post(p, (p["quien"] or [None])[0], i), m))
+        if not ped:
+            return
+        ok, mal = archivo.fotos(ped, 400, github.publicar_fotos)
+        for src, _, d in fichas[:400]:
+            if d.get("f"):
+                d.pop("_c")[d.pop("_t")] = d
+            else:
+                self.est["fotos_mal"][src] = self.est["fotos_mal"].get(src, 0) + 1
+        self.nota("Archivo de fotos", ok or not mal, ok, f"{max(0, len(ped) - ok)} pendientes" + (f" · {mal} fallaron" if mal else ""))
+
+    def videos(self):
+        if not self.publicar:
+            return False
+        corte = (self.ahora - timedelta(days=self.aj["archivar_video_dias"])).isoformat()
+        ped, sin_archivo = [], 0
+        for p in self.posts.values():
+            if p["red"] != "instagram" or p["fecha"] < corte:
+                continue
+            for i, m in enumerate(p["media"]):
+                if m["t"] != "video" or m.get("v") or m.get("omitido"):
+                    continue
+                if not m.get("src"):  # Meta no entrega el archivo si el reel usa música con derechos
+                    sin_archivo += 1
+                    continue
+                c = self.por_id.get(p["quien"][0]) if p["quien"] else None
+                ped.append((p, (m["src"], p["fecha"][:7], archivo.nombre_video(p, c, i), m)))
+        # primero lo de las candidatas, lo más nuevo antes
+        ped.sort(key=lambda x: (x[0]["rol"] == "candidata", x[0]["fecha"]), reverse=True)
+        ok = mal = 0
+        if ped:
+            ok, mal = archivo.videos([x for _, x in ped], self.est["releases"], mb=self.aj["video_max_mb"])
+        self.nota("Archivo de videos", ok or not mal, ok, f"{len(ped) - ok} pendientes" + (f" · {mal} fallaron" if mal else "") + (f" · {sin_archivo} con música protegida: Instagram no entrega el archivo, queda el enlace" if sin_archivo else ""))
+        return ok > 0
+
+    def limpieza(self):
+        corte = (self.ahora - timedelta(days=self.aj["guardar_publicaciones_dias"])).isoformat()
+        self.posts = {k: p for k, p in self.posts.items() if p["fecha"] >= corte}
+        if not self.publicar or not self.toca("limpieza", 24):
+            return
+        limite = f"{self.hoy - timedelta(days=self.aj['guardar_video_dias'] + 31):%Y-%m}"
+        for tag in [t for t in self.est["releases"] if t[7:14] <= limite]:  # meses completos ya vencidos
+            github.borrar_mes(self.est["releases"], tag)
+            for p in self.posts.values():
+                for m in p["media"]:
+                    if (m.get("v") or "").startswith(tag + "/"):
+                        m.pop("v")
+                        m["omitido"] = "vencido"
+        self.hecha("limpieza")
+
+    # -------------------------------------------------------------- guardar
+    def guardar(self):
+        meses = {}
+        for p in self.posts.values():
+            meses.setdefault(p["fecha"][:7], {})[p["id"]] = p
+        for m in set(self.est.get("meses", [])) - set(meses):
+            meses[m] = {}
+        for m, x in meses.items():
+            almacen.guardar(f"posts/{m}.json", x)
+        self.est["meses"] = sorted(m for m, x in meses.items() if x)
+        self.est["vuelta"] = self.ahora.isoformat()
+        almacen.guardar("candidatas.json", self.cands)
+        almacen.guardar("ediciones.json", list(self.eds.values()))
+        almacen.guardar("noticias.json", self.noticias)
+        panel.armar(self)
+        almacen.guardar("estado.json", self.est)
+        if self.publicar:
+            github.publicar_datos(f"datos {self.ahora:%Y-%m-%d %H:%M}Z")
+
+    def fuentes(self):
+        """Último resultado de cada fuente (varias se consultan solo cada 12-24 h). Primero lo que falla."""
+        f = self.est.setdefault("fuentes", {})
+        for x in self.informe:
+            f[x["fuente"]] = {**x, "cuando": self.ahora.isoformat()}
+        corte = (self.ahora - timedelta(days=7)).isoformat()
+        for k in [k for k, x in f.items() if x["cuando"] < corte]:
+            del f[k]
+        return sorted(f.values(), key=lambda x: (x["ok"], x["fuente"]))
+
+    def vuelta(self):
+        for nombre, f in (("Candidatas", self.candidatas), ("Fichas oficiales", self.oficiales), ("Wikidata", self.redes_wikidata), ("Correcciones", self.redes_a_mano),
+                          ("Cuentas", self.cuentas), ("Instagram", self.instagram), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
+                          ("Fotos", self.fotos), ("Limpieza", self.limpieza)):
+            self.etapa(nombre, f)
+        self.guardar()  # el panel ya muestra lo nuevo mientras suben los videos
+        subidos = []
+        self.etapa("Videos", lambda: subidos.append(self.videos()))
+        if self.publicar:
+            self.guardar()
+        for x in self.informe:
+            print(("ok  " if x["ok"] else "MAL ") + f"{x['fuente']}: {x['n']}" + (f" ({x['detalle']})" if x["detalle"] else ""))

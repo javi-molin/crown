@@ -1,0 +1,46 @@
+name: Robot CROWN
+
+# Cada ejecución da vueltas de ~10 min durante 5 h 40 min y al terminar lanza la siguiente.
+# El horario es solo un respaldo por si la cadena se corta.
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["crown/**", "config/**", ".github/workflows/robot.yml"]
+
+permissions:
+  contents: write   # ramas data y media, y releases de videos
+  actions: write    # relanzarse
+  issues: write     # leer y cerrar las correcciones del panel
+
+concurrency:
+  group: crown-robot
+  cancel-in-progress: ${{ github.event_name == 'push' }}   # código nuevo: entra de inmediato
+
+jobs:
+  robot:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      CROWN_DATA: ${{ github.workspace }}/../datos-vivos
+      GITHUB_TOKEN: ${{ github.token }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: python -m crown bucle 335
+      - name: Lanzar la siguiente
+        if: ${{ success() }}   # si algo falla no se relanza en bucle: retoma el horario
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X PUT repos/$GITHUB_REPOSITORY/actions/workflows/robot.yml/enable || true
+          gh workflow run robot.yml --ref main -R $GITHUB_REPOSITORY
