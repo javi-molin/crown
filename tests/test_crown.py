@@ -22,6 +22,16 @@ def pagina(n):
         return f.read()
 
 
+class Etiquetas(unittest.TestCase):
+    def test_usuario_junto_al_nombre(self):
+        f = lambda n, t: instagram.etiquetada({"nombre": n}, t)
+        self.assertEqual(f("Naira Castro", "Miss Cosmo Armenia 2026 - Naira Castro nairaa.castro\nMiss Cosmo UAE"), "nairaa.castro")
+        self.assertEqual(f("Hannah Cross", "Hannah Cross @han.nahcross."), "han.nahcross")
+        self.assertEqual(f("Alexis Johnson", "Alexis Johnson missalexistaylor"), "missalexistaylor")
+        for n, t in (("María Berríos", "Maria Berrios experienced a day"), ("Matôma Condé", "Matoma Conde missguinee2026"), ("Milagros López", "Milagros Lopez Villalobos is ready"), ("Vashti Thompson", "Vashti Thompson\nMiss Earth Chile")):
+            self.assertIsNone(f(n, t))
+
+
 class Looks(unittest.TestCase):
     ED = {"id": "mi-2026", "concurso": "mi", "sede": "Tokyo, Japan", "final": "2026-11-25"}
 

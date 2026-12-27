@@ -14,7 +14,7 @@ from . import almacen, archivo, github, instagram, looks, oficial, otras, panel,
 from .red import limpiar
 from .texto import BELLEZA, PROMO, categorias, norm, paises_por_bandera, patron_nombre, patron_titulo
 
-CONFIANZA = {"mano": 5, "oficial": 4, "wikidata": 3, "api": 2, "mencionada": 1}
+CONFIANZA = {"mano": 5, "oficial": 4, "wikidata": 3, "etiquetada": 3, "api": 2, "mencionada": 1}
 
 
 REGLAS = 2  # subir al cambiar quien_sale: reasigna una vez todo lo oficial ya guardado
@@ -215,6 +215,22 @@ class Robot:
                 github.cerrar_issue(num)
         if n:
             self.nota("Correcciones a mano", True, n)
+
+    def etiquetas(self):
+        """Las cuentas oficiales escriben el usuario de cada una junto a su nombre: se conecta sin gastar cupo."""
+        n = 0
+        for p in self.posts.values():
+            if p["red"] != "instagram" or p.get("rol") not in ("oficial", "organizacion"):
+                continue
+            for i in p["quien"]:
+                c = self.por_id.get(i)
+                if c and (c.get("redes") or {}).get("instagram", {}).get("conf", "mencionada") == "mencionada":
+                    u = instagram.etiquetada(c, p["texto"])
+                    if u and u not in (c.get("redes") or {}).get("no", []):
+                        self.poner_red(c, "instagram", u, "etiquetada")
+                        n += 1
+        if n:
+            self.nota("Instagram · etiquetadas por la cuenta oficial", True, n)
 
     def cuentas(self):
         """Tabla de cuentas a leer: oficiales, organizaciones nacionales y candidatas con Instagram encontrado."""
@@ -611,7 +627,7 @@ class Robot:
 
     def vuelta(self):
         for nombre, f in (("Candidatas", self.candidatas), ("Fichas oficiales", self.oficiales), ("Wikidata", self.redes_wikidata), ("Correcciones", self.redes_a_mano),
-                          ("Cuentas", self.cuentas), ("Quién sale", self.reatribuir), ("Instagram", self.instagram), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
+                          ("Quién sale", self.reatribuir), ("Etiquetas", self.etiquetas), ("Cuentas", self.cuentas), ("Instagram", self.instagram), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
                           ("Fotos", self.fotos), ("Limpieza", self.limpieza)):
             self.etapa(nombre, f)
         self.guardar()  # el panel ya muestra lo nuevo mientras suben los videos

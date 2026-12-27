@@ -12,7 +12,7 @@ import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 from . import red
-from .texto import norm, partes, terminos_pais
+from .texto import norm, partes, patron_nombre, terminos_pais
 
 API = "https://graph.facebook.com/v21.0/"
 CAMPOS_POST = ("caption,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count,media_type,media_product_type,"
@@ -157,6 +157,19 @@ def menciones(c, posts):
             if n >= 2 or (n == 1 and re.search(r"[_.\d]", u)):
                 cuenta[u] = cuenta.get(u, 0) + n
     return sorted(cuenta, key=lambda u: -cuenta[u])
+
+
+def etiquetada(c, texto):
+    """'Miss Cosmo Armenia 2026 - Naira Castro nairaa.castro' → nairaa.castro. El usuario debe ir justo tras el nombre y parecérsele."""
+    rx, t, raices = patron_nombre(c["nombre"]), norm(texto), {x[:4] for x in partes(c["nombre"], 4)}
+    for m in rx.finditer(t) if rx else ():
+        h = re.match(r"[\s(:,|–-]*@?([a-z0-9_][a-z0-9_.]{5,29})(?![a-z0-9_.])", t[m.end():])
+        u = h[1].rstrip(".") if h else ""
+        junto = re.sub(r"[^a-z]", "", u)
+        n = sum(x in junto for x in raices)
+        if n >= 2 or n and (re.search(r"[_.\d]", u) or junto.startswith("miss") or len(junto) >= 9):
+            return u
+    return None
 
 
 def es_ella(d, c):
