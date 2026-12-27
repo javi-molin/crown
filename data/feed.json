@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T03:13:33.789923+00:00",
- "new_this_run": 1553,
+ "updated": "2026-12-27T03:21:48.111127+00:00",
+ "new_this_run": 1535,
  "count": 900,
  "items": [
   {
@@ -44,7 +44,8 @@
    "published": "2026-12-27T03:00:00+00:00",
    "lang": "es",
    "contests": [
-    "mi"
+    "mi",
+    "mu"
    ],
    "tags": [
     "resultados"
@@ -190,6 +191,25 @@
    "query": "Miss Earth 2026",
    "who": [],
    "first_seen": "2026-12-27T02:17:34.572430+00:00"
+  },
+  {
+   "id": "2968cdb8fe0826",
+   "type": "news",
+   "title": "Arjun Erigaisi, Praggnanandhaa, Koneru Humpy, Vaishali in action at World Rapid and Blitz Championships: Indian Sports LIVE, December 27",
+   "summary": "Chess: Arjun Erigaisi and R Praggnanandhaa each suffered a shock loss on the opening day of the FIDE World Rapid Championship. Badminton: Himanta Biswa Sarma-led office-bearers were all unanimously re ...",
+   "link": "https://www.espn.com/espn/story/_/id/50884980/arjun-erigaisi-praggnanandhaa-koneru-humpy-vaishali-action-world-rapid-blitz-championships-indian-sports-live-december-27",
+   "direct": true,
+   "source": "ESPN",
+   "published": "2026-12-26T16:00:00+00:00",
+   "lang": "en",
+   "contests": [
+    "me"
+   ],
+   "tags": [],
+   "thumb": "http://www.bing.com/th?id=ONUT.8Sw4QH33WXoUf3Zf_dfXxg&pid=News",
+   "query": "Miss Earth 2026",
+   "who": [],
+   "first_seen": "2026-12-27T03:21:48.111127+00:00"
   },
   {
    "id": "653b540d672d29",
@@ -15364,7 +15384,13 @@
    "tags": [],
    "thumb": "http://www.bing.com/th?id=ONUT.2Xf2sgvpnPMefspsSZmOeA&pid=News",
    "query": "Miss International 2026",
-   "who": [],
+   "who": [
+    {
+     "contest": "mi",
+     "country": "Malaysia",
+     "name": "Wenwei Yap"
+    }
+   ],
    "first_seen": "2026-12-26T08:24:50.618928+00:00"
   },
   {
@@ -17907,28 +17933,6 @@
     }
    ],
    "first_seen": "2026-12-16T13:35:05.841280+00:00"
-  },
-  {
-   "id": "ee9a3956e9cbe7",
-   "type": "news",
-   "title": "PH’s Rina delos Santos secures Final 4 spot at Miss Earth 2026",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdkdNOWs0eGx4ZC1FVUJkeGQ3SnZfX1Y5YWRCNG96LU9vN3FQWTdtb280YVZhOU93djdLcDB6bkFLaE9Dd3VJNlpweHNNdTdidW01a2d1enJUYWZhemFmMGxucmNfWFRqSUZuZGhUR0ZldWhqV0Q1V3hLVEdmQlhJanl3b2NZV0NIa09wYkFJb3RFLVExeEFiNXhtM3p6QmFjM21HWFdn?oc=5",
-   "source": "Inquirer.net",
-   "published": "2026-12-16T13:19:00+00:00",
-   "lang": "en",
-   "contests": [
-    "me"
-   ],
-   "tags": [],
-   "query": "\"Miss Earth 2026\"",
-   "who": [
-    {
-     "contest": "me",
-     "country": "Philippines",
-     "name": "Rina Delos Santos"
-    }
-   ],
-   "first_seen": "2026-12-16T15:27:17.205623+00:00"
   }
  ]
 }
