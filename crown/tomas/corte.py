@@ -62,7 +62,7 @@ def notas(planos, suyas, m, fps):
 
 def ventanas(planos, suyas, m, fps, vetos=(), por_tipo=1):
     """Las mejores ventanas de cada tipo: [{tipo, a, b, nota, alto (del recorte)}]. No se pisan entre sí ni con `vetos` [(a, b)]."""
-    ns, borde = notas(planos, suyas, m, fps), {id(p): (p["ini"], p["fin"]) for p in planos}
+    ns, borde, letreros = notas(planos, suyas, m, fps), {id(p): (p["ini"], p["fin"]) for p in planos}, {id(p): p.get("letreros", ()) for p in planos}
     zoom = 1.75 if m["h"] >= 1000 else 1.45 if m["h"] >= 700 else 1.15
     minimo = m["h"] / zoom
     if m["w"] / m["h"] < 9 / 16:
@@ -91,6 +91,9 @@ def ventanas(planos, suyas, m, fps, vetos=(), por_tipo=1):
                 alto = min(m["h"], max(minimo, ideal))
                 sobra = alto / ideal     # >1: sale más chica de lo pedido; <1: queda más cerca
                 nota *= np.exp(-1.1 * abs(np.log(sobra)))
+                abajo = np.median([n[1][2] for n in xs]) + (1 - TIPOS[tipo][2]) * alto
+                if sum(a <= t_ <= b and y < min(abajo, m["h"]) - .03 * alto for t_, y in letreros[p]) >= .25 * len(xs):   # tapada por un letrero
+                    nota *= .55
                 nota *= {largo: 1}.get(largo_, .82 if largo_ > largo * .6 else .68)
                 todas.append({"tipo": tipo, "a": a, "b": b, "nota": float(nota), "alto": float(alto), "p": p})
     out = []

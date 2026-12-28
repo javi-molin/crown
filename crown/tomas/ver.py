@@ -111,6 +111,16 @@ def _cambio(a, b):
     return float((1 - max(0, calce)) * .5 + color * .5)
 
 
+def letrero(antes, im):
+    """Dónde empieza un letrero pegado sobre la imagen (auspiciadores, nombres), de 0 a 1, o None.
+    Se delata solo: no se mueve ni un punto mientras todo lo demás sí."""
+    d = np.abs(im - antes).mean(1).reshape(32, 4).mean(1)
+    if np.median(d[:16]) < 1:   # toda la imagen quieta: no dice nada
+        return None
+    q = d < .35
+    return next((k / 32 for k in range(16, 30) if q[k:k + 3].all()), None)
+
+
 def de_frente(c):
     """1 = mira a la cámara, 0 = perfil. Según dónde cae la nariz entre los ojos."""
     ojo1, ojo2, nariz = c[4], c[6], c[8]
@@ -125,15 +135,18 @@ def _nitidez(im, c):
 
 
 def mirar(ojo, ruta, m, fps=4, alto=None, ini=0.0, dur=None):
-    """Recorre el video una vez. Devuelve los planos: [{ini, fin, pistas: [pista]}], y cada pista es una cara seguida en el tiempo:
+    """Recorre el video una vez. Devuelve los planos: [{ini, fin, letreros: [(t, desde qué altura)], pistas: [pista]}], y cada pista es una cara seguida en el tiempo:
     {puntos: [(t, x, y, ancho, alto, frente, nitidez, puntaje)], huella, muestra: (t, cara)}. Medidas en píxeles del original."""
-    planos, antes, act = [], None, None
+    planos, antes, act, chica = [], None, None, None
     for t, im in cuadros(ruta, m, fps, alto, ini, dur):
         f, e = _firma(im), m["h"] / im.shape[0]
         if act is None or _cambio(antes, f) > CORTE:
-            act = {"ini": t, "fin": t, "pistas": []}
+            act, chica = {"ini": t, "fin": t, "letreros": [], "pistas": []}, None
             planos.append(act)
-        act["fin"], antes = t, f
+        g = cv2.resize(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), (72, 128), interpolation=cv2.INTER_AREA).astype(np.float32)
+        if chica is not None and (y := letrero(chica, g)) is not None:
+            act["letreros"].append((t, y * m["h"]))
+        act["fin"], antes, chica = t, f, g
         libres = [p for p in act["pistas"] if t - p["puntos"][-1][0] <= 1.01]
         for c in ojo.caras(im):
             cx, cy = c[0] + c[2] / 2, c[1] + c[3] / 2

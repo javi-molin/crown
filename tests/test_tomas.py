@@ -182,6 +182,17 @@ class Corte(unittest.TestCase):
         ojo = mock.Mock(caras=lambda im: [])
         self.assertEqual([(round(p["ini"]), round(p["fin"])) for p in ver.mirar(ojo, self.f, self.m, 4)], [(0, 8), (8, 16)])
 
+    def test_letrero(self):
+        r = np.random.default_rng(1)
+        a, b = (r.uniform(0, 255, (128, 72)).astype(np.float32) for _ in "ab")
+        self.assertIsNone(ver.letrero(a, b))
+        self.assertIsNone(ver.letrero(a, a))
+        b[96:116] = a[96:116]
+        self.assertEqual(ver.letrero(a, b), .75)
+        sin = max(v["nota"] for v in corte.ventanas(self.p, self.s, self.m, 4))
+        p = [{**self.p[0], "letreros": [(i / 4, 300) for i in range(32)]}]
+        self.assertLess(max([v["nota"] for v in corte.ventanas(p, [(p[0], self.s[0][1])], self.m, 4)], default=0), sin)
+
     def test_ventanas_dentro_del_plano_y_sin_pisarse(self):
         vs = corte.ventanas(self.p, self.s, self.m, 4, por_tipo=2)
         self.assertGreaterEqual(len(vs), 2)
