@@ -73,7 +73,7 @@ Dónde queda cada cosa:
 
 **Notificaciones.** Se activan en la pestaña Avisos, desde el teléfono (en iPhone, primero hay que guardar CROWN en la pantalla de inicio). El panel crea una clave que se pega una vez en el secreto `AVISOS`: contiene la dirección del teléfono, así que no va al repositorio. El robot decide en `crown/avisos.py` y el flujo `avisos.yml` envía. De 23:00 a 8:00 solo suenan finales y ganadoras.
 
-**Marca y portadas.** La pestaña Marca vive en `assets/marca.js`: series, colores, textos y el generador de portadas.
+**Marca y portadas.** La pestaña Marca vive en `assets/marca.js`: series, textos y el generador de portadas. Los distintivos de cada concurso y los colores están en `assets/coronas.js`; para sumar un concurso se agrega su dibujo en `FORMAS` y su ficha en `DISTINTIVOS`.
 
 **Guardar historias automáticamente.** La API oficial no entrega historias de otras cuentas. El robot puede leerlas con [HikerAPI](https://hikerapi.com), un servicio externo de pago por uso que Instagram no autoriza. Agrega tu clave como secreto `HIKER_KEY` en Settings → Secrets → Actions. Solo lee las concentraciones en curso, cada 8 horas y con tope mensual (`config/ajustes.json`). Sin ese secreto, esta parte queda apagada.
 
