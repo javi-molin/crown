@@ -456,7 +456,7 @@ const gb = n => `${n.toLocaleString("es-CL", { maximumFractionDigits: n < 10 ? 1
 function espacio(x) {   // cuánto ocupa el archivo y qué tan lejos está del límite de GitHub
   if (!x) return "";
   const r = x.releases, pct = Math.min(100, x.media_gb / x.tope * 100), mal = pct >= 80;
-  return `<section class="espacio"><h2>Almacenamiento</h2><p><b>${gb(x.media_gb)}</b> de ${gb(x.tope)} en fotos a la vista. <span class="${mal ? "no" : "ok"}">${mal ? "Cerca del límite: el robot está pasando fotos a zip" : "Hay espacio"}</span></p>
+  return `<section class="espacio"><h2>Almacenamiento</h2><p><b>${gb(x.media_gb)}</b> de ${gb(x.tope)} en fotos a la vista. <span class="${mal ? "no" : "ok"}">${x.media_gb > x.tope ? "Sobre el límite recomendado, y bajando: el robot está pasando fotos a zip" : mal ? "Cerca del límite: el robot está pasando fotos a zip" : "Hay espacio"}</span></p>
     <div class="barra"><i style="width:${pct}%"></i></div><p class="nota">Las fotos en alta de más de dos semanas pasan a un zip por candidata, que se baja desde cada publicación. Los zips y los videos van aparte y no ocupan este espacio: ${[["videos", "videos"], ["tomas", "tomas"], ["fotos", "zips de fotos"]].filter(([k]) => r[k]).map(([k, t]) => `${gb(r[k].gb)} en ${t}`).join(", ")}.</p></section>`;
 }
 V.estado = () => {

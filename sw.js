@@ -1,5 +1,5 @@
 /* CROWN · abre al instante y trae siempre datos frescos. */
-const V = "crown-v32", FOTOS = "crown-fotos-2", ALTAS = "crown-altas-2", AVISOS = "crown-avisos";
+const V = "crown-v33", FOTOS = "crown-fotos-2", ALTAS = "crown-altas-2", AVISOS = "crown-avisos";
 const TOPE = { [FOTOS]: 900, [ALTAS]: 60 };   // miniaturas y fotos en alta que se quedan en el teléfono: unos 60 MB en total
 const APP = ["./", "index.html", "assets/styles.css", "assets/app.js", "assets/atemporales.json", "assets/marca.js", "assets/coronas.js", "assets/miperfil.js", "assets/hoy.js", "assets/agenda.js", "assets/avisos.js", "assets/tomas.js", "assets/fonts/gloock.woff2", "assets/fonts/instrument-sans.woff2", "manifest.webmanifest", "assets/icons/icon-192.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(V).then(c => c.addAll(APP)).then(() => self.skipWaiting())));
