@@ -46,9 +46,9 @@ const mejor = g => g.xs.find(x => x.todo)?.todo || g.tomas[0];
 
 function transmisiones() {
   const xs = (cola?.transmisiones || []).filter(x => x.ed === T.ed); if (!xs.length) return "";
-  return `<details class="trans"><summary>Transmisiones completas (${xs.length})</summary><p class="nota">YouTube no deja que el robot baje sus videos. Si consigues el archivo, súbelo a Google Drive, compártelo con «cualquier persona con el enlace» y pégalo aquí: el robot lo recorre entero, reconoce a cada candidata y deja sus tomas en esta página. El enlace queda a la vista en GitHub, así que borra el archivo de Drive cuando termine.</p>
+  return `<details class="trans"><summary>Transmisiones completas (${xs.length})</summary><p class="nota">El robot recorre el programa entero, reconoce a cada candidata y deja sus tomas en esta página. YouTube a veces le pide iniciar sesión y no lo deja: si pasa, el robot lo dice en el mismo pedido. En ese caso, sube el archivo a Google Drive, compártelo con «cualquier persona con el enlace» y pégalo aquí. Ese enlace queda a la vista en GitHub, así que borra el archivo cuando termine.</p>
     ${xs.map(x => `<form class="linea" data-trans="${e(x.prueba)}"><div><b>${e(x.titulo)}</b><small>${e(x.nombre)} · ${e(K.fecha(x.fecha, { day: "numeric", month: "short" }))} · <a href="${e(x.url)}" target="_blank" rel="noopener">Ver en YouTube</a></small>
-      <span class="pega"><input type="url" required placeholder="Enlace al archivo" aria-label="Enlace al archivo de ${e(x.titulo)}"><button class="btn">Recortar</button></span></div></form>`).join("")}</details>`;
+      <span class="pega"><input type="url" required placeholder="Enlace al archivo" aria-label="Enlace al archivo de ${e(x.titulo)}"><button class="btn">Recortar</button></span><button type="button" class="btn" data-yt="${e(x.url)}">Intentar con YouTube</button></div></form>`).join("")}</details>`;
 }
 function cuerpo() {
   const ps = pruebas(); if (!ps.length) return "";
@@ -145,5 +145,9 @@ export function montar() {
   v.addEventListener("click", toca);
   f.onclick = ev => { if (f.querySelector("#tv")) toca(ev); };
   v.addEventListener("input", ev => { if (ev.target.id !== "tq") return; T.pais = ev.target.value; const p = ev.target.selectionStart; repintar(); const q = document.getElementById("tq"); q.focus(); q.setSelectionRange(p, p); });
-  document.querySelectorAll("[data-trans]").forEach(x => x.addEventListener("submit", ev => { ev.preventDefault(); issue(`transmision ${T.ed} ${x.dataset.trans}`, `${x.querySelector("input").value.trim()}\n\nToca «Create» y el robot empieza a recortar.`); }));
+  document.querySelectorAll("[data-trans]").forEach(x => {
+    const pedir = url => issue(`transmision ${T.ed} ${x.dataset.trans}`, `${url}\n\nToca «Create» y el robot empieza a recortar.`);
+    x.addEventListener("submit", ev => { ev.preventDefault(); pedir(x.querySelector("input").value.trim()); });
+    x.querySelector("[data-yt]").addEventListener("click", ev => pedir(ev.currentTarget.dataset.yt));
+  });
 }

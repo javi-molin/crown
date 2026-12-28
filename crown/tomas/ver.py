@@ -30,7 +30,7 @@ def modelo(n):
 class Ojo:
     """Detector y reconocedor de caras, y lector de texto. Se crea uno por proceso."""
     def __init__(self):
-        cv2.setNumThreads(2)
+        cv2.setNumThreads(1)
         self.det = cv2.FaceDetectorYN.create(modelo("caras.onnx"), "", (320, 320), 0.62, 0.3, 200)
         self.rec = cv2.FaceRecognizerSF.create(modelo("rostro.onnx"), "")
         self._ocr = None
@@ -51,14 +51,12 @@ class Ojo:
             import logging
             from rapidocr_onnxruntime import RapidOCR
             logging.getLogger("RapidOCR").setLevel(logging.ERROR)
-            self._ocr = RapidOCR(intra_op_num_threads=2)
+            self._ocr = RapidOCR(intra_op_num_threads=1, inter_op_num_threads=1)
         r, _ = self._ocr(im)
         return [(x[1], float(x[2]), np.mean(x[0], axis=0).tolist()) for x in r or []]
 
-    def banda(self, im, cara):
+    def banda(self, t):
         """La banda cruza el torso en diagonal: se endereza y se lee."""
-        x, y, w, h = cara[:4]
-        t = im[int(max(0, y + h * .9)):int(y + h * 7), int(max(0, x - w * 2)):int(x + w * 3)]
         if min(t.shape[:2]) < 60:
             return []
         e = 700 / max(t.shape[:2])
@@ -136,9 +134,11 @@ def _nitidez(im, c):
 
 def mirar(ojo, ruta, m, fps=4, alto=None, ini=0.0, dur=None):
     """Recorre el video una vez. Devuelve los planos: [{ini, fin, letreros: [(t, desde qué altura)], pistas: [pista]}], y cada pista es una cara seguida en el tiempo:
-    {puntos: [(t, x, y, ancho, alto, frente, nitidez, puntaje)], huella, muestra: (t, cara)}. Medidas en píxeles del original."""
+    {puntos: [(t, x, y, ancho, alto, frente, nitidez, puntaje)], huella, t, vista: (torso, cuadro)}. Medidas en píxeles del original.
+    Las caras se buscan a `alto`; la vista guarda su mejor momento, en JPEG, para leer después la banda y la pantalla sin volver a abrir el video."""
     planos, antes, act, chica = [], None, None, None
-    for t, im in cuadros(ruta, m, fps, alto, ini, dur):
+    for t, entero in cuadros(ruta, m, fps, None, ini, dur):
+        im = entero if not alto or alto >= m["h"] else cv2.resize(entero, (round(m["w"] * alto / m["h"]), alto), interpolation=cv2.INTER_AREA)
         f, e = _firma(im), m["h"] / im.shape[0]
         if act is None or _cambio(antes, f) > CORTE:
             act, chica = {"ini": t, "fin": t, "letreros": [], "pistas": []}, None
@@ -162,16 +162,31 @@ def mirar(ojo, ruta, m, fps=4, alto=None, ini=0.0, dur=None):
             q["puntos"].append((t, cx * e, cy * e, c[2] * e, c[3] * e, fr, ni, float(c[14])))
             # la huella sale de los mejores momentos: grande, de frente y nítida
             v = c[3] * (0.3 + fr) * float(c[14])
+            if v > q.get("_v", 0) * 1.05:
+                q["_v"], q["t"], q["vista"] = v, t, (_jpg(torso(entero, [x * e for x in c[:4]]), 700), _jpg(entero, 1280))
             if len(q["_h"]) < 6 or v > q["_h"][-1][0]:
-                q["_h"] = sorted([*q["_h"], (v, ojo.huella(im, c), t, c[:4] * e)], key=lambda x: -x[0])[:6]
+                q["_h"] = sorted([*q["_h"], (v, ojo.huella(im, c))], key=lambda x: -x[0])[:6]
     for p in planos:
         p["fin"] += 1 / fps
         for q in p["pistas"]:
             h = np.mean([x[1] for x in q["_h"]], axis=0)
-            q["huella"], q["muestra"] = h / (np.linalg.norm(h) or 1), (q["_h"][0][2], [float(v) for v in q["_h"][0][3]])
-            del q["_h"]
+            q["huella"] = h / (np.linalg.norm(h) or 1)
+            del q["_h"], q["_v"]
         p["pistas"] = [q for q in p["pistas"] if len(q["puntos"]) >= 2]
     return planos
+
+
+def torso(im, cara):
+    """De la barbilla a las caderas, donde cruza la banda."""
+    x, y, w, h = cara
+    return im[int(max(0, y + h * .9)):int(y + h * 7), int(max(0, x - w * 2)):int(x + w * 3)]
+
+
+def _jpg(im, tope):
+    if not im.size:
+        return None
+    e = tope / max(im.shape[:2])
+    return cv2.imencode(".jpg", cv2.resize(im, None, fx=e, fy=e, interpolation=cv2.INTER_AREA) if e < 1 else im, [cv2.IMWRITE_JPEG_QUALITY, 88])[1]
 
 
 def _lejos(p, x, y, h):

@@ -10,6 +10,7 @@ En Releases:          videos-tomas-<edición>  los .mp4
   python -m crown.tomas archivo <video o enlace> <edición> [prueba] --en <carpeta>   sin publicar nada: deja los recortes en tu computador"""
 import argparse
 import json
+import multiprocessing
 import os
 import re
 import tempfile
@@ -21,10 +22,24 @@ from .. import github, looks, red
 from ..texto import slug
 from . import fuentes
 
-PROCESOS = max(1, (os.cpu_count() or 2) - 1)
+PROCESOS = os.cpu_count() or 2
 FPS_PIEZA, FPS_TRANS, TRAMO = 4, 2, 420
 INTENTOS = 3
 _ojo = None
+
+
+def fijar(turno):
+    """Un núcleo para cada proceso. Sin esto, cada lector de texto abre un hilo por núcleo y entre todos se estorban: tardaban diez veces más."""
+    with turno.get_lock():
+        n = turno.value
+        turno.value += 1
+    if hasattr(os, "sched_setaffinity"):
+        libres = sorted(os.sched_getaffinity(0))
+        os.sched_setaffinity(0, {libres[n % len(libres)]})
+
+
+def equipo():
+    return ProcessPoolExecutor(PROCESOS, initializer=fijar, initargs=(multiprocessing.Value("i", 0),))
 
 
 def ojo():
@@ -49,7 +64,7 @@ def bajar(url, carpeta, nombre="fuente"):
     import yt_dlp
     mudo = type("Mudo", (), {k: staticmethod(lambda *_: None) for k in ("debug", "info", "warning", "error")})()
     o = {"quiet": True, "no_warnings": True, "noprogress": True, "logger": mudo, "outtmpl": os.path.join(carpeta, nombre + ".%(ext)s"), "socket_timeout": 30, "retries": 3, "noplaylist": True,
-         "format": "bv*[height<=1920][vcodec^=h264]+ba/bv*[height<=1920]+ba/b", "format_sort": ["res", "br"], "merge_output_format": "mp4"}
+         "format": "bv*+ba/b", "format_sort": ["res:1080", "fps:30", "vcodec:h264", "br"], "merge_output_format": "mp4"}
     if "tiktok.com" in url:
         o["format"] = "b[format_note!*=watermarked]/b"   # la versión limpia, sin marca de agua
     try:
@@ -101,16 +116,15 @@ def recortar(ruta, m, planos, suyas, fps, carpeta, base, por_tipo=1):
     return listas, junto
 
 
-def leer_textos(o, paises, ruta, m, pistas, tope=3):
+def leer_textos(o, paises, pistas, tope=3):
     """Lo que dicen la banda y la pantalla en los mejores momentos: ([ids en la banda], [ids en la pantalla])."""
-    from . import ver
+    import cv2
     banda, pantalla = [], []
     for q in pistas[:tope]:
-        t, cara = q["muestra"]
-        im = ver.cuadro(ruta, m, t)
-        if im is not None:
-            banda += paises.leer(o.banda(im, cara))
-            pantalla += paises.leer(o.texto(im))
+        torso, cuadro = q["vista"]
+        if torso is not None:
+            banda += paises.leer(o.banda(cv2.imdecode(torso, cv2.IMREAD_COLOR)))
+        pantalla += paises.leer(o.texto(cv2.imdecode(cuadro, cv2.IMREAD_COLOR)))
     return banda, pantalla
 
 
@@ -145,7 +159,7 @@ def _pieza(x, cand, cands, gals, carpeta):
         return {"tomas": [], "motivo": "No se distingue ninguna cara"}
     pistas = sorted((q for _, q in suyas), key=lambda q: -len(q["puntos"]) * q["puntos"][len(q["puntos"]) // 2][4])
     otra = max(((i, quien.parecido(pistas[0]["huella"], g)) for i, g in gals.items() if i != cand["id"] and g is not None), key=lambda z: z[1], default=(None, 0))
-    banda, pantalla = leer_textos(o, quien.Paises(cands), ruta, m, pistas)
+    banda, pantalla = leer_textos(o, quien.Paises(cands), pistas)
     certeza, motivo, sugerida = confirmar(cand["id"], propia, otra, banda, pantalla)
     tomas, junto = recortar(ruta, m, planos, suyas, FPS_PIEZA, carpeta, base)
     return {"certeza": certeza, "motivo": motivo, "sugerida": sugerida, "tomas": tomas, "todo": junto}
@@ -175,17 +189,17 @@ def _tramo(ruta, m, ini, dur, alto):
     from . import ver
     planos = ver.mirar(ojo(), ruta, m, FPS_TRANS, alto, ini, dur)
     for p in planos:
-        p["pistas"] = [q for q in p["pistas"] if len(q["puntos"]) >= 1.5 * FPS_TRANS and max(c[4] for c in q["puntos"]) >= .035 * m["h"]]
+        p["pistas"] = [q for q in p["pistas"] if len(q["puntos"]) >= 1.5 * FPS_TRANS and max(c[4] for c in q["puntos"]) >= .033 * m["h"]]   # en un plano abierto la cara mide un 3,5 % del alto
         for q in p["pistas"]:
-            q["t"] = q["muestra"][0]
+            q["ini"], q["fin"], q["peso"] = q["puntos"][0][0], q["puntos"][-1][0], sum(c[4] * (.3 + c[5]) for c in q["puntos"])
     return planos
 
 
-def _leer(ruta, m, cands, pistas):
+def _leer(cands, vistas):
     from . import quien
     P, out = quien.Paises(cands), []
-    for q in pistas:
-        b, s = leer_textos(ojo(), P, ruta, m, [q])
+    for v in vistas:
+        b, s = leer_textos(ojo(), P, [{"vista": v}])
         out.append((b[0] if b else None, s[0] if s else None))
     return out
 
@@ -198,16 +212,24 @@ def transmision(ex, ruta, x, cands, gals, carpeta, decir=print):
     planos = [p for ps in ex.map(_tramo, *zip(*[(ruta, m, a, d, 720 if m["w"] > m["h"] else 1280) for a, d in tramos])) for p in ps]
     pistas = sorted((q for p in planos for q in p["pistas"]), key=lambda q: q["t"])
     decir(f"{m['dur'] / 60:.0f} min · {len(planos)} planos · {len(pistas)} apariciones")
-    lotes = [pistas[i:i + 12] for i in range(0, len(pistas), 12)]
-    lect = [y for l in ex.map(_leer, *zip(*[(ruta, m, cands, l) for l in lotes])) for y in l] if lotes else []
+    leer = quien.por_leer(pistas)   # leer es lo más lento: basta con los mejores momentos de cada persona
+    lotes = [leer[i:i + 6] for i in range(0, len(leer), 6)]
+    lect = [(None, None)] * len(pistas)
+    if lotes:
+        for l, ys in zip(lotes, ex.map(_leer, *zip(*[(cands, [pistas[k]["vista"] for k in l]) for l in lotes]))):
+            for k, y in zip(l, ys):
+                lect[k] = y
     dictamen = quien.asignar(pistas, gals, lect)
+    for q in pistas:
+        del q["vista"]   # ya no hace falta, y pesa al repartir el trabajo
     de, dudas = {}, {}
     plano_de = {id(q): p for p in planos for q in p["pistas"]}
     for q, (i, c, por) in zip(pistas, dictamen):
         (de if i else dudas).setdefault(i or por, []).append((plano_de[id(q)], q, c, por))
     decir(f"{len(de)} candidatas reconocidas · {sum(len(v) for v in dudas.values())} apariciones sin dueña segura")
     por_id, trabajos = {c["id"]: c for c in cands}, []
-    for i, xs in [*de.items(), *((k, v) for k, v in dudas.items() if k)]:
+    dudas = {k: v for k, v in ((k, [x for x in v if x[2] == 0 or x[2] >= .42]) for k, v in dudas.items() if k and k not in de) if v}
+    for i, xs in [*de.items(), *dudas.items()]:
         segura = i in de and xs is de[i]
         base = nombre(x, por_id[i]) + ("" if segura else "_revisar")
         cerca = {id(p): p for p, *_ in xs}
@@ -234,19 +256,14 @@ class Mesa:
     """Lo ya hecho y lo que se publica. Se sube por tandas para que el panel se llene mientras el taller trabaja."""
     def __init__(self, publicar=True):
         self.publicar = publicar
-        self.est = fuentes.estado(int(time.time())) if publicar else {}
+        self.est = (github.leer_media("tomas/estado.json") if publicar else None) or {}
         for k in ("hechas", "fallas", "releases", "eds"):
             self.est.setdefault(k, {})
         self.indices, self.minis, self.sucio = {}, {}, set()
 
     def indice(self, ed):
         if ed not in self.indices:
-            try:
-                self.indices[ed] = json.loads(red.pedir(f"{fuentes.BASE}tomas/{ed}.json?t={int(time.time())}", timeout=30, intentos=2)[0])
-            except red.ErrorHTTP as e:
-                if e.codigo != 404:
-                    raise
-                self.indices[ed] = {"ed": ed, "items": []}
+            self.indices[ed] = github.leer_media(f"tomas/{ed}.json") or {"ed": ed, "items": []}
         return self.indices[ed]
 
     def anotar(self, x, cand, r, origen="pieza"):
@@ -408,7 +425,7 @@ def main(a=None):
     for n in ver.MODELOS:   # una sola vez, antes de repartir el trabajo
         ver.modelo(n)
     rb = robot()
-    with ProcessPoolExecutor(PROCESOS) as ex:
+    with equipo() as ex:
         if a.orden == "archivo":
             if len(a.resto) < 2 or a.resto[1] not in rb.cands:
                 raise SystemExit("Uso: archivo <video o enlace> <edición> [prueba] --en <carpeta>. Ediciones: " + ", ".join(rb.vigentes()))

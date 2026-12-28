@@ -7,7 +7,7 @@ import unittest
 from datetime import datetime, timezone
 from unittest import mock
 
-from crown import red
+from crown import github, red
 from crown.tomas import fuentes, taller
 
 try:
@@ -56,15 +56,18 @@ class Cola(unittest.TestCase):
         rb.ahora, rb.publicar = datetime(2026, 12, 28, tzinfo=timezone.utc), True
         for corriendo, veces in ((0, 1), (1, 0)):
             pedidos = []
-            with mock.patch.object(fuentes.agenda, "anunciadas", return_value={}), mock.patch.object(fuentes, "estado", return_value={"hechas": {}, "eds": {"mcosmo-2026": 3}}), mock.patch.object(fuentes.almacen, "guardar") as g, \
+            with mock.patch.object(fuentes.agenda, "anunciadas", return_value={}), mock.patch.object(fuentes.github, "leer_media", return_value={"hechas": {}, "eds": {"mcosmo-2026": 3}}), mock.patch.object(fuentes.almacen, "guardar") as g, \
                  mock.patch.object(fuentes.github, "api", side_effect=lambda r, *a: pedidos.append(r) or {"total_count": corriendo}):
                 fuentes.etapa(rb)
             self.assertEqual(sum("dispatches" in r for r in pedidos), veces)
             self.assertEqual((len(g.call_args.args[1]["cola"]), g.call_args.args[1]["eds"]), (1, {"mcosmo-2026": 3}))
 
     def test_sin_estado_todavia(self):
-        with mock.patch.object(red, "pedir", side_effect=red.ErrorHTTP(404, "")):
-            self.assertEqual(fuentes.estado(), {})
+        with mock.patch.object(github, "api", side_effect=red.ErrorHTTP(404, "")):
+            self.assertIsNone(github.leer_media("tomas/estado.json"))
+        with mock.patch.object(github, "api", side_effect=[[{"name": "otro", "sha": "0"}, {"name": "estado.json", "sha": "1"}], {"content": "eyJhIjoxfQ==\n"}]) as a:
+            self.assertEqual(github.leer_media("tomas/estado.json"), {"a": 1})
+            self.assertEqual(a.call_args.args, ("git/blobs/1",))
 
 
 class Pedidos(unittest.TestCase):
@@ -140,9 +143,19 @@ class Quien(unittest.TestCase):
         self.assertEqual(self.noche((0, self.v((0, .4)), None, "a"))[0], ("a", .9, "pantalla y cara"))
         self.assertEqual(self.noche(), [])
 
+    def test_dos_a_la_vez_no_son_la_misma(self):
+        g, ps = {"a": np.array([self.v((0, 1))])}, [{"t": 0, "ini": 0, "fin": 9, "huella": self.v((0, .8))}, {"t": 5, "ini": 4, "fin": 6, "huella": self.v((0, .47))}]
+        self.assertEqual([x[0] for x in quien.asignar(ps, g, [(None, None)] * 2)], ["a", None])
+
     def test_quien_entrega_las_bandas_no_es_candidata(self):
         r = self.noche(*[(i * 100, self.v((5, .95), (0, .2)), b, b) for i, b in enumerate(["a", "b", "c", None, None])], (510, self.v((0, .8)), "a"))
         self.assertEqual([x[0] for x in r[3:]], [None, None, "a"])
+
+    def test_lee_solo_lo_necesario(self):
+        h, o = self.v((0, .95)), self.v((1, .95))
+        ps = [{"t": i * 10, "huella": h, "peso": i} for i in range(12)] + [{"t": 500, "huella": o, "peso": 1}]
+        self.assertEqual(quien.por_leer(ps), [7, 8, 9, 10, 11, 12])
+        self.assertEqual(quien.por_leer([]), [])
 
     def test_dos_personas_distintas_no_son_la_misma_candidata(self):
         r = self.noche((0, self.v((0, .7)), "a"), (300, self.v((0, .5), (6, .8))))

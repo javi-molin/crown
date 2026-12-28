@@ -1,5 +1,5 @@
 /* CROWN · abre al instante y trae siempre datos frescos. */
-const V = "crown-v29", FOTOS = "crown-fotos-1", AVISOS = "crown-avisos", TOPE = 1500;
+const V = "crown-v30", FOTOS = "crown-fotos-1", AVISOS = "crown-avisos", TOPE = 1500;
 const APP = ["./", "index.html", "assets/styles.css", "assets/app.js", "assets/atemporales.json", "assets/marca.js", "assets/coronas.js", "assets/miperfil.js", "assets/agenda.js", "assets/avisos.js", "assets/tomas.js", "assets/fonts/gloock.woff2", "assets/fonts/instrument-sans.woff2", "manifest.webmanifest", "assets/icons/icon-192.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(V).then(c => c.addAll(APP)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V && k !== FOTOS && k !== AVISOS).map(k => caches.delete(k)))).then(() => self.clients.claim())));

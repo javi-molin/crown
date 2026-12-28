@@ -3,13 +3,11 @@
 Dos clases de video oficial:
   pieza         el concurso publicó un video de una sola candidata en una prueba. El título dice quién es; la imagen lo confirma.
   transmisión   el programa completo, con todas. Hay que descubrir quién sale en cada momento."""
-import json
 import re
 
-from .. import agenda, almacen, github, looks, red
+from .. import agenda, almacen, github, looks
 from ..texto import norm
 
-BASE = f"https://raw.githubusercontent.com/{github.REPO}/media/"
 EN_VIVO = re.compile(r"\blive\b|en vivo|full show|full performance|transmision|broadcast|livestream")
 NO_ES = re.compile(r"introduction video|self.introduction|video de presentacion|trailer|teaser|highlight|recap|coronation of|crowning of|rehears|behind the scenes|vote|voting|livestream sale")
 
@@ -54,18 +52,9 @@ def transmisiones(rb):
     return sorted(out, key=lambda x: x["fecha"], reverse=True)
 
 
-def estado(fresco=0):
-    try:
-        return json.loads(red.pedir(f"{BASE}tomas/estado.json?t={fresco}", timeout=20, intentos=2)[0])
-    except red.ErrorHTTP as x:
-        if x.codigo == 404:
-            return {}
-        raise
-
-
 def etapa(rb):
     """En cada vuelta del robot: publica qué falta por recortar y, si el taller está desocupado, lo pone a trabajar."""
-    est = estado(int(rb.ahora.timestamp()))
+    est = github.leer_media("tomas/estado.json") or {}
     faltan = cola(rb, est.get("hechas", {}))
     almacen.guardar("tomas.json", {"cola": [{k: x[k] for k in ("id", "ed", "cand", "prueba", "nombre", "url")} for x in faltan[:200]], "transmisiones": transmisiones(rb), "eds": est.get("eds", {})})
     if not rb.publicar or not faltan:

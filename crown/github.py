@@ -3,6 +3,7 @@
 - `data`  : una sola versión, se reemplaza en cada vuelta. No acumula historial, así el repositorio no crece.
 - `media` : fotos. Se agregan sin descargar las que ya están.
 - Releases `videos-AAAA-MM`: los .mp4. No cuentan como peso del repositorio."""
+import base64
 import json
 import os
 import re
@@ -81,6 +82,18 @@ def api(ruta, metodo="GET", cuerpo=None, crudo=None, tipo="application/json", ho
     b, _ = red.pedir(f"{host}/repos/{REPO}/{ruta}", metodo=metodo, data=data, timeout=300 if crudo else 30, intentos=2,
                      headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json", "Content-Type": tipo, "Accept-Encoding": "identity"})
     return json.loads(b) if b else None
+
+
+def leer_media(ruta):
+    """Un JSON de la rama `media`, siempre el último: por la dirección pública puede llegar con minutos de atraso. None si no existe."""
+    carpeta, _, nombre = ruta.rpartition("/")
+    try:
+        sha = next((x["sha"] for x in api(f"contents/{carpeta}?ref=media") if x["name"] == nombre), None)
+    except red.ErrorHTTP as e:
+        if e.codigo != 404:
+            raise
+        sha = None
+    return json.loads(base64.b64decode(api(f"git/blobs/{sha}")["content"])) if sha else None
 
 
 def _release(tag):

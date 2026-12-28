@@ -83,14 +83,14 @@ Dónde queda cada cosa:
 
 **Tomas de video.** El robot detecta los videos oficiales de una sola candidata en una prueba y despierta el flujo `tomas.yml`, que los baja, confirma quién es, recorta y publica por tandas. Cada toma se confirma con al menos una prueba además del título: la cara contra su foto oficial, o el país leído en la banda o en la pantalla. Lo que no se puede confirmar queda en "Por revisar"; al corregirlo se abre un aviso de GitHub ya escrito (`toma …`).
 
-Para una transmisión completa, pega en la pestaña Tomas un enlace al archivo (Google Drive abierto a cualquiera con el enlace, o un enlace directo). También se puede hacer en un computador con Python, git y ffmpeg, sin publicar nada:
+Para una transmisión completa, la pestaña Tomas tiene dos caminos: intentar con el video de YouTube (un solo pedido normal; si YouTube pide iniciar sesión, el robot lo dice y no insiste) o pegar un enlace al archivo (Google Drive abierto a cualquiera con el enlace, o un enlace directo). También se puede hacer en un computador con Python, git y ffmpeg, sin publicar nada:
 
 ```bash
 pip install -r requirements.txt -r requirements-tomas.txt
 python -m crown.tomas archivo "transmision.mp4" mcosmo-2026 bano --en Tomas
 ```
 
-Los umbrales de `quien.py` se midieron con 69 videos oficiales de Miss Cosmo 2026 mezclados como si fueran una sola transmisión: 323 de 337 apariciones bien asignadas, 13 sin asignar y 1 equivocada.
+Los umbrales de `quien.py` se midieron con 70 videos oficiales de Miss Cosmo 2026 mezclados como si fueran una sola transmisión: 318 de 336 apariciones bien asignadas, 17 sin asignar y 1 equivocada; las 70 candidatas quedaron reconocidas al menos una vez.
 
 **Marca y portadas.** La pestaña Marca vive en `assets/marca.js`: series, textos y el generador de portadas. Los distintivos de cada concurso y los colores están en `assets/coronas.js`; para sumar un concurso se agrega su dibujo en `FORMAS` y su ficha en `DISTINTIVOS`.
 
@@ -103,7 +103,7 @@ Los umbrales de `quien.py` se midieron con 69 videos oficiales de Miss Cosmo 202
 - La API de Instagram solo deja leer cuentas de creador o empresa. Las personales aparecen en la ficha, pero hay que abrirlas a mano.
 - No entrega historias de otras cuentas, ni el archivo de los reels con música protegida. Esos quedan con portada, texto y enlace.
 - De TikTok y YouTube se guarda la ficha y el enlace, no el video. La excepción son las tomas: los videos oficiales de TikTok de cada candidata.
-- YouTube pide iniciar sesión para bajar un video desde GitHub. Por eso las transmisiones completas necesitan que alguien aporte el archivo.
+- YouTube suele pedir iniciar sesión para bajar un video desde un servidor. Cuando pasa, la transmisión completa necesita que alguien aporte el archivo.
 - El repositorio es público: lo archivado también. El material es de sus autoras; "Copiar texto con crédito" agrega la mención.
 
 ## Desarrollo

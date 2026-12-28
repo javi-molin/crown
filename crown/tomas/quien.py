@@ -151,6 +151,19 @@ def _grupos(H, marcas, junta=JUNTA):
     return [g for g in gs if g]
 
 
+def por_leer(pistas, tope=5):
+    """De cada persona, los momentos en que conviene leer la banda y la pantalla: los mejores y separados entre sí. → [índices]"""
+    if not pistas:
+        return []
+    out = []
+    for g in _grupos(np.array([p["huella"] for p in pistas]), [None] * len(pistas)):
+        g.sort(key=lambda k: -pistas[k]["peso"])
+        n = max(tope, len(g) // 4)   # quien aparece toda la noche se lee más: así se nota si acompaña a muchas
+        lejos = [k for i, k in enumerate(g) if all(abs(pistas[k]["t"] - pistas[j]["t"]) > 4 for j in g[:i])]
+        out += list(dict.fromkeys([*lejos, *g]))[:n]
+    return sorted(out)
+
+
 def asignar(pistas, gals, lecturas, cerca=25):
     """Para una transmisión. pistas: [{t, huella, peso}]; gals: {id: huellas | None}; lecturas: [(id en su banda, id en la pantalla)], None si no se leyó.
     → [(id | None, certeza 0..1, motivo o a quién se parece)].
@@ -183,7 +196,7 @@ def asignar(pistas, gals, lecturas, cerca=25):
         elif s and sims[s] >= PARECE and sims[s] >= sa - VENTAJA and b in (None, s):
             g["de"] = (s, .9, "pantalla y cara")
         else:
-            g["duda"] = (b or (a if sa >= PARECE else None), round(sa, 2))
+            g["duda"] = (b or (a if sa >= PARECE else None), 0.0 if b else round(sa, 2))   # 0: lo dice la banda, pero la cara no acompaña
     # una candidata es una sola persona: si dos grupos la reclaman y no se parecen entre sí, vale el de mejor prueba
     for i in ids:
         suyos = sorted((g for g in gs if g["de"] and g["de"][0] == i), key=lambda g: (g["de"][2] != "banda y cara", -g["sims"][i], -len(g["xs"])))
@@ -203,6 +216,7 @@ def asignar(pistas, gals, lecturas, cerca=25):
             # una toma suelta y difícil (perfil, movimiento), segundos antes o después de una segura
             v = sorted(((float(H[k] @ o["c"]), n) for n, o in enumerate(seguros)), reverse=True)[:2]
             o = seguros[v[0][1]]
-            if v[0][0] >= PARECE + .03 and v[0][0] - (v[1][0] if len(v) > 1 else 0) >= VENTAJA and any(abs(pistas[j]["t"] - pistas[k]["t"]) <= cerca for j in o["xs"]):
+            juntas = any(pistas[j].get("ini", 0) < pistas[k].get("fin", 0) and pistas[k].get("ini", 0) < pistas[j].get("fin", 0) for j in o["xs"])   # se ven a la vez: es otra persona
+            if not juntas and v[0][0] >= PARECE + .03 and v[0][0] - (v[1][0] if len(v) > 1 else 0) >= VENTAJA and any(abs(pistas[j]["t"] - pistas[k]["t"]) <= cerca for j in o["xs"]):
                 out[k] = (o["de"][0], .75, "cara y continuidad")
     return out
