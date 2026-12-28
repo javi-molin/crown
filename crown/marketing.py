@@ -7,7 +7,7 @@ Cada «puesto» mira una cosa distinta y firma sus propuestas:
   chile       titulares locales y chilenas en competencia
   referentes  videos de cuentas parecidas muy sobre su promedio    → vence a los 3 días
   banco       ideas trabajadas a mano, con fecha de caducidad (config/banco.json)
-Lo que vence sale de la lista y pasa a `vencidas`, que dice si todavía se puede rescatar y cómo. Los guiones se arman con datos reales; lo que es opinión va entre [corchetes]."""
+Lo que vence sale de la lista y pasa a `vencidas`, que dice si todavía se puede rescatar y cómo. El guion completo de cada una se arma en `guiones`."""
 import copy
 import hashlib
 import re
@@ -16,7 +16,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import almacen, chile, looks, otras, red
+from . import almacen, chile, guiones, looks, otras
 from .texto import BELLEZA, norm
 
 TZ = ZoneInfo("America/Santiago")
@@ -58,14 +58,16 @@ class Equipo:
         self.out = []
         self.apodo = {k["reina"]["id"]: k["reina"]["nombre"] for k in chile.conf()["concursos"] if k.get("reina", {}).get("id")}   # como la nombran en Chile
         self.chilenas = {c["id"]: c for c in rb.por_id.values() if c["slug"] == "chile"}
+        self.guion = guiones.Guionista(self)
 
     # ---------------------------------------------------------------- armado
-    def sumar(self, puesto, clave, base, titulo, ganchos, guion, formato, hasta, por, desde=None, etiquetas="", maquillaje=None, fuentes=(), posts=(), ed=None, plazo=None):
+    def sumar(self, puesto, clave, base, titulo, ganchos, armar, formato, hasta, por, desde=None, etiquetas="", maquillaje=None, fuentes=(), posts=(), ed=None, plazo=None):
         desde = desde or self.ahora
         if hasta <= self.ahora or desde > self.ahora:
             return
         falta = (hasta - self.ahora).total_seconds() / 3600
-        self.out.append({"id": hashlib.sha1(clave.encode()).hexdigest()[:10], "puesto": puesto, "tipo": clave.split("|")[0], "titulo": titulo, "ganchos": ganchos, "guion": guion.replace("{gancho}", ganchos[0]), "formato": formato,
+        resumen, partes = armar()   # solo se escribe el guion de lo que se va a mostrar
+        self.out.append({"id": hashlib.sha1(clave.encode()).hexdigest()[:10], "puesto": puesto, "tipo": clave.split("|")[0], "titulo": titulo, "ganchos": ganchos, "resumen": resumen, "partes": partes, "formato": f"{formato} · {guiones.duracion(partes)}",
                          "hasta": hasta.isoformat(), "plazo": plazo, "por": [x for x in por if x], "etiquetas": etiquetas, "maquillaje": maquillaje, "fuentes": [list(f) for f in fuentes], "posts": [p["id"] for p in posts],
                          "ed": ed, "puntos": round(base + (12 if falta <= 6 else 8 if falta <= 24 else 3 if falta <= 72 else 0), 1)})
 
@@ -74,6 +76,16 @@ class Equipo:
 
     def quien(self, c):
         return quien({**c, "nombre": self.nombre(c)})
+
+    def reaccion(self, p):
+        x = self.imp.get(p["id"])
+        return ", ".join(filter(None, [f"{_mil(p['likes'])} me gusta" if p.get("likes") else "", f"{_coma(x)} veces lo suyo" if x and x >= 1.2 else ""])) or "me gusta ocultos"
+
+    def coma(self, x):
+        return _coma(x)
+
+    def mil(self, n):
+        return _mil(n)
 
     def corto(self, e):
         return self.rb.conc[self.rb.eds[e]["concurso"]]["nombre"]
@@ -106,12 +118,10 @@ class Equipo:
                 cual = nombres.get(x) or f"los looks del {_dia(datetime.fromisoformat(d))}"
                 top = [self.rb.por_id[p["quien"][0]] for p in orden[:5]]
                 cl = next((self.rb.por_id[i] for i in mejor if i in self.chilenas), None)
-                lista = "\n".join(f"{5 - n}. {self.quien(c)}: [silueta, color o maquillaje, en una frase]" for n, c in enumerate(reversed(top)))
                 self.sumar("looks", f"looks|{e}|{d}|{x}", 88 if x else 74, f"Mejores y peores: {cual[0].lower() + cual[1:] if x else cual} de {self.corto(e)}",
                            [f"{len(mejor)} candidatas, el mismo evento, y solo cinco lo entendieron.", "La mejor vestida de hoy no es la que todo el mundo está subiendo.", f"Hay que hablar de lo que pasó hoy en {self.corto(e)}."],
-                           "[0–3 s · a cámara, foto del número 1 tapada]\n{gancho}\n\n[3–40 s · una foto por candidata, de la 5 a la 1]\n" + lista + (f"\n\n[40–48 s]\nY la nuestra: {self.quien(cl)}. [Qué funcionó y qué cambiarías].\n" if cl else "\n") +
-                           "\n[Cierre · a cámara]\n¿Cuál quitas y a quién pones? Te leo.\n\n(El orden sugerido es por reacción del público. El ranking es tuyo: cámbialo.)",
-                           "A cámara con fotos detrás · 40–60 s", mismo_dia(inicio),
+                           lambda: self.guion.looks(e, cual, x, orden, top, cl, len(mejor)),
+                           "A cámara con fotos detrás", mismo_dia(inicio),
                            [f"{len(mejor)} candidatas ya subieron su look.", f"La que más superó su propio promedio: {self.quien(top[0])}.", self.dato_mejores()],
                            etiquetas=self.tags(e, "#MejorVestidas", "#Chile" if cl else "#Looks"), maquillaje="Rápido, 10 min: toma el color del look número 1 y llévalo al párpado.", posts=orden[:8], ed=e, plazo="mismo día")
 
@@ -142,15 +152,15 @@ class Equipo:
                 if timedelta(0) < cuando - self.ahora <= timedelta(hours=40):
                     self.sumar("calendario", f"previa|{e}|{x['h']}|{x['titulo']}", 62, f"Qué viene en {nombre}: {x['titulo']}",
                                [f"Lo que pasa mañana en {nombre} puede cambiar a las favoritas.", f"Guarda este video antes de {x['titulo'].lower()}."],
-                               f"[0–3 s · a cámara]\n{{gancho}}\n\n[3–20 s]\nQué es: {x['titulo']}{' (' + x['nota'] + ')' if x.get('nota') and x['nota'] != x['titulo'] else ''}, el {_dia(dia)} en {(ed.get('sede') or '').split(',')[-1].strip() or 'la sede'}.\n\n[20–35 s · foto de cada una]\nTres candidatas que hay que mirar: [nombre 1], [nombre 2] y [nombre 3]. Una razón por cada una.\n\n[35–40 s]\n¿Quién crees que se lo lleva?",
-                               "A cámara · 35–45 s", cuando, [f"Empieza el {_dia(cuando.astimezone(TZ))}, hora de Chile." if x.get("cuando") else f"Es el {_dia(dia)}. La organización no publicó la hora: apunta a subirlo el día anterior."],
+                               lambda: self.guion.previa(e, x, f"el {_dia(cuando.astimezone(TZ))} a las {cuando.astimezone(TZ):%H:%M} de Chile" if x.get("cuando") else f"el {_dia(dia)}", (ed.get("sede") or "").split(",")[-1].strip() or "la sede", cl),
+                               "A cámara", cuando, [f"Empieza el {_dia(cuando.astimezone(TZ))}, hora de Chile." if x.get("cuando") else f"Es el {_dia(dia)}. La organización no publicó la hora: apunta a subirlo el día anterior."],
                                etiquetas=self.tags(e), maquillaje="Rápido, 5 min: tu detalle fijo y labios.", fuentes=[("Anuncio", x["url"])] if x.get("url") else (), ed=e, plazo="antes de que empiece")
             for n, v in votos.items():  # solo mientras la votación está abierta: después no sirve
                 abre, cierra = v.get("Abre"), v.get("Cierra")
                 if cl and cierra and (not abre or abre[0] <= self.ahora):
-                    self.sumar("calendario", f"voto|{e}|{n}", 78 if cierra[0] - self.ahora < timedelta(days=6) else 56, f"Cómo votar por {self.nombre(cl)} en {n}", [f"Chile puede avanzar en {nombre} con tu voto.", "Esto toma veinte segundos."],
-                               f"[0–3 s · a cámara]\n{{gancho}}\n\n[3–25 s · grabación de pantalla]\nMuestra el voto paso a paso, desde el teléfono. Entra por el enlace oficial y confirma si es gratis antes de decirlo.\n\n[25–32 s · a cámara]\nLa votación cierra el {_dia(cierra[0].astimezone(TZ))}. {self.nombre(cl)} es la representante de Chile.\n\n[Cierre]\nCompártelo en el grupo de la familia.",
-                               "Pantalla grabada con tu voz · 35 s", cierra[0] - timedelta(hours=12), [f"Cierra el {_dia(cierra[0].astimezone(TZ))}. Esta idea desaparece 12 horas antes."],
+                    self.sumar("calendario", f"voto|{e}|{n}", 78 if cierra[0] - self.ahora < timedelta(days=6) else 56, f"Cómo votar por {self.nombre(cl)} en {n}", [f"Chile puede avanzar en {nombre} con tu voto.", "Te muestro cómo votar por la chilena, paso a paso."],
+                               lambda: self.guion.voto(e, n, cl, cierra[0].astimezone(TZ)),
+                               "Pantalla grabada con tu voz", cierra[0] - timedelta(hours=12), [f"Cierra el {_dia(cierra[0].astimezone(TZ))}. Esta idea desaparece 12 horas antes."],
                                etiquetas=self.tags(e, "#Chile"), maquillaje="Rápido, 5 min: tu detalle fijo y labios.", fuentes=[("Anuncio de la votación", cierra[1]["url"])] if cierra[1].get("url") else (), ed=e, plazo="mientras se pueda votar")
             self.final(e, det, cl, nombre)
 
@@ -163,15 +173,15 @@ class Equipo:
         gana = next((c for c in self.rb.cands[e] if c.get("puesto") == 1), None)
         if timedelta(0) < falta <= timedelta(days=5):
             self.sumar("calendario", f"top|{e}", 90, f"Mi top 10 final de {nombre}", ["Este es mi top 10. Guárdalo y me lo cobras después de la final.", "Si gana la número 3, me cambio de rubro."],
-                       "[0–3 s · a cámara]\n{gancho}\n\n[3–50 s · de la 10 a la 1, cuatro segundos cada una]\nNombre, país y una sola razón. Usa Looks → su ficha para elegir la foto.\n\n[50–60 s]\n" + (f"¿Y Chile? {self.nombre(cl)} [dónde la pones y por qué].\n" if cl else "") + "Deja tu top 3 en los comentarios.", "Ranking · 60 s", hora,
+                       lambda: self.guion.top(e, cl, hora.astimezone(TZ)), "Ranking", hora,
                        [f"La final es el {_dia(hora.astimezone(TZ))}, {hora.astimezone(TZ):%H:%M} en Chile.", "Los tops funcionan antes del resultado. Después nadie los busca."], etiquetas=self.tags(e, "#Top10"), maquillaje="Look completo: es el video que va a circular más días.", ed=e, plazo="antes de la final")
         if timedelta(0) < falta <= timedelta(hours=30):
             self.sumar("calendario", f"plantilla|{e}", 95, f"Deja lista la edición para la ganadora de {nombre}", ["Tenemos nueva reina."],
-                       "Antes de la final:\n1. Graba tres aperturas con el look puesto: «Ganó la que tenía que ganar», «Nadie la vio venir» y «Tenemos que hablar de este resultado».\n2. Deja el proyecto armado con el espacio para foto, país y bandera.\n3. Escribe el texto con [PAÍS] y [NOMBRE] para reemplazar.\n4. Abre este panel en Concursos y confirma el resultado con la cuenta oficial.", "Preparación · 30 min", hora,
+                       lambda: self.guion.plantilla(e, hora.astimezone(TZ)), "Preparación, 30 min de trabajo", hora,
                        ["El primero en subir se lleva la búsqueda."], etiquetas=self.tags(e), maquillaje="Look completo, con tu corona.", ed=e, plazo="antes de la final")
         if gana and timedelta(0) <= -falta <= timedelta(hours=20):
             self.sumar("tendencias", f"gano|{e}", 100, f"Ganó {gana['es']}: ¿fue justo?", [f"{gana['nombre']} es la nueva reina y hay algo que nadie está diciendo.", f"Ganó {gana['es']}. Te explico por qué."],
-                       f"[0–3 s · a cámara]\n{{gancho}}\n\n[3–30 s · foto de la coronación]\nGanó {self.quien(gana)}. Lo que la hizo ganar: [gala, respuesta o recorrido].\n\n[30–45 s]\nMi podio era [tus tres]. Me equivoqué en [cuál].\n" + (f"\n[45–55 s]\nChile: {self.nombre(cl)}, {cl.get('lugar') or 'sin puesto registrado'}. [Tu lectura].\n" if cl else "") + "\n[Cierre]\n¿Justo o injusto?", "A cámara · 45–60 s", hora + timedelta(hours=20),
+                       lambda: self.guion.gano(e, gana, cl), "A cámara", hora + timedelta(hours=20),
                        ["La búsqueda de la ganadora se concentra en las primeras horas."], etiquetas=self.tags(e, "#NuevaReina"), maquillaje="El que ya tenías puesto para la final.", ed=e, plazo="primeras horas")
 
     # ---------------------------------------------------------------- tendencias
@@ -194,7 +204,7 @@ class Equipo:
             n += 1
             c = cs[0]
             self.sumar("tendencias", f"explota|{p['id']}", 66 + min(14, x), f"{self.nombre(c)} está explotando: {_coma(x)} veces lo habitual", [f"Mira lo que acaba de subir {c['es']}.", f"Por esto todo el mundo está mirando a {c['es']}."],
-                       f"[0–2 s · la publicación en pantalla]\n{{gancho}}\n\n[2–20 s · a cámara]\nQuién es: {self.quien(c)}, en {self.rb.eds[c['edicion']]['nombre']}.\nQué publicó y por qué engancha: [míralo y dilo en una frase].\n\n[20–30 s]\n¿La subes o la bajas en tu ranking?", "Reacción sobre la publicación · 25–35 s", desde + timedelta(hours=36),
+                       lambda: self.guion.explota(p, c, x), "Reacción sobre la publicación", desde + timedelta(hours=36),
                        [f"{_mil(p['likes'])} me gusta: {_coma(x)} veces el promedio de @{p['de']}."], etiquetas=self.tags(c["edicion"]), maquillaje="Rápido, 5 min: tu detalle fijo y labios.", posts=[p], ed=c["edicion"], plazo="36 horas")
 
     def ruido(self):
@@ -224,9 +234,8 @@ class Equipo:
     def noticias(self, temas):
         for t in [t for t in temas if not t["delicado"]][:5]:
             xs, n = t["xs"], t["tema"]
-            titulares = "\n".join(f"· {x['titulo']} ({x['medio']})" for x in xs[:3])
-            self.sumar("chile" if t["chile"] else "tendencias", f"tema|{n}|{xs[0]['fecha'][:10]}", 58 + min(16, 2 * t["medios"]) + (8 if t["chile"] else 0), f"Qué pasa con {n}", [f"{n} está en todos lados. Te lo resumo en treinta segundos.", f"Lo que dicen de {n}, y lo que de verdad pasó."],
-                       f"[0–3 s · a cámara]\n{{gancho}}\n\n[3–25 s · captura de los titulares]\nCuenta el hecho en dos frases, con la fuente a la vista:\n{titulares}\n\n[25–35 s · a cámara]\nMi opinión: [una frase, sobre el hecho y no sobre la persona].\n\n[Cierre]\n¿Tú qué crees?", "A cámara con capturas · 35–45 s", _f(xs[0]["fecha"]) + timedelta(hours=30),
+            self.sumar("chile" if t["chile"] else "tendencias", f"tema|{n}|{xs[0]['fecha'][:10]}", 58 + min(16, 2 * t["medios"]) + (8 if t["chile"] else 0), f"Qué pasa con {n}", [f"{n} está en todos lados. Te lo resumo.", f"Lo que dicen de {n}, y lo que de verdad pasó."],
+                       lambda: self.guion.tema(t, next((c for c in self.rb.por_id.values() if c["edicion"] == t["ed"] and c["nombre"] == n), None)), "A cámara con capturas", _f(xs[0]["fecha"]) + timedelta(hours=30),
                        [f"{t['medios']} medios lo publicaron en cuatro días.", "Lee la nota completa antes de grabar."], etiquetas=f"#{re.sub(r'[^A-Za-z]', '', norm(n).title())} #MissUniverse" + (" #Chile" if t["chile"] else ""), maquillaje="Rápido, 5 min: tu detalle fijo y labios.", fuentes=[(f"{x['medio']}: {x['titulo'][:70]}", x["url"]) for x in xs[:3]], ed=t["ed"], plazo="24 a 30 horas")
 
     # ---------------------------------------------------------------- chile
@@ -239,8 +248,8 @@ class Equipo:
             suyos = sorted((p for p in self.rb.posts.values() if c["id"] in p.get("quien", []) and _f(p["fecha"]) > self.ahora - timedelta(hours=48) and p["tipo"] != "historia"), key=self.valor, reverse=True)
             dia = (hoy.date() - datetime.fromisoformat(lk["inicio"]).date()).days + 1
             self.sumar("chile", f"chilena|{e}|{hoy.date()}", 84 if suyos else 70, f"Día {dia}: cómo va {self.nombre(c)} en {self.corto(e)}", [f"Hay una chilena compitiendo ahora mismo en {self.corto(e)}.", f"Reporte de Chile en {self.corto(e)}, día {dia}."],
-                       f"[0–3 s · a cámara]\n{{gancho}}\n\n[3–25 s · sus publicaciones de hoy]\n{self.quien(c)}: qué hizo hoy, qué se puso y cómo la recibieron.\n\n[25–40 s · a cámara]\nFuerte: [una cosa]. Por mejorar: [una cosa].\nLa final es el {_dia(datetime.fromisoformat(self.rb.eds[e]['final']))}.\n\n[Cierre]\n¿Le tienes fe? Mañana, otro reporte.",
-                       "Serie diaria, a cámara · 30–40 s", mismo_dia(hoy.replace(hour=9).astimezone(timezone.utc)), [f"Faltan {(datetime.fromisoformat(lk['fin']).date() - hoy.date()).days} días para la final.", f"{len(suyos)} publicaciones suyas o sobre ella en 48 horas." if suyos else "Todavía no hay material nuevo: revisa sus historias.", "Una serie diaria hace que vuelvan."],
+                       lambda: self.guion.chilena(e, c, suyos, dia, (datetime.fromisoformat(lk["fin"]).date() - hoy.date()).days),
+                       "Serie diaria, a cámara", mismo_dia(hoy.replace(hour=9).astimezone(timezone.utc)), [f"Faltan {(datetime.fromisoformat(lk['fin']).date() - hoy.date()).days} días para la final.", f"{len(suyos)} publicaciones suyas o sobre ella en 48 horas." if suyos else "Todavía no hay material nuevo: revisa sus historias.", "Una serie diaria hace que vuelvan."],
                        etiquetas=self.tags(e, "#Chile", "#MissChile"), maquillaje="Rápido, 10 min: detalle rojo, azul o blanco.", posts=suyos[:6], ed=e, plazo="mismo día")
 
     # ---------------------------------------------------------------- referentes
@@ -257,7 +266,7 @@ class Equipo:
         for x_, r, x in sorted(cand, key=lambda y: y[0], reverse=True)[:3]:
             limpio = _corto(re.sub(r"\s*#\S+", "", x["t"]), 70) or "video sin texto"
             self.sumar("referentes", f"ref|{x['id']}", 54 + min(14, 3 * x_), f"Le está funcionando a {r['nombre']}: «{limpio}»", ["[Tu ángulo en una frase: lo que esa cuenta no dijo.]"],
-                       f"No lo copies: toma el tema y cambia el ángulo.\n\n[0–3 s · a cámara]\n{{gancho}}\n\n[3–35 s]\nEl mismo tema, con lo tuyo: diseño, maquillaje o la mirada desde Chile.\n\n[Cierre]\nUna pregunta que se responda con un nombre.\n\nQué le funciona a esta cuenta: {r['copiar']}", f"Tu versión · {'30–40' if (x.get('dur') or 40) < 45 else '45–60'} s", _f(x["fecha"]) + timedelta(days=3),
+                       lambda: self.guion.ref(r, x, limpio, x_), "Tu versión", _f(x["fecha"]) + timedelta(days=3),
                        [f"{_mil(x['vistas'] or x['likes'])} {'vistas' if x['vistas'] else 'me gusta'}: {_coma(x_)} veces lo habitual de esa cuenta."], etiquetas="#MissUniverse #CertamenesDeBelleza", maquillaje="Medio, 25 min: que se note de qué cuenta es.", fuentes=[(f"Ver el video de {r['nombre']}", x["url"])], plazo="3 días")
 
     # ---------------------------------------------------------------- banco
@@ -265,13 +274,13 @@ class Equipo:
         anio = str(self.ahora.astimezone(TZ).year if self.ahora.astimezone(TZ).month > 1 else self.ahora.astimezone(TZ).year - 1)
         def lineas(filtro, texto):
             xs = [(self.rb.eds[c["edicion"]]["final"], c) for cs in self.rb.cands.values() for c in cs if c["edicion"] in self.rb.eds and (self.rb.eds[c["edicion"]]["final"] or "")[:4] == anio and filtro(c)]
-            return [f"· {self.rb.eds[c['edicion']]['nombre']}: {texto(c)}" for _, c in sorted(xs, key=lambda x: x[0])]
+            return [f"{self.rb.eds[c['edicion']]['nombre']}: {texto(c)}." for _, c in sorted(xs, key=lambda x: x[0])]
         for x in almacen.config("banco.json")["ideas"]:
-            lista = {"ganadoras": lambda: lineas(lambda c: c.get("puesto") == 1, quien), "chilenas": lambda: lineas(lambda c: c["slug"] == "chile", lambda c: f"{c['nombre']}, {c.get('lugar') or 'sin puesto registrado'}")}.get(x.get("usa"), list)()
+            lista = {"ganadoras": lambda: lineas(lambda c: c.get("puesto") == 1, self.guion.de), "chilenas": lambda: lineas(lambda c: c["slug"] == "chile", lambda c: f"{self.nombre(c)}, {self.guion.lugar(c)}")}.get(x.get("usa"), list)()
             if x.get("usa") and len(lista) < 3:
                 continue
             g = [y.replace("{n}", str(len(lista))) for y in x["ganchos"]]
-            self.sumar(x["puesto"], "banco|" + x["id"], x.get("base", 46), x["titulo"], g, x["guion"].replace("{lista}", "\n".join(lista)), x["formato"], _f(x["hasta"]), x["por"], desde=_f(x["desde"] + "T03:00:00+00:00"), etiquetas=x["etiquetas"],
+            self.sumar(x["puesto"], "banco|" + x["id"], x.get("base", 46), x["titulo"], g, lambda: self.guion.banco(x, lista), x["formato"], _f(x["hasta"]), x["por"], desde=_f(x["desde"] + "T03:00:00+00:00"), etiquetas=x["etiquetas"],
                        maquillaje="Look completo: grábalo sin apuro.", fuentes=x.get("fuentes", ()), plazo="hasta su fecha")
 
     # ---------------------------------------------------------------- salida
@@ -319,7 +328,7 @@ def vencidas(rb, antes, ahora, guardadas, dias=7):
                 tarde, giro = None, "El concurso ya terminó."
             x = {k: v for k, v in s.items() if k not in ("puntos", "plazo")}
             if gancho and tarde:
-                x.update(guion=s["guion"].replace(s["ganchos"][0], gancho), ganchos=[gancho, *s["ganchos"][1:]])
+                x.update(ganchos=[gancho, *s["ganchos"][1:]], **({"guion": s["guion"].replace(s["ganchos"][0], gancho)} if "guion" in s else {}))   # lo publicado antes traía el guion en un solo texto
             todas[s["id"]] = {**x, "giro": giro, **({"tarde": tarde.isoformat()} if tarde else {})}
     # la misma idea con otra fecha u otra cifra se muestra una vez: la vigente o, si no hay, la más nueva
     igual = lambda s: re.sub(r"\d[\d,]*", "", s["titulo"])

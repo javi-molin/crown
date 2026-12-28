@@ -107,7 +107,7 @@ export async function vista(x) {
     <label class="btn mkFoto">Poner una foto<input type="file" accept="image/*" id="mkFoto"></label>
     <div id="mkAjuste" ${imagen ? "" : "hidden"}><label>Acercar<input type="range" min="100" max="260" data-mkp="zoom" value="${P.zoom}"></label><label>Mover hacia los lados<input type="range" min="0" max="100" data-mkp="x" value="${P.x}"></label><label>Mover hacia arriba o abajo<input type="range" min="0" max="100" data-mkp="y" value="${P.y}"></label><button class="btn" data-mk="sinfoto">Quitar foto</button></div>
     <label class="mkCheck"><input type="checkbox" data-mkp="hueca" ${P.hueca ? "checked" : ""}> Dejar transparente la parte de arriba, para ponerla sobre un video</label>
-    <div class="btns"><button class="btn fuerte" data-mk="bajar">Descargar portada</button></div><p class="nota">1080 × 1920. El título queda dentro de lo que muestra la grilla de Instagram. Tu foto no sale de este dispositivo.</p></div></div>`)}
+    <div class="btns">${P.para ? '<button class="btn fuerte" data-mk="aPropuesta">Guardar en la propuesta</button>' : ""}<button class="btn ${P.para ? "" : "fuerte"}" data-mk="bajar">Descargar portada</button></div><p class="nota">1080 × 1920. El título queda dentro de lo que muestra la grilla de Instagram. Tu foto no sale de este dispositivo.</p></div></div>`)}
   ${sec("uso", "En el perfil", `<p>El concurso pone la corona y el color. La serie pone el nombre. Con foto, la corona baja a la esquina.</p><div class="mkGrilla">${MUESTRA.map(([, c, t], i) => `<canvas data-muestra="${i}" role="img" aria-label="Portada de ejemplo: ${t}, ${distintivo(c).nombre}"></canvas>`).join("")}</div><p class="nota">Títulos de ejemplo.</p>`)}
   ${sec("simbolo", "Símbolo", `<p>Cuatro comillas, dos que abren y dos que cierran, paradas sobre una banda. Se leen como cita y como corona.</p><div class="mkSim">${SIMBOLOS.map(([n, c, f], i) => `<div><div style="background:${f};color:${c}">${vivo("marca")}</div><b>${n[0].toUpperCase() + n.slice(1)}</b><button class="btn" data-mk="png" data-i="${i}">PNG</button><button class="btn" data-mk="svg" data-i="${i}">SVG</button></div>`).join("")}</div>
     <div class="mkTam" aria-label="El símbolo en cuatro tamaños">${[96, 48, 32, 24].map(t => `<span><i style="width:${t}px">${vivo("marca")}</i><small>${t} px</small></span>`).join("")}</div>
@@ -129,7 +129,7 @@ let llega = false;   // viene de «Hacer portada» en una sugerencia
 export function preparar(guardar, guardado, s) {   // deja lista la portada de una sugerencia
   const k = s.grupo ? (s.grupo === "chile" ? "sf-chile" : s.grupo) : s.puesto, [id, banda] = PARA[k] || PARA.opinion;
   const c = k.endsWith("chile") ? "chile" : DISTINTIVOS.find(d => d.clave?.test(s.titulo))?.id || "marca";
-  llega = true; guardar("marca", { ...guardado("marca", {}), serie: id, concurso: c, banda: banda || "", titulo: s.titulo, pie: "" });
+  llega = true; guardar("marca", { ...guardado("marca", {}), serie: id, concurso: c, banda: banda || "", titulo: s.titulo, pie: "", para: s.id });
 }
 async function refrescar() {
   const yo = ++cola, c = document.createElement("canvas");
@@ -183,6 +183,7 @@ export function montar() {
     if (k === "copiar") return X.copiar(textos()[i][1], "Texto copiado");
     if (k === "color") return X.copiar(b.dataset.v, `${b.dataset.v} copiado`);
     if (k === "sinfoto") { imagen = null; q("#mkAjuste").hidden = true; return refrescar(); }
+    if (k === "aPropuesta") { const c = document.createElement("canvas"); await pintar(c, P, imagen); return X.dejar(P.para, await archivo(c, `portada-${slug(P.titulo)}.png`)).then(() => { delete P.para; X.guardar("marca", P); X.avisar("Portada guardada en la propuesta"); }, () => X.avisar("No se pudo guardar. Descárgala y agrégala desde la propuesta")); }
     if (k === "bajar") { const c = document.createElement("canvas"); await pintar(c, P, imagen); return X.entregar([await archivo(c, `portada-${slug(P.titulo)}.png`)], "Portada descargada"); }
     if (k === "png") return X.entregar([await plana(1200, 1200, "", svg(1200, 1200, corona("marca", SIMBOLOS[i][1])), 1200, `simbolo-${SIMBOLOS[i][0]}.png`)], "Símbolo descargado");
     if (k === "svg") return X.entregar([new File([svg(1200, 1200, corona("marca", SIMBOLOS[i][1]))], `simbolo-${SIMBOLOS[i][0]}.svg`, { type: "image/svg+xml" })], "Símbolo descargado");

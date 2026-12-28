@@ -485,44 +485,61 @@ function limite(iso) {
   const n = entre(diaDe(new Date()), diaDe(iso)), hora = fecha(iso, { hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
   return `Súbelo ${n === 0 ? "hoy" : n === 1 ? "a más tardar mañana" : "a más tardar el " + fecha(iso, { weekday: "long", day: "numeric", month: "long" })}, antes de las ${hora}`;
 }
-function idea(s, grande) {
-  const [t, c] = PUESTOS[s.puesto], fin = s.tarde || s.hasta, ps = s.posts.map(i => D.post[i]).filter(Boolean);
-  return `<article class="idea ${apuro(fin)}" style="--c:${c}"><div class="ideaT"><span class="tag">${t}</span><b class="plazo" data-hasta="${fin}">${falta(fin)}</b></div>
-    <h3>${esc(s.titulo)}</h3><p class="limite">${limite(fin)}. ${esc(s.formato)}.</p>${s.tarde ? `<p class="giro"><b>Venció ${hace(s.hasta)}.</b> ${esc(s.giro)}</p>` : ""}
-    ${s.por.length ? `<p class="por">${esc(s.por[0])}</p>` : ""}
-    ${ps.length ? `<div class="tira">${ps.map(mini).join("")}</div>` : ""}
-    <details ${grande ? "open" : ""}><summary>Guion y por qué ahora</summary>${s.por.length > 1 ? `<ul class="por">${s.por.slice(1).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<p class="nota">Primeras palabras, elige una:</p><div class="ganchos">${s.ganchos.map((g, i) => `<button class="gancho" data-gancho="${s.id}" data-n="${i}" aria-pressed="${(D.gancho?.[s.id] || 0) === i}">${esc(g)}</button>`).join("")}</div>
-      <p class="guion">${esc(guionDe(s))}</p>${s.maquillaje ? `<p class="nota"><b>Maquillaje.</b> ${esc(s.maquillaje)}</p>` : ""}${s.fuentes.length ? `<p class="nota"><b>Verifica en:</b> ${s.fuentes.map(([a, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a)}</a>`).join(" · ")}</p>` : ""}</details>
-    <div class="btns"><button class="btn fuerte" data-tele-idea="${s.id}">Grabar con el guion</button><button class="btn" data-hecha="${s.id}" data-v="subi">Ya lo subí</button></div>
-    <div class="menores"><button data-texto-idea="${s.id}">Copiar texto</button><button data-portada="${s.id}">Hacer portada</button><button data-hecha="${s.id}" data-v="no">No me sirve</button></div></article>`;
+/* propuestas: cada tarjeta abre su página (idea.js), con el guion, el video y la portada */
+let ajustes = guardado("ideas", {});   // {id: {g: comienzo elegido, no: partes que quitaste, partes: guion que editaste}}
+async function propuestas() { D.mIdea ??= await import("./idea.js"); D.arch ??= await D.mIdea.archivos(); return D.mIdea; }
+const estado = (s, solo) => hechas[s.id] === "subi" || tanda[s.id] === "subido" ? "subido" : tanda[s.id] === "grabado" || !solo && D.arch?.[s.id]?.video ? "grabado" : "";
+function paso(s, v) {
+  if (v) tanda[s.id] = v; else delete tanda[s.id];
+  if (s.hasta) { if (v === "subido") hechas[s.id] = "subi"; else delete hechas[s.id]; guardar("hechas", hechas); }
+  guardar("tanda", tanda);
 }
-const guionDe = s => s.guion.replace(s.ganchos[0], s.ganchos[D.gancho?.[s.id] || 0]);
+function insignias(s) {
+  const f = D.arch?.[s.id] || {}, e = estado(s);
+  return e || f.portada ? `<p class="insig">${e === "subido" ? "<b>Subido</b>" : f.video && f.portada ? "<b>Listo para subir</b>" : e ? `<b>Grabado</b>${f.portada ? "" : "<span>Falta la portada</span>"}` : "<b>Portada lista</b>"}</p>` : "";
+}
+const titular = s => `<a class="cubre" href="#/idea/${s.id}">${esc(s.titulo)}</a>`, primera = s => `<p class="abre">«${esc(D.mIdea.gancho(s, ajustes[s.id]))}»</p>`;
+function idea(s) {
+  const [t, c] = PUESTOS[s.puesto], fin = s.tarde || s.hasta, p = s.posts.map(i => D.post[i]).find(x => x && cubierta(x));
+  return `<article class="idea ${apuro(fin)}" style="--c:${c}"><div class="ideaT"><span class="tag">${t}</span><b class="plazo" data-hasta="${fin}">${falta(fin)}</b></div>
+    <div class="ideaC"><div><h3>${titular(s)}</h3><p class="limite">${limite(fin)}</p><p class="nota">${esc(s.formato)}</p></div>${p ? img(cubierta(p)) : ""}</div>
+    ${s.tarde ? `<p class="giro"><b>Venció ${hace(s.hasta)}.</b> ${esc(s.giro)}</p>` : primera(s)}${insignias(s)}
+    <div class="menores"><span class="ver" aria-hidden="true">Ver guion</span><button data-hecha="${s.id}" data-v="subi">Ya lo subí</button><button data-hecha="${s.id}" data-v="no">No me sirve</button></div></article>`;
+}
+const guionDe = s => D.mIdea.guionDe(s, ajustes[s.id]);
+const todas = () => [...D.sug?.sugerencias || [], ...D.venc?.ideas || [], ...D.atemp?.videos || []];
+V.idea = async id => {
+  const [m] = await Promise.all([propuestas(), sugerencias(), atemporales(), vencidas()]), s = todas().find(x => x.id === id) || (await m.recordadas()).find(x => x.id === id);
+  if (!s) return '<h1>Esta propuesta ya no está</h1><p class="vacio">El robot la retiró porque venció. <a href="#/sugerencias">Ver las de hoy</a></p>';
+  const [t, c] = s.g ? [s.g.nombre, s.g.color] : PUESTOS[s.puesto];
+  return m.vista({ esc, falta, limite, mini, copiar, avisar, entregar, estado, paso, etiqueta: t, color: c, desde: D.desde, arch: () => D.arch, posts: (s.posts || []).map(i => D.post[i]).filter(Boolean),
+    ajuste: i => ({ ...ajustes[i] }), ajustar: (i, a) => { ajustes[i] = a; guardar("ideas", ajustes); },
+    tele: (s, g) => { guardar("guion", g); guardar("guionDe", { id: s.id, titulo: s.titulo }); location.hash = "#/grabar"; },
+    portada: async s => { (await import("./marca.js")).preparar(guardar, guardado, s); location.hash = "#/marca"; } }, s);
+};
 
 /* videos que no dependen de la fecha: se graban en tanda y se guardan */
 let tanda = guardado("tanda", {});     // {id: "grabado" | "subido"}
 async function atemporales() {
   if (!D.atemp) {
     const d = await (await fetch("assets/atemporales.json")).json(), g = Object.fromEntries(d.grupos.map(x => [x.id, x]));
-    d.videos = d.videos.map(x => ({ ...x, id: "sf-" + x.id, guion: x.guion.replace("{gancho}", x.ganchos[0]), g: g[x.grupo], etiquetas: g[x.grupo].etiquetas }));
+    d.videos = d.videos.map(x => ({ ...x, id: "sf-" + x.id, g: g[x.grupo], etiquetas: g[x.grupo].etiquetas }));
     D.atemp = d;
   }
   return D.atemp;
 }
-const pestañas = (cual, n) => `<nav class="fila pest" aria-label="Tipo de sugerencia">${[["", "Grabar hoy"], ["tiempo", "Con más tiempo"], ["expirados", "Expirados"], ["sin-fecha", "Sin fecha"]].map(([r, t], i) => `<a class="chip" href="#/sugerencias${r && "/" + r}" ${(cual || "") === r ? 'aria-current="page"' : ""}>${t} (${n[i]})</a>`).join("")}</nav>`;
+const pestañas = (cual, n) => `<nav class="fila pest" aria-label="Tipo de sugerencia">${[["", "Grabar hoy"], ["tiempo", "Con más tiempo"], ["expirados", "Expirados"], ["sin-fecha", "Sin fecha"], ["proceso", "En proceso"]].map(([r, t], i) => `<a class="chip" href="#/sugerencias${r && "/" + r}" ${(cual || "") === r ? 'aria-current="page"' : ""}>${t} (${n[i]})</a>`).join("")}</nav>`;
 function video(s) {
   return `<article class="idea" style="--c:${s.g.color}"><div class="ideaT"><span class="tag">${esc(s.g.nombre)}</span>${s.orden ? `<b class="plazo">${s.orden} de 9</b>` : ""}</div>
-    <h3>${esc(s.titulo)}</h3><p class="limite">${esc(s.dur)} · ${esc(s.modo)}</p><p class="abre">«${esc(s.ganchos[0])}»</p>
-    <details><summary>Guion</summary><p class="nota">Primeras palabras, elige una:</p><div class="ganchos">${s.ganchos.map((g, i) => `<button class="gancho" data-gancho="${s.id}" data-n="${i}" aria-pressed="${(D.gancho?.[s.id] || 0) === i}">${esc(g)}</button>`).join("")}</div>
-      <p class="guion">${esc(guionDe(s))}</p>${s.muestra ? `<p class="nota"><b>Qué mostrar.</b> ${esc(s.muestra)}</p>` : ""}${s.fuentes.length ? `<p class="nota"><b>Datos tomados de:</b> ${s.fuentes.map(([a, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a)}</a>`).join(" · ")}</p>` : ""}</details>
-    <div class="btns"><button class="btn fuerte" data-tele-idea="${s.id}">Grabar con el guion</button><button class="btn" data-tanda="${s.id}" data-v="grabado">Ya lo grabé</button></div>
-    <div class="menores"><button data-texto-idea="${s.id}">Copiar texto</button><button data-portada="${s.id}">Hacer portada</button></div></article>`;
+    <h3>${titular(s)}</h3><p class="nota">${esc(s.dur)} · ${esc(s.modo)}</p>${primera(s)}${insignias(s)}
+    <div class="menores"><span class="ver" aria-hidden="true">Ver guion</span><button data-tanda="${s.id}" data-v="grabado">Ya lo grabé</button></div></article>`;
 }
 async function sinFecha() {
   const d = await atemporales(), de = e => d.videos.filter(s => tanda[s.id] === e), libres = d.videos.filter(s => !tanda[s.id]), grabados = de("grabado"), subidos = de("subido");
   const base = d.videos.filter(s => s.orden).sort((a, b) => a.orden - b.orden), faltan = base.filter(s => !tanda[s.id]), hay = base.length - faltan.length;
   const grupos = d.grupos.map(g => [g, libres.filter(s => s.grupo === g.id && !s.orden)]).filter(x => x[1].length);
-  return `<header class="cabS"><div><h1>Videos sin fecha</h1><p>Sirven cualquier día. Grábalos en tanda para llenar el perfil antes de comentar looks. Lo que va entre [corchetes] lo pones tú.</p></div></header>
-    ${grabados.length ? `<h2 class="bloque" style="margin-top:0">Grabados, listos para subir (${grabados.length})</h2><div class="lineas">${grabados.map(s => `<div class="linea"><div><b>${esc(s.titulo)}</b><small>${esc(s.g.nombre)}</small></div><div class="btns" style="flex:0 1 auto"><button class="btn" data-texto-idea="${s.id}">Copiar texto</button><button class="btn" data-portada="${s.id}">Hacer portada</button><button class="btn fuerte" data-tanda="${s.id}" data-v="subido">Ya lo subí</button><button class="btn" data-tanda="${s.id}" data-v="">Volver a grabar</button></div></div>`).join("")}</div>` : ""}
+  return `<header class="cabS"><div><h1>Videos sin fecha</h1><p>Sirven cualquier día. Grábalos en tanda para llenar el perfil antes de comentar looks. Toca uno para ver su guion completo.</p></div></header>
+    ${grabados.length ? `<h2 class="bloque" style="margin-top:0">Grabados, listos para subir (${grabados.length})</h2><div class="lineas">${grabados.map(s => `<div class="linea"><div><a href="#/idea/${s.id}"><b>${esc(s.titulo)}</b></a><small>${esc(s.g.nombre)}</small></div><div class="btns" style="flex:0 1 auto"><button class="btn fuerte" data-tanda="${s.id}" data-v="subido">Ya lo subí</button><button class="btn" data-tanda="${s.id}" data-v="">Volver a grabar</button></div></div>`).join("")}</div>` : ""}
     ${faltan.length ? `<h2 class="bloque">Empieza por estos nueve</h2><p class="nota">Llenan la primera pantalla de tu perfil y mezclan todos los temas. ${hay ? `Llevas ${hay} de 9.` : "Súbelos en este orden y deja fijado el primero."}</p><p><button class="btn" data-tele-tanda>Llevar ${faltan.length > 1 ? `los ${faltan.length} guiones` : "el que falta"} al teleprompter</button></p><div class="ideas">${faltan.map(video).join("")}</div>` : ""}
     ${grupos.length > 1 ? `<h2 class="bloque">Todos los demás, por tema</h2><nav class="fila envuelve" aria-label="Ir a un tema">${grupos.map(([g, xs]) => `<button class="chip" data-ir="sf-g-${g.id}"><i style="--c:${g.color}"></i>${esc(g.nombre)} (${xs.length})</button>`).join("")}</nav>` : ""}
     ${grupos.map(([g, xs]) => `<h2 class="bloque ancla" id="sf-g-${g.id}">${esc(g.nombre)} (${xs.length})</h2><div class="ideas">${xs.map(video).join("")}</div>`).join("")}
@@ -544,8 +561,10 @@ async function vencidas() {
   return { aun: xs.filter(a).sort((x, y) => x.tarde.localeCompare(y.tarde)), no: xs.filter(s => !a(s)) };
 }
 V.sugerencias = async cual => {
-  const [d, at, ve] = await Promise.all([sugerencias(), atemporales(), vencidas()]), { top, pronto, luego } = repartir(d), libres = at.videos.filter(s => !tanda[s.id]).length;
-  const pest = pestañas(cual, [top.length + pronto.length, luego.length, ve.aun.length, libres]);
+  const [d, at, ve, m] = await Promise.all([sugerencias(), atemporales(), vencidas(), propuestas()]), { top, pronto, luego } = repartir(d), libres = at.videos.filter(s => !tanda[s.id]).length;
+  const aca = new Set([...Object.keys(D.arch), ...Object.keys(tanda).filter(i => tanda[i] === "grabado")]), guard = await m.recordadas(), curso = [...aca].map(i => todas().find(s => s.id === i) || guard.find(s => s.id === i)).filter(Boolean);
+  const pest = pestañas(cual, [top.length + pronto.length, luego.length, ve.aun.length, libres, curso.filter(s => estado(s) !== "subido").length]);
+  if (cual === "proceso") return `${pest}<header class="cabS"><div><h1>En proceso</h1><p>Lo que ya grabaste o empezaste, con lo que le falta para subirlo.</p></div></header>${m.proceso({ esc, falta, estado, arch: () => D.arch }, curso)}`;
   if (cual === "sin-fecha") return pest + await sinFecha();
   if (!d) return pest + '<h1>Sugerencias</h1><p class="vacio">El robot todavía no publica sugerencias. Aparecen después de su próxima vuelta.</p>';
   const grupo = (t, xs) => xs.length ? `<h2 class="bloque">${t} (${xs.length})</h2><div class="ideas">${xs.map(s => idea(s)).join("")}</div>` : "", n = Object.values(hechas).length;
@@ -594,7 +613,7 @@ V.chile = async () => {
   const ab = d.concursos.filter(k => k.abierto), s = (await sugerencias())?.sugerencias.filter(x => x.puesto === "chile" && new Date(x.hasta) > Date.now() && !hechas[x.id]) || [];
   return `<h1>Chile</h1><p class="nota">Quién compite, quién suena y qué viene en cada corona nacional. Fichas revisadas el ${fecha(d.revisado, { day: "numeric", month: "long" })}; titulares y publicaciones se actualizan solos.</p>
     <h2 class="sr">Se mueve ahora</h2><div class="lineas">${ab.map(k => `<a class="linea" href="#/chile" data-ir="cl-${k.id}"><div><b>${esc(k.nombre)}</b><small>${esc(k.estado)}</small></div></a>`).join("")}</div>
-    ${s.length ? `<h2 class="bloque">Para grabar</h2><div class="lineas">${s.slice(0, 4).map(x => `<a class="linea" href="#/sugerencias"><div><b>${esc(x.titulo)}</b><small>${falta(x.hasta)} · ${esc(x.formato)}</small></div></a>`).join("")}</div>` : ""}
+    ${s.length ? `<h2 class="bloque">Para grabar</h2><div class="lineas">${s.slice(0, 4).map(x => `<a class="linea" href="#/idea/${x.id}"><div><b>${esc(x.titulo)}</b><small>${falta(x.hasta)} · ${esc(x.formato)}</small></div></a>`).join("")}</div>` : ""}
     <h2 class="bloque">Coronas nacionales</h2><nav class="fila envuelve" aria-label="Ir a una corona">${d.concursos.map(k => `<button class="chip" data-ir="cl-${k.id}">${esc(k.nombre)}</button>`).join("")}</nav><div class="cls">${d.concursos.map(concursoCl).join("")}</div>
     ${d.nuevos.length ? `<h2 class="bloque">Nombres nuevos que detectó el robot</h2><p class="nota">Dos o más medios los asocian a una candidatura. Sin revisar: lee la nota antes de usarlos.</p><div class="lineas">${d.nuevos.map(x => `<a class="linea" href="${esc(x.url)}" target="_blank" rel="noopener"><div><b>${esc(x.nombre)}</b><small>${esc(x.titulo)} · ${plural(x.medios, "medio", "medios")}, ${hace(x.fecha)}</small></div></a>`).join("")}</div>` : ""}
     <h2 class="bloque">Chile en el mundo</h2><p class="nota">La representante más reciente en cada concurso internacional.</p><div class="lineas">${d.bandas.map(b => { const c = b.id && D.cand[b.id]; return `<${c ? `a href="#/c/${b.id}"` : "div"} class="linea">${c?.foto ? img(foto(c.foto)) : ""}<div><b>${esc(b.nombre)}</b><small>${esc([b.ed, b.ciudad].filter(Boolean).join(" · "))}</small></div><span>${esc(b.lugar || (b.final && b.final >= diaDe(new Date()) ? "En competencia" : "Sin puesto registrado"))}</span></${c ? "a" : "div"}>`; }).join("")}</div>
@@ -606,12 +625,12 @@ V.chile = async () => {
 V.marca = async () => {
   D.marca = await import("./marca.js");
   const proxima = () => { const e = vigentes().filter(e => dias(e) >= 0 && e.final).sort((a, b) => a.final.localeCompare(b.final))[0]; return e && `${D.conc[e.concurso].nombre}, final ${fecha(e.final, { day: "numeric", month: "long" })}`; };
-  return D.marca.vista({ esc, copiar, avisar, guardar, guardado, entregar, proxima });
+  return D.marca.vista({ dejar: async (id, f) => { const m = await propuestas(), s = todas().find(x => x.id === id) || (await m.recordadas()).find(x => x.id === id); (D.arch[id] ??= {}).portada = await m.dejar(s, "portada", f); location.hash = `#/idea/${id}`; }, esc, copiar, avisar, guardar, guardado, entregar, proxima });
 };
 
 /* hoy: la portada, en hoy.js */
 V.hoy = async () => {
-  const [mod, mp, d, at, cal, mio, avs, cola] = await Promise.all([import("./hoy.js"), import("./miperfil.js"), sugerencias(), atemporales(), D.cal ??= traer("calendario.json"), traer("mio.json"), traer("avisos.json"), D.colaT ??= traer("tomas.json")]);
+  const [mod, mp, d, at, cal, mio, avs, cola] = await Promise.all([import("./hoy.js"), import("./miperfil.js"), sugerencias(), atemporales(), D.cal ??= traer("calendario.json"), traer("mio.json"), traer("avisos.json"), D.colaT ??= traer("tomas.json"), propuestas()]);
   const e = vigentes().find(enCurso), L = e && await looksDe(e.id), v = guardado("avisosVistos", ""), porDia = L && agrupar(L.items.filter(sola), p => p.dia), dl = porDia && [...porDia.keys()].filter(x => x <= hoyEn(e.conc)).sort().at(-1);
   return mod.vista({ esc, fecha, hace, mayus, mini, idea, falta, conVideo, dia: diaDe, hoy: () => diaDe(new Date()), ed: D.ed, conc: D.conc, rec: D.rec, ideas: repartir(d), cal, mio, cola, enCurso: e,
     looks: dl && { d: dl, n: new Set(porDia.get(dl).map(p => p.quien[0])).size }, avisos: (avs?.lista || []).filter(x => x.cuando > v && x.tipo !== "agenda" && Date.now() - new Date(x.cuando) < 3 * 864e5),
@@ -657,10 +676,11 @@ const tele = { y: 0, corre: false, t: 0 };
 V.grabar = async () => {
   D.estudio ??= await (await fetch("assets/estudio.json")).json();
   tele.y = 0; tele.corre = false;
+  const de = guardado("guionDe", null);
   return `<h1>Grabar</h1><div class="tele"><div id="teleTxt"></div></div><div class="filtros"><button class="btn fuerte" data-tele="ir">Iniciar</button><button class="btn" data-tele="cero">Volver al inicio</button>
     <label>Velocidad <input type="range" id="teleVel" min="10" max="140" value="${guardado("vel", 45)}"></label><label>Letra <input type="range" id="teleTam" min="20" max="72" value="${guardado("tam", 34)}"></label></div>
     <label for="guion">Guion</label><textarea id="guion">${esc(guardado("guion", "Pega aquí tu guion o trae uno desde Sugerencias."))}</textarea>
-    <p><a class="btn" href="#/sugerencias">Elegir una sugerencia</a></p>
+    <p class="btns">${de ? `<a class="btn" href="#/idea/${de.id}">Volver a la propuesta y agregar el video</a>` : ""}<a class="btn" href="#/sugerencias">Elegir otra propuesta</a></p>
     <h2 class="bloque">Estudio del nicho (noviembre 2026)</h2>${D.estudio.sections.map(s => `<details><summary>${esc(s.title)}</summary>${s.text ? `<p>${md(s.text)}</p>` : ""}${(s.bullets || []).map(b => `<p>${md(b)}</p>`).join("")}${s.table ? `<div class="tabla"><table><tr>${s.table.cols.map(c => `<th>${md(c)}</th>`).join("")}</tr>${s.table.rows.map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join("")}</tr>`).join("")}</table></div>` : ""}</details>`).join("")}`;
 };
 function pintarTele() { const d = $("#teleTxt"); if (!d) return; d.textContent = $("#guion").value; d.style.fontSize = $("#teleTam").value + "px"; d.style.transform = `translateY(${-tele.y}px)`; }
@@ -712,19 +732,22 @@ const SECCIONES = {
   perfil: [["miperfil", "Mis cuentas"], ["marca", "Marca"], ["estado", "Estado"]],
 };
 function navegar(v) {
-  if (v === "c") v = "candidatas";
+  v = { c: "candidatas", idea: "sugerencias" }[v] || v;
   const s = Object.keys(SECCIONES).find(k => SECCIONES[k].some(x => x[0] === v)) || "hoy";
   $$(".tabs a").forEach(a => a.dataset.sec === s ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
   $("#sub").innerHTML = SECCIONES[s].map(([k, t]) => `<a href="#/${k}" ${k === v ? 'aria-current="page"' : ""}>${t}${k === "lista" ? ` <b id="nLista">${pendientes() || ""}</b>` : k === "avisos" && D.nAvisos ? ` <b class="cta">${D.nAvisos}</b>` : ""}</a>`).join("");
 }
 let fondo = "#/hoy", turno = 0;
+const alturas = {};   // dónde ibas en cada lista: al volver de una propuesta se retoma ahí
 async function ir() {
   const h = location.hash || "#/hoy", d = $("#ficha");
   if (h.startsWith("#/p/")) { if (!$("#vista").innerHTML) await pintar(fondo); return abrirPost(decodeURIComponent(h.slice(4))); }
   if (d.open) d.close();
   const misma = h === fondo && $("#vista").innerHTML;
   if (misma) return;                       // al cerrar una publicación se conserva la posición
-  fondo = h; pagina = 1; await pintar(h); scrollTo(0, 0);
+  const vuelve = /^#\/(idea|grabar)/.test(fondo) && !/^#\/(idea|grabar)/.test(h); alturas[fondo] = scrollY;
+  if (h.startsWith("#/idea/") && !/^#\/(idea|grabar|marca)/.test(fondo)) D.desde = fondo.slice(2);
+  fondo = h; pagina = 1; await pintar(h); scrollTo(0, vuelve && alturas[h] || 0);
 }
 async function pintar(h = fondo) {
   const [, v_, ...r] = h.split("/"), v = V[v_] ? v_ : "hoy", mio = ++turno, f = V[v];
@@ -733,6 +756,8 @@ async function pintar(h = fondo) {
   if (mio !== turno) return;               // llegó tarde: ya se pidió otra vista
   $("#vista").innerHTML = html;
   if (v === "grabar") pintarTele();
+  if (v === "idea") D.mIdea.montar();
+  if (h === "#/sugerencias/proceso") D.mIdea.montarProceso();
   if (v === "marca") D.marca.montar();
   if (v === "miperfil") D.miperfil?.montar();
   if (v === "hoy" || v === "miperfil") $("#lanza")?.addEventListener("change", e => { const l = guardado("lanza", {}); l[e.target.value] = e.target.checked; guardar("lanza", l); pintar(); });
@@ -782,13 +807,8 @@ document.addEventListener("click", e => {
     open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent(`cuenta ${c.id} instagram ${u}`)}&body=${encodeURIComponent("Toca «Create» y el robot la tomará en la próxima vuelta.")}`, "_blank", "noopener");
     return;
   }
-  const s = [...D.sug?.sugerencias || [], ...D.venc?.ideas || [], ...D.atemp?.videos || []].find(y => y.id === (x.teleIdea || x.textoIdea || x.gancho || x.portada));
-  if (x.portada) { import("./marca.js").then(m => { m.preparar(guardar, guardado, s); location.hash = "#/marca"; }); return; }
-  if (x.tanda) { if (x.v) tanda[x.tanda] = x.v; else delete tanda[x.tanda]; guardar("tanda", tanda); avisar(x.v === "grabado" ? "Grabado. Quedó arriba, listo para subir" : x.v === "subido" ? "Bien. Uno más en tu perfil" : "Vuelve a la lista"); return pintar(); }
-  if ("teleTanda" in x) { guardar("guion", D.atemp.videos.filter(y => y.orden && !tanda[y.id]).sort((a, c) => a.orden - c.orden).map(y => `${y.orden}. ${y.titulo.toUpperCase()}\n\n${guionDe(y)}`).join("\n\n\n———\n\n\n")); location.hash = "#/grabar"; return; }
-  if (x.gancho) { (D.gancho ??= {})[x.gancho] = +x.n; const a = b.closest(".idea"); $$(".gancho", a).forEach(g => g.setAttribute("aria-pressed", g === b)); $(".guion", a).textContent = guionDe(s); return; }
-  if (x.teleIdea) { guardar("guion", guionDe(s)); location.hash = "#/grabar"; return; }
-  if (x.textoIdea) return copiar(`${s.ganchos[D.gancho?.[s.id] || 0]}\n\n${s.etiquetas}`, "Texto copiado");
+  if (x.tanda) { if (x.v) tanda[x.tanda] = x.v; else delete tanda[x.tanda]; guardar("tanda", tanda); const s = todas().find(y => y.id === x.tanda); if (x.v === "grabado" && s) D.mIdea.recordar(s); avisar(x.v === "grabado" ? "Grabado. Quedó arriba, listo para subir" : x.v === "subido" ? "Bien. Uno más en tu perfil" : "Vuelve a la lista"); return pintar(); }
+  if ("teleTanda" in x) { guardar("guion", D.atemp.videos.filter(y => y.orden && !tanda[y.id]).sort((a, c) => a.orden - c.orden).map(y => `${y.orden}. ${y.titulo.toUpperCase()}\n\n${guionDe(y)}`).join("\n\n\n———\n\n\n")); guardar("guionDe", null); location.hash = "#/grabar"; return; }
   if (x.hecha) { if (x.hecha === "todas") hechas = {}; else hechas[x.hecha] = x.v; guardar("hechas", hechas); avisar(x.v === "subi" ? "Bien. Ahí va la siguiente" : "Listo"); return pintar(); }
   if (x.ir) { $("#" + x.ir)?.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
   if (x.tele === "cero") { tele.y = 0; return pintarTele(); }

@@ -9,7 +9,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
-from crown import agenda, almacen, archivo, avisos, calendario, chile, espacio, github, historias, instagram, looks, marketing, mio, oficial, panel, red, wiki, texto
+from crown import agenda, almacen, archivo, avisos, calendario, chile, espacio, github, guiones, historias, instagram, looks, marketing, mio, oficial, panel, red, wiki, texto
 from crown.ciclo import Robot
 from crown.texto import categorias, pais, patron_nombre, patron_titulo, norm
 
@@ -545,6 +545,25 @@ class Sugerencias(unittest.TestCase):
     def noticia(self, i, titulo, medio, horas=5, **k):
         return {"id": f"n{i}", "titulo": titulo, "url": f"http://n/{i}", "medio": medio, "fecha": (AHORA - timedelta(hours=horas)).isoformat(), "idioma": "es", "temas": [], "ed": None, "quien": [], "visto": AHORA.isoformat(), **k}
 
+    def guion_completo(self, v, minimo):
+        """Punteo, y partes largas con qué mostrar y qué decir, que se puedan leer en el teleprompter."""
+        ps, todo = v["partes"], "\n".join(p["x"] for p in v["partes"])
+        self.assertGreaterEqual(len(v["resumen"]), 4)
+        self.assertGreaterEqual(len(ps), 5)
+        self.assertGreaterEqual(guiones.palabras(ps), minimo)
+        self.assertEqual(len({p["t"] for p in ps}), len(ps))   # el panel recuerda por título lo que se desmarca
+        self.assertTrue(all(p["t"] and p["m"] and p["x"] for p in ps))
+        self.assertNotRegex(todo + "".join(v["resumen"] + v["ganchos"]), r"[{}]|https?:|None|[\U0001F1E6-\U0001F1FF]")
+        self.assertEqual(todo.count("["), todo.count("]"))
+        self.assertRegex(ps[-1]["x"] if v.get("tipo") != "plantilla" else todo, r"(?i)[?]|video|dime|deja|escr[ií]b|comentarios")   # cierra invitando a comentar
+
+    def test_el_banco_tiene_guiones_completos(self):
+        eq = marketing.Equipo(self.rb, {}, {}, {})
+        for x in almacen.config("banco.json")["ideas"]:
+            with self.subTest(x["id"]):
+                resumen, partes = eq.guion.banco(x, ["Miss Mundo 2026: Ana, de Perú."])
+                self.guion_completo({"ganchos": [], "resumen": resumen, "partes": partes}, 200)
+
     def test_los_videos_sin_fecha_estan_completos(self):
         d = json.loads(Path(almacen.RAIZ, "assets", "atemporales.json").read_text(encoding="utf-8"))
         vs, grupos = d["videos"], {g["id"] for g in d["grupos"]}
@@ -554,8 +573,7 @@ class Sugerencias(unittest.TestCase):
             with self.subTest(v["id"]):
                 self.assertIn(v["grupo"], grupos)
                 self.assertEqual(len(v["ganchos"]), 3)
-                self.assertTrue(v["guion"].startswith("{gancho}") and v["guion"].count("{gancho}") == 1)
-                self.assertRegex(v["guion"], r"[?]|otro video")   # siempre cierra invitando a comentar
+                self.guion_completo(v, 300)
                 self.assertTrue(all(u.startswith("https://") for _, u in v["fuentes"]))
 
     def test_un_look_vence_el_mismo_dia_en_chile(self):
@@ -566,8 +584,9 @@ class Sugerencias(unittest.TestCase):
     def test_nada_vencido_y_todo_con_guion(self):
         for s in self.idear():
             self.assertGreater(datetime.fromisoformat(s["hasta"]), AHORA)
-            self.assertNotIn("{", s["guion"])
-            self.assertTrue(s["ganchos"] and s["por"] and s["guion"].count(s["ganchos"][0]))
+            self.assertTrue(s["ganchos"] and s["por"])
+            self.guion_completo(s, 150)
+            self.assertRegex(s["formato"], r" · \d:\d\d–\d:\d\d min$")
 
     def test_votacion_solo_mientras_esta_abierta(self):
         eq = marketing.Equipo(self.rb, {}, {}, {})

@@ -12,7 +12,8 @@ Cinco secciones, abajo en el teléfono y arriba en el computador: **Hoy** (resum
 |---|---|
 | Hoy | La portada: qué grabar primero y cuánto tiempo queda, la agenda, el material nuevo y la meta de la semana. |
 | Novedades | Lo último, ordenado por día, luego por concurso y luego por persona. La concentración en curso va siempre arriba. |
-| Sugerencias | Cuatro listas: grabar hoy, con más tiempo, expirados (con hasta cuándo se rescatan y cómo) y sin fecha. Cada idea trae guion, primeras palabras, material y motivo. |
+| Sugerencias | Cinco listas: grabar hoy, con más tiempo, expirados (con hasta cuándo se rescatan y cómo), sin fecha y en proceso. Cada tarjeta abre la página de esa propuesta. |
+| Propuesta | Punteo, guion completo por partes (se pueden quitar y editar; calcula la duración), qué mostrar, fuentes, y un lugar para guardar su video y su portada. Los archivos quedan en IndexedDB, solo en ese teléfono. |
 | Calendario | Todo lo que tiene fecha en los concursos seguidos y en Chile, en hora chilena. También se puede suscribir desde el teléfono (`calendario.ics`). |
 | Avisos | Lo importante que pasó, y la activación de las notificaciones en el teléfono. |
 | Chile | Nacionales y regionales: candidatas, nombres que suenan con su fuente, fechas y titulares. |
@@ -41,6 +42,7 @@ crown/       el robot
   otras.py       TikTok, YouTube y Google Noticias
   chile.py       nacionales chilenos: titulares, cuentas y nombres nuevos
   marketing.py   sugerencias con hora límite y medición de cuentas de referencia
+  guiones.py     el guion completo y el punteo de cada sugerencia
   calendario.py  fechas de todos los concursos en hora de Chile
   avisos.py      qué merece una notificación, y su envío cifrado al teléfono
   archivo.py     guarda fotos y videos
@@ -93,7 +95,7 @@ En el teléfono se guardan como máximo 900 miniaturas y 60 fotos en alta, unos 
 
 **Actualizar Chile.** Las fichas (fechas, candidatas, nombres que suenan) están en `config/chile.json`. Cada persona lleva un nivel (`confirmada`, `abierta`, `mencionada`, `finalista`, `descartada`), la fecha y el enlace a su fuente. Los titulares y las publicaciones de las cuentas nacionales llegan solos, y el robot avisa cuando dos medios asocian un nombre nuevo a una candidatura.
 
-**Sumar cuentas de referencia o ideas propias.** Las cuentas que el robot mide están en `config/referentes.json`. Las ideas trabajadas a mano, con su fecha de inicio y de caducidad, en `config/banco.json`. Los videos que no dependen de la fecha están en `assets/atemporales.json`: el panel los lee directo, sin esperar al robot, y `orden` marca los nueve de la primera tanda.
+**Sumar cuentas de referencia o ideas propias.** Las cuentas que el robot mide están en `config/referentes.json`. Las ideas trabajadas a mano, con su fecha de inicio y de caducidad, en `config/banco.json`. Los videos que no dependen de la fecha están en `assets/atemporales.json`: el panel los lee directo, sin esperar al robot, y `orden` marca los nueve de la primera tanda. En ambos, `resumen` es el punteo y `partes` el guion: `t` título, `m` qué mostrar, `x` lo que se dice (entre [corchetes], lo que completa quien graba).
 
 **Mi perfil.** `config/perfil.json` dice qué cuenta es la propia y cuántos videos por semana son la meta. `crown/mio.py` la mide en cada vuelta y guarda la historia en `mio.json` (rama `data`); la pantalla está en `assets/miperfil.js`. Las vistas, el alcance, los guardados y el tiempo de visualización de Instagram aparecen solos cuando `IG_TOKEN` incluye la página de Facebook de esa cuenta: se genera de nuevo la llave marcando las dos páginas. `IG_USER_ID` no cambia.
 
