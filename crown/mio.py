@@ -25,12 +25,26 @@ def probar(u="segunjavi"):
         d = _graph(cli, cli.yo, fields=f"business_discovery.username({quien}){{{campos}}}")["business_discovery"]
         d.pop("id", None)
         return json.dumps(d, ensure_ascii=False)[:420]
-    intento("cuenta por la API", lambda: bd(u, "username,name,biography,followers_count,follows_count,media_count"))
-    intento("vistas ajenas", lambda: bd("missuniverse", "media.limit(3){media_type,media_product_type,view_count,like_count}"))
-    intento("la llave es de esta cuenta", lambda: _graph(cli, cli.yo, fields="username").get("username") == u)
-    intento("permisos", lambda: sorted(x["permission"] for x in _graph(cli, "me/permissions")["data"] if x["status"] == "granted"))
-    intento("estadísticas propias", lambda: bool(_graph(cli, cli.yo + "/insights", metric="reach", period="day").get("data")))
-    intento("embed", lambda: (lambda b: (len(b), re.findall(r'followers_count\\*":(\d+)', b)[:1]))(red.texto(f"https://www.instagram.com/{u}/embed/", intentos=1)))
+    def ver(v):
+        x = json.loads(red.texto(f"https://graph.facebook.com/{v}/{cli.yo}?" + urllib.parse.urlencode({"fields": "business_discovery.username(missuniverse){media.limit(6){media_product_type,view_count,like_count}}", "access_token": cli.token}), intentos=1))
+        return [(m["media_product_type"], m.get("view_count")) for m in x["business_discovery"]["media"]["data"]]
+    for v in ("v21.0", "v22.0", "v23.0", "v24.0"):
+        intento("vistas " + v, lambda: ver(v))
+    intento("páginas con Instagram", lambda: [bool(p.get("instagram_business_account")) for p in _graph(cli, "me/accounts", fields="instagram_business_account{username}")["data"]])
+    intento("alguna es la nuestra", lambda: any((p.get("instagram_business_account") or {}).get("username") == u for p in _graph(cli, "me/accounts", fields="instagram_business_account{username}")["data"]))
+
+    def met():
+        ms = _graph(cli, cli.yo + "/media", fields="id,media_product_type", limit=12)["data"]
+        r = [m for m in ms if m["media_product_type"] == "REELS"][:1] or ms[:1]
+        return [m["media_product_type"] for m in r], sorted(x["name"] for x in _graph(cli, r[0]["id"] + "/insights", metric="views,reach,saved,shares,ig_reels_avg_watch_time" if r[0]["media_product_type"] == "REELS" else "views,reach,saved,shares")["data"]) if r else "sin publicaciones"
+    intento("medidas por video", met)
+    intento("medidas de cuenta", lambda: sorted(x["name"] for x in _graph(cli, cli.yo + "/insights", metric="reach,views,profile_views,accounts_engaged", period="day", metric_type="total_value")["data"]))
+
+    def emb():
+        b = red.texto("https://www.instagram.com/ramirobarrio/embed/", intentos=1, headers={"User-Agent": "Mozilla/5.0 (compatible; CrownBot/2.0)"})
+        d = json.loads(json.loads(re.search(r'"contextJSON":("(?:[^"\\]|\\.)*")', b)[1]))["context"]
+        return d.get("followers_count"), [(x.get("shortcode_media") or x).get("video_view_count") for x in d.get("graphql_media") or []]
+    intento("embed", emb)
 
     def tt():
         b = red.texto(f"https://www.tiktok.com/@{u}", intentos=1)
