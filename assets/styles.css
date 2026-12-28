@@ -212,4 +212,5 @@ a.chip{display:inline-flex;align-items:center;text-decoration:none}.quieta{color
 .fechas li{padding:8px 0;border-top:1px solid var(--linea)}.fechas .paso{color:var(--suave)}
 .pista{background:var(--panel2);border-radius:var(--r);padding:12px 14px}.cl details{background:var(--panel2);margin:14px 0 0}
 .idea .btns{display:grid;grid-template-columns:1fr 1fr}
+.pest{margin-bottom:18px}.pest .chip{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.abre{color:var(--suave)}.ancla{scroll-margin-top:72px}
 @media (min-width:1000px){.cls{display:block;columns:2;column-gap:16px}.cl{break-inside:avoid;margin-bottom:16px}.cl .gente{grid-template-columns:minmax(0,1fr)}}

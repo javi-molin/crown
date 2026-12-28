@@ -443,6 +443,19 @@ class Sugerencias(unittest.TestCase):
     def noticia(self, i, titulo, medio, horas=5, **k):
         return {"id": f"n{i}", "titulo": titulo, "url": f"http://n/{i}", "medio": medio, "fecha": (AHORA - timedelta(hours=horas)).isoformat(), "idioma": "es", "temas": [], "ed": None, "quien": [], "visto": AHORA.isoformat(), **k}
 
+    def test_los_videos_sin_fecha_estan_completos(self):
+        d = json.loads(Path(almacen.RAIZ, "assets", "atemporales.json").read_text(encoding="utf-8"))
+        vs, grupos = d["videos"], {g["id"] for g in d["grupos"]}
+        self.assertEqual(len({v["id"] for v in vs}), len(vs))
+        self.assertEqual(sorted(v["orden"] for v in vs if "orden" in v), list(range(1, 10)))
+        for v in vs:
+            with self.subTest(v["id"]):
+                self.assertIn(v["grupo"], grupos)
+                self.assertEqual(len(v["ganchos"]), 3)
+                self.assertTrue(v["guion"].startswith("{gancho}") and v["guion"].count("{gancho}") == 1)
+                self.assertRegex(v["guion"], r"[?]|otro video")   # siempre cierra invitando a comentar
+                self.assertTrue(all(u.startswith("https://") for _, u in v["fuentes"]))
+
     def test_un_look_vence_el_mismo_dia_en_chile(self):
         f = lambda s: datetime.fromisoformat(s)
         self.assertEqual(marketing.mismo_dia(f("2026-12-27T15:00:00+00:00")), f("2026-12-28T02:59:00+00:00"))

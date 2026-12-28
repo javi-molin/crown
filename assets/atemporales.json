@@ -1,0 +1,1099 @@
+{
+ "nota": "Videos que no dependen de la fecha. Cada uno trae tres aperturas y un guion con {gancho} al inicio; los [corchetes] son la opinión de quien graba. 'orden' marca la primera tanda de nueve.",
+ "revisado": "2026-12-28",
+ "grupos": [
+  {
+   "id": "perfil",
+   "nombre": "Presentar el perfil",
+   "color": "#c7a2ff",
+   "etiquetas": "#MissUniverso #Certamenes"
+  },
+  {
+   "id": "entender",
+   "nombre": "Entender los concursos",
+   "color": "#5ad1e6",
+   "etiquetas": "#MissUniverso #MissUniverse #MissWorld #Certamenes"
+  },
+  {
+   "id": "historias",
+   "nombre": "Historias",
+   "color": "#f0c75e",
+   "etiquetas": "#MissUniverso #HistoriaDeLosCertamenes #MissUniverse"
+  },
+  {
+   "id": "chile",
+   "nombre": "Chile",
+   "color": "#ff8b7e",
+   "etiquetas": "#MissUniversoChile #MissChile #Chile"
+  },
+  {
+   "id": "diseno",
+   "nombre": "Diseño y looks",
+   "color": "#8ed15a",
+   "etiquetas": "#VestidosDeGala #MissUniverso #Moda"
+  },
+  {
+   "id": "opinion",
+   "nombre": "Opinión",
+   "color": "#ff6b8b",
+   "etiquetas": "#MissUniverso #Certamenes #Opinion"
+  }
+ ],
+ "videos": [
+  {
+   "id": "presentacion",
+   "grupo": "perfil",
+   "titulo": "Quién soy y qué vas a encontrar aquí",
+   "dur": "35–45 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "Veo certámenes de belleza como otra gente ve fútbol.",
+    "Este perfil es para discutir coronas, vestidos y puntajes.",
+    "Si alguna vez gritaste porque no clasificó Chile, quédate."
+   ],
+   "guion": "{gancho}\n\nSoy [tu nombre], y aquí hablo de certámenes: Miss Universo, Miss Mundo y todos los que vienen detrás.\n\nVas a encontrar tres cosas.\nUno: looks, el mismo día y con puntaje.\nDos: cómo funciona cada concurso, para que entiendas por qué ganó quien ganó.\nY tres: Chile, desde que se elige la candidata hasta la final.\n\nLo que no vas a encontrar son comentarios sobre cuerpos. Aquí se critica la costura.\n\nParto con una pregunta fácil: ¿cuál es la reina que nunca vas a olvidar?",
+   "muestra": "Déjalo fijado arriba en ambas redes.",
+   "fuentes": [],
+   "orden": 1
+  },
+  {
+   "id": "por-que",
+   "grupo": "perfil",
+   "titulo": "Por qué me gustan los certámenes",
+   "dur": "40–60 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "Sé que un certamen de belleza suena anticuado. Igual los veo todos.",
+    "Todo empezó con una final.",
+    "Me preguntan mucho por qué veo esto."
+   ],
+   "guion": "{gancho}\n\nEl primero que recuerdo es [certamen y año]. Lo vi con [quién], y lo que me atrapó fue [el detalle que te atrapó].\n\nCon el tiempo entendí que ahí hay moda, televisión, política y competencia, todo en la misma noche.\n\nUna candidata tiene segundos para caminar y medio minuto para responder. Detrás hay meses de trabajo, un equipo y un país mirando.\n\nEso es lo que quiero contar aquí.\n\n¿Cuál fue el primer certamen que viste tú?",
+   "muestra": "Una foto tuya de esa época o de la final que nombras.",
+   "fuentes": []
+  },
+  {
+   "id": "como-puntuo",
+   "grupo": "perfil",
+   "titulo": "Así pongo nota a un look",
+   "dur": "45–60 s",
+   "modo": "A cámara + texto en pantalla",
+   "ganchos": [
+    "Un diez no es el vestido que más brilla.",
+    "Antes de pelear por mis notas, mira cómo las pongo.",
+    "Cinco cosas, dos puntos cada una."
+   ],
+   "guion": "{gancho}\n\nUno: silueta. ¿La forma acompaña el movimiento?\nDos: tela y costura. ¿Cae bien o se ven tirones?\nTres: color. ¿Funciona con la luz y con la banda?\nCuatro: cara y pelo. ¿Cuentan lo mismo que el vestido?\nCinco: momento. ¿Es para esta prueba o para otra?\n\nCada una vale dos puntos. Si le bajo a un look, te digo cuál perdió y por qué.\n\nEso sí: la nota es para la ropa, nunca para el cuerpo de quien la lleva.\n\n¿Qué criterio sumarías tú?",
+   "muestra": "Los cinco criterios como lista que se va marcando. Sirve para fijar.",
+   "fuentes": []
+  },
+  {
+   "id": "lo-que-no",
+   "grupo": "perfil",
+   "titulo": "Lo que nunca voy a comentar de una candidata",
+   "dur": "30–40 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "Hay comentarios que aquí no van.",
+    "Se puede ser exigente sin ser cruel.",
+    "Una regla antes de empezar."
+   ],
+   "guion": "{gancho}\n\nAquí no se habla del peso de nadie, ni de su edad, ni de si se operó.\n\nPrimero, porque no aporta. Y segundo, porque es flojo: decir «no me gusta su cara» no explica nada.\n\nDecir «ese vestido tira en la cadera porque el molde está mal» sí explica algo.\n\nPuedo ponerle un cuatro a un vestido. A ella, nunca.\n\nSi vienes a discutir costura, puntajes y respuestas, hay espacio.\n\n¿Cuál es el comentario que ya no quieres leer en estos videos?",
+   "muestra": "Fija este video o respóndelo cuando aparezca un comentario cruel.",
+   "fuentes": []
+  },
+  {
+   "id": "mi-top",
+   "grupo": "perfil",
+   "titulo": "Mis cinco reinas de todos los tiempos",
+   "dur": "45–70 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "Mi número uno no es la que estás pensando.",
+    "Cinco reinas y una razón para cada una.",
+    "Este ranking me va a traer problemas."
+   ],
+   "guion": "{gancho}\n\nCinco: [reina y año]. Por [una razón concreta].\nCuatro: [reina y año]. Por [la respuesta, el vestido o la pasarela].\nTres: [reina y año]. Por [razón].\nDos: [reina y año]. Estuvo a punto de ser la primera, pero [razón].\n\nY la uno: [reina y año].\nPorque [el momento exacto que te convenció].\n\nNo es la lista de las más famosas. Es la lista de las que vuelvo a ver.\n\n¿Quién falta?",
+   "muestra": "Una foto por reina. Búscalas en la cuenta oficial del concurso y da crédito.",
+   "fuentes": []
+  },
+  {
+   "id": "por-donde-empezar",
+   "grupo": "perfil",
+   "titulo": "Si nunca has visto un certamen, empieza por aquí",
+   "dur": "45–60 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "¿Nunca viste un certamen completo? Te armo el plan.",
+    "Tres videos y vas a entender por qué esto engancha.",
+    "No partas por una final de tres horas."
+   ],
+   "guion": "{gancho}\n\nUno: mira el final de Miss Universo 2015, cuando coronaron a la candidata equivocada. Es televisión en vivo en su punto máximo.\n\nDos: mira un desfile de trajes típicos. Ahí está la parte más creativa y más discutida.\n\nTres: mira una ronda de preguntas. Pausa antes de cada respuesta e intenta contestar tú, en treinta segundos. Vas a respetarlas mucho más.\n\nSi después de eso no te interesa, lo acepto.\n\n¿Quieres que arme una lista más larga?",
+   "muestra": "Capturas de cada recomendación.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universe 2015",
+     "https://en.wikipedia.org/wiki/Miss_Universe_2015"
+    ]
+   ]
+  },
+  {
+   "id": "diferencias",
+   "grupo": "entender",
+   "titulo": "En qué se diferencian los grandes concursos",
+   "dur": "60–80 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "Miss Universo y Miss Mundo no son lo mismo.",
+    "Cuatro coronas, cuatro ideas distintas de reina.",
+    "Guarda esto: es la guía rápida de los grandes concursos."
+   ],
+   "guion": "{gancho}\n\nMiss Mundo es el más antiguo: Londres, 1951. Su lema es «Belleza con propósito» y pesan los proyectos sociales.\n\nMiss Universo nació un año después, en California, de la mano de una marca de trajes de baño. Es el que conoce todo el mundo y el más de espectáculo.\n\nMiss Internacional existe desde 1960 y tiene su casa en Japón. Es el más diplomático.\n\nMiss Earth partió en 2001, en Filipinas, y gira en torno al medioambiente.\n\nA esos cuatro se les llama los Big Four.\n\nDespués vienen Miss Grand, Miss Supranational y Miss Cosmo, más nuevos y con mucho voto del público.\n\nSi pudieras ganar una sola, ¿cuál sería?",
+   "muestra": "Logo o reina actual de cada uno. Están en Concursos.",
+   "fuentes": [
+    [
+     "Wikipedia: Big Four",
+     "https://en.wikipedia.org/wiki/Big_Four_beauty_pageants"
+    ]
+   ],
+   "orden": 2
+  },
+  {
+   "id": "mu-vs-mw",
+   "grupo": "entender",
+   "titulo": "Miss Universo contra Miss Mundo: por qué no gana la misma",
+   "dur": "50–70 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "La ganadora de Miss Universo podría perder Miss Mundo.",
+    "Se parecen por fuera. Por dentro son dos juegos distintos.",
+    "Hay candidatas para uno y candidatas para el otro."
+   ],
+   "guion": "{gancho}\n\nEn Miss Universo, según la propia organización, el jurado mira cuatro cosas: entrevista, traje típico, vestido de gala y traje de baño.\n\nEn Miss Mundo hay desafíos durante semanas: talento, deporte, modelaje, debate y proyecto social. Ganar uno puede darte un cupo directo en la final.\n\nO sea, en Universo hay que dominar un escenario. En Mundo hay que demostrar muchas cosas distintas antes de llegar a él.\n\nPor eso a veces una candidata pasa sin pena ni gloria por uno y brillaría en el otro.\n\n¿Cuál te parece más justo?",
+   "muestra": "Dos columnas en pantalla. El detalle está en Concursos.",
+   "fuentes": [
+    [
+     "Daily Tribune: qué evalúa el jurado",
+     "https://tribune.net.ph/2025/11/04/miss-universe-clarifies-judging-criteria-amid-voting-issue"
+    ],
+    [
+     "Wikipedia: Miss World",
+     "https://en.wikipedia.org/wiki/Miss_World"
+    ]
+   ]
+  },
+  {
+   "id": "grand",
+   "grupo": "entender",
+   "titulo": "Por qué Miss Grand es tan distinto",
+   "dur": "50–70 s",
+   "modo": "A cámara + fotos",
+   "ganchos": [
+    "En este concurso, tu voto pesa de principio a fin.",
+    "Miss Grand no quiere ser elegante. Quiere que no puedas dejar de mirar.",
+    "El certamen más ruidoso de todos tiene una explicación."
+   ],
+   "guion": "{gancho}\n\nNació en 2013, en Tailandia, y lo creó un productor de televisión: Nawat Itsaragrisil. Se nota.\n\nLo maneja una empresa que cotiza en la bolsa tailandesa, y su lema es detener la guerra y la violencia.\n\n¿Qué lo hace distinto? El público vota en todos los cortes, no solo en el primero. Una candidata con fans muy activos puede llegar lejos.\n\nPor eso ahí se camina más fuerte, se habla más fuerte y se vive en redes.\n\nHay quien dice que eso lo hace menos serio. Yo creo que [tu opinión].\n\n¿Te gusta o te agota?",
+   "muestra": "Clips de presentaciones, que son su sello.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Grand",
+     "https://en.wikipedia.org/wiki/Miss_Grand_International"
+    ]
+   ]
+  },
+  {
+   "id": "earth",
+   "grupo": "entender",
+   "titulo": "Miss Earth: por qué hay cuatro ganadoras",
+   "dur": "40–55 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "En este concurso nadie se queda con segundo lugar a secas.",
+    "Tierra, aire, agua y fuego. No es una serie, es un certamen.",
+    "Cuatro títulos, una sola noche."
+   ],
+   "guion": "{gancho}\n\nMiss Earth partió en Filipinas en 2001 y gira en torno al medioambiente.\n\nLa ganadora es Miss Earth. Las otras tres finalistas también reciben un título: Aire, Agua y Fuego. Las cuatro forman una corte.\n\nTrabajan en campañas, visitas a colegios y proyectos ambientales.\n\nY aquí Chile viene fuerte: fue Miss Water en 2025 y Miss Air en 2026.\n\nEs uno de los cuatro grandes, y en Chile casi nadie lo sigue.\n\n¿Conocías este concurso?",
+   "muestra": "Las cuatro finalistas juntas en el escenario.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Earth",
+     "https://en.wikipedia.org/wiki/Miss_Earth"
+    ],
+    [
+     "T13: Chile en Miss Earth 2026",
+     "https://www.t13.cl/noticia/espectaculos/hizo-historia-maria-paz-berrios-obtuvo-segundo-lugar-miss-earth-2026-17-12-2026"
+    ]
+   ]
+  },
+  {
+   "id": "international",
+   "grupo": "entender",
+   "titulo": "El concurso que nació porque Miss Universo se mudó",
+   "dur": "45–60 s",
+   "modo": "A cámara + fotos",
+   "ganchos": [
+    "Una ciudad se quedó sin Miss Universo y creó el suyo.",
+    "Este gran concurso existe por una mudanza.",
+    "Miss Internacional empezó como un plan B."
+   ],
+   "guion": "{gancho}\n\nMiss Universo se hacía en Long Beach, California. En 1960 se fue a Miami Beach.\n\nLong Beach se quedó sin su certamen, así que ese mismo año creó otro: Miss Internacional. La primera ganadora fue Stella Márquez, de Colombia.\n\nDespués se fue a Japón, y hoy es un concurso con sello japonés: habla de paz, cultura y entendimiento entre países.\n\nEn 2026 hizo algo grande: sacó el traje de baño de la competencia y puso ropa deportiva.\n\nDe plan B a uno de los cuatro más importantes del mundo.\n\n¿Te gusta ese cambio o lo echas de menos?",
+   "muestra": "Foto de Stella Márquez y de la final más reciente.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss International",
+     "https://en.wikipedia.org/wiki/Miss_International"
+    ],
+    [
+     "Daily Tribune: sin traje de baño",
+     "https://tribune.net.ph/2026/06/16/miss-international-2026-drops-swimsuit-competition"
+    ]
+   ]
+  },
+  {
+   "id": "supranational",
+   "grupo": "entender",
+   "titulo": "Miss Supranational en un minuto",
+   "dur": "40–55 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "Suena a trámite bancario, pero es un concurso que hay que mirar.",
+    "No es de los cuatro clásicos, pero pisa fuerte.",
+    "Si te aburre lo clásico, mira este."
+   ],
+   "guion": "{gancho}\n\nPartió en 2009 y su casa es Polonia.\n\nTiene versión femenina y masculina: Miss y Mister Supranational, con finales seguidas.\n\nEmpieza antes de viajar: hay conversaciones en línea con las candidatas, los Supra Chat, que pueden dar un pase directo.\n\nDespués vienen los desafíos y una final donde comunicar bien pesa tanto como la pasarela.\n\nNo está entre los cuatro grandes clásicos, pero compite con ellos en producción.\n\n¿Lo metemos en la lista de los importantes?",
+   "muestra": "Clips de la final más reciente.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Supranational",
+     "https://en.wikipedia.org/wiki/Miss_Supranational"
+    ],
+    [
+     "Euronews: el formato",
+     "https://www.euronews.com/2026/07/31/miss-supranational-the-young-pretender-challenging-the-old-guards-in-beauty-pageant"
+    ]
+   ]
+  },
+  {
+   "id": "cosmo-origen",
+   "grupo": "entender",
+   "titulo": "De dónde salió Miss Cosmo",
+   "dur": "45–60 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "Miss Cosmo nació porque alguien perdió Miss Universo.",
+    "¿Cómo se crea un certamen mundial en un año?",
+    "Hace poco no existía, y hoy lleva más de ochenta países."
+   ],
+   "guion": "{gancho}\n\nEn Vietnam había una organización que elegía a la candidata para Miss Universo. En 2023 esa licencia pasó a otra empresa.\n\n¿Qué hicieron? En lugar de cerrar, crearon su propio concurso mundial: Miss Cosmo.\n\nLa primera final fue en octubre de 2024, con Paula Shugart en el jurado, que fue presidenta de Miss Universo.\n\nEso explica por qué se ve tan producido siendo tan nuevo: lo hace gente con mucha experiencia.\n\nLa lección: en este mundo, perder una franquicia puede ser el comienzo de otra cosa.\n\n¿Crees que llegará a ser uno de los grandes?",
+   "muestra": "Imágenes de la primera final.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Cosmo",
+     "https://en.wikipedia.org/wiki/Miss_Cosmo"
+    ]
+   ]
+  },
+  {
+   "id": "franquicias",
+   "grupo": "entender",
+   "titulo": "Cómo consigue un país ir a Miss Universo",
+   "dur": "45–60 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "Un país no va a Miss Universo: alguien compra el derecho.",
+    "Detrás de cada banda hay un contrato.",
+    "¿Por qué algunos años un país no compite?"
+   ],
+   "guion": "{gancho}\n\nPara participar, una empresa o persona de cada país compra los derechos locales. Es una franquicia, como la de un restaurante.\n\nQuien la tiene usa la marca, organiza el concurso nacional y manda a la candidata.\n\nPor eso la calidad cambia tanto entre países. Y por eso a veces uno desaparece: no hubo plata, se terminó el contrato o cambió el dueño.\n\nA Chile le pasó: entre 2007 y 2010 no compitió.\n\nAsí que cuando critiques cómo llegó una candidata, mira también quién estaba a cargo.\n\n¿Qué le exigirías a quien tenga la franquicia chilena?",
+   "muestra": "Un esquema simple: concurso, dueño local, candidata.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universe",
+     "https://en.wikipedia.org/wiki/Miss_Universe"
+    ],
+    [
+     "Wikipedia: Miss Universo Chile",
+     "https://en.wikipedia.org/wiki/Miss_Universe_Chile"
+    ]
+   ]
+  },
+  {
+   "id": "requisitos",
+   "grupo": "entender",
+   "titulo": "Lo que Miss Universo ya no exige",
+   "dur": "45–60 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "Puedes tener cuarenta años e hijos, y competir en Miss Universo.",
+    "Cuatro reglas de Miss Universo que ya no existen.",
+    "Mucha gente cree que esto sigue prohibido."
+   ],
+   "guion": "{gancho}\n\nLa edad: antes había que tener menos de 29. Desde 2024 no hay límite máximo.\n\nEl estado civil: antes no podías estar casada. Desde 2023, sí.\n\nLos hijos: también estaba prohibido. Desde 2023, tampoco importa.\n\nLas mujeres trans pueden competir desde 2012, y la primera fue Ángela Ponce, de España, en 2018.\n\nY no es solo papel: la ganadora de 2026, Jennifer Barreto, de Puerto Rico, fue la primera madre y mujer casada en llevarse la corona.\n\n¿Cuál de estos cambios te parece más importante?",
+   "muestra": "Tacha cada regla en pantalla a medida que la nombras.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universe",
+     "https://en.wikipedia.org/wiki/Miss_Universe"
+    ]
+   ],
+   "orden": 6
+  },
+  {
+   "id": "preliminar",
+   "grupo": "entender",
+   "titulo": "La final empieza antes de la final",
+   "dur": "45–60 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "Cuando empieza la final, la mayoría ya quedó fuera.",
+    "La noche que más decide es la que menos gente comenta.",
+    "¿Por qué quedó fuera tu favorita si estuvo perfecta?"
+   ],
+   "guion": "{gancho}\n\nCerca de una semana antes de la final hay una preliminar. Ahí desfilan todas, en traje de baño y vestido de gala, frente a un jurado que además las entrevista.\n\nDe ahí salen las semifinalistas. El resultado se guarda hasta la noche de la final.\n\nCuando anuncian los nombres, las notas anteriores se borran y empieza una competencia nueva.\n\nO sea: puedes ganar la preliminar y caer en el primer corte. O pasar raspando y terminar con la corona.\n\nPor eso yo miro la preliminar con más atención que la final.\n\n¿Tú la ves o esperas la gran noche?",
+   "muestra": "Clips de una preliminar.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universe",
+     "https://en.wikipedia.org/wiki/Miss_Universe"
+    ],
+    [
+     "Wikipedia: Miss Universo",
+     "https://es.wikipedia.org/wiki/Miss_Universo"
+    ]
+   ]
+  },
+  {
+   "id": "diccionario",
+   "grupo": "entender",
+   "titulo": "Diccionario para entender a la gente de los certámenes",
+   "dur": "50–70 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "Si dices «virreina», ya eres parte de esto.",
+    "Siete palabras para entender cualquier discusión de reinas.",
+    "Traduzco lo que decimos cuando nadie más nos entiende."
+   ],
+   "guion": "{gancho}\n\nVirreina: la que queda en segundo lugar.\nPrimer corte: el primer grupo que clasifica. El momento con más gritos.\nPase directo: un cupo que se gana antes de la final.\nFranquicia: el derecho a mandar candidata por un país.\nConcentración: las semanas en que conviven y compiten.\nTraje típico: el que representa al país, aunque a veces parezca una nave.\nBack to back: cuando un país gana dos años seguidos. En Miss Universo solo lo ha hecho Venezuela, en 2008 y 2009.\n\n¿Qué palabra falta?",
+   "muestra": "Una palabra por pantalla, con una foto de ejemplo.",
+   "fuentes": [
+    [
+     "Wikipedia: ganadoras de Miss Universe",
+     "https://en.wikipedia.org/wiki/List_of_Miss_Universe_titleholders"
+    ],
+    [
+     "Wikipedia: Miss Universe 2009",
+     "https://en.wikipedia.org/wiki/Miss_Universe_2009"
+    ]
+   ]
+  },
+  {
+   "id": "voto",
+   "grupo": "entender",
+   "titulo": "Dónde sirve votar y dónde da lo mismo",
+   "dur": "45–60 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "Antes de gastar plata en votos, mira esto.",
+    "No todos los votos valen lo mismo.",
+    "En un concurso tu voto da un cupo. En otro, casi todo."
+   ],
+   "guion": "{gancho}\n\nCon las reglas de 2026:\n\nMiss Universo: el público elige a una de las treinta semifinalistas. Un solo cupo.\nMiss Mundo: dos cupos por votación, en el Top 12.\nMiss Grand: el público entrega cupos en todos los cortes.\nMiss Cosmo: la más votada llega directo al Top 10.\n\nEn ninguno de esos cuatro el voto elige por sí solo a la ganadora.\n\nAsí que vota si quieres apoyar, pero no pienses que estás comprando la corona.\n\n¿Has pagado por votar alguna vez?",
+   "muestra": "Tabla con los cuatro. Revisa las reglas en Concursos si lo grabas después de 2026.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universe 2026",
+     "https://en.wikipedia.org/wiki/Miss_Universe_2026"
+    ],
+    [
+     "Daily Tribune: Miss World",
+     "https://tribune.net.ph/2026/08/20/miss-world-2026-unveils-road-from-top-40-to-the-crown"
+    ],
+    [
+     "Miss Cosmo: competencia",
+     "https://misscosmo.com/competition/"
+    ]
+   ]
+  },
+  {
+   "id": "respuesta",
+   "grupo": "entender",
+   "titulo": "Cómo se arma una buena respuesta final",
+   "dur": "50–70 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "Treinta segundos, millones mirando y una pregunta que no conoces.",
+    "La mayoría pierde la corona en la primera frase.",
+    "Una buena respuesta tiene tres partes."
+   ],
+   "guion": "{gancho}\n\nUno: responde de inmediato. Si te preguntan sí o no, parte por ahí. No des las gracias por la pregunta.\n\nDos: da una razón tuya, algo que viviste. «En mi barrio pasó esto» vale más que «el mundo necesita paz».\n\nTres: cierra con una idea corta que se pueda repetir.\n\nTe muestro. Pregunta: ¿las redes le hacen bien a la juventud?\n\n[Responde tú en veinte segundos, con las tres partes.]\n\nDifícil, ¿no? Ahora imagínalo con tacones, en vivo y con tu país encima.\n\nDéjame una pregunta y la respondo en otro video.",
+   "muestra": "Puede ser una serie: respondes las preguntas que te dejen.",
+   "fuentes": []
+  },
+  {
+   "id": "harvey",
+   "grupo": "historias",
+   "titulo": "La noche en que coronaron a la equivocada",
+   "dur": "55–75 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "Fue Miss Universo durante unos minutos.",
+    "El error más famoso de la televisión en vivo tiene una explicación.",
+    "Le pusieron la corona y después se la quitaron."
+   ],
+   "guion": "{gancho}\n\nDiciembre de 2015. Quedan dos: Colombia y Filipinas.\n\nEl animador, Steve Harvey, anuncia: Miss Universo es Colombia. Ariadna Gutiérrez recibe banda, corona y flores.\n\nMinutos después, Harvey vuelve al escenario y pide disculpas. Se equivocó: Ariadna es primera finalista. La ganadora es Pia Wurtzbach, de Filipinas.\n\nLe sacan la corona frente a todo el mundo.\n\n¿Qué pasó? Según él, los dos nombres estaban en la misma tarjeta y se confundió al leerla.\n\nVisto desde el diseño, una tarjeta mal hecha le arruinó la noche a dos mujeres.\n\n¿Qué habrías hecho tú en el lugar de Ariadna?",
+   "muestra": "La foto de la tarjeta y la del momento. Da crédito a la fuente.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universe 2015",
+     "https://en.wikipedia.org/wiki/Miss_Universe_2015"
+    ]
+   ],
+   "orden": 3
+  },
+  {
+   "id": "traje-bano-origen",
+   "grupo": "historias",
+   "titulo": "Miss Universo existe por un traje de baño",
+   "dur": "45–60 s",
+   "modo": "A cámara + fotos",
+   "ganchos": [
+    "Una reina dijo que no, y así nació Miss Universo.",
+    "Todo empezó con una negativa.",
+    "Miss Universo fue la respuesta a un portazo."
+   ],
+   "guion": "{gancho}\n\nAño 1951. Yolande Betbeze gana Miss America. La marca de trajes de baño que auspicia el concurso le pide posar con uno para la publicidad.\n\nElla se niega.\n\nLa empresa retira su apoyo y decide hacer su propio concurso. En 1952 crea dos: Miss USA y Miss Universo.\n\nO sea, el certamen más famoso del mundo partió como una campaña para vender trajes de baño, porque alguien se atrevió a decir que no.\n\nY más de setenta años después seguimos discutiendo si el traje de baño debería estar.\n\n¿Tú lo dejarías?",
+   "muestra": "Foto de Yolande Betbeze y afiches de la época.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universe",
+     "https://en.wikipedia.org/wiki/Miss_Universe"
+    ]
+   ]
+  },
+  {
+   "id": "primera-corona",
+   "grupo": "historias",
+   "titulo": "La primera Miss Universo llevó una corona de la realeza rusa",
+   "dur": "50–65 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "La primera corona de Miss Universo no era de fantasía.",
+    "Tenía 17 años y una corona de los Románov.",
+    "Ganó Miss Universo y lo dejó por amor."
+   ],
+   "guion": "{gancho}\n\nLong Beach, 1952. Treinta candidatas. Gana Finlandia: Armi Kuusela, de 17 años.\n\nLa corona que le ponen había pertenecido a la dinastía Románov: era una corona nupcial de la realeza rusa. Se usó solo esa vez.\n\nEntre los premios había un auto y un contrato con un estudio de cine.\n\nY poco antes de terminar su año, se casó y dejó el título, aunque nunca de manera oficial.\n\nLa primera Miss Universo ya tenía todo: diamantes, cine y una historia de amor.\n\n¿Quieres que siga con las demás coronas?",
+   "muestra": "La foto de su coronación. Si sale bien, haz una serie de coronas.",
+   "fuentes": [
+    [
+     "Wikipedia: Armi Kuusela",
+     "https://en.wikipedia.org/wiki/Armi_Kuusela"
+    ],
+    [
+     "Wikipedia: Miss Universo",
+     "https://es.wikipedia.org/wiki/Miss_Universo"
+    ]
+   ],
+   "orden": 9
+  },
+  {
+   "id": "coronas",
+   "grupo": "historias",
+   "titulo": "Las coronas de Miss Universo, de la mejor a la peor",
+   "dur": "50–65 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "Una se cayó y se rompió.",
+    "Trece coronas, y solo una la eligió el público.",
+    "No todas las coronas de Miss Universo son lindas."
+   ],
+   "guion": "{gancho}\n\nHasta 2026 van trece diseños. Estos son los que más me importan.\n\nLa clásica: se usó de 1963 a 2001. Es la que todos dibujan cuando piensan en una reina.\nLa Mikimoto: desde 2002, con diamantes y 120 perlas. Su nombre oficial es Ave Fénix.\nLa de la votación: en 2009 el público eligió entre tres diseños. En la coronación se resbaló y se quebró.\nLa de los rascacielos: 2014, con cristales y topacio azul, inspirada en Nueva York.\nLa dorada: 2024, hecha en Filipinas, con perlas doradas.\n\nMi favorita es [cuál], porque [razón de diseño]. La que menos me convence es [cuál].\n\n¿Cuál usarías tú?",
+   "muestra": "Una foto grande por corona. Es de los más visuales de la lista.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universo",
+     "https://es.wikipedia.org/wiki/Miss_Universo"
+    ]
+   ]
+  },
+  {
+   "id": "bikini-mundo",
+   "grupo": "historias",
+   "titulo": "La única Miss Mundo coronada en bikini",
+   "dur": "45–60 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "La coronaron en bikini y hasta el Papa opinó.",
+    "Miss Mundo iba a durar una sola noche.",
+    "El primer Miss Mundo fue un escándalo."
+   ],
+   "guion": "{gancho}\n\nLondres, 1951. Hay un festival nacional y Eric Morley, que trabaja en publicidad, propone un concurso de bikinis. La prensa lo bautiza Miss Mundo.\n\nIba a hacerse una sola vez.\n\nGana Kiki Håkansson, de Suecia, y la coronan en bikini, una prenda que muchos consideraban indecente. La condena llega hasta el Papa, y varios países amenazan con no volver.\n\n¿Resultado? Las siguientes usaron trajes de baño más cubiertos, y desde 1976 se corona con vestido de gala.\n\nElla sigue siendo la única.\n\nLo que iba a durar una noche ya lleva más de setenta años.\n\n¿Te imaginas esa polémica con redes sociales?",
+   "muestra": "Foto de la coronación de 1951.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss World",
+     "https://en.wikipedia.org/wiki/Miss_World"
+    ],
+    [
+     "Wikipedia: Miss World 1951",
+     "https://en.wikipedia.org/wiki/Miss_World_1951"
+    ]
+   ]
+  },
+  {
+   "id": "venezuela",
+   "grupo": "historias",
+   "titulo": "Cómo Venezuela se convirtió en potencia",
+   "dur": "45–60 s",
+   "modo": "A cámara + fotos",
+   "ganchos": [
+    "Ningún país tiene más coronas grandes que Venezuela.",
+    "Hubo un hombre al que llamaban el zar de la belleza.",
+    "Venezuela ganó dos veces seguidas. Nadie más lo ha hecho."
+   ],
+   "guion": "{gancho}\n\nSumando los cuatro grandes concursos, Venezuela tiene 24 coronas hasta 2026. Es el país con más.\n\nSiete son de Miss Universo. Y es el único que lo ganó dos años seguidos: Dayana Mendoza en 2008 y Stefanía Fernández en 2009.\n\nDetrás de gran parte de eso hay un nombre: Osmel Sousa. Dirigió Miss Venezuela desde 1981 hasta 2018 y formó a varias generaciones de candidatas.\n\nLo admiran y lo critican por lo mismo: la exigencia.\n\nPara mí, la pregunta es si ese modelo todavía funciona. Yo creo que [tu opinión].\n\n¿Qué país te parece la potencia de hoy?",
+   "muestra": "Fotos de las ganadoras venezolanas.",
+   "fuentes": [
+    [
+     "Wikipedia: Big Four",
+     "https://en.wikipedia.org/wiki/Big_Four_beauty_pageants"
+    ],
+    [
+     "Wikipedia: ganadoras de Miss Universe",
+     "https://en.wikipedia.org/wiki/List_of_Miss_Universe_titleholders"
+    ],
+    [
+     "Wikipedia: Osmel Sousa",
+     "https://en.wikipedia.org/wiki/Osmel_Sousa"
+    ]
+   ]
+  },
+  {
+   "id": "destituida",
+   "grupo": "historias",
+   "titulo": "La Miss Universo que duró 119 días",
+   "dur": "50–65 s",
+   "modo": "A cámara + fotos",
+   "ganchos": [
+    "Ganó Miss Universo y cuatro meses después ya no lo era.",
+    "La primera reina que perdió la corona sin que nadie se la ganara.",
+    "119 días. Eso duró su reinado."
+   ],
+   "guion": "{gancho}\n\nOxana Fedorova, Rusia, 2002. La primera rusa en ganar Miss Universo.\n\nA los 119 días la organización le quita el título. La versión oficial: no cumplió con sus obligaciones.\n\nLa versión de ella es otra: dijo que dejó de cumplir porque se sintió humillada en un programa de radio, donde le hicieron preguntas sexuales y nadie le había avisado.\n\nLa corona pasó a la primera finalista, Justine Pasek, y así Panamá tuvo su primera Miss Universo.\n\nFue la primera destituida en la historia del concurso.\n\nCon lo que sabemos hoy, ¿tú a quién le crees?",
+   "muestra": "Foto de ambas reinas. Deja claras las dos versiones.",
+   "fuentes": [
+    [
+     "Wikipedia: Oxana Fedorova",
+     "https://en.wikipedia.org/wiki/Oxana_Fedorova"
+    ]
+   ]
+  },
+  {
+   "id": "primera-negra",
+   "grupo": "historias",
+   "titulo": "25 años para coronar a la primera mujer negra",
+   "dur": "45–60 s",
+   "modo": "A cámara + fotos",
+   "ganchos": [
+    "Miss Universo tardó 25 años en coronar a una mujer negra.",
+    "Su nombre debería ser mucho más conocido.",
+    "Estudió moda, volvió a su isla y cambió la historia."
+   ],
+   "guion": "{gancho}\n\nJanelle Commissiong, de Trinidad y Tobago. Año 1977.\n\nNació en Puerto España, se fue a Nueva York siendo adolescente y estudió moda. En 1976 volvió a su país, y al año siguiente estaba compitiendo en Santo Domingo.\n\nPrimero ganó Miss Fotogénica. Cuatro días después, la corona.\n\nEl concurso existía desde 1952. Pasaron 25 años.\n\nDurante su reinado habló de derechos de las personas negras y de paz. Su país le dio su máxima condecoración.\n\nSi hablamos de las reinas que importan, ella va arriba.\n\n¿La conocías?",
+   "muestra": "Fotos de su coronación.",
+   "fuentes": [
+    [
+     "Wikipedia: Janelle Commissiong",
+     "https://en.wikipedia.org/wiki/Janelle_Commissiong"
+    ]
+   ]
+  },
+  {
+   "id": "debut",
+   "grupo": "historias",
+   "titulo": "El país que ganó la primera vez que fue",
+   "dur": "40–55 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "Llegó por primera vez y se llevó la corona.",
+    "Hay países que llevan décadas intentándolo. Este demoró una noche.",
+    "El debut perfecto existe."
+   ],
+   "guion": "{gancho}\n\nBotswana, 1999. Nunca había mandado una candidata a Miss Universo.\n\nLlega Mpule Kwelagobe, de 19 años, entre 84 participantes. Y gana.\n\nEn el otro extremo está Dinamarca: tuvo que esperar hasta 2024 para su primera corona, con Victoria Kjær Theilvig.\n\nY en el medio estamos nosotros: Chile la ganó una sola vez, en 1987.\n\nLo que me gusta de esta historia es que no hace falta ser potencia. Hace falta la candidata correcta, el año correcto.\n\n¿Qué país te gustaría ver ganar por primera vez?",
+   "muestra": "Foto de Mpule Kwelagobe.",
+   "fuentes": [
+    [
+     "Wikipedia: ganadoras de Miss Universe",
+     "https://en.wikipedia.org/wiki/List_of_Miss_Universe_titleholders"
+    ],
+    [
+     "Wikipedia: Miss Universe",
+     "https://en.wikipedia.org/wiki/Miss_Universe"
+    ]
+   ]
+  },
+  {
+   "id": "harina",
+   "grupo": "historias",
+   "titulo": "La final que terminó con bombas de harina",
+   "dur": "45–60 s",
+   "modo": "A cámara + fotos",
+   "ganchos": [
+    "En plena final de Miss Mundo, volaron bombas de harina.",
+    "No todos aplaudían esa noche.",
+    "La protesta más famosa contra un certamen."
+   ],
+   "guion": "{gancho}\n\nLondres, 1970. Miss Mundo se transmite por televisión y es de los programas más vistos del año.\n\nDe pronto, un grupo de activistas por los derechos de las mujeres interrumpe el show con bombas de harina, bombas de olor y pistolas de agua con tinta.\n\nSu reclamo: que el concurso trataba a las mujeres como objetos.\n\nLa final siguió, pero la discusión no se fue más. En los ochenta, Miss Mundo adoptó el lema «Belleza con propósito» y sumó pruebas de inteligencia y personalidad.\n\nMe gustan los certámenes y también creo que esa protesta los mejoró.\n\n¿Tú qué piensas?",
+   "muestra": "Fotos de archivo con crédito.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss World",
+     "https://en.wikipedia.org/wiki/Miss_World"
+    ]
+   ]
+  },
+  {
+   "id": "maquillaje-reina",
+   "grupo": "historias",
+   "titulo": "Me maquillo como una reina mientras cuento su historia",
+   "dur": "45–75 s",
+   "modo": "Maquillaje con voz en off",
+   "ganchos": [
+    "Me maquillo como ella mientras te cuento cómo ganó.",
+    "Este look ganó una corona.",
+    "Mientras me maquillo, te cuento una final que no se olvida."
+   ],
+   "guion": "{gancho}\n\n[Base y piel]\nElla es [reina y año]. Llegó a la final sin estar entre las favoritas de [quiénes].\n\n[Ojos]\nEn la preliminar pasó [el momento que cambió su suerte].\n\n[Labios]\nY en la última pregunta dijo: [su respuesta, en una frase].\n\n[Look terminado]\nAsí ganó. Y así se veía esa noche.\n\n¿A qué reina hago después?",
+   "muestra": "Es opcional: solo si te dan ganas de grabar con look completo.",
+   "fuentes": []
+  },
+  {
+   "id": "bolocco",
+   "grupo": "chile",
+   "titulo": "La noche en que Chile ganó Miss Universo",
+   "dur": "60–80 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "Chile ha ganado Miss Universo una sola vez. Fue así.",
+    "El país detuvo sus transmisiones por una corona.",
+    "Antes de ser la Bolocco, estudiaba diseño de vestuario."
+   ],
+   "guion": "{gancho}\n\n27 de mayo de 1987, Singapur. En Chile todavía es la noche del 26.\n\nCompiten 68 países. Cecilia Bolocco tiene 22 años y estudió diseño de vestuario.\n\nGana. Las radios y los canales chilenos interrumpen su programación, y la gente sale a la calle a celebrar.\n\nUn dato que casi nadie cuenta: fue la última final de Bob Barker, que la animaba desde hacía 21 ediciones. Renunció porque el concurso no quiso dejar de regalar abrigos de piel.\n\nElla dijo: «Este triunfo no es solo mío, sino que pertenece a todos los chilenos».\n\nHasta hoy es la única.\n\n¿Dónde estaba tu familia esa noche? Pregúntales y cuéntame.",
+   "muestra": "Fotos de la coronación. Pide historias en los comentarios: da para una segunda parte.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universo 1987",
+     "https://es.wikipedia.org/wiki/Miss_Universo_1987"
+    ],
+    [
+     "Wikipedia: Cecilia Bolocco",
+     "https://en.wikipedia.org/wiki/Cecilia_Bolocco"
+    ]
+   ],
+   "orden": 5
+  },
+  {
+   "id": "sequia",
+   "grupo": "chile",
+   "titulo": "Chile pasó 18 años sin clasificar en Miss Universo",
+   "dur": "50–70 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "Durante 18 años, Chile no pasó un solo corte.",
+    "De no clasificar nunca a clasificar siempre.",
+    "Algo cambió en Chile y casi nadie lo comentó."
+   ],
+   "guion": "{gancho}\n\nEn 2004, Gabriela Barros llega al Top 15 de Miss Universo.\n\nDespués, silencio. Cuatro años sin competir, de 2007 a 2010, y catorce candidatas que no clasifican.\n\nHasta 2023. Celeste Viel entra al Top 20.\n2024: Emilia Dides, Top 12.\n2025: Inna Moll, Top 12.\n2026: Dominga López, Top 12.\n\nCuatro años seguidos. Eso no es suerte: es trabajo y preparación.\n\nNos falta un paso más: el mejor resultado desde la corona sigue siendo el Top 6 de 1990.\n\n¿Qué crees que falta para dar ese salto?",
+   "muestra": "Una línea de tiempo vacía que se llena desde 2023.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universo Chile",
+     "https://en.wikipedia.org/wiki/Miss_Universe_Chile"
+    ]
+   ],
+   "orden": 7
+  },
+  {
+   "id": "famosas",
+   "grupo": "chile",
+   "titulo": "Famosas de la tele que fueron Miss Chile",
+   "dur": "35–45 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "Las viste mil veces en la tele y quizás no sabías esto.",
+    "Antes de la televisión, tuvieron una banda.",
+    "¿Cuántas de estas Miss Chile reconoces?"
+   ],
+   "guion": "{gancho}\n\nRaquel Argandoña: Miss Chile 1975.\nMarcela Vacarezza: 1992.\nSavka Pollak: 1993.\nRenata Ruiz: 2005.\nHellen Toncio: 2014.\n\nTodas representaron a Chile en Miss Universo. Ninguna clasificó, y las cinco terminaron siendo caras conocidas.\n\nPara mí eso dice algo: la corona dura un año, pero la plataforma puede durar toda la vida.\n\nY falta la más obvia: Cecilia Bolocco, 1987, que sí ganó.\n\n¿Cuál no sabías?",
+   "muestra": "Foto de cada una con banda y otra de la tele. Muestra la primera y haz una pausa para que adivinen.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universo Chile",
+     "https://en.wikipedia.org/wiki/Miss_Universe_Chile"
+    ]
+   ]
+  },
+  {
+   "id": "epoca-dorada",
+   "grupo": "chile",
+   "titulo": "La época dorada de Chile en Miss Universo",
+   "dur": "45–60 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "Hubo un tiempo en que Chile clasificaba casi siempre.",
+    "Seis años, cinco clasificaciones y una corona.",
+    "Lo mejor de Chile no fue solo Cecilia."
+   ],
+   "guion": "{gancho}\n\n1985: Claudia van Sint Jan, Top 10.\n1986: Mariana Villasante, Top 10 y tercer lugar en traje típico.\n1987: Cecilia Bolocco, Miss Universo.\n1988: no clasificamos.\n1989: Macarena Mina, Top 10.\n1990: Uranía Haltenhoff, Top 6.\n\nCinco de seis años entre las mejores.\n\nY ojo: el Top 6 de 1990 sigue siendo nuestro mejor resultado desde la corona.\n\nHoy llevamos cuatro clasificaciones seguidas, de 2023 a 2026. ¿Estamos entrando en otra época dorada?",
+   "muestra": "Una foto por año, con el puesto en grande.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universo Chile",
+     "https://en.wikipedia.org/wiki/Miss_Universe_Chile"
+    ]
+   ]
+  },
+  {
+   "id": "coronas-chile",
+   "grupo": "chile",
+   "titulo": "Hay más de una Miss Chile: a dónde va cada una",
+   "dur": "50–70 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "Miss Chile no es una sola persona.",
+    "¿Por qué hay tantas Miss Chile? Te lo ordeno.",
+    "Cinco coronas chilenas y cinco destinos distintos."
+   ],
+   "guion": "{gancho}\n\nMiss Universo Chile va a Miss Universo.\nMiss Mundo Chile va a Miss Mundo.\nMiss Grand Chile va a Miss Grand, el del voto popular.\nMiss Earth Chile va a Miss Earth, el del medioambiente.\nMiss Internacional Chile va a Japón.\n\nSon organizaciones distintas, con dueños, reglas y fechas distintas. No es un solo concurso que reparte cupos.\n\nPor eso puedes ver a dos Miss Chile el mismo año, y las dos tienen razón.\n\nY muchas candidatas prueban en una y después brillan en otra.\n\n¿Cuál te gustaría que siguiera más de cerca?",
+   "muestra": "Las cinco con su reina actual. Están en la sección Chile.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universo Chile",
+     "https://en.wikipedia.org/wiki/Miss_Universe_Chile"
+    ],
+    [
+     "Wikipedia: Miss Mundo Chile",
+     "https://es.wikipedia.org/wiki/Miss_Mundo_Chile"
+    ]
+   ]
+  },
+  {
+   "id": "postular",
+   "grupo": "chile",
+   "titulo": "Qué necesitas para ser Miss Universo Chile",
+   "dur": "40–55 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "No hay límite de edad para ser Miss Universo Chile.",
+    "Capaz que tu próxima Miss Chile seas tú.",
+    "Esto pedían las últimas bases."
+   ],
+   "guion": "{gancho}\n\nCon las bases de 2026: nacionalidad chilena y 18 años o más. No hay edad máxima ni importa el estado civil.\n\nSe postula en línea o por la organización de tu ciudad. Las regiones hacen sus propias elecciones, y de ahí se llega al nacional.\n\nLo que no dicen las bases: vas a necesitar tiempo, gente que te apoye y piel dura para los comentarios.\n\nMi consejo: mira la final anterior completa y fíjate en las respuestas, no solo en los vestidos.\n\n¿A quién mandarías? Etiquétala.",
+   "muestra": "Revisa las bases vigentes en la sección Chile antes de grabar.",
+   "fuentes": [
+    [
+     "Miss Universo Chile en Instagram",
+     "https://www.instagram.com/missuniversechileof/"
+    ]
+   ]
+  },
+  {
+   "id": "historia-duenos",
+   "grupo": "chile",
+   "titulo": "De una revista a la televisión: la historia de Miss Chile",
+   "dur": "50–65 s",
+   "modo": "A cámara + fotos",
+   "ganchos": [
+    "Una revista elegía a la Miss Chile.",
+    "Miss Chile ha tenido más dueños que canal de cable.",
+    "Para entender por qué Chile sube y baja, mira esto."
+   ],
+   "guion": "{gancho}\n\nDurante décadas, la revista Paula organizó el concurso: de 1969 a 1995.\n\nDespués pasó por revistas y canales de televisión. Vinieron años complicados: entre 2007 y 2010, Chile no mandó a nadie.\n\nVolvimos en 2011. Chilevisión lo tuvo entre 2016 y 2018, y desde 2019 la franquicia la dirige Keno Manzur. En 2026 se vio por Mega.\n\n¿Por qué importa? Porque cada cambio de dueño parte de cero: otro equipo, otra preparación, otra plata.\n\nYo creo que la racha actual llegó porque por fin hubo continuidad.\n\n¿Qué final chilena recuerdas mejor?",
+   "muestra": "Portadas antiguas de revista, si las encuentras con permiso.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universo Chile",
+     "https://en.wikipedia.org/wiki/Miss_Universe_Chile"
+    ]
+   ]
+  },
+  {
+   "id": "segunda-vuelta",
+   "grupo": "chile",
+   "titulo": "Perdieron en Chile y ganaron otra corona",
+   "dur": "45–60 s",
+   "modo": "A cámara + fotos",
+   "ganchos": [
+    "No ganar Miss Chile puede ser lo mejor que te pase.",
+    "Quedó tercera y terminó compitiendo en el mundo.",
+    "En los certámenes, perder no siempre es perder."
+   ],
+   "guion": "{gancho}\n\nJesu Honorato quedó tercera en Miss Universo Chile 2025. Después la invitaron a representar a Chile en Miss Cosmo.\n\nIgnacia Michelson compitió en Miss Universo Chile 2026. Semanas después ganó Miss Grand Chile y llegó al Top 25 del mundo.\n\n¿Qué tienen en común? Usaron el primer concurso como vitrina.\n\nPor eso, cuando veas una final, no mires solo a la que gana. Mira a la segunda y a la tercera, porque es probable que las vuelvas a ver.\n\n¿Qué finalista chilena merece otra oportunidad?",
+   "muestra": "Foto de cada una en ambos concursos. Están en Candidatas.",
+   "fuentes": [
+    [
+     "Página 7: Jesu Honorato",
+     "https://www.pagina7.cl/entrevistas/la-importante-invitacion-que-recibio-jesu-honorato-tras-sacar-el-tercer-lugar-en-miss-universo-chile/"
+    ]
+   ]
+  },
+  {
+   "id": "vestido-5",
+   "grupo": "diseno",
+   "titulo": "Cómo saber si un vestido es bueno en cinco segundos",
+   "dur": "45–60 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "Caro no significa bien hecho.",
+    "Mira tres puntos y vas a saber si un vestido es bueno.",
+    "Después de este video no vas a mirar un vestido igual."
+   ],
+   "guion": "{gancho}\n\nUno: mira la cadera. Si hay arrugas horizontales, el vestido está chico o el molde está mal.\n\nDos: mira el ruedo. Tiene que rozar el suelo sin que ella lo patee al caminar.\n\nTres: mira la espalda. El cierre no debería hacer olas.\n\nSi las tres están bien, alguien probó ese vestido varias veces. Si fallan, da lo mismo cuántos cristales tenga.\n\nLo bueno se nota cuando se mueve, no en la foto.\n\nMándame un vestido y lo reviso en otro video.",
+   "muestra": "Dos fotos por punto: una bien y una mal. Tapa la cara si es un ejemplo negativo.",
+   "fuentes": [],
+   "orden": 4
+  },
+  {
+   "id": "siluetas",
+   "grupo": "diseno",
+   "titulo": "Las cuatro siluetas que vas a ver en toda final",
+   "dur": "45–60 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "Casi todas las finales se visten con cuatro formas.",
+    "Aprende cuatro palabras y opina con propiedad.",
+    "No es «un vestido ajustado». Tiene nombre."
+   ],
+   "guion": "{gancho}\n\nSirena: ajustado hasta la rodilla y después se abre. Dramático, pero si está mal cortado, no deja caminar.\n\nColumna: recto de arriba abajo. Parece simple y es el más difícil, porque no esconde nada.\n\nLínea A: se abre desde la cintura. El más seguro.\n\nPrincesa: falda con mucho volumen. Llena el escenario, aunque puede tragarse a quien lo lleva.\n\nNo hay una mejor. Hay una que calza con cómo camina cada una.\n\n¿Cuál usarías tú en una final?",
+   "muestra": "Dibuja cada forma encima de la foto. Si dibujas a mano, mejor.",
+   "fuentes": []
+  },
+  {
+   "id": "color-escenario",
+   "grupo": "diseno",
+   "titulo": "Por qué un color lindo se ve mal en el escenario",
+   "dur": "40–55 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "El vestido era precioso. El escenario se lo comió.",
+    "En persona se ve un color. En la tele, otro.",
+    "Hay colores que desaparecen con luces LED."
+   ],
+   "guion": "{gancho}\n\nUn escenario de certamen tiene pantallas gigantes detrás. Si la pantalla es azul y el vestido también, ella desaparece.\n\nLos tonos piel, desde lejos, borran el vestido completo.\n\nEl blanco con luz fuerte pierde los detalles: el bordado deja de verse.\n\n¿Qué funciona? Contraste con el fondo y una tela que devuelva la luz cuando se mueve.\n\nPor eso se repiten tanto el rojo, el dorado y el plateado. No es falta de ideas: es que se ven.\n\n¿Qué color no quieres ver más en una final?",
+   "muestra": "El mismo vestido en foto de prensa y en transmisión.",
+   "fuentes": []
+  },
+  {
+   "id": "banda",
+   "grupo": "diseno",
+   "titulo": "La banda puede arruinar un vestido",
+   "dur": "35–50 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "Hay un accesorio que nadie elige y arruina la mitad de los looks.",
+    "Nadie diseña pensando en la banda. Se nota.",
+    "Mira el hombro de cualquier candidata."
+   ],
+   "guion": "{gancho}\n\nLa banda cruza el pecho de un hombro a la cadera contraria. Tapa justo donde los diseñadores ponen el detalle más caro.\n\nSi el vestido tiene un hombro solo y la banda cae del mismo lado, se pelean.\nSi el bordado es muy grueso, la banda se levanta.\nY si el color choca, ya no hay vuelta.\n\nLos buenos equipos prueban el vestido con la banda puesta. Los demás se enteran esa noche.\n\nFíjate en la próxima preliminar y no vas a poder dejar de verlo.\n\n¿Un vestido que la banda haya arruinado?",
+   "muestra": "Dibuja la línea de la banda sobre la foto.",
+   "fuentes": []
+  },
+  {
+   "id": "traje-tipico",
+   "grupo": "diseno",
+   "titulo": "Traje típico: ¿homenaje o disfraz?",
+   "dur": "50–70 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "Un traje típico no tiene que pesar cuarenta kilos.",
+    "¿En qué momento el traje típico se volvió una nave espacial?",
+    "Tres preguntas para saber si un traje típico es bueno."
+   ],
+   "guion": "{gancho}\n\nUno: ¿lo entiendo sin que me lo expliquen? Si necesito un texto de tres párrafos, algo falló.\n\nDos: ¿respeta el origen? Usar un símbolo de un pueblo no es lo mismo que decorarse con él.\n\nTres: ¿puede caminar? Si la candidata desaparece debajo, el traje compite solo.\n\nMe gustan los exagerados. Pero exagerar una idea buena no es lo mismo que tapar que no había idea.\n\nEl mejor que he visto es [traje, país y año], porque [razón].\n\nPara Chile yo haría [tu idea, en una frase]. ¿Qué pondrías tú?",
+   "muestra": "Tu propuesta para Chile puede ser otro video, dibujada.",
+   "fuentes": []
+  },
+  {
+   "id": "chile-traje",
+   "grupo": "diseno",
+   "titulo": "Diseño el traje típico de Chile que me gustaría ver",
+   "dur": "45–75 s",
+   "modo": "Dibujo con voz en off",
+   "ganchos": [
+    "Si me dejaran vestir a Miss Chile, haría esto.",
+    "Ni huasa ni copihue. Otra cosa.",
+    "Diseño un traje típico en un minuto."
+   ],
+   "guion": "{gancho}\n\nLa regla: que se entienda desde lejos y que ella pueda caminar.\n\nMi idea parte de [lugar, oficio u objeto chileno].\n\n[Dibuja la silueta]\nLa forma viene de [referencia].\n\n[Agrega color]\nLos colores son [cuáles], porque [razón].\n\n[Detalle final]\nY el momento de escenario sería este: [qué se abre, se prende o se mueve].\n\nNo usé [símbolo obvio] porque ya lo hemos visto muchas veces.\n\n¿Lo mandarías a Miss Universo o lo cambio?",
+   "muestra": "Graba la mano dibujando desde arriba. Pide ideas y haz una segunda versión.",
+   "fuentes": []
+  },
+  {
+   "id": "repetir",
+   "grupo": "diseno",
+   "titulo": "Por qué tantos vestidos de final se parecen",
+   "dur": "40–55 s",
+   "modo": "Con fotos",
+   "ganchos": [
+    "Transparencia, cristales, cola. Otra vez.",
+    "Tapa las caras y no sabes de qué año es la final.",
+    "Hay una fórmula y todas la usan."
+   ],
+   "guion": "{gancho}\n\nBase transparente, cristales por todas partes, abertura en la pierna y cola.\n\n¿Por qué se repite? Porque funciona en televisión: brilla, se mueve y alarga.\n\nTambién porque es seguro. Con un país encima, pocas se arriesgan.\n\nEl problema es que, cuando todas usan la fórmula, ninguna se recuerda.\n\nPiensa en los vestidos que sí recuerdas. Casi siempre rompieron algo: el color, el volumen o la tela.\n\nEl mío es [vestido, reina y año].\n\n¿Cuál es el tuyo?",
+   "muestra": "Una grilla de seis vestidos parecidos y después el que recuerdas.",
+   "fuentes": []
+  },
+  {
+   "id": "anticuados",
+   "grupo": "opinion",
+   "titulo": "¿Los certámenes de belleza están pasados de moda?",
+   "dur": "45–60 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "¿Tiene sentido un certamen de belleza hoy?",
+    "Me gustan los certámenes y entiendo a quien los odia.",
+    "La crítica es justa. La conclusión, no tanto."
+   ],
+   "guion": "{gancho}\n\nLo que tienen razón en criticar: por décadas hubo un solo tipo de belleza, y reglas que hoy dan vergüenza. Hasta 2023 no podía competir una madre en Miss Universo.\n\nLo que se dice menos: para una candidata puede ser un trabajo, una vitrina o la forma de que alguien escuche su causa.\n\nY han cambiado: ya no hay edad máxima, y Miss Internacional sacó el traje de baño en 2026.\n\n¿Suficiente? No sé. Yo creo que [tu opinión en una frase].\n\nNo me interesa defenderlos a ciegas. Me interesa mirarlos bien.\n\n¿Los eliminarías, los cambiarías o los dejarías igual?",
+   "muestra": "Responde comentarios de ambos lados con otro video.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universe",
+     "https://en.wikipedia.org/wiki/Miss_Universe"
+    ],
+    [
+     "Daily Tribune: sin traje de baño",
+     "https://tribune.net.ph/2026/06/16/miss-international-2026-drops-swimsuit-competition"
+    ]
+   ]
+  },
+  {
+   "id": "traje-bano",
+   "grupo": "opinion",
+   "titulo": "¿Debería seguir el traje de baño?",
+   "dur": "35–50 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "Un concurso grande ya lo sacó. ¿Y el resto?",
+    "¿Para qué sirve hoy la prueba de traje de baño?",
+    "Este tema divide hasta a los fans."
+   ],
+   "guion": "{gancho}\n\nA favor: muestra seguridad, pasarela y presencia.\n\nEn contra: cuesta explicar qué mide hoy que no se pueda medir con ropa deportiva.\n\nMiss Internacional ya decidió: en 2026 la reemplazó.\nEn Miss Universo sigue siendo una de las cuatro cosas que mira el jurado.\n\nMi posición: [la dejo o la saco], porque [una razón].\n\nY si se va, pondría en su lugar [tu propuesta].\n\n¿Se queda o se va?",
+   "muestra": "Pon una encuesta en historias el mismo día.",
+   "fuentes": [
+    [
+     "Daily Tribune: sin traje de baño",
+     "https://tribune.net.ph/2026/06/16/miss-international-2026-drops-swimsuit-competition"
+    ],
+    [
+     "Daily Tribune: qué evalúa el jurado",
+     "https://tribune.net.ph/2025/11/04/miss-universe-clarifies-judging-criteria-amid-voting-issue"
+    ]
+   ]
+  },
+  {
+   "id": "puntajes",
+   "grupo": "opinion",
+   "titulo": "Los puntajes se mostraban en vivo. ¿Por qué ya no?",
+   "dur": "45–60 s",
+   "modo": "A cámara + fotos",
+   "ganchos": [
+    "Antes veías la nota de cada candidata en pantalla.",
+    "Miss Universo escondió los puntajes.",
+    "Imagina el fútbol sin mostrar el marcador."
+   ],
+   "guion": "{gancho}\n\nEntre 1978 y 2002, y de nuevo de 2007 a 2010, Miss Universo mostraba los puntajes del jurado en vivo.\n\nPodías ver a tu favorita subir y bajar. Era una competencia de verdad.\n\nHoy ves nombres, abrazos y música. Las notas no se publican.\n\n¿Qué se gana? Suspenso, y que nadie quede con un número pegado para siempre.\n¿Qué se pierde? Confianza. Cuando el resultado sorprende, nadie puede explicar por qué.\n\nYo los traería de vuelta, aunque fuera después de la final.\n\n¿Con notas o sin notas?",
+   "muestra": "Captura de una final antigua con los números en pantalla.",
+   "fuentes": [
+    [
+     "Wikipedia: Miss Universo",
+     "https://es.wikipedia.org/wiki/Miss_Universo"
+    ]
+   ],
+   "orden": 8
+  },
+  {
+   "id": "publico-decide",
+   "grupo": "opinion",
+   "titulo": "¿Debería votar el público?",
+   "dur": "40–55 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "El voto popular no siempre es popular.",
+    "Si se paga por votar, ¿quién gana?",
+    "El público también se equivoca. El jurado, también."
+   ],
+   "guion": "{gancho}\n\nA favor: sin público no hay concurso. Y a veces la gente ve algo que el jurado no vio.\n\nEn contra: si el voto se paga, no gana la más querida. Gana la que tiene fans con más plata o más tiempo.\n\nY los países grandes parten con ventaja.\n\n¿Mi solución? Un cupo por votación, gratis y con un voto por persona. Que alcance para rescatar a alguien, no para comprar una corona.\n\n¿Tú cómo lo harías?",
+   "muestra": "Puede ir junto al video de dónde sirve votar.",
+   "fuentes": []
+  },
+  {
+   "id": "edad",
+   "grupo": "opinion",
+   "titulo": "Sin límite de edad: ¿mejoró Miss Universo?",
+   "dur": "40–55 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "¿Una reina de cincuenta años? Las reglas ya lo permiten.",
+    "Sacaron el límite de edad. ¿Sirvió?",
+    "La regla cambió. Los resultados, no tanto."
+   ],
+   "guion": "{gancho}\n\nDesde 2024 cualquier mujer adulta puede competir en Miss Universo.\n\nPero mira a las ganadoras desde entonces: 21, 25 y 27 años.\n\nO sea, la puerta está abierta, pero la corona sigue cayendo en el mismo rango.\n\n¿Fue un cambio inútil? Yo creo que no: hoy una mujer de cuarenta puede ganar su nacional sin pedir permiso. Aunque falta que el jurado la mire con la misma seriedad.\n\nEl día que gane alguien de más de 35, vamos a saber que era verdad.\n\n¿Lo veremos pronto?",
+   "muestra": "Las tres ganadoras con su edad en pantalla.",
+   "fuentes": [
+    [
+     "Wikipedia: ganadoras de Miss Universe",
+     "https://en.wikipedia.org/wiki/List_of_Miss_Universe_titleholders"
+    ],
+    [
+     "Wikipedia: Miss Universe",
+     "https://en.wikipedia.org/wiki/Miss_Universe"
+    ]
+   ]
+  },
+  {
+   "id": "senales",
+   "grupo": "opinion",
+   "titulo": "Tres señales de que una candidata va a ganar",
+   "dur": "45–60 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "Casi siempre se nota antes de la final.",
+    "No mires el vestido. Mira esto.",
+    "Tres señales que no fallan mucho."
+   ],
+   "guion": "{gancho}\n\nUno: camina igual en el ensayo que en la final. Si está cómoda, no actúa.\n\nDos: la cámara la busca. En la transmisión siempre hay una que aparece un segundo más.\n\nTres: recuerdas una frase suya. Si después de una entrevista puedes repetir algo que dijo, el jurado también puede.\n\nLo que no sirve como señal: la cantidad de seguidores y los rankings de la semana previa.\n\nCon eso acerté [un acierto tuyo] y fallé [un error tuyo].\n\n¿Qué miras tú?",
+   "muestra": "Clips de una ganadora antes de ganar.",
+   "fuentes": []
+  },
+  {
+   "id": "impopulares",
+   "grupo": "opinion",
+   "titulo": "Tres opiniones impopulares sobre certámenes",
+   "dur": "35–50 s",
+   "modo": "A cámara",
+   "ganchos": [
+    "Voy a perder seguidores y recién empiezo.",
+    "Tres cosas que pienso y casi nadie dice.",
+    "No me odien por la tercera."
+   ],
+   "guion": "{gancho}\n\nUno: el mejor vestido de la noche casi nunca lo lleva la ganadora. Y está bien, porque no es un concurso de vestidos.\n\nDos: las respuestas perfectas me aburren. Prefiero una con un error y una idea propia.\n\nTres: [la tuya. Que sea concreta y que puedas defender].\n\nNo busco que estés de acuerdo. Busco que me convenzas de lo contrario.\n\n¿Con cuál no puedes vivir?",
+   "muestra": "Cambia las dos primeras si no las piensas de verdad.",
+   "fuentes": []
+  },
+  {
+   "id": "concurso-perfecto",
+   "grupo": "opinion",
+   "titulo": "Armo el concurso perfecto con partes de los demás",
+   "dur": "40–55 s",
+   "modo": "Texto en pantalla",
+   "ganchos": [
+    "Si pudiera armar un certamen, robaría una idea de cada uno.",
+    "Tomo lo mejor de cinco concursos y hago uno solo.",
+    "El certamen perfecto no existe. Todavía."
+   ],
+   "guion": "{gancho}\n\nDe Miss Mundo: los desafíos. Que te ganes un cupo haciendo algo.\nDe Miss Earth: que las finalistas también tengan un título y un trabajo.\nDe Miss Grand: la energía y lo rápido que se mueve todo.\nDe Miss Universo: el escenario.\nDe Miss Internacional: haberse atrevido a cambiar el traje de baño.\n\nY agrego una cosa mía: publicar los puntajes al final.\n\nLo que dejo fuera: los votos pagados.\n\n¿Qué robarías tú, y de cuál?",
+   "muestra": "Una ficha por concurso que se va sumando.",
+   "fuentes": []
+  }
+ ]
+}
