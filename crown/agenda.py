@@ -62,6 +62,8 @@ def titular(t):
     ps = [p.strip(" -:.!✨👑") for p in re.split(r"[|\[\]]", ln)]
     ps = [p for p in ps if p and not VACIO.search(p)]
     s = re.sub(r"\s+(of|at|in)?\s*(the )?miss [\w ]+? 20\d\d\b.*$", "", ps[0], flags=re.I) if ps else ""
+    if ps and not re.search(r"[^\W\d]{4}", s):  # el nombre del concurso era parte del evento: "13TH MISS COSMO CHARITY GOLF…"
+        s = ps[0]
     s = re.sub(r"[^\w\s'’.,:&()-]", "", s).strip()
     return " ".join(w.capitalize() for w in s.split()) if s.isupper() else s
 

@@ -87,6 +87,11 @@ class Agenda(unittest.TestCase):
         x, y = agenda.de_texto(self.post("COSMO AMBASSADOR | OFFICIAL\nVoting rules\nOpens: 8:00 PM, December 30, 2026 (GMT+7)\nCloses: 8:00 PM, January 5, 2027\nWe met on January 1, 2026"), "Asia/Ho_Chi_Minh")
         self.assertEqual((x["d"], x["titulo"], x["cuando"], y["d"]), ("2026-12-30", "Abre: Cosmo Ambassador", "2026-12-30T13:00:00+00:00", "2027-01-05"))
 
+    def test_el_nombre_del_evento_no_se_recorta_de_mas(self):
+        p = self.post("13TH MISS COSMO CHARITY GOLF TOURNAMENT 2026\nDate: December 27, 2026")
+        self.assertEqual(agenda.titular(p["texto"]), "13th Miss Cosmo Charity Golf Tournament 2026")
+        self.assertEqual([x["via"] for x in agenda.armar(self.ED, [p])["agenda"] if x["d"] == "2026-12-27"], ["mano"])
+
     def test_tabla_de_wikipedia_cruza_el_anio(self):
         t = '{| class="wikitable"\n! Date !! Event\n|-\n| 30 December – 2 January || Arrival\n|-\n| January 5 || National Costume\n|}\n'
         self.assertEqual([(x["d"], x["h"]) for x in agenda.de_wiki(t, "2027-01-16")], [("2026-12-30", "2027-01-02"), ("2027-01-05", "2027-01-05")])
