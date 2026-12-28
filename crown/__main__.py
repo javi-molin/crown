@@ -3,7 +3,7 @@ import sys
 import time
 from datetime import datetime, timezone
 
-from . import agenda, almacen, github, historias, instagram, otras, red, wiki
+from . import agenda, almacen, github, historias, instagram, mio, otras, red, wiki
 from .ciclo import Robot
 
 
@@ -56,6 +56,8 @@ def revisar():
             print(f"ok   {n}: {f()}")
         except Exception as e:
             print(f"MAL  {n}: {red.limpiar(repr(e))[:300]}")
+    print("Mi perfil")
+    mio.probar()
 
 
 if __name__ == "__main__":
