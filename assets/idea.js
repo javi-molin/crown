@@ -68,9 +68,9 @@ const guion = () => {
     <ol class="ipPartes">${partesDe(S, A).map(parte).join("")}</ol>`;
 };
 function hueco(t, d) {
-  const [n, acepta] = TIPOS[t];
-  if (!d) return `<div class="hueco"><label class="carga"><input type="file" accept="${acepta}" data-sube="${t}"><b>Agregar ${n.toLowerCase()}</b><small>${t === "video" ? "Desde tus fotos o archivos" : "Vertical, 1080 × 1920"}</small></label>${t === "portada" ? boton("crear", "Crear portada") : ""}</div>`;
-  return `<div class="hueco"><div class="ve" data-ve="${t}"></div><p><b>${n}</b><small data-dato="${t}">${mega(d.mb)}</small></p><div class="btns">${boton("sacar", "Guardar o compartir", "fuerte").replace("data-id", `data-t="${t}" data-id`)}<label class="btn">Cambiar<input type="file" accept="${acepta}" data-sube="${t}"></label>${boton("borrar", "Quitar").replace("data-id", `data-t="${t}" data-id`)}</div></div>`;
+  const [n] = TIPOS[t];
+  if (!d) return `<div class="hueco"><button class="carga" data-t="${t}" data-id="elegir"><b>Agregar ${n.toLowerCase()}</b><small>${t === "video" ? "Desde tus fotos o archivos" : "Vertical, 1080 × 1920"}</small></button>${t === "portada" ? boton("crear", "Crear portada") : ""}</div>`;
+  return `<div class="hueco"><div class="ve" data-ve="${t}"></div><p><b>${n}</b><small data-dato="${t}">${mega(d.mb)}</small></p><div class="btns">${boton("sacar", "Guardar o compartir", "fuerte").replace("data-id", `data-t="${t}" data-id`)}${boton("elegir", "Cambiar").replace("data-id", `data-t="${t}" data-id`)}${boton("borrar", "Quitar").replace("data-id", `data-t="${t}" data-id`)}</div></div>`;
 }
 const PASOS = [["", "Por grabar"], ["grabado", "Grabado"], ["subido", "Subido"]];
 function material() {
@@ -97,14 +97,17 @@ export function vista(k, s) {
       ${s.por?.length ? `<h2>Por qué grabarlo</h2><ul>${s.por.map(x => `<li>${k.esc(x)}</li>`).join("")}</ul>` : ""}
       ${s.partes && s.muestra ? `<h2>Ten a mano</h2><p>${k.esc(s.muestra)}</p>` : ""}${s.maquillaje ? `<h2>Maquillaje</h2><p>${k.esc(s.maquillaje)}</p>` : ""}
       ${s.fuentes?.length ? `<h2>${s.grupo ? "Datos tomados de" : "Verifica en"}</h2><ul>${s.fuentes.map(([a, u]) => `<li><a href="${k.esc(u)}" target="_blank" rel="noopener">${k.esc(a)}</a></li>`).join("")}</ul>` : ""}</section>
+    ${Object.entries(TIPOS).map(([t, [n, acepta]]) => `<input type="file" hidden accept="${acepta}" data-sube="${t}" aria-label="${n}">`).join("")}
     <div class="flota"><span id="ipT">${cuenta().tiempo}</span>${boton("tele", "Grabar con el guion", "fuerte")}</div></article>`;
 }
 const $ = s => document.querySelector(s);
+let turno = 0;
 async function previas() {
-  urls.forEach(URL.revokeObjectURL); urls = [];
+  const yo = ++turno; urls.forEach(URL.revokeObjectURL); urls = [];
   const id = S.id;
   for (const t of Object.keys(TIPOS)) {
     const v = $(`[data-ve=${t}]`), b = v && await leer(id, t).catch(() => null);
+    if (yo !== turno) return;
     if (!v || S.id !== id) continue;
     if (!b) { v.textContent = "No se pudo abrir"; continue; }
     const u = URL.createObjectURL(b), e = document.createElement(t === "video" ? "video" : "img"); urls.push(u);
@@ -128,7 +131,7 @@ export function montar() {
       const y = scrollY; redibujar(); scrollTo(0, y); return $(`[data-parte="${x.parte}"]`)?.focus({ preventScroll: true });
     }
     if (x.sube && e.target.files[0]) {
-      const f = e.target.files[0], t = x.sube, s = S;
+      const f = e.target.files[0], t = x.sube, s = S; e.target.value = "";   // los selectores no se redibujan: se puede elegir la portada mientras se guarda el video
       if (!f.type.startsWith(TIPOS[t][1].slice(0, -1))) return K.avisar(t === "video" ? "Ese archivo no es un video" : "Ese archivo no es una imagen");
       K.avisar(`Guardando ${t === "video" ? "el video" : "la portada"}`);
       try { (K.arch()[s.id] ??= {})[t] = await dejar(s, t, f); }
@@ -158,6 +161,7 @@ export function montar() {
     if (k === "texto") return K.copiar(texto(), "Texto copiado");
     if (k === "crear") { recordar(S); return K.portada(S); }
     if (k === "paso") { K.paso(S, b.dataset.v); recordar(S); K.avisar(b.dataset.v === "subido" ? "Bien. Uno más en tu perfil" : b.dataset.v ? "Marcado como grabado" : "Vuelve a la lista"); return redMat(); }
+    if (k === "elegir") return $(`[data-sube=${t}]`).click();
     if (k === "sacar") {
       const f = await leer(S.id, t).catch(() => null), d = K.arch()[S.id][t]; if (!f) return K.avisar("No se pudo abrir el archivo");
       return K.entregar([new File([f], d.nombre || `${t}.${t === "video" ? "mp4" : "png"}`, { type: d.mime })], "Descargado");
