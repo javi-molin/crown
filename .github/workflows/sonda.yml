@@ -1,0 +1,16 @@
+name: Sonda
+on:
+  push:
+    branches: [javieramolin/upbeat-bell-1nuplj]
+    paths: [".github/workflows/sonda.yml"]
+permissions: {contents: read}
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q "yt-dlp[default]"
+      - run: |
+          for u in https://www.youtube.com/watch?v=edm_OkBA6Mk https://www.youtube.com/watch?v=yKsiFDRmmdk; do timeout 60 yt-dlp --js-runtimes node -F "$u" 2>&1 | tail -8; done; true
