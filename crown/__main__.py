@@ -48,7 +48,10 @@ def revisar():
     def afiche():
         d = agenda.leer_afiche(red.pedir("https://i.ytimg.com/vi/yKsiFDRmmdk/maxresdefault.jpg")[0])
         return "no hay lector de imágenes aquí" if d is None else f"fechas leídas: {d} (esperado 2027-01-04)"
-    pruebas = {"Wikipedia": lambda: f"{len(wiki.candidatas(wiki.bajar('Miss Universe 2026')))} candidatas",
+    def propia():
+        u, c = almacen.config("perfil.json")["usuario"], instagram.Cliente(1, 95)
+        return f"Instagram {c.perfil(u)['followers_count']} seguidores · TikTok {mio.tiktok(u)[0]['seg']} seguidores · respaldo {mio.embed(u)[0]['seg']} · estadísticas privadas: {'sí' if mio.llave(c, u) else 'no'}"
+    pruebas = {"Mi perfil": propia, "Wikipedia": lambda: f"{len(wiki.candidatas(wiki.bajar('Miss Universe 2026')))} candidatas",
                "Instagram": ig, "Cuentas oficiales": oficiales, "TikTok": lambda: f"{len(otras.tiktok('missuniverse', 3)[1])} videos",
                "YouTube": lambda: f"{len(otras.youtube('UCTdxW3Si8aduSuZbzyR2jlw', 'mu'))} videos", "Historias": lambda: f"{len(historias.leer('missuniverse'))} historias" if historias.clave() else "apagadas (no hay HIKER_KEY)", "Afiches": afiche, "Noticias": lambda: f"{len(otras.noticias('Miss Universe', 'es'))} titulares"}
     for n, f in pruebas.items():
@@ -56,8 +59,6 @@ def revisar():
             print(f"ok   {n}: {f()}")
         except Exception as e:
             print(f"MAL  {n}: {red.limpiar(repr(e))[:300]}")
-    print("Mi perfil")
-    mio.probar()
 
 
 if __name__ == "__main__":

@@ -5,6 +5,7 @@ Archivos (en CROWN_DATA):
   posts/AAAA-MM.json   {id: publicación}                  todo lo publicado, por mes
   noticias.json        [noticia]
   noticias_chile.json  [noticia]                         titulares de los nacionales chilenos
+  mio.json             la cuenta propia: seguidores y videos, con su historia (la lee el panel tal cual)
   estado.json          memoria del robot (cuándo leyó qué, cuentas probadas, releases)
 Lo que lee el panel lo arma `panel.py` a partir de esto."""
 import time
@@ -12,7 +13,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
-from . import agenda, almacen, archivo, chile, github, historias, instagram, looks, marketing, oficial, otras, panel, wiki, wikidata
+from . import agenda, almacen, archivo, chile, github, historias, instagram, looks, marketing, mio, oficial, otras, panel, wiki, wikidata
 from .red import limpiar
 from .texto import BELLEZA, PROMO, categorias, norm, paises_por_bandera, patron_nombre, patron_titulo
 
@@ -672,7 +673,7 @@ class Robot:
         return sorted(f.values(), key=lambda x: (x["ok"], x["fuente"]))
 
     def vuelta(self):
-        for nombre, f in (("Candidatas", self.candidatas), ("Fichas oficiales", self.oficiales), ("Wikidata", self.redes_wikidata), ("Correcciones", self.redes_a_mano),
+        for nombre, f in (("Mi perfil", lambda: mio.etapa(self)), ("Candidatas", self.candidatas), ("Fichas oficiales", self.oficiales), ("Wikidata", self.redes_wikidata), ("Correcciones", self.redes_a_mano),
                           ("Quién sale", self.reatribuir), ("Etiquetas", self.etiquetas), ("Cuentas", self.cuentas), ("Chile", lambda: chile.etapa(self)), ("Referentes", lambda: marketing.leer(self)), ("Instagram", self.instagram), ("Historias", self.historias), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
                           ("Fotos", self.fotos), ("Afiches", self.afiches), ("Limpieza", self.limpieza)):
             self.etapa(nombre, f)

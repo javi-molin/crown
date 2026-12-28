@@ -576,6 +576,15 @@ V.marca = async () => {
   return D.marca.vista({ esc, copiar, avisar, guardar, guardado, entregar, proxima });
 };
 
+/* mi perfil: la pantalla vive en miperfil.js */
+V.miperfil = async () => {
+  const [m, mod] = await Promise.all([traer("mio.json"), import("./miperfil.js")]);
+  if (!m) return '<h1>Mi perfil</h1><p class="vacio">El robot todavía no ha leído tu cuenta. Vuelve en unos 20 minutos.</p>';
+  D.miperfil = mod;
+  D.miVisita ??= guardado("miVisita", {});   // lo que cambió se sigue mostrando mientras no cierres el panel
+  return mod.vista({ esc, num, fecha, hace, plural, guardar, dia: diaDe, hoy: () => diaDe(new Date()), base: D.idx.base_foto, repo: REPO, ultima: D.miVisita }, m);
+};
+
 /* teleprompter y estudio del nicho */
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>");
 const tele = { y: 0, corre: false, t: 0 };
@@ -645,6 +654,7 @@ async function pintar(h = fondo) {
   $("#vista").innerHTML = html;
   if (v === "grabar") pintarTele();
   if (v === "marca") D.marca.montar();
+  if (v === "miperfil") D.miperfil?.montar();
   $(".dias [aria-current], .eleg [aria-current]") && $$(".dias [aria-current], .eleg [aria-current]").forEach(a => a.parentElement.scrollLeft = a.offsetLeft - a.parentElement.offsetLeft - a.parentElement.clientWidth / 2 + a.clientWidth / 2);
 }
 addEventListener("hashchange", ir);
@@ -720,7 +730,7 @@ setInterval(async () => {
   if (document.hidden || !D.idx) return;
   const hay = await cargar(); D.prensa = hay ? null : D.prensa; pulso();
   // solo se redibuja si no estás en medio de algo
-  if (hay && !$("#ficha").open && scrollY < 200 && /^#\/(novedades|estado|concursos|sugerencias$|chile)/.test(fondo) && pagina === 1) pintar();
+  if (hay && !$("#ficha").open && scrollY < 200 && /^#\/(novedades|estado|concursos|sugerencias$|chile|miperfil)/.test(fondo) && pagina === 1) pintar();
 }, 120000);
 setInterval(() => $$("[data-hasta]").forEach(b => { b.textContent = falta(b.dataset.hasta); if (new Date(b.dataset.hasta) < Date.now()) b.closest(".idea")?.remove(); }), 30000);
 navigator.serviceWorker?.register("sw.js");

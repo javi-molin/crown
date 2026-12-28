@@ -1,5 +1,5 @@
 /* Marca: todo lo necesario para que el perfil se vea y suene igual siempre, y un generador de portadas.
-   Este repositorio es público: el nombre de usuario se escribe en la pantalla y queda guardado solo en el dispositivo. */
+   El usuario y el nombre parten con los de la cuenta y se pueden cambiar en la pantalla. */
 const C = { tinta: "#17101a", rubor: "#ffc2cf", labial: "#d90f38", sombra: "#2b3bff" };
 const FUENTE = '"Archivo Ancha","Arial Black",sans-serif', AN = 1080, AL = 1920;
 const svg = (w, h, vb, cuerpo) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="${vb}">${cuerpo}</svg>`;
@@ -95,6 +95,7 @@ const lista = xs => `<ul>${xs.map(x => `<li>${x}</li>`).join("")}</ul>`;
 export async function vista(x) {
   X = x;
   P = { serie: "coronometro", banda: "", titulo: SERIES[0].titulo, pie: "", x: 50, y: 30, zoom: 100, hueca: false, usuario: "", nombre: "", ...x.guardado("marca", {}) };
+  P.usuario ||= "segunjavi"; P.nombre ||= "Según Javi";
   const pasos = x.guardado("marcaPasos", []);
   const S = [["portada", "Crear portada"], ["perfil", "Perfil para pegar"], ["simbolo", "Símbolo"], ["color", "Colores y letra"], ["destacadas", "Destacadas"], ["series", "Series"], ["voz", "Voz"], ["puntaje", "Puntaje"], ["reglas", "Reglas"], ["maquillaje", "Maquillaje"]];
   return `<div id="marca"><h1>Marca</h1><p class="nota">Todo lo que hace que tu perfil se vea y suene igual siempre.</p>
@@ -108,7 +109,7 @@ export async function vista(x) {
     <div id="mkAjuste" ${imagen ? "" : "hidden"}><label>Acercar<input type="range" min="100" max="260" data-mkp="zoom" value="${P.zoom}"></label><label>Mover hacia los lados<input type="range" min="0" max="100" data-mkp="x" value="${P.x}"></label><label>Mover hacia arriba o abajo<input type="range" min="0" max="100" data-mkp="y" value="${P.y}"></label><button class="btn" data-mk="sinfoto">Quitar foto</button></div>
     <label class="mkCheck"><input type="checkbox" data-mkp="hueca" ${P.hueca ? "checked" : ""}> Dejar transparente la parte de arriba, para ponerla sobre un video</label>
     <div class="btns"><button class="btn fuerte" data-mk="bajar">Descargar portada</button></div><p class="nota">1080 × 1920. El título queda dentro de lo que muestra la grilla de Instagram. Tu foto no sale de este dispositivo.</p></div></div>`)}
-  ${sec("perfil", "Perfil para pegar", `<div class="mkDatos"><label>Tu usuario, sin @<input data-mkp="usuario" value="${x.esc(P.usuario)}" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="tuusuario"></label><label>Nombre que se muestra<input data-mkp="nombre" value="${x.esc(P.nombre)}" placeholder="Tu nombre o tu marca"></label></div><p class="nota">Se guardan solo en este dispositivo: el panel es público y nadie debería ver tu nombre antes de que lo registres.</p><div class="btns" id="mkRevisar">${revisar()}</div>
+  ${sec("perfil", "Perfil para pegar", `<div class="mkDatos"><label>Tu usuario, sin @<input data-mkp="usuario" value="${x.esc(P.usuario)}" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="tuusuario"></label><label>Nombre que se muestra<input data-mkp="nombre" value="${x.esc(P.nombre)}" placeholder="Tu nombre o tu marca"></label></div><div class="btns" id="mkRevisar">${revisar()}</div>
     <div id="mkPerfil">${perfil()}</div><h3>Para abrir las cuentas</h3><div class="mkPasos">${PASOS.map((t, i) => `<label class="mkCheck"><input type="checkbox" data-paso="${i}" ${pasos.includes(i) ? "checked" : ""}> ${t}</label>`).join("")}</div>`)}
   ${sec("simbolo", "Símbolo", `<p>Un ojo abierto cuyas pestañas son la corona. Siempre de un solo color, sin brillos ni degradados.</p><div class="mkSim">${SIMBOLOS.map(([n, c, f], i) => `<div><div style="background:${f}">${sim(c)}</div><b>${n[0].toUpperCase() + n.slice(1)}</b><button class="btn" data-mk="png" data-i="${i}">PNG</button><button class="btn" data-mk="svg" data-i="${i}">SVG</button></div>`).join("")}</div><p class="nota">Sirve como marca de agua pequeña. En la foto de perfil funciona mejor tu cara.</p><button class="btn" data-mk="perfil">Foto de perfil provisoria</button>`)}
   ${sec("color", "Colores y letra", `<div class="mkCol">${COLORES.map(([n, f, c, d]) => `<button data-mk="color" data-v="${f}" style="background:${f};color:${c}"><b>${n}</b><span>${f}</span><small>${d}</small></button>`).join("")}</div><p class="nota">Toca un color para copiarlo. El rosa y el negro mandan, el rojo llama y el azul aparece poco. Evita el dorado con negro: es lo que usa casi todo el rubro.</p>

@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
-from crown import agenda, almacen, archivo, chile, github, historias, instagram, looks, marketing, oficial, panel, red, wiki, texto
+from crown import agenda, almacen, archivo, chile, github, historias, instagram, looks, marketing, mio, oficial, panel, red, wiki, texto
 from crown.ciclo import Robot
 from crown.texto import categorias, pais, patron_nombre, patron_titulo, norm
 
@@ -523,6 +523,82 @@ class Sugerencias(unittest.TestCase):
         r = marketing.resumen(self.rb)[0]
         self.assertEqual((r["mediana"], max(v["x"] for v in r["videos"])), (100, 5.0))
         self.assertTrue([s for s in self.idear() if s["puesto"] == "referentes"])
+
+
+class MiPerfil(unittest.TestCase):
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        for x in (mock.patch.object(almacen, "DATA", d.name), mock.patch("builtins.print")):
+            x.start()
+            self.addCleanup(x.stop)
+        self.rb = Robot(False, AHORA)
+        self.rb.ig = mock.Mock(listo=False)
+        self.ig, self.tt = [], []
+
+    def video(self, red_, i, horas, texto, vistas=0):
+        """`vistas` por hora de vida."""
+        f = AHORA + timedelta(hours=horas)
+        if red_ == "ig":
+            return self.ig.append({"permalink": f"https://www.instagram.com/reel/{i}/", "timestamp": f.strftime("%Y-%m-%dT%H:%M:%S+0000"), "media_type": "VIDEO", "caption": texto, "ritmo": vistas})
+        self.tt.append({"id": f"tt_{i}", "red": "tiktok", "url": f"https://www.tiktok.com/@x/video/{i}", "fecha": f.isoformat(), "tipo": "video", "texto": texto, "media": [{"t": "video"}], "ritmo": vistas})
+
+    def leer(self, horas, tt_cae=False, ig_cae=False):
+        self.rb.ahora = AHORA + timedelta(hours=horas)
+        vida = lambda iso: (self.rb.ahora - datetime.fromisoformat(iso.replace("+0000", "+00:00"))).total_seconds() / 3600
+        ig = [{**m, "like_count": round(m["ritmo"] * vida(m["timestamp"])), "comments_count": 1} for m in self.ig if vida(m["timestamp"]) >= 0]
+        tt = [{**p, "vistas": round(p["ritmo"] * vida(p["fecha"])), "likes": 1, "coment": 0} for p in self.tt if vida(p["fecha"]) >= 0]
+        self.rb.ig.perfil = mock.Mock(side_effect=instagram.SinCupo("x") if ig_cae else None, return_value={"name": "N", "followers_count": int(horas), "media_count": len(ig), "media": {"data": ig}})
+        with mock.patch.object(mio, "tiktok", side_effect=RuntimeError("caída") if tt_cae else None, return_value=({"seg": 2 * int(horas), "total": len(tt), "likes": 0}, tt)), mock.patch.object(mio, "embed", return_value=({"seg": 7, "total": 1}, [])):
+            mio.etapa(self.rb)
+        return almacen.leer("mio.json")
+
+    def test_cuenta_nueva_y_vacia(self):
+        m = self.leer(0)
+        self.assertEqual((m["usuario"], m["videos"], m["avisos"], m["redes"]["tiktok"]["seg"]), ("segunjavi", [], [], 0))
+
+    def test_historia_ritmo_y_pares(self):
+        for i in range(4):
+            self.video("tt", i, 24 * i, f"Coronómetro de la prueba número {i}, ¿quién ganó?", 10)
+            self.video("ig", f"R{i}", 24 * i + 2, f"Coronómetro de la prueba número {i}, ¿quién ganó? #misscosmo", 3)
+        self.video("tt", 9, 100, "La reina que duró 119 días", 40)
+        for h in range(1, 24 * 5):
+            m = self.leer(h)
+        nuevo = m["videos"][0]
+        self.assertEqual((nuevo["id"], nuevo["x"]), ("tt_9", 4.0))
+        self.assertIn(["tt_3", "ig_R3"], [sorted(g, reverse=True) for g in m["grupos"]])
+        self.assertEqual([a["tipo"] for a in m["avisos"]], ["sube", "falta"])
+        self.assertEqual(mio.a_las(nuevo["serie"], 10), 400)
+        viejo = next(v for v in m["videos"] if v["id"] == "tt_0")
+        self.assertLess(len(viejo["serie"]), 82)      # después de tres días, un punto diario
+        self.assertEqual(m["serie"]["tiktok"][0][1], 2)
+        self.assertGreater(len(m["serie"]["tiktok"]), 48)
+
+    def test_el_historial_se_adelgaza_una_sola_vez(self):
+        for h in range(1, 24 * 40, 3):
+            m = self.leer(h)
+        s = [datetime.fromisoformat(p[0]) for p in m["serie"]["instagram"]]
+        self.assertLess(len(s), 100)
+        self.assertLessEqual(max(b - a for a, b in zip(s, s[1:])), timedelta(hours=30))
+
+    def test_una_caida_no_borra_nada(self):
+        self.video("tt", 1, 0, "Uno", 10)
+        self.video("ig", "A", 0, "Uno", 10)
+        self.leer(5)
+        m = self.leer(6, tt_cae=True, ig_cae=True)
+        self.assertEqual(len(m["videos"]), 2)
+        self.assertEqual((m["redes"]["tiktok"]["ok"], m["redes"]["tiktok"]["seg"], m["redes"]["instagram"]["seg"]), (False, 10, 7))
+        self.assertEqual(m["avisos"], [])
+        self.tt.clear()
+        self.assertEqual([len(self.leer(h)["videos"]) for h in (7, 8, 9)], [2, 2, 1])
+
+    def test_estadisticas_privadas(self):
+        self.assertEqual(mio.valores([{"name": "reach", "values": [{"value": 5}]}, {"name": "views", "total_value": {"value": 9}}, {"name": "x", "values": []}]), {"reach": 5, "views": 9})
+        m = {"id": "1", "permalink": "https://www.instagram.com/reel/A/", "timestamp": "2026-12-27T20:00:00+0000", "media_type": "VIDEO", "media_product_type": "REELS"}
+        with mock.patch.object(mio, "_graph", return_value={"data": [{"name": "views", "values": [{"value": 50}]}, {"name": "ig_reels_avg_watch_time", "values": [{"value": 8240}]}]}):
+            self.assertEqual(mio.privadas(None, "9", [m], {}, AHORA)["ig_A"], {"vistas": 50, "retencion": 8.2, "priv": AHORA.isoformat()})
+        with mock.patch.object(mio, "_graph", return_value={"data": [{"id": "p"}, {"instagram_business_account": {"id": "7", "username": "SegunJavi"}}]}):
+            self.assertEqual((mio.llave(None, "segunjavi"), mio.llave(None, "otra")), ("7", None))
 
 
 if __name__ == "__main__":
