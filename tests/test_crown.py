@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
-from crown import agenda, almacen, archivo, github, historias, instagram, looks, oficial, panel, red, wiki, texto
+from crown import agenda, almacen, archivo, chile, github, historias, instagram, looks, marketing, oficial, panel, red, wiki, texto
 from crown.ciclo import Robot
 from crown.texto import categorias, pais, patron_nombre, patron_titulo, norm
 
@@ -430,6 +430,86 @@ class Git(unittest.TestCase):
             self.assertEqual(sh("git", "-C", "o.git", "rev-list", "--count", "data"), "1")
             self.assertEqual(sh("git", "-C", "o.git", "ls-tree", "-r", "--name-only", "media").split(), ["f/0.jpg", "f/1.jpg", "f/2.jpg"])
             self.assertEqual(sh("git", "-C", "o.git", "show", "media:f/1.jpg"), "foto1")
+
+
+class Sugerencias(unittest.TestCase):
+    """Chile y el equipo de marketing."""
+    setUp, robot = Vuelta.setUp, Vuelta.robot
+
+    def idear(self):
+        self.rb.guardar()
+        return almacen.leer("sugerencias.json")["sugerencias"]
+
+    def noticia(self, i, titulo, medio, horas=5, **k):
+        return {"id": f"n{i}", "titulo": titulo, "url": f"http://n/{i}", "medio": medio, "fecha": (AHORA - timedelta(hours=horas)).isoformat(), "idioma": "es", "temas": [], "ed": None, "quien": [], "visto": AHORA.isoformat(), **k}
+
+    def test_un_look_vence_el_mismo_dia_en_chile(self):
+        f = lambda s: datetime.fromisoformat(s)
+        self.assertEqual(marketing.mismo_dia(f("2026-12-27T15:00:00+00:00")), f("2026-12-28T02:59:00+00:00"))
+        self.assertEqual(marketing.mismo_dia(f("2026-12-28T01:30:00+00:00")), f("2026-12-28T16:00:00+00:00"))  # apareció a las 22:30: hasta la 1 de la tarde siguiente
+
+    def test_nada_vencido_y_todo_con_guion(self):
+        for s in self.idear():
+            self.assertGreater(datetime.fromisoformat(s["hasta"]), AHORA)
+            self.assertNotIn("{", s["guion"])
+            self.assertTrue(s["ganchos"] and s["por"] and s["guion"].count(s["ganchos"][0]))
+
+    def test_votacion_solo_mientras_esta_abierta(self):
+        eq = marketing.Equipo(self.rb, {}, {}, {})
+        voto = lambda a, c: {"zona": "UTC", "agenda": [{"d": x[:10], "h": x[:10], "titulo": f"{q}: Voto del público", "tipo": "voto", "cuando": x} for q, x in (("Abre", a), ("Cierra", c))]}
+        for abre, cierra, n in ((-48, 72, 1), (24, 72, 0), (-72, -1, 0), (-72, 6, 0)):
+            eq.out, eq.agendas = [], {"mu-2026": voto(*((AHORA + timedelta(hours=h)).isoformat() for h in (abre, cierra)))}
+            eq.calendario()
+            self.assertEqual(sum("votar" in s["titulo"] for s in eq.out), n, (abre, cierra))
+
+    def test_temas_delicados_no_son_ideas(self):
+        self.rb.chile = [self.noticia(i, t, m, nombra=["Dominga López"]) for i, (t, m) in enumerate((("Dominga López presenta querella por amenazas", "A"), ("La denuncia de Dominga López", "B"), ("Dominga López y la demanda", "C")))]
+        self.assertFalse([s for s in self.idear() if "Dominga" in s["titulo"]])
+        self.assertTrue(almacen.leer("sugerencias.json")["temas"][0]["delicado"])
+        self.rb.chile = [self.noticia(i, f"Dominga López será jurado {i}", m, nombra=["Dominga López"]) for i, m in enumerate("ABC")]
+        self.assertTrue([s for s in self.idear() if s["puesto"] == "chile" and "Dominga" in s["titulo"]])
+
+    def test_chile_filtra_homonimas_y_menores(self):
+        p = chile.patrones()
+        self.assertFalse(chile.es_local("Catalina Vallejos, 37 años, revela la propuesta que recibió", "Clarin.com", p))
+        self.assertTrue(chile.es_local("Catalina Vallejos vuelve a Miss Universo Chile", "BioBioChile", p))
+        self.assertTrue(chile.es_local("Josefa Plaza: «Me gustaría visibilizar el autismo»", "El Diario de Antofagasta", p))
+        self.assertFalse(chile.es_local("Miss 17 Chile elige a su nueva reina", "Mega", p))
+        self.assertFalse(chile.es_local("NFL Universe codes", "X", p))
+
+    def test_nombres_nuevos_piden_dos_medios(self):
+        t = "Camila Rojas quiere ser candidata a Miss Universo Chile"
+        self.assertEqual(chile.nombres_nuevos([self.noticia(1, t, "A")], set()), [])
+        self.assertEqual([x["nombre"] for x in chile.nombres_nuevos([self.noticia(1, t, "A"), self.noticia(2, t, "B")], set())], ["Camila Rojas"])
+        self.assertEqual(chile.nombres_nuevos([self.noticia(1, t, "A"), self.noticia(2, t, "B")], {"camila rojas"}), [])
+
+    def test_ficha_de_chile_completa(self):
+        c = chile.conf()
+        for g, k in chile.gente(c):
+            if "nivel" in g:
+                self.assertIn(g["nivel"], c["niveles"])
+                self.assertTrue(g["url"].startswith("https://") and g["fecha"], g["nombre"])
+        self.assertTrue(all(f["tipo"] in ("confirmado", "estimado") for k in c["concursos"] for f in k["fechas"]))
+        self.rb.guardar()
+        self.assertEqual(len(almacen.leer("chile.json")["concursos"]), len(c["concursos"]))
+
+    def test_cuentas_nacionales_no_ensucian_novedades(self):
+        d = {"username": "missuniversechileof", "followers_count": 5, "media": {"data": [api_post("NAC")]}}
+        with mock.patch.object(type(self.rb.ig), "listo", new=True, create=True), mock.patch.object(self.rb.ig, "perfil", return_value=d) as f:
+            chile.cuentas(self.rb, {"cuentas": ["missuniversechileof"]})
+            chile.cuentas(self.rb, {"cuentas": ["missuniversechileof"]})
+            self.assertEqual(f.call_count, 1)
+        self.rb.guardar()
+        self.assertEqual([p["id"] for p in almacen.leer("chile.json")["posts"]], ["ig_NAC"])
+        self.assertNotIn("ig_NAC", [p["id"] for p in almacen.leer("recientes.json")["posts"]])
+
+    def test_referentes_miden_contra_su_mediana(self):
+        vs = [{"id": f"tt_{i}", "url": "u", "fecha": (AHORA - timedelta(hours=10 + i)).isoformat(), "vistas": 100, "likes": 1, "texto": "Miss", "dur": 40} for i in range(9)] + [{"id": "tt_x", "url": "u", "fecha": (AHORA - timedelta(hours=3)).isoformat(), "vistas": 500, "likes": 1, "texto": "Top 5 Miss Universe", "dur": 50}]
+        with mock.patch.object(marketing.otras, "tiktok", return_value=(None, vs)), mock.patch.object(marketing.otras, "tiktok_seguidores", return_value=9):
+            marketing.leer(self.rb)
+        r = marketing.resumen(self.rb)[0]
+        self.assertEqual((r["mediana"], max(v["x"] for v in r["videos"])), (100, 5.0))
+        self.assertTrue([s for s in self.idear() if s["puesto"] == "referentes"])
 
 
 if __name__ == "__main__":

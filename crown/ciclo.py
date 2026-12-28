@@ -4,6 +4,7 @@ Archivos (en CROWN_DATA):
   candidatas.json      {edición: [candidata]}             lista maestra con ficha, redes y fotos
   posts/AAAA-MM.json   {id: publicación}                  todo lo publicado, por mes
   noticias.json        [noticia]
+  noticias_chile.json  [noticia]                         titulares de los nacionales chilenos
   estado.json          memoria del robot (cuándo leyó qué, cuentas probadas, releases)
 Lo que lee el panel lo arma `panel.py` a partir de esto."""
 import time
@@ -11,7 +12,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
-from . import agenda, almacen, archivo, github, historias, instagram, looks, oficial, otras, panel, wiki, wikidata
+from . import agenda, almacen, archivo, chile, github, historias, instagram, looks, marketing, oficial, otras, panel, wiki, wikidata
 from .red import limpiar
 from .texto import BELLEZA, PROMO, categorias, norm, paises_por_bandera, patron_nombre, patron_titulo
 
@@ -34,6 +35,7 @@ class Robot:
         self.cands = almacen.leer("candidatas.json", {})
         self.eds = {e["id"]: e for e in almacen.leer("ediciones.json", [])}
         self.noticias = almacen.leer("noticias.json", [])
+        self.chile = almacen.leer("noticias_chile.json", [])
         self.posts = {}
         for mes in self.est.get("meses", []):
             self.posts.update(almacen.leer(f"posts/{mes}.json", {}))
@@ -653,6 +655,7 @@ class Robot:
         almacen.guardar("candidatas.json", self.cands)
         almacen.guardar("ediciones.json", list(self.eds.values()))
         almacen.guardar("noticias.json", self.noticias)
+        almacen.guardar("noticias_chile.json", self.chile)
         panel.armar(self)
         almacen.guardar("estado.json", self.est)
         if self.publicar:
@@ -670,7 +673,7 @@ class Robot:
 
     def vuelta(self):
         for nombre, f in (("Candidatas", self.candidatas), ("Fichas oficiales", self.oficiales), ("Wikidata", self.redes_wikidata), ("Correcciones", self.redes_a_mano),
-                          ("Quién sale", self.reatribuir), ("Etiquetas", self.etiquetas), ("Cuentas", self.cuentas), ("Instagram", self.instagram), ("Historias", self.historias), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
+                          ("Quién sale", self.reatribuir), ("Etiquetas", self.etiquetas), ("Cuentas", self.cuentas), ("Chile", lambda: chile.etapa(self)), ("Referentes", lambda: marketing.leer(self)), ("Instagram", self.instagram), ("Historias", self.historias), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
                           ("Fotos", self.fotos), ("Afiches", self.afiches), ("Limpieza", self.limpieza)):
             self.etapa(nombre, f)
         self.guardar()  # el panel ya muestra lo nuevo mientras suben los videos

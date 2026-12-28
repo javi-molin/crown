@@ -1,0 +1,556 @@
+{
+ "revisado": "2026-12-28",
+ "niveles": {
+  "confirmada": "La organización o la prensa la presentó como candidata.",
+  "abierta": "Ella misma dijo que podría competir.",
+  "mencionada": "La nombran medios o programas. Ella no lo ha confirmado.",
+  "finalista": "Compitió en la última edición. No hay anuncio de que vuelva.",
+  "descartada": "Dijo que no."
+ },
+ "noticias": [
+  "Miss Universo Chile 2027",
+  "Miss Universo Chile candidata",
+  "Miss Mundo Chile 2027",
+  "Miss Grand Chile",
+  "Miss Earth Chile",
+  "Miss Cosmo Chile Honorato",
+  "Miss Internacional Chile candidata",
+  "Miss Universo Antofagasta 2027",
+  "quiere ser Miss Universo Chile",
+  "Dominga López Miss Universo",
+  "reina de Viña 2027 candidatas",
+  "Gala de Viña 2027"
+ ],
+ "cuentas": [
+  "missuniversechileof",
+  "misschile.antofagasta",
+  "missmundochile",
+  "missmundotalca",
+  "missearthchile",
+  "missinternationalchile",
+  "jesuhonoratoo",
+  "domin6a",
+  "ignacia.fdez"
+ ],
+ "concursos": [
+  {
+   "id": "muchile",
+   "nombre": "Miss Universo Chile",
+   "conc": "mu",
+   "ig": "missuniversechileof",
+   "estado": "Sin convocatoria nacional todavía. Las regiones ya eligen.",
+   "abierto": false,
+   "resumen": "Elige a la representante de Chile en Miss Universo. En 2026 lo transmitió Mega: 29 candidatas en carrera, 20 semifinalistas y 13 finalistas, 11 elegidas por el jurado y 2 por votación del público.",
+   "como": [
+    "Postulación en línea o por la organización de tu ciudad.",
+    "Desde los 18 años, sin límite de edad ni de estado civil (bases de 2026).",
+    "Tres noches de televisión y final en vivo."
+   ],
+   "fechas": [
+    {
+     "f": "2027-03",
+     "que": "Apertura de inscripciones, si repite 2026 (abrieron el 23 de marzo)",
+     "tipo": "estimado",
+     "url": "https://www.diarioantofagasta.cl/regional/calama/223004/se-abrieron-las-inscripciones-para-el-miss-universo-chile-en-calama/"
+    },
+    {
+     "f": "2027-07",
+     "que": "Noches de televisión, si repite 2026 (12, 19 y 26 de julio)",
+     "tipo": "estimado",
+     "url": "https://www.pagina7.cl/entretencion/miss-universo-chile-se-emitira-en-tres-etapas-el-glamour-se-tomara-mega-el-12-19-y-26-de-julio/"
+    },
+    {
+     "f": "2027-08",
+     "que": "Final, si repite 2026 (2 de agosto)",
+     "tipo": "estimado",
+     "url": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/08/02/final-de-miss-universo-chile-2026-conoce-a-las-13-candidatas-donde-y-a-que-hora-ver-el-certamen.shtml"
+    }
+   ],
+   "reina": {
+    "nombre": "Dominga López",
+    "de": "Viña del Mar",
+    "anio": 2026,
+    "logro": "Top 12 en Miss Universo 2026",
+    "id": "mu-2026/chile",
+    "unico": true
+   },
+   "gente": [
+    {
+     "nombre": "Pin Montané",
+     "nivel": "abierta",
+     "por": "Actriz. En la semifinal de 2026 le preguntaron si lo descartaba: «No, para nada. Sería un honor para mí representar a mi país». Agregó: «A ver si para el próximo año me motivo y estoy ahí».",
+     "fecha": "2026-07-26",
+     "url": "https://www.biobiochile.cl/noticias/dopamina/2026/07/26/pin-montane-no-le-cierra-la-puerta-al-miss-universo-chile-2027-redes-exigen-su-candidatura.shtml",
+     "unico": true
+    },
+    {
+     "nombre": "Scarlette Hermosilla",
+     "nivel": "finalista",
+     "por": "Lo Barnechea. Segundo lugar en 2026. No ha dicho si volverá a competir.",
+     "fecha": "2026-08-03",
+     "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/08/03/candidata-de-vina-del-mar-gana-miss-universo-chile-2026-competira-en-version-internacional.shtml"
+    },
+    {
+     "nombre": "Catalina Vallejos",
+     "nivel": "finalista",
+     "por": "Pucón. Tercer lugar en 2026. No ha dicho si volverá a competir.",
+     "fecha": "2026-08-03",
+     "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/08/03/candidata-de-vina-del-mar-gana-miss-universo-chile-2026-competira-en-version-internacional.shtml"
+    },
+    {
+     "nombre": "Emilia Scheinffelt",
+     "nivel": "descartada",
+     "por": "Hija de Ingrid Cruz. Le han sugerido competir y respondió que no le interesa.",
+     "fecha": "2026-12-23",
+     "url": "https://www.biobiochile.cl/noticias/dopamina/2026/12/23/hija-de-ingrid-cruz-descarta-participar-en-concursos-de-belleza-se-juzga-mucho-el-cuerpo-femenino.shtml"
+    }
+   ],
+   "finalistas": {
+    "anio": 2026,
+    "url": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/08/02/final-de-miss-universo-chile-2026-conoce-a-las-13-candidatas-donde-y-a-que-hora-ver-el-certamen.shtml",
+    "lista": [
+     [
+      "Dominga López",
+      "Viña del Mar",
+      "Ganadora"
+     ],
+     [
+      "Scarlette Hermosilla",
+      "Lo Barnechea",
+      "2.º lugar"
+     ],
+     [
+      "Catalina Vallejos",
+      "Pucón",
+      "3.er lugar"
+     ],
+     [
+      "Josefina Flores",
+      "Antártica",
+      ""
+     ],
+     [
+      "Victoria Jiménez",
+      "Loncoche",
+      ""
+     ],
+     [
+      "Arantxa Ramírez",
+      "Vitacura",
+      ""
+     ],
+     [
+      "Martina Avendaño",
+      "Talca",
+      ""
+     ],
+     [
+      "Mariane Kiss",
+      "Los Ángeles",
+      ""
+     ],
+     [
+      "Victoria Gazale",
+      "San Pedro de la Paz",
+      ""
+     ],
+     [
+      "Javiera Pino",
+      "Huechuraba",
+      ""
+     ],
+     [
+      "Claudia Arteaga",
+      "Rancagua",
+      ""
+     ],
+     [
+      "Krishna Sandoval",
+      "Temuco",
+      ""
+     ],
+     [
+      "Javiera Barrie",
+      "Las Condes",
+      ""
+     ]
+    ]
+   },
+   "pista": "Mira a las finalistas aunque no repitan aquí: Jesu Honorato fue tercera en 2025 y hoy compite en Miss Cosmo; Ignacia Michelson compitió en 2026 y semanas después ganó Miss Grand Chile.",
+   "historia": [
+    [
+     2025,
+     "Inna Moll",
+     "Vitacura"
+    ],
+    [
+     2024,
+     "Emilia Dides",
+     ""
+    ],
+    [
+     2023,
+     "Celeste Viel",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "antofagasta",
+   "nombre": "Miss Universo Antofagasta",
+   "de": "muchile",
+   "conc": "mu",
+   "ig": "misschile.antofagasta",
+   "estado": "10 candidatas presentadas. Falta la fecha de la final.",
+   "abierto": true,
+   "resumen": "Preliminar regional: la ganadora va a Miss Universo Chile 2027. Es la primera del ciclo con candidatas públicas.",
+   "como": [
+    "Nacionalidad chilena y 18 años o más.",
+    "Postulación gratis. No hace falta vivir en Antofagasta."
+   ],
+   "fechas": [
+    {
+     "f": "2026-12-19",
+     "que": "La organización presentó a las 10 candidatas",
+     "tipo": "confirmado",
+     "url": "https://www.diarioantofagasta.cl/regional/antofagasta/235396/revelan-a-las-10-candidatas-que-buscan-convertirse-en-la-miss-universo-antofagasta-2027/"
+    }
+   ],
+   "reina": {
+    "nombre": "Antonella Pastenes",
+    "de": "Antofagasta",
+    "anio": 2026,
+    "logro": "Semifinalista (Top 20) en Miss Universo Chile 2026"
+   },
+   "gente": [
+    {
+     "nombre": "Daniela Díaz",
+     "nivel": "confirmada",
+     "por": "Estudiante de Enfermería. Quiere «trabajar por quienes más necesitan ser escuchados».",
+     "fecha": "2026-12-24",
+     "url": "https://www.diarioantofagasta.cl/entrevista/235615/daniela-diaz-me-gustaria-trabajar-por-quienes-mas-necesitan-ser-escuchados/"
+    },
+    {
+     "nombre": "André Núñez",
+     "nivel": "confirmada",
+     "por": "Neuropsicóloga y estudiante de posgrado. «Podemos habitar distintos mundos a la vez: la ciencia, el deporte y un escenario».",
+     "fecha": "2026-12-23",
+     "url": "https://www.diarioantofagasta.cl/entrevista/235590/andre-nunez-podemos-habitar-distintos-mundos-a-la-vez-la-ciencia-el-deporte-y-desde-un-escenario/"
+    },
+    {
+     "nombre": "Martina Vásquez",
+     "nivel": "confirmada",
+     "por": "Antofagastina. Cuenta que desde pequeña sueña con ser miss.",
+     "fecha": "2026-12-25",
+     "url": "https://www.diarioantofagasta.cl/entrevista/235639/martina-vasquez-sobre-antofagasta-tenemos-una-combinacion-unica-entre-el-desierto-y-el-mar/"
+    },
+    {
+     "nombre": "Josefa Plaza",
+     "nivel": "confirmada",
+     "por": "Quiere visibilizar el diagnóstico tardío del espectro autista en mujeres.",
+     "fecha": "2026-12-26",
+     "url": "https://www.diarioantofagasta.cl/entrevista/235694/josefa-plaza-me-gustaria-visibilizar-el-diagnostico-tardio-del-trastorno-del-espectro-autista-en-mujeres/"
+    },
+    {
+     "nombre": "Elizabeth Gallardo",
+     "nivel": "confirmada",
+     "por": "19 años. Es su segundo certamen: «Creo en las segundas oportunidades».",
+     "fecha": "2026-12",
+     "url": "https://www.diarioantofagasta.cl/entrevista/235500/elizabeth-gallardo-creo-en-las-segundas-oportunidades-con-perseverancia-y-paciencia/"
+    }
+   ],
+   "pista": "El Diario de Antofagasta publica una entrevista por candidata: faltan cinco nombres.",
+   "medio": "Antofagasta"
+  },
+  {
+   "id": "mmchile",
+   "nombre": "Miss Mundo Chile",
+   "conc": "mw",
+   "ig": "missmundochile",
+   "estado": "Postulaciones abiertas desde el 23 de diciembre.",
+   "abierto": true,
+   "resumen": "Elige a la representante de Chile en Miss World. La edición 2027 se verá por Mega; la anterior fue por Chilevisión.",
+   "como": [
+    "Nacionalidad chilena.",
+    "Entre 17 y 26 años.",
+    "Formulario en la nota de Mega. No se publicó la fecha de cierre."
+   ],
+   "fechas": [
+    {
+     "f": "2026-12-23",
+     "que": "Se abrieron las postulaciones 2027",
+     "tipo": "confirmado",
+     "url": "https://www.mega.cl/entretenimiento/224044-como-postular-miss-mundo-chile-2027-requisitos.html"
+    },
+    {
+     "f": "2025-11-09",
+     "que": "Última final",
+     "tipo": "confirmado",
+     "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2025/11/09/miss-mundo-chile-conoce-quienes-son-las-20-finalistas-que-compiten-por-la-corona.shtml"
+    }
+   ],
+   "reina": {
+    "nombre": "Ignacia Fernández",
+    "de": "Las Condes",
+    "anio": 2025,
+    "logro": "Representó a Chile en Miss World 2026",
+    "id": "mw-2026/chile"
+   },
+   "gente": [],
+   "pista": "Talca ya hizo su propia selección (@missmundotalca). Las comunas eligen antes que el nacional: ahí aparecen los primeros nombres. Ojo: el concurso acepta desde los 17 años; confirma la edad antes de hablar de alguien.",
+   "historia": [
+    [
+     2024,
+     "Francisca Lavandero",
+     "Los Ángeles"
+    ],
+    [
+     2023,
+     "Ámbar Zenteno",
+     "Las Condes"
+    ]
+   ]
+  },
+  {
+   "id": "mgchile",
+   "nombre": "Miss Grand Chile",
+   "conc": "mgi",
+   "estado": "Sin noticias de la edición 2027.",
+   "abierto": false,
+   "resumen": "Elige a la representante de Chile en Miss Grand International. En 2026 trabajó bajo el concepto «Body, Business & Beauty».",
+   "como": [
+    "Final nacional con candidatas de distintos puntos del país."
+   ],
+   "fechas": [
+    {
+     "f": "2027-08",
+     "que": "Final, si repite 2026 (fines de agosto)",
+     "tipo": "estimado",
+     "url": "https://www.theclinic.cl/2026/08/30/ignacia-michelson-gana-el-miss-grand-chile-2026-y-representara-al-pais-en-certamen-internacional-que-se-realizara-en-india/"
+    }
+   ],
+   "reina": {
+    "nombre": "Ignacia Michelson",
+    "de": "Santiago",
+    "anio": 2026,
+    "logro": "Top 25 en Miss Grand International 2026",
+    "id": "mgi-2026/chile",
+    "unico": true
+   },
+   "gente": [
+    {
+     "nombre": "Constanza Vildósola",
+     "nivel": "finalista",
+     "por": "Concepción. Ganó la banda Miss Beauty en 2026. No ha dicho si volverá a competir.",
+     "fecha": "2026-08-30",
+     "url": "https://www.theclinic.cl/2026/08/30/ignacia-michelson-gana-el-miss-grand-chile-2026-y-representara-al-pais-en-certamen-internacional-que-se-realizara-en-india/"
+    },
+    {
+     "nombre": "Paula Jiménez",
+     "nivel": "finalista",
+     "por": "La Reina. Ganó la banda Miss Body en 2026. No ha dicho si volverá a competir.",
+     "fecha": "2026-08-30",
+     "url": "https://www.theclinic.cl/2026/08/30/ignacia-michelson-gana-el-miss-grand-chile-2026-y-representara-al-pais-en-certamen-internacional-que-se-realizara-en-india/"
+    },
+    {
+     "nombre": "Mara Novak",
+     "nivel": "finalista",
+     "por": "La Serena. Ganó la banda Miss Elegancia en 2026. No ha dicho si volverá a competir.",
+     "fecha": "2026-08-30",
+     "url": "https://www.theclinic.cl/2026/08/30/ignacia-michelson-gana-el-miss-grand-chile-2026-y-representara-al-pais-en-certamen-internacional-que-se-realizara-en-india/"
+    }
+   ]
+  },
+  {
+   "id": "mechile",
+   "nombre": "Miss Earth Chile",
+   "conc": "me",
+   "ig": "missearthchile",
+   "estado": "Sin noticias de la edición 2027.",
+   "abierto": false,
+   "resumen": "Es la corona con mejor racha chilena: Miss Water en 2025 y Miss Air (segundo lugar) en 2026, el mejor resultado del país en 20 años.",
+   "como": [
+    "La franquicia la tiene Nuestra Belleza Chile desde 2013, según Wikipedia."
+   ],
+   "fechas": [],
+   "reina": {
+    "nombre": "María Paz Berríos",
+    "de": "Colina",
+    "anio": 2026,
+    "logro": "Miss Air (2.º lugar) en Miss Earth 2026",
+    "id": "me-2026/chile",
+    "unico": true
+   },
+   "gente": [],
+   "historia": [
+    [
+     2025,
+     "Nathalie Briones",
+     "Puente Alto"
+    ]
+   ],
+   "fuentes": [
+    [
+     "T13: segundo lugar en Miss Earth 2026",
+     "https://www.t13.cl/noticia/espectaculos/hizo-historia-maria-paz-berrios-obtuvo-segundo-lugar-miss-earth-2026-17-12-2026"
+    ],
+    [
+     "Wikipedia: Nuestra Belleza Chile",
+     "https://en.wikipedia.org/wiki/Nuestra_Belleza_Chile"
+    ]
+   ]
+  },
+  {
+   "id": "mcchile",
+   "nombre": "Miss Cosmo Chile",
+   "conc": "mcosmo",
+   "estado": "Compitiendo ahora en Vietnam. Final: 16 de enero.",
+   "abierto": true,
+   "resumen": "Jesu Honorato está en la concentración en este momento. Es tu mejor tema local hasta la final.",
+   "como": [
+    "No encontré un nacional propio: llegó tras quedar tercera en Miss Universo Chile 2025."
+   ],
+   "fechas": [
+    {
+     "f": "2027-01-16",
+     "que": "Final de Miss Cosmo",
+     "tipo": "confirmado",
+     "url": "https://en.wikipedia.org/wiki/Miss_Cosmo_2026"
+    }
+   ],
+   "reina": {
+    "nombre": "Jesu Honorato",
+    "de": "Las Condes",
+    "anio": 2026,
+    "logro": "En competencia",
+    "id": "mcosmo-2026/chile",
+    "unico": true
+   },
+   "gente": [],
+   "fuentes": [
+    [
+     "Página 7: tercer lugar en Miss Universo Chile",
+     "https://www.pagina7.cl/entrevistas/la-importante-invitacion-que-recibio-jesu-honorato-tras-sacar-el-tercer-lugar-en-miss-universo-chile/"
+    ],
+    [
+     "FM Dos: quién es Jesu Honorato",
+     "https://www.fmdos.cl/noticias/quien-es-jesu-honorato-la-miss-cosmo-chile-que-llama-la-atencion-del-mundo-del-espectaculo"
+    ]
+   ]
+  },
+  {
+   "id": "michile",
+   "nombre": "Miss International Chile",
+   "conc": "mi",
+   "ig": "missinternationalchile",
+   "estado": "Sin noticias de la edición 2027.",
+   "abierto": false,
+   "resumen": "En 2026 volvió a tener final con franquicias regionales: compitieron diez comunas y regiones.",
+   "como": [
+    "Lo organiza CNB Chile, dirigido por Eleni Sira, según Wikipedia."
+   ],
+   "fechas": [
+    {
+     "f": "2027-08",
+     "que": "Final, si repite 2026 (23 de agosto, Teatro Fiebre, Santiago)",
+     "tipo": "estimado",
+     "url": "https://en.wikipedia.org/wiki/Miss_Internacional_Chile"
+    }
+   ],
+   "reina": {
+    "nombre": "Bárbara Wolfenson",
+    "de": "Valparaíso",
+    "anio": 2026,
+    "logro": "Representó a Chile en Miss International 2026",
+    "id": "mi-2026/chile"
+   },
+   "gente": [],
+   "historia": [
+    [
+     2025,
+     "Nallely Bobadilla",
+     "Talca"
+    ],
+    [
+     2024,
+     "Kelsey Kohler",
+     ""
+    ],
+    [
+     2023,
+     "Valerie Johnson",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "vina",
+   "nombre": "Reina de Viña 2027",
+   "estado": "Aún no se abre la candidatura. Ya hay seis nombres sonando.",
+   "abierto": true,
+   "resumen": "No es un certamen de belleza, pero es la corona que más se comenta en Chile. La Gala de 2026 llegó a ser tendencia mundial y fue, sobre todo, una conversación de moda.",
+   "como": [
+    "Las candidatas suelen aparecer días antes del Festival."
+   ],
+   "fechas": [
+    {
+     "f": "2027-02-19",
+     "que": "Gala de Viña",
+     "tipo": "confirmado",
+     "url": "https://reportediario.cl/2026/12/18/gala-de-vina-2027-revelan-primeros-invitados-y-la-duda-de-naya-facil-ch-baaa36876926dbff"
+    },
+    {
+     "f": "2027-02-22",
+     "que": "Empieza el Festival (hasta el 27)",
+     "tipo": "confirmado",
+     "url": "https://es.wikipedia.org/wiki/LXVI_Festival_Internacional_de_la_Canci%C3%B3n_de_Vi%C3%B1a_del_Mar"
+    }
+   ],
+   "gente": [
+    {
+     "nombre": "Dominga López",
+     "nivel": "abierta",
+     "por": "Será jurado del Festival. «Si la gente lo quiere, yo lo hago feliz… estoy considerándolo».",
+     "fecha": "2026-12",
+     "url": "https://www.radioimagina.cl/2026/12/si-el-publico-lo-pide-yo-lo-hago-feliz-querida-figura-nacional-no-descarta-ir-por-la-corona-de-vina-2027",
+     "unico": true
+    },
+    {
+     "nombre": "Naya Fácil",
+     "nivel": "abierta",
+     "por": "Reina en 2024. Dijo que la «están tentando» a repetir y que le gustaría otro piscinazo.",
+     "fecha": "2026-10",
+     "url": "https://www.pagina7.cl/redes-sociales/naya-facil-revelo-por-que-le-gustaria-ser-candidata-a-reina-de-vina-2027-me-estan-tentando/"
+    },
+    {
+     "nombre": "Gala Caldirola",
+     "nivel": "abierta",
+     "por": "Dijo que repetir sería «un honor» y pidió unos días para responder. No encontré la respuesta.",
+     "fecha": "2026-10",
+     "url": "https://www.chilevision.cl/programas/plan-perfecto/gala-caldirola-hablo-sobre-la-posibilidad-de-ser-candidata-a-reina-de-vina-2027-es-un-honor/"
+    },
+    {
+     "nombre": "Ludmila Ksenofontova",
+     "nivel": "mencionada",
+     "por": "La nombró el programa «Hay que decirlo».",
+     "fecha": "2026-09",
+     "url": "https://www.13.cl/ar13/noticias/ludmila-ksenofontova-aparece-como-posible-candidata-a-reina-de-vina-2027"
+    },
+    {
+     "nombre": "Vale Roth",
+     "nivel": "mencionada",
+     "por": "La nombró el panel de «Plan perfecto».",
+     "fecha": "2026-10",
+     "url": "https://www.pagina7.cl/redes-sociales/naya-facil-revelo-por-que-le-gustaria-ser-candidata-a-reina-de-vina-2027-me-estan-tentando/"
+    },
+    {
+     "nombre": "Disley Ramos",
+     "nivel": "mencionada",
+     "por": "La nombró el panel de «Plan perfecto».",
+     "fecha": "2026-10",
+     "url": "https://www.pagina7.cl/redes-sociales/naya-facil-revelo-por-que-le-gustaria-ser-candidata-a-reina-de-vina-2027-me-estan-tentando/"
+    }
+   ]
+  }
+ ]
+}

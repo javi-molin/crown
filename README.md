@@ -9,13 +9,15 @@ Panel y robot para publicar rápido sobre certámenes de belleza. El robot busca
 | Sección | Para qué sirve |
 |---|---|
 | Novedades | Lo último, ordenado por día, luego por concurso y luego por persona. La concentración en curso va siempre arriba. |
+| Sugerencias | Qué grabar hoy y hasta qué hora sirve: guion, primeras palabras, material y motivo. Sale de los looks, el calendario, la prensa, las redes, Chile y las cuentas de referencia. |
+| Chile | Nacionales y regionales: candidatas, nombres que suenan con su fuente, fechas y titulares. |
 | Looks | Los looks de cada concentración, una tarjeta por candidata: por día o por prueba (traje típico, gala, entrevista…). |
 | Historias | Ronda diaria: abre una por una las historias de las candidatas y recuerda cuáles ya viste. Con HikerAPI activado, también las guarda. |
 | Candidatas | Ficha de cada una: foto oficial, edad, ciudad, estatura, ocupación, redes y todas sus publicaciones. |
 | Concursos | Calendario día a día, etapas, pases directos y puntajes de cada concurso, con sus fuentes. |
 | Mi lista | Lo que marcaste con la estrella: por editar → listo → publicado. Se guarda solo en ese teléfono. |
 | Noticias | Titulares de certámenes por concurso. |
-| Grabar | Teleprompter e ideas de guion. |
+| Grabar | Teleprompter y estudio del nicho. |
 | Estado | Qué fuente funciona y cuál falló en la última vuelta. |
 
 ## Cómo está armado
@@ -31,6 +33,8 @@ crown/       el robot
   agenda.py      calendario de cada concurso: anuncios, afiches, Wikipedia y lo que se publica
   historias.py   historias de Instagram (opcional, con HikerAPI)
   otras.py       TikTok, YouTube y Google Noticias
+  chile.py       nacionales chilenos: titulares, cuentas y nombres nuevos
+  marketing.py   sugerencias con hora límite y medición de cuentas de referencia
   archivo.py     guarda fotos y videos
   github.py      publica los datos y los archivos
   panel.py       prepara los archivos que lee el panel
@@ -56,6 +60,10 @@ Dónde queda cada cosa:
 **Ajustar una concentración.** En `config/pruebas.json` están las pruebas comunes y las palabras que las delatan. En `ediciones` puedes fijar la fecha de inicio y agregar eventos propios, como está hecho con Miss Cosmo 2026. Si un look quedó en la prueba equivocada, cámbialo al abrirlo (se guarda en ese dispositivo).
 
 **Corregir el calendario o el formato de un concurso.** Está en `config/formatos.json`. Lo escrito ahí manda sobre lo que el robot encuentra solo.
+
+**Actualizar Chile.** Las fichas (fechas, candidatas, nombres que suenan) están en `config/chile.json`. Cada persona lleva un nivel (`confirmada`, `abierta`, `mencionada`, `finalista`, `descartada`), la fecha y el enlace a su fuente. Los titulares y las publicaciones de las cuentas nacionales llegan solos, y el robot avisa cuando dos medios asocian un nombre nuevo a una candidatura.
+
+**Sumar cuentas de referencia o ideas propias.** Las cuentas que el robot mide están en `config/referentes.json`. Las ideas trabajadas a mano, con su fecha de inicio y de caducidad, en `config/banco.json`.
 
 **Guardar historias automáticamente.** La API oficial no entrega historias de otras cuentas. El robot puede leerlas con [HikerAPI](https://hikerapi.com), un servicio externo de pago por uso que Instagram no autoriza. Agrega tu clave como secreto `HIKER_KEY` en Settings → Secrets → Actions. Solo lee las concentraciones en curso, cada 8 horas y con tope mensual (`config/ajustes.json`). Sin ese secreto, esta parte queda apagada.
 

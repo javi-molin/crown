@@ -2,6 +2,8 @@
   indice.json            concursos, ediciones y candidatas en versión corta (se carga al abrir)
   recientes.json         últimas publicaciones de todas
   prensa.json            noticias
+  chile.json             nacionales chilenos: fechas, candidatas, nombres que suenan y titulares
+  sugerencias.json       ideas para grabar con guion y hora límite, temas del momento y cuentas de referencia
   formatos.json          etapas, criterios y pases directos de cada concurso
   looks/<edición>.json   publicaciones de la concentración con su día y su prueba (se carga al abrir Looks)
   concursos/<edición>.json calendario, etapas y criterios (se carga al abrir el concurso)
@@ -10,7 +12,7 @@
 import shutil
 import statistics
 
-from . import agenda, almacen, github, historias, looks
+from . import agenda, almacen, chile, github, historias, looks, marketing
 from .texto import CATEGORIAS
 
 RECIENTES = 900
@@ -68,7 +70,7 @@ def armar(rb):
     imp = impulso(orden)
     org = {i: u for u, x in cuentas.items() if x["tipo"] == "organizacion" for i in x["ids"]}
     vig, eds, cortas, prueba, por_hist = set(rb.vigentes()), [], [], {}, {}
-    por_ed = {}
+    por_ed, lks, agendas = {}, {}, {}
     for p in orden:
         por_ed.setdefault(p.get("ed"), []).append(p)
     for e in sorted(rb.eds.values(), key=lambda e: e["final"] or "9"):
@@ -79,6 +81,7 @@ def armar(rb):
             for p, d, ev in lk["items"]:
                 if p["tipo"] == "historia":
                     por_hist.setdefault(e["id"], {}).setdefault(d, []).append({**post(p, imp), "dia": d, "ev": ev})
+            lks[e["id"]] = lk
             lk["items"] = [x for x in lk["items"] if x[0]["tipo"] != "historia" or x[2]]  # el resto se carga por día
             for p, _, ev in lk["items"]:
                 if ev:
@@ -87,6 +90,8 @@ def armar(rb):
             almacen.guardar(f"looks/{e['id']}.json", {**lk, "items": [{**post(p, imp, 500), "dia": d, "ev": ev} for p, d, ev in lk["items"]]})
         det = agenda.armar(e, por_ed.get(e["id"], []), lk)
         almacen.guardar(f"concursos/{e['id']}.json", det)
+        if e["id"] in vig:
+            agendas[e["id"]] = {**det, "zona": looks.zona(e)}
         prox = [x for x in det["agenda"] if x["h"] >= rb.hoy.isoformat()][:4] if e["id"] in vig else []
         eds.append({**{k: v for k, v in e.items() if k not in ("prioridad", "seguir", "agenda")}, "sigue": e["id"] in vig, "n": len(cs), **({"conc": conc} if conc else {}), **({"prox": prox} if prox else {})})
         for c in cs if e["id"] in vig else ():
@@ -101,7 +106,10 @@ def armar(rb):
                                                   "org": org.get(c["id"]), "wp": c.get("wp"), "pagina_oficial": of.get("pagina"),
                                                   "fotos": {k: {"f": f["f"], "m": f["m"]} for k, f in (c.get("fotos") or {}).items() if f.get("f")},
                                                   "posts": [post(p, imp) for p in mios[:400]]})
-    almacen.guardar("recientes.json", {"posts": [{**post(p, imp, 600), **({"prueba": prueba[p["id"]]} if p["id"] in prueba else {})} for p in [p for p in orden if p["tipo"] != "historia"][:RECIENTES]]})
+    almacen.guardar("recientes.json", {"posts": [{**post(p, imp, 600), **({"prueba": prueba[p["id"]]} if p["id"] in prueba else {})} for p in [p for p in orden if p["tipo"] != "historia" and p["rol"] != "nacional"][:RECIENTES]]})
+    almacen.guardar("chile.json", chile.armar(rb, lambda p: post(p, imp, 400)))
+    ideas, ids = marketing.Equipo(rb, imp, lks, agendas).armar()
+    almacen.guardar("sugerencias.json", {"hecho": rb.ahora.isoformat(), **ideas, "posts": [post(rb.posts[i], imp, 300) for i in sorted(ids) if i in rb.posts]})
     shutil.rmtree(almacen._ruta("historias"), ignore_errors=True)  # las vencidas no quedan publicadas
     for e, ds in por_hist.items():
         for d, ps in ds.items():

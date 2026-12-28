@@ -43,7 +43,7 @@ async function cargar() {
   D.ed = Object.fromEntries(idx.ediciones.map(e => [e.id, e]));
   D.conc = Object.fromEntries(idx.concursos.map(c => [c.id, c]));
   for (const p of D.rec) D.post[p.id] = p;
-  if (nuevo) D.ficha = {}, D.looks = {}, D.det = {}, D.hist = {}, D.formatos = null;
+  if (nuevo) D.ficha = {}, D.looks = {}, D.det = {}, D.hist = {}, D.formatos = null, D.sug = null, D.chile = null;
   pulso();
   return nuevo;
 }
@@ -453,16 +453,96 @@ V.estado = () => {
     <div class="lineas">${falta.slice(0, 60 * pagina).map(c => `<div class="linea"><div><a href="#/c/${c.id}">${bandera(c)} ${esc(c.nombre)}</a><small>${esc(D.ed[c.edicion].nombre)} · ${esc(c.es)}</small></div><div class="btns" style="flex:0 1 auto"><a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(`${c.nombre} ${D.ed[c.edicion].nombre} ${c.pais} instagram`)}" target="_blank" rel="noopener">Buscar</a><button class="btn" data-corregir="${c.id}">Agregar</button></div></div>`).join("")}</div>${falta.length > 60 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}`;
 };
 
-/* teleprompter, ideas y estudio del nicho */
+/* ------------------------------------------------------------ sugerencias: qué grabar y hasta cuándo sirve */
+const PUESTOS = { looks: ["Looks", "#5ad1e6"], calendario: ["Calendario", "#f0c75e"], tendencias: ["Tendencias", "#ff6b8b"], chile: ["Chile", "#ff8b7e"], referentes: ["Referentes", "#c7a2ff"], banco: ["Banco de ideas", "#8ed15a"] };
+let hechas = guardado("hechas", {});   // {id de sugerencia: "subi" | "no"}
+async function sugerencias() {
+  if (!D.sug) { D.sug = await traer("sugerencias.json"); for (const p of D.sug?.posts || []) D.post[p.id] ??= p; }
+  return D.sug;
+}
+function falta(iso) {
+  const m = Math.round((new Date(iso) - Date.now()) / 6e4), h = Math.floor(m / 60);
+  return m <= 0 ? "Venció" : m < 60 ? `Quedan ${m} min` : h < 24 ? `Quedan ${h} h${h < 6 && m % 60 ? ` ${m % 60} min` : ""}` : h < 48 ? "Queda 1 día" : `Quedan ${Math.floor(h / 24)} días`;
+}
+const apuro = iso => { const h = (new Date(iso) - Date.now()) / 36e5; return h <= 6 ? "ya" : h <= 26 ? "hoy" : ""; };
+function limite(iso) {
+  const n = entre(diaDe(new Date()), diaDe(iso)), hora = fecha(iso, { hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+  return `Súbelo ${n === 0 ? "hoy" : n === 1 ? "a más tardar mañana" : "a más tardar el " + fecha(iso, { weekday: "long", day: "numeric", month: "long" })}, antes de las ${hora}`;
+}
+function idea(s, grande) {
+  const [t, c] = PUESTOS[s.puesto], ps = s.posts.map(i => D.post[i]).filter(Boolean);
+  return `<article class="idea ${apuro(s.hasta)}" style="--c:${c}"><div class="ideaT"><span class="tag">${t}</span><b class="plazo" data-hasta="${s.hasta}">${falta(s.hasta)}</b></div>
+    <h3>${esc(s.titulo)}</h3><p class="limite">${limite(s.hasta)}. ${esc(s.formato)}.</p>
+    <ul class="por">${s.por.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+    ${ps.length ? `<div class="tira">${ps.map(mini).join("")}</div>` : ""}
+    <details ${grande ? "open" : ""}><summary>Guion</summary><p class="nota">Primeras palabras, elige una:</p><div class="ganchos">${s.ganchos.map((g, i) => `<button class="gancho" data-gancho="${s.id}" data-n="${i}" aria-pressed="${(D.gancho?.[s.id] || 0) === i}">${esc(g)}</button>`).join("")}</div>
+      <p class="guion">${esc(guionDe(s))}</p>${s.maquillaje ? `<p class="nota"><b>Maquillaje.</b> ${esc(s.maquillaje)}</p>` : ""}${s.fuentes.length ? `<p class="nota"><b>Verifica en:</b> ${s.fuentes.map(([a, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a)}</a>`).join(" · ")}</p>` : ""}</details>
+    <div class="btns"><button class="btn fuerte" data-tele-idea="${s.id}">Al teleprompter</button><button class="btn" data-texto-idea="${s.id}">Copiar texto</button><button class="btn" data-hecha="${s.id}" data-v="subi">Ya lo subí</button><button class="btn" data-hecha="${s.id}" data-v="no">No me sirve</button></div></article>`;
+}
+const guionDe = s => s.guion.replace(s.ganchos[0], s.ganchos[D.gancho?.[s.id] || 0]);
+V.sugerencias = async () => {
+  const d = await sugerencias();
+  if (!d) return '<h1>Sugerencias</h1><p class="vacio">El robot todavía no publica sugerencias. Aparecen después de su próxima vuelta.</p>';
+  const vivas = d.sugerencias.filter(s => new Date(s.hasta) - Date.now() > 6e4 && !hechas[s.id]), hoy = [];
+  for (const s of vivas) if (hoy.length < 3 && !hoy.some(x => x.puesto === s.puesto)) hoy.push(s);
+  const resto = vivas.filter(s => !hoy.includes(s)), pronto = resto.filter(s => apuro(s.hasta)), luego = resto.filter(s => !apuro(s.hasta)).sort((a, b) => a.hasta.localeCompare(b.hasta)), n = Object.values(hechas).length;
+  const grupo = (t, xs) => xs.length ? `<h2 class="bloque">${t} (${xs.length})</h2><div class="ideas">${xs.map(s => idea(s)).join("")}</div>` : "";
+  const F_ = d.formato, dur = Object.entries(F_.duracion).sort((a, b) => b[1].x - a[1].x), redes = (d.redes || []).map(i => D.post[i]).filter(Boolean);
+  return `<header class="cabS"><div><h1>Qué grabar hoy</h1><p>Tres ideas en orden de importancia. El resto está más abajo, por fecha límite.</p></div></header>
+    ${hoy.length ? `<div class="ideas hoy">${hoy.map(s => idea(s)).join("")}</div>` : '<p class="vacio">No queda nada pendiente. El robot revisa cada diez minutos.</p>'}
+    ${grupo("También vencen pronto", pronto)}
+    <h2 class="bloque">Lo que suena ahora</h2><div class="dosCol"><section><h3>En la prensa</h3>${d.temas.length ? `<div class="lineas">${d.temas.map(t => `<details class="tema"><summary>${esc(t.tema)} ${t.chile ? "🇨🇱" : ""}<small>${plural(t.medios, "medio", "medios")} en cuatro días${t.hoy ? ` · ${t.hoy} hoy` : ""}${t.delicado ? " · tema delicado: no lo uses como contenido" : ""}</small></summary>${t.xs.map(x => `<p><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a><small>${esc(x.medio)} · ${hace(x.fecha)}</small></p>`).join("")}</details>`).join("")}</div>` : '<p class="nota">Nadie acumula titulares en varios medios estos días.</p>'}</section>
+      <section><h3>En redes, sobre su propio promedio</h3>${redes.length ? `<div class="tira">${redes.map(mini).join("")}</div>` : '<p class="nota">Nada fuera de lo común en 48 horas.</p>'}</section></div>
+    ${grupo("Con más tiempo", luego)}
+    <h2 class="bloque">Lo que funciona en cuentas parecidas</h2>
+    ${dur.length ? `<p class="resumen">Medido en ${F_.n} videos de TikTok de concursos y farándula chilena. Rinden mejor los de <b>${dur[0][0]}</b>: ${coma(dur[0][1].x)} veces lo habitual de cada cuenta. Los de ${dur.at(-1)[0]} quedan en ${coma(dur.at(-1)[1].x)}.${F_.horas.length ? ` Los que despegan se suben sobre todo entre las ${F_.horas[0].desde} y las ${F_.horas[0].hasta} h de Chile.` : ""}</p>` : ""}
+    <div class="tabla"><table><tr><th>Cuenta</th><th>Seguidores</th><th>Video típico</th><th>Ritmo</th><th>Qué tomar</th><th>Lo mejor de ahora</th></tr>${d.referentes.map(r => `<tr><td><a href="${URL_RED[r.red](r.u)}" target="_blank" rel="noopener">${esc(r.nombre)}</a><br><small>${NOM_RED[r.red]}</small></td><td>${num(r.seg)}</td><td>${num(Math.round(r.mediana))} ${r.mide === "vistas" ? "vistas" : "me gusta"}</td><td>${coma(r.semana)} por semana</td><td>${esc(r.copiar)}</td><td>${r.videos.slice(0, 2).map(v => `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.t.replace(/#\S+/g, "").trim().slice(0, 60) || "Ver video")}</a> <small>(${coma(v.x)}×)</small>`).join("<br>")}</td></tr>`).join("")}</table></div>
+    ${n ? `<p style="margin-top:24px"><button class="btn" data-hecha="todas">Volver a mostrar las ${n} que marqué</button></p>` : ""}`;
+};
+const coma = x => String(x).replace(".", ",");
+
+/* ------------------------------------------------------------ Chile */
+const NIVEL = { confirmada: "Confirmada", abierta: "Lo dejó abierto", mencionada: "Rumor", finalista: "Podría repetir", descartada: "Dijo que no" };
+const mesDe = f => f.length === 7 ? mayus(fecha(f + "-15", { month: "long", year: "numeric" })) : fecha(f, { day: "numeric", month: "long", year: "numeric" });
+function concursoCl(k) {
+  const c = D.conc[k.conc], r = k.reina, cand = r?.id && D.cand[r.id], hoy = diaDe(new Date());
+  const gente = Object.keys(NIVEL).map(n => [n, k.gente.filter(g => g.nivel === n)]).filter(x => x[1].length);
+  return `<article class="cl" id="cl-${k.id}" style="--c:${c?.color || "#ff8b7e"}"><header><div><h2>${esc(k.nombre)}</h2><p class="${k.abierto ? "vivo" : "nota"}">${esc(k.estado)}</p></div>${k.ig ? `<a class="btn" href="${URL_RED.instagram(k.ig)}" target="_blank" rel="noopener">@${esc(k.ig)}</a>` : ""}</header>
+    <p>${esc(k.resumen)}</p>
+    ${r ? `<${cand ? `a href="#/c/${r.id}"` : "div"} class="reina"><span class="ava">👑${img(foto(cand?.foto))}</span><span><small>${k.id === "mcchile" ? "Representante" : "Corona actual"}</small><b>${esc(r.nombre)}</b><small>${esc(r.de)} · ${esc(r.logro)}</small></span></${cand ? "a" : "div"}>` : ""}
+    ${gente.map(([n, xs]) => `<h3>${n === "confirmada" ? "Candidatas confirmadas" : n === "abierta" ? "Suenan, y ellas no lo descartan" : n === "mencionada" ? "Rumores: las nombran, sin confirmar" : n === "finalista" ? "Finalistas que podrían repetir" : "Descartadas"}</h3><ul class="gente">${xs.map(g => `<li><b>${esc(g.nombre)}</b> <span class="niv ${n}" title="${esc(D.chile.niveles[n])}">${NIVEL[n]}</span>${g.titulares ? `<span class="niv">${plural(g.titulares, "titular", "titulares")} en 14 días</span>` : ""}<p>${esc(g.por)}</p><small><a href="${esc(g.url)}" target="_blank" rel="noopener">Fuente</a>, ${mesDe(g.fecha.slice(0, 10))} · <a href="https://www.google.com/search?q=${encodeURIComponent(`${g.nombre} ${k.nombre} instagram`)}" target="_blank" rel="noopener">Buscar su Instagram</a></small></li>`).join("")}</ul>`).join("")}
+    ${k.fechas.length ? `<h3>Fechas</h3><ul class="fechas">${k.fechas.map(f => `<li class="${f.f < hoy.slice(0, f.f.length) ? "paso" : ""}"><b>${mesDe(f.f)}</b> ${esc(f.que)}${f.tipo === "estimado" ? ' <span class="niv">Estimado</span>' : ""}${f.url ? ` <a href="${esc(f.url)}" target="_blank" rel="noopener">Fuente</a>` : ""}</li>`).join("")}</ul>` : ""}
+    ${k.pista ? `<p class="pista"><b>Para tu contenido.</b> ${esc(k.pista)}</p>` : ""}
+    <details><summary>Cómo se elige${k.finalistas ? `, finalistas ${k.finalistas.anio}` : ""}${k.historia ? " e historial" : ""}</summary><ul>${k.como.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+      ${k.finalistas ? `<p><b>Finalistas ${k.finalistas.anio}</b> (<a href="${esc(k.finalistas.url)}" target="_blank" rel="noopener">fuente</a>)</p><ul>${k.finalistas.lista.map(([a, b, p]) => `<li>${esc(a)}, ${esc(b)}${p ? ` · <b>${esc(p)}</b>` : ""}</li>`).join("")}</ul>` : ""}
+      ${k.historia ? `<p><b>Coronas anteriores</b></p><ul>${k.historia.map(([a, b, p]) => `<li>${a}: ${esc(b)}${p ? `, ${esc(p)}` : ""}</li>`).join("")}</ul>` : ""}${(k.fuentes || []).map(([a, u]) => `<p><a href="${esc(u)}" target="_blank" rel="noopener">${esc(a)}</a></p>`).join("")}</details></article>`;
+}
+V.chile = async () => {
+  D.chile ??= await traer("chile.json");
+  const d = D.chile;
+  if (!d) return '<h1>Chile</h1><p class="vacio">El robot todavía no publica esta sección. Aparece después de su próxima vuelta.</p>';
+  for (const p of d.posts) D.post[p.id] ??= p;
+  const ab = d.concursos.filter(k => k.abierto), s = (await sugerencias())?.sugerencias.filter(x => x.puesto === "chile" && new Date(x.hasta) > Date.now() && !hechas[x.id]) || [];
+  return `<h1>Chile</h1><p class="nota">Quién compite, quién suena y qué viene en cada corona nacional. Fichas revisadas el ${fecha(d.revisado, { day: "numeric", month: "long" })}; titulares y publicaciones se actualizan solos.</p>
+    <h2 class="sr">Se mueve ahora</h2><div class="lineas">${ab.map(k => `<a class="linea" href="#/chile" data-ir="cl-${k.id}"><div><b>${esc(k.nombre)}</b><small>${esc(k.estado)}</small></div></a>`).join("")}</div>
+    ${s.length ? `<h2 class="bloque">Para grabar</h2><div class="lineas">${s.slice(0, 4).map(x => `<a class="linea" href="#/sugerencias"><div><b>${esc(x.titulo)}</b><small>${falta(x.hasta)} · ${esc(x.formato)}</small></div></a>`).join("")}</div>` : ""}
+    <h2 class="bloque">Coronas nacionales</h2><nav class="fila envuelve" aria-label="Ir a una corona">${d.concursos.map(k => `<button class="chip" data-ir="cl-${k.id}">${esc(k.nombre)}</button>`).join("")}</nav><div class="cls">${d.concursos.map(concursoCl).join("")}</div>
+    ${d.nuevos.length ? `<h2 class="bloque">Nombres nuevos que detectó el robot</h2><p class="nota">Dos o más medios los asocian a una candidatura. Sin revisar: lee la nota antes de usarlos.</p><div class="lineas">${d.nuevos.map(x => `<a class="linea" href="${esc(x.url)}" target="_blank" rel="noopener"><div><b>${esc(x.nombre)}</b><small>${esc(x.titulo)} · ${plural(x.medios, "medio", "medios")}, ${hace(x.fecha)}</small></div></a>`).join("")}</div>` : ""}
+    <h2 class="bloque">Chile en el mundo</h2><p class="nota">La representante más reciente en cada concurso internacional.</p><div class="lineas">${d.bandas.map(b => { const c = b.id && D.cand[b.id]; return `<${c ? `a href="#/c/${b.id}"` : "div"} class="linea">${c?.foto ? img(foto(c.foto)) : ""}<div><b>${esc(b.nombre)}</b><small>${esc([b.ed, b.ciudad].filter(Boolean).join(" · "))}</small></div><span>${esc(b.lugar || (b.final && b.final >= diaDe(new Date()) ? "En competencia" : "Sin puesto registrado"))}</span></${c ? "a" : "div"}>`; }).join("")}</div>
+    ${d.posts.length ? `<h2 class="bloque">Publicado por los nacionales</h2><div class="tira ancha">${d.posts.slice(0, 24).map(mini).join("")}</div>` : ""}
+    <h2 class="bloque">Titulares</h2>${d.noticias.length ? `<div class="lineas">${d.noticias.slice(0, 25 * pagina).map(x => `<a class="linea" href="${esc(x.url)}" target="_blank" rel="noopener"><div><b>${esc(x.titulo)}</b><small>${esc([x.medio, hace(x.fecha)].join(" · "))}</small></div></a>`).join("")}</div>${d.noticias.length > 25 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}` : '<p class="nota">Sin titulares todavía.</p>'}`;
+};
+
+/* teleprompter y estudio del nicho */
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>");
 const tele = { y: 0, corre: false, t: 0 };
 V.grabar = async () => {
-  D.ideas ??= await (await fetch("assets/ideas.json")).json(); D.estudio ??= await (await fetch("assets/estudio.json")).json();
+  D.estudio ??= await (await fetch("assets/estudio.json")).json();
   tele.y = 0; tele.corre = false;
   return `<h1>Grabar</h1><div class="tele"><div id="teleTxt"></div></div><div class="filtros"><button class="btn fuerte" data-tele="ir">Iniciar</button><button class="btn" data-tele="cero">Volver al inicio</button>
     <label>Velocidad <input type="range" id="teleVel" min="10" max="140" value="${guardado("vel", 45)}"></label><label>Letra <input type="range" id="teleTam" min="20" max="72" value="${guardado("tam", 34)}"></label></div>
-    <label for="guion">Guion</label><textarea id="guion">${esc(guardado("guion", "Pega aquí tu guion o elige una idea de abajo."))}</textarea>
-    <h2 class="bloque">Ideas con guion</h2>${D.ideas.ideas.map((x, i) => `<details><summary>${esc(x.title)}</summary><p class="nota">${esc(x.format)} · ${esc(x.platform)}</p><p>${md(x.guion)}</p><button class="btn" data-idea="${i}">Llevar al teleprompter</button></details>`).join("")}
+    <label for="guion">Guion</label><textarea id="guion">${esc(guardado("guion", "Pega aquí tu guion o trae uno desde Sugerencias."))}</textarea>
+    <p><a class="btn" href="#/sugerencias">Elegir una sugerencia</a></p>
     <h2 class="bloque">Estudio del nicho (noviembre 2026)</h2>${D.estudio.sections.map(s => `<details><summary>${esc(s.title)}</summary>${s.text ? `<p>${md(s.text)}</p>` : ""}${(s.bullets || []).map(b => `<p>${md(b)}</p>`).join("")}${s.table ? `<div class="tabla"><table><tr>${s.table.cols.map(c => `<th>${md(c)}</th>`).join("")}</tr>${s.table.rows.map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join("")}</tr>`).join("")}</table></div>` : ""}</details>`).join("")}`;
 };
 function pintarTele() { const d = $("#teleTxt"); if (!d) return; d.textContent = $("#guion").value; d.style.fontSize = $("#teleTam").value + "px"; d.style.transform = `translateY(${-tele.y}px)`; }
@@ -528,7 +608,8 @@ $("#ficha").addEventListener("close", () => { $("#ficha").innerHTML = ""; if (lo
 $("#ficha").addEventListener("click", e => { if (e.target.id === "ficha") e.target.close(); });
 
 document.addEventListener("click", e => {
-  const b = e.target.closest("button,[data-p],[data-historia]"); if (!b) return;
+  const b = e.target.closest("button,[data-p],[data-historia],[data-ir]"); if (!b) return;
+  if (b.dataset.ir) e.preventDefault();
   const x = b.dataset, p = i => D.post[i] || lista[i]?.p;
   if (x.p) { e.preventDefault(); history.pushState({ dentro: 1 }, "", b.hash); return abrirPost(x.p); }
   if (x.historia) { ronda[x.historia] = new Date().toISOString(); guardar("ronda", ronda); if (fondo.startsWith("#/historias")) setTimeout(pintar, 400); return; }   // el enlace sigue su curso
@@ -562,7 +643,12 @@ document.addEventListener("click", e => {
     open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent(`cuenta ${c.id} instagram ${u}`)}&body=${encodeURIComponent("Toca «Create» y el robot la tomará en la próxima vuelta.")}`, "_blank", "noopener");
     return;
   }
-  if (x.idea) { $("#guion").value = D.ideas.ideas[x.idea].guion; guardar("guion", $("#guion").value); tele.y = 0; pintarTele(); scrollTo(0, 0); return; }
+  const s = D.sug?.sugerencias.find(y => y.id === (x.teleIdea || x.textoIdea || x.gancho));
+  if (x.gancho) { (D.gancho ??= {})[x.gancho] = +x.n; const a = b.closest(".idea"); $$(".gancho", a).forEach(g => g.setAttribute("aria-pressed", g === b)); $(".guion", a).textContent = guionDe(s); return; }
+  if (x.teleIdea) { guardar("guion", guionDe(s)); location.hash = "#/grabar"; return; }
+  if (x.textoIdea) return copiar(`${s.ganchos[D.gancho?.[s.id] || 0]}\n\n${s.etiquetas}`, "Texto copiado");
+  if (x.hecha) { if (x.hecha === "todas") hechas = {}; else hechas[x.hecha] = x.v; guardar("hechas", hechas); avisar(x.v === "subi" ? "Bien. Ahí va la siguiente" : "Listo"); return pintar(); }
+  if (x.ir) { $("#" + x.ir)?.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
   if (x.tele === "cero") { tele.y = 0; return pintarTele(); }
   if (x.tele === "ir") { tele.corre = !tele.corre; tele.t = 0; b.textContent = tele.corre ? "Pausar" : "Iniciar"; if (tele.corre) requestAnimationFrame(andarTele); }
 });
@@ -587,6 +673,7 @@ setInterval(async () => {
   if (document.hidden || !D.idx) return;
   const hay = await cargar(); D.prensa = hay ? null : D.prensa; pulso();
   // solo se redibuja si no estás en medio de algo
-  if (hay && !$("#ficha").open && scrollY < 200 && /^#\/(novedades|estado|concursos)/.test(fondo) && pagina === 1) pintar();
+  if (hay && !$("#ficha").open && scrollY < 200 && /^#\/(novedades|estado|concursos|sugerencias|chile)/.test(fondo) && pagina === 1) pintar();
 }, 120000);
+setInterval(() => $$("[data-hasta]").forEach(b => { b.textContent = falta(b.dataset.hasta); if (new Date(b.dataset.hasta) < Date.now()) b.closest(".idea")?.remove(); }), 30000);
 navigator.serviceWorker?.register("sw.js");

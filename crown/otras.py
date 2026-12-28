@@ -31,9 +31,17 @@ def tiktok(usuario, n=12):
         minis = [t["url"] for t in e.get("thumbnails") or [] if t.get("url")]
         out.append({"id": f"tt_{e['id']}", "red": "tiktok", "url": f"https://www.tiktok.com/@{usuario}/video/{e['id']}", "de": usuario, "tipo": "video",
                     "fecha": datetime.fromtimestamp(e["timestamp"], timezone.utc).isoformat(), "texto": (e.get("description") or e.get("title") or "")[:2200],
-                    "likes": e.get("like_count"), "coment": e.get("comment_count"), "vistas": e.get("view_count"),
+                    "likes": e.get("like_count"), "coment": e.get("comment_count"), "vistas": e.get("view_count"), "dur": e.get("duration"),
                     "media": [{"t": "video", "src": None, "src_mini": minis[0] if minis else None}]})
     return nombre or usuario, out
+
+
+def tiktok_seguidores(usuario):
+    try:
+        m = re.search(r'"followerCount":(\d+)', red.texto(f"https://www.tiktok.com/@{usuario}", intentos=1))
+    except Exception:
+        return None
+    return int(m[1]) if m else None
 
 
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
