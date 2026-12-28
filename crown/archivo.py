@@ -12,7 +12,7 @@ from . import github, red
 from .texto import slug
 
 
-def _foto(url, ruta, carpeta):
+def _foto(url, ruta, carpeta, alta=True):
     from PIL import Image, ImageOps
     im = ImageOps.exif_transpose(Image.open(io.BytesIO(red.pedir(url, timeout=30, intentos=2)[0])))
     if im.has_transparency_data:  # retratos recortados: sobre gris claro, no sobre negro
@@ -20,34 +20,38 @@ def _foto(url, ruta, carpeta):
         im = Image.alpha_composite(Image.new("RGBA", im.size, "#e4e6ea"), im)
     im = im.convert("RGB")
     out = {}
-    for pre, ancho, q in (("f", 1440, 88), ("m", 480, 78)):
+    for pre, ext, ancho, como in (("f", "jpg", 1440, {"format": "JPEG", "quality": 84, "optimize": True, "progressive": True}), ("m", "webp", 640, {"format": "WEBP", "quality": 74, "method": 5})):
+        if pre == "f" and not alta:
+            continue
         c = im.copy()
         c.thumbnail((ancho, ancho * 2))
-        r = f"{pre}/{ruta}.jpg"
+        r = f"{pre}/{ruta}.{ext}"
         local = os.path.join(carpeta, r)
         os.makedirs(os.path.dirname(local), exist_ok=True)
-        c.save(local, "JPEG", quality=q, optimize=True, progressive=True)
-        out[r] = local
+        c.save(local, **como)
+        out[pre] = (r, local)
     return out
 
 
 def fotos(pedidos, tope=400, publicar=github.publicar_fotos):
-    """pedidos: [(url, ruta sin extensión, destino)]. Escribe en destino 'f' y 'm' solo cuando ya están publicadas."""
-    unicos = list({r: (u, r) for u, r, _ in pedidos}.values())[:tope]
+    """pedidos: [(url, ruta sin extensión, destino)]. Escribe en destino 'f' y 'm' solo cuando ya están publicadas.
+    De la portada de un video basta la miniatura: 'f' apunta a ella."""
+    unicos = list({r: (u, r, x.get("t") != "video") for u, r, x in pedidos}.values())[:tope]
     listos, errores = {}, 0
     with tempfile.TemporaryDirectory() as d:
         with ThreadPoolExecutor(8) as ex:
-            fut = {ex.submit(_foto, u, r, d): r for u, r in unicos}
+            fut = {ex.submit(_foto, u, r, d, a): r for u, r, a in unicos}
             for f in as_completed(fut):
                 try:
                     listos[fut[f]] = f.result()
                 except Exception:
                     errores += 1
         if listos:
-            publicar({k: v for x in listos.values() for k, v in x.items()})
+            publicar({k: v for x in listos.values() for k, v in x.values()})
     for _, r, destino in pedidos:
         if r in listos:
-            destino["f"], destino["m"] = f"f/{r}.jpg", f"m/{r}.jpg"
+            x = listos[r]
+            destino["f"], destino["m"] = x.get("f", x["m"])[0], x["m"][0]
     return len(listos), errores
 
 

@@ -9,7 +9,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
-from crown import agenda, almacen, archivo, avisos, calendario, chile, github, historias, instagram, looks, marketing, mio, oficial, panel, red, wiki, texto
+from crown import agenda, almacen, archivo, avisos, calendario, chile, espacio, github, historias, instagram, looks, marketing, mio, oficial, panel, red, wiki, texto
 from crown.ciclo import Robot
 from crown.texto import categorias, pais, patron_nombre, patron_titulo, norm
 
@@ -381,7 +381,11 @@ class Vuelta(unittest.TestCase):
         with mock.patch.object(red, "pedir", pedir):
             r = archivo.fotos([("http://ok", "mu-2026/x/a_1", bien), ("http://mal", "mu-2026/x/b_1", mal)], publicar=subidas.update)
         self.assertEqual((r, bien["f"], mal), ((1, 1), "f/mu-2026/x/a_1.jpg", {}))
-        self.assertEqual(sorted(subidas), ["f/mu-2026/x/a_1.jpg", "m/mu-2026/x/a_1.jpg"])
+        self.assertEqual(sorted(subidas), ["f/mu-2026/x/a_1.jpg", "m/mu-2026/x/a_1.webp"])
+        portada = {"t": "video"}
+        with mock.patch.object(red, "pedir", pedir):
+            archivo.fotos([("http://ok", "mu-2026/x/v_1", portada)], publicar=lambda _: None)
+        self.assertEqual((portada["f"], portada["m"]), ("m/mu-2026/x/v_1.webp",) * 2)   # de un video basta la miniatura
 
     def test_videos(self):
         a, b = {}, {}
@@ -431,6 +435,89 @@ class Git(unittest.TestCase):
             self.assertEqual(sh("git", "-C", "o.git", "rev-list", "--count", "data"), "1")
             self.assertEqual(sh("git", "-C", "o.git", "ls-tree", "-r", "--name-only", "media").split(), ["f/0.jpg", "f/1.jpg", "f/2.jpg"])
             self.assertEqual(sh("git", "-C", "o.git", "show", "media:f/1.jpg"), "foto1")
+
+
+class Espacio(unittest.TestCase):
+    """Las fotos antiguas pasan a zip sin perder ninguna y la rama queda liviana."""
+    setUp, robot = Vuelta.setUp, Vuelta.robot
+
+    def test_de_punta_a_punta(self):
+        import io, zipfile
+        rb = self.robot()
+        rb.publicar, c = True, {"id": "mu-2026/chile", "slug": "chile", "nombre": "Ana Paz"}
+        rb.por_id[c["id"]] = c
+        dia = lambda n: (rb.ahora - timedelta(days=n)).isoformat()
+        base = f"{c['id']}/"
+        def post(i, dias, **m):
+            f = dia(dias)
+            r = f"{base}{f[:10]}_{i}_1"
+            rb.posts[f"ig_{i}"] = {"id": f"ig_{i}", "fecha": f, "media": [{"t": "foto", "f": f"f/{r}.jpg", "m": f"m/{r}.jpg", **m}]}
+            return r
+        vieja, media, nueva = post("A", 40), post("B", 16), post("C", 3)
+        vencida, ficha, toma = f"{c['id']}/{dia(170)[:10]}_Z_1", f"f/{base}ficha_oficial.jpg", "m/tomas/x/2020-01-01.jpg"
+        with tempfile.TemporaryDirectory() as d:
+            sh = lambda *a, cwd=d: subprocess.run(a, cwd=cwd, check=True, capture_output=True, text=True).stdout.strip()
+            sh("git", "init", "-q", "--bare", "o.git")
+            for k in ("allowFilter", "allowAnySHA1InWant"):
+                sh("git", "-C", "o.git", "config", "uploadpack." + k, "true")
+            sh("git", "clone", "-q", "file://" + d + "/o.git", "r")
+            Path(d + "/r/a").write_text("a")
+            sh("git", "-C", "r", "add", "a"), sh("git", "-C", "r", "-c", "user.name=a", "-c", "user.email=a@a", "commit", "-qm", "a"), sh("git", "-C", "r", "push", "-q", "origin", "HEAD:main")
+            sh("git", "clone", "-q", "--depth", "1", "-b", "main", "file://" + d + "/o.git", "s")   # como en GitHub: copia sin historial
+            rutas = [f"{k}/{r}.jpg" for r in (vieja, media, nueva, vencida) for k in "fm"] + [ficha, toma]
+            subidos = {}
+            def subir(ruta, metodo="GET", crudo=None, **_):
+                if ruta.startswith("releases/tags/"):
+                    return {"id": 9}
+                n = ruta.split("name=")[1]
+                subidos[n] = crudo
+                return {"size": len(crudo), "state": "uploaded", "name": n}
+            with mock.patch.object(almacen, "RAIZ", d + "/s"), mock.patch.object(github, "api", side_effect=subir):
+                for i in range(2):   # dos envíos: queda historial que soltar
+                    fs = {}
+                    for n, r in enumerate(rutas[i::2]):
+                        Path(f"{d}/{i}{n}").write_text("foto " + r)
+                        fs[r] = f"{d}/{i}{n}"
+                    github.publicar_fotos(fs)
+                self.assertEqual(espacio.archivar(rb), (2, 0))      # la del día 16 aprovecha el viaje de la del día 40
+                (n, b), = subidos.items()
+                with zipfile.ZipFile(io.BytesIO(b)) as z:
+                    self.assertEqual({x: z.read(x).decode() for x in z.namelist()}, {r.rsplit("/", 1)[1] + ".jpg": f"foto f/{r}.jpg" for r in (vieja, media)})
+                self.assertIn(c["slug"], n)
+                m = rb.posts["ig_A"]["media"][0]
+                self.assertEqual((m.get("f"), m["z"], "f" in rb.posts["ig_C"]["media"][0]), (None, f"fotos-{rb.ahora:%Y-%m}/{n}", True))
+                self.assertEqual(espacio.archivar(rb), (0, 0))
+                self.assertEqual(espacio.soltar(rb), 4)
+                self.assertEqual(espacio.soltar(rb), 0)             # no se repite en la misma tanda
+                Path(d + "/y").write_text("y")
+                github.publicar_fotos({"f/despues.jpg": d + "/y"})  # y se puede seguir agregando
+            quedan = set(sh("git", "-C", "o.git", "ls-tree", "-r", "--name-only", "media").split())
+            self.assertEqual(quedan, {f"m/{vieja}.jpg", f"m/{media}.jpg", f"f/{nueva}.jpg", f"m/{nueva}.jpg", ficha, toma, "f/despues.jpg"})
+            self.assertEqual(sh("git", "-C", "o.git", "rev-list", "--count", "media"), "2")
+            self.assertEqual(sh("git", "-C", "o.git", "show", f"media:m/{vieja}.jpg"), f"foto m/{vieja}.jpg")
+
+    def test_si_algo_falla_la_foto_no_se_toca(self):
+        rb = self.robot()
+        c = "mu-2026/_oficial"
+        m = {"t": "foto", "f": f"f/{c}/2020-01-01_A_1.jpg", "m": f"m/{c}/2020-01-01_A_1.jpg"}
+        rb.posts = {"ig_A": {"id": "ig_A", "fecha": (rb.ahora - timedelta(days=30)).isoformat(), "media": [dict(m)]}}
+        for r in ({"size": 1, "state": "uploaded", "name": "x"}, {"size": 10 ** 9, "state": "starter", "name": "x"}, red.ErrorHTTP(422, "")):
+            with mock.patch.object(github, "fotos_publicadas", return_value={m["f"]: "1"}), mock.patch.object(github, "leer_fotos", return_value={m["f"]: b"x"}), \
+                    mock.patch.object(github, "_release", return_value={"id": 1}), mock.patch.object(github, "api", side_effect=[r]):
+                self.assertEqual(espacio.archivar(rb), (0, 1))
+            self.assertEqual(rb.posts["ig_A"]["media"][0], m)
+            self.assertEqual(espacio.sobran(rb, {m["f"]: "1", m["m"]: "2"}), set())
+        rb.posts = {}
+        with mock.patch.object(github, "fotos_publicadas", return_value={f"f/a/b/2020-01-01_{i}_1.jpg": "1" for i in range(3000)}), mock.patch.object(github, "reescribir_fotos") as f, self.assertRaises(RuntimeError):
+            espacio.soltar(rb)   # quitar casi todo es señal de error
+        self.assertFalse(f.called)
+
+    def test_limpieza_no_borra_las_fotos(self):
+        rb = self.robot()
+        rb.publicar, rb.est["releases"] = True, {t: {"id": 1, "n": 1} for t in ("videos-2020-01", "videos-2020-01-2", "fotos-2020-01", "videos-tomas-mcosmo-2026")}
+        with mock.patch.object(github, "borrar_mes") as f:
+            rb.limpieza()
+        self.assertEqual([x.args[1] for x in f.call_args_list], ["videos-2020-01", "videos-2020-01-2"])
 
 
 class Sugerencias(unittest.TestCase):

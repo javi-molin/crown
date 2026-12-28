@@ -59,9 +59,23 @@ tests/       pruebas
 Dónde queda cada cosa:
 
 - **Rama `data`**: los datos. Es un solo commit que se reemplaza, así el repositorio no crece.
-- **Rama `media`**: las fotos.
+- **Rama `media`**: miniaturas (640 px) y fotos en alta de los últimos 14 días (`foto_alta_dias`). Se publica sin historial, porque git guardaría para siempre lo que se quita.
+- **Releases `fotos-<mes>`**: un zip por candidata con sus fotos en alta más antiguas. No se borran.
 - **Releases `videos-AAAA-MM`**: los videos. Se borran a los 60 días.
 - **Releases `videos-tomas-<edición>`**: las tomas recortadas. Su índice está en `tomas/<edición>.json`, en la rama `media`.
+
+### Almacenamiento
+
+GitHub recomienda no pasar de 5 GB por repositorio y pide no superar 10. Los archivos de Releases no cuentan en ese peso. `crown/espacio.py` mantiene la rama `media` bajo control:
+
+1. En cada vuelta pasa a zip fotos en alta de más de 14 días, durante 200 segundos como máximo.
+2. Solo da por guardado un zip si GitHub confirma el mismo peso. Recién entonces la publicación apunta al zip.
+3. Con los datos ya publicados, la rama se vuelve a publicar sin esas fotos. Si iban a salir más de tres cuartos de los archivos, se detiene y avisa.
+4. Si la rama pasa de 5 GB, las fotos se guardan a los 7 días en vez de 14.
+
+La pantalla Estado muestra cuánto ocupa todo. GitHub limpia por su cuenta lo que ya no se usa, así que el tamaño que informa para el repositorio puede tardar en bajar.
+
+En el teléfono se guardan como máximo 900 miniaturas y 60 fotos en alta, unos 60 MB.
 
 ## Tareas comunes
 

@@ -8,12 +8,13 @@ Archivos (en CROWN_DATA):
   mio.json             la cuenta propia: seguidores y videos, con su historia (la lee el panel tal cual)
   estado.json          memoria del robot (cuándo leyó qué, cuentas probadas, releases)
 Lo que lee el panel lo arma `panel.py` a partir de esto."""
+import re
 import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
-from . import agenda, almacen, archivo, avisos, chile, github, historias, instagram, looks, marketing, mio, oficial, otras, panel, wiki, wikidata
+from . import agenda, almacen, archivo, avisos, chile, espacio, github, historias, instagram, looks, marketing, mio, oficial, otras, panel, wiki, wikidata
 from .tomas import fuentes as tomas
 from .red import limpiar
 from .texto import BELLEZA, PROMO, categorias, norm, paises_por_bandera, patron_nombre, patron_titulo
@@ -350,7 +351,7 @@ class Robot:
         """Una página más atrás por lectura, hasta cubrir la concentración completa y las fotos que nunca se guardaron."""
         if x.get("completa"):
             return 0
-        desde = [p["fecha"][:10] for p in self.posts.values() if p["de"] == u and p["red"] == "instagram" and any(not m.get("f") and "src_mini" not in m for m in p["media"])]
+        desde = [p["fecha"][:10] for p in self.posts.values() if p["de"] == u and p["red"] == "instagram" and any(not m.get("f") and not m.get("z") and "src_mini" not in m for m in p["media"])]
         for e in x["ediciones"]:
             i, _ = looks.inicio(self.eds[e], [], "UTC")
             if i and i <= self.hoy:
@@ -597,7 +598,7 @@ class Robot:
         corte_f = (self.ahora - timedelta(days=self.aj["archivar_foto_dias"])).isoformat()
         for p in sorted((p for p in self.posts.values() if p["fecha"] >= corte_f), key=lambda p: (p["tipo"] == "historia", p["fecha"]), reverse=True):  # las historias vencen en un día: van primero
             for i, m in enumerate(p["media"]):
-                if m.get("src_mini") and not m.get("f") and self.est["fotos_mal"].get(p["id"], 0) < 3:
+                if m.get("src_mini") and not m.get("f") and not m.get("z") and self.est["fotos_mal"].get(p["id"], 0) < 3:
                     ped.append((m["src_mini"], archivo.ruta_post(p, (p["quien"] or [None])[0], i), m))
         if not ped:
             return
@@ -643,7 +644,7 @@ class Robot:
         if not self.publicar or not self.toca("limpieza", 24):
             return
         limite = f"{self.hoy - timedelta(days=self.aj['guardar_video_dias'] + 31):%Y-%m}"
-        for tag in [t for t in self.est["releases"] if t[7:14] <= limite]:  # meses completos ya vencidos
+        for tag in [t for t in self.est["releases"] if re.match(r"videos-\d{4}-\d\d", t) and t[7:14] <= limite]:  # meses completos de videos ya vencidos; tomas y fotos se quedan
             github.borrar_mes(self.est["releases"], tag)
             for p in self.posts.values():
                 for m in p["media"]:
@@ -686,12 +687,13 @@ class Robot:
     def vuelta(self):
         for nombre, f in (("Mi perfil", lambda: mio.etapa(self)), ("Candidatas", self.candidatas), ("Fichas oficiales", self.oficiales), ("Wikidata", self.redes_wikidata), ("Correcciones", self.redes_a_mano),
                           ("Quién sale", self.reatribuir), ("Etiquetas", self.etiquetas), ("Cuentas", self.cuentas), ("Chile", lambda: chile.etapa(self)), ("Referentes", lambda: marketing.leer(self)), ("Instagram", self.instagram), ("Historias", self.historias), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
-                          ("Fotos", self.fotos), ("Afiches", self.afiches), ("Tomas", lambda: tomas.etapa(self)), ("Limpieza", self.limpieza)):
+                          ("Fotos", self.fotos), ("Afiches", self.afiches), ("Tomas", lambda: tomas.etapa(self)), ("Limpieza", self.limpieza), ("Espacio", lambda: espacio.etapa(self))):
             self.etapa(nombre, f)
         self.guardar()  # el panel ya muestra lo nuevo mientras suben los videos
         subidos = []
         self.etapa("Videos", lambda: subidos.append(self.videos()))
         if self.publicar:
             self.guardar()
+            self.etapa("Soltar fotos", lambda: espacio.despues(self))   # con los datos ya publicados
         for x in self.informe:
             print(("ok  " if x["ok"] else "MAL ") + f"{x['fuente']}: {x['n']}" + (f" ({x['detalle']})" if x["detalle"] else ""))

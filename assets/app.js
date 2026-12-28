@@ -448,10 +448,17 @@ V.noticias = async () => {
     <div class="fila">${T.map(([v, t]) => `<button class="chip" data-f="tema" data-v="${v}" aria-pressed="${(F.tema || "") === v}">${t}</button>`).join("")}</div></div>
     ${xs.length ? `<div class="lineas">${xs.slice(0, 60 * pagina).map(x => `<a class="linea" href="${esc(x.url)}" target="_blank" rel="noopener"><div><b>${esc(x.titulo)}</b><small>${esc([x.medio, hace(x.fecha), D.ed[x.ed]?.nombre].filter(Boolean).join(" · "))}</small></div></a>`).join("")}</div>${xs.length > 60 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}` : '<p class="vacio">No hay noticias con estos filtros.</p>'}`;
 };
+const gb = n => `${n.toLocaleString("es-CL", { maximumFractionDigits: n < 10 ? 1 : 0 })} GB`;
+function espacio(x) {   // cuánto ocupa el archivo y qué tan lejos está del límite de GitHub
+  if (!x) return "";
+  const r = x.releases, pct = Math.min(100, x.media_gb / x.tope * 100), mal = pct >= 80;
+  return `<section class="espacio"><h2>Almacenamiento</h2><p><b>${gb(x.media_gb)}</b> de ${gb(x.tope)} en fotos a la vista. <span class="${mal ? "no" : "ok"}">${mal ? "Cerca del límite: el robot está pasando fotos a zip" : "Hay espacio"}</span></p>
+    <div class="barra"><i style="width:${pct}%"></i></div><p class="nota">Las fotos en alta de más de dos semanas pasan a un zip por candidata, que se baja desde cada publicación. Los zips y los videos van aparte y no ocupan este espacio: ${[["videos", "videos"], ["tomas", "tomas"], ["fotos", "zips de fotos"]].filter(([k]) => r[k]).map(([k, t]) => `${gb(r[k].gb)} en ${t}`).join(", ")}.</p></section>`;
+}
 V.estado = () => {
   const falta = vigentes().flatMap(e => D.idx.candidatas.filter(c => c.edicion === e.id && (!c.redes.instagram)));
   return `<h1>Estado del robot</h1><p class="nota">Última vuelta: ${fecha(D.idx.actualizado, { dateStyle: "medium", timeStyle: "short" }).replace(/\.$/, "")}. ${D.base === "datos/" ? "Mostrando los datos iniciales: el robot nuevo todavía no ha publicado." : ""}</p>
-    <div class="lineas">${D.idx.informe.map(x => `<div class="linea"><div><b class="${x.ok ? "ok" : "no"}">${x.ok ? "Funciona" : "Falla"}</b> ${esc(x.fuente)}<small>${esc([x.detalle, x.cuando && hace(x.cuando)].filter(Boolean).join(" · "))}</small></div><b>${x.n}</b></div>`).join("")}</div>
+    ${espacio(D.idx.espacio)}<div class="lineas">${D.idx.informe.map(x => `<div class="linea"><div><b class="${x.ok ? "ok" : "no"}">${x.ok ? "Funciona" : "Falla"}</b> ${esc(x.fuente)}<small>${esc([x.detalle, x.cuando && hace(x.cuando)].filter(Boolean).join(" · "))}</small></div><b>${x.n}</b></div>`).join("")}</div>
     <h2 class="bloque">Sin Instagram (${falta.length})</h2><p class="nota">El robot sigue probando solo. Si ya sabes la cuenta, agrégala y la leerá en la próxima vuelta.</p>
     <div class="lineas">${falta.slice(0, 60 * pagina).map(c => `<div class="linea"><div><a href="#/c/${c.id}">${bandera(c)} ${esc(c.nombre)}</a><small>${esc(D.ed[c.edicion].nombre)} · ${esc(c.es)}</small></div><div class="btns" style="flex:0 1 auto"><a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(`${c.nombre} ${D.ed[c.edicion].nombre} ${c.pais} instagram`)}" target="_blank" rel="noopener">Buscar</a><button class="btn" data-corregir="${c.id}">Agregar</button></div></div>`).join("")}</div>${falta.length > 60 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}`;
 };
@@ -647,10 +654,12 @@ function andarTele(t) {
 }
 
 /* ------------------------------------------------------------ detalle de una publicación */
+const deZip = z => { const m = z.match(/_(\d{4}-\d\d-\d\d)_a_(\d{4}-\d\d-\d\d)_/); return m ? `Fotos en alta, ${m[1] === m[2] ? diaCorto(m[1]) : `${diaCorto(m[1])} a ${diaCorto(m[2])}`} (zip)` : "Fotos en alta (zip)"; };
 function descarga(p) {
   const v = p.media.filter(m => m.v), f = fotosDe(p);
   return v.map((m, i) => `<a class="btn fuerte" href="${esc(D.idx.base_video + m.v)}" download>Descargar video${v.length > 1 ? " " + (i + 1) : ""}${m.mb ? ` (${String(m.mb).replace(".", ",")} MB)` : ""}</a>`).join("")
-    + (f.length ? `<button class="btn ${v.length ? "" : "fuerte"}" data-fotos="${esc(p.id)}">Descargar ${f.length > 1 ? f.length + " fotos" : "foto"}</button>` : "");
+    + (f.length ? `<button class="btn ${v.length ? "" : "fuerte"}" data-fotos="${esc(p.id)}">Descargar ${f.length > 1 ? f.length + " fotos" : "foto"}</button>` : "")
+    + [...new Set(p.media.map(m => m.z).filter(Boolean))].map(z => `<a class="btn ${v.length ? "" : "fuerte"}" href="${esc(D.idx.base_video + z)}" download>${deZip(z)}</a>`).join("");
 }
 function medio(p, m) {
   if (p.red === "youtube") return `<figure><iframe src="https://www.youtube-nocookie.com/embed/${esc(p.id.slice(3))}" allow="fullscreen; picture-in-picture" allowfullscreen title="Video de YouTube"></iframe></figure>`;

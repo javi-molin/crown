@@ -22,7 +22,7 @@ RECIENTES = 900
 
 
 def _media(m):
-    return {k: m[k] for k in ("t", "f", "m", "v", "mb", "mini_web", "omitido") if m.get(k)}
+    return {k: m[k] for k in ("t", "f", "m", "z", "v", "mb", "mini_web", "omitido") if m.get(k)}
 
 
 def post(p, imp, texto=2200):
@@ -139,4 +139,4 @@ def armar(rb):
         "actualizado": rb.ahora.isoformat(), "base_foto": github.BASE_FOTO, "base_video": github.BASE_VIDEO, "repo": github.REPO,
         "concursos": [{k: c.get(k) for k in ("id", "nombre", "corto", "color", "ig", "tiktok", "youtube", "web")} for c in rb.conc.values()],
         "historias": {"activas": bool(historias.clave()), "dias": {e: {d: len(ps) for d, ps in ds.items()} for e, ds in por_hist.items()}},
-        "ediciones": eds, "candidatas": cortas, "categorias": [{"id": a, "nombre": b} for a, b, _ in CATEGORIAS], "informe": rb.fuentes()})
+        "ediciones": eds, "candidatas": cortas, "categorias": [{"id": a, "nombre": b} for a, b, _ in CATEGORIAS], "informe": rb.fuentes(), "espacio": rb.est.get("espacio")})
