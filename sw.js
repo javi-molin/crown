@@ -1,6 +1,6 @@
 /* CROWN · abre al instante y trae siempre datos frescos. */
-const V = "crown-v24", FOTOS = "crown-fotos-1", TOPE = 1500;
-const APP = ["./", "index.html", "assets/styles.css", "assets/app.js", "assets/atemporales.json", "manifest.webmanifest", "assets/icons/icon-192.png"];
+const V = "crown-v25", FOTOS = "crown-fotos-1", TOPE = 1500;
+const APP = ["./", "index.html", "assets/styles.css", "assets/app.js", "assets/atemporales.json", "assets/marca.js", "assets/fonts/archivo-ancha.woff2", "manifest.webmanifest", "assets/icons/icon-192.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(V).then(c => c.addAll(APP)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V && k !== FOTOS).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 const redPrimero = async (req, clave) => {

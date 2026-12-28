@@ -125,13 +125,15 @@ async function bajarFotos(lote) {   // [{url, nombre}]
     try { const r = await fetch(x.url); if (!r.ok) throw 0; archivos.push(new File([await r.blob()], x.nombre, { type: "image/jpeg" })); }
     catch { window.open(x.url, "_blank", "noopener"); }
   }
-  if (!archivos.length) return;
+  if (archivos.length) return entregar(archivos, archivos.length > 1 ? `${archivos.length} fotos descargadas` : "Foto descargada");
+}
+async function entregar(archivos, listo) {
   // en el teléfono, la hoja de compartir permite guardarlas directo en Fotos
   if (matchMedia("(pointer:coarse)").matches && navigator.canShare?.({ files: archivos })) {
     try { return await navigator.share({ files: archivos }); } catch (e) { if (e.name === "AbortError") return; }
   }
   for (const f of archivos) { const a = document.createElement("a"); a.href = URL.createObjectURL(f); a.download = f.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9000); }
-  avisar(archivos.length > 1 ? `${archivos.length} fotos descargadas` : "Foto descargada");
+  avisar(listo);
 }
 const fotosDe = p => p.media.flatMap((m, i) => m.t === "foto" && m.f ? [{ url: foto(m, true), nombre: nombreArchivo(p, i, "jpg") }] : []);
 
@@ -477,7 +479,7 @@ function idea(s, grande) {
     ${ps.length ? `<div class="tira">${ps.map(mini).join("")}</div>` : ""}
     <details ${grande ? "open" : ""}><summary>Guion</summary><p class="nota">Primeras palabras, elige una:</p><div class="ganchos">${s.ganchos.map((g, i) => `<button class="gancho" data-gancho="${s.id}" data-n="${i}" aria-pressed="${(D.gancho?.[s.id] || 0) === i}">${esc(g)}</button>`).join("")}</div>
       <p class="guion">${esc(guionDe(s))}</p>${s.maquillaje ? `<p class="nota"><b>Maquillaje.</b> ${esc(s.maquillaje)}</p>` : ""}${s.fuentes.length ? `<p class="nota"><b>Verifica en:</b> ${s.fuentes.map(([a, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a)}</a>`).join(" · ")}</p>` : ""}</details>
-    <div class="btns"><button class="btn fuerte" data-tele-idea="${s.id}">Al teleprompter</button><button class="btn" data-texto-idea="${s.id}">Copiar texto</button><button class="btn" data-hecha="${s.id}" data-v="subi">Ya lo subí</button><button class="btn" data-hecha="${s.id}" data-v="no">No me sirve</button></div></article>`;
+    <div class="btns"><button class="btn fuerte" data-tele-idea="${s.id}">Al teleprompter</button><button class="btn" data-texto-idea="${s.id}">Copiar texto</button><button class="btn" data-hecha="${s.id}" data-v="subi">Ya lo subí</button><button class="btn" data-hecha="${s.id}" data-v="no">No me sirve</button><button class="btn" data-portada="${s.id}">Hacer portada</button></div></article>`;
 }
 const guionDe = s => s.guion.replace(s.ganchos[0], s.ganchos[D.gancho?.[s.id] || 0]);
 
@@ -497,14 +499,14 @@ function video(s) {
     <h3>${esc(s.titulo)}</h3><p class="limite">${esc(s.dur)} · ${esc(s.modo)}</p><p class="abre">«${esc(s.ganchos[0])}»</p>
     <details><summary>Guion</summary><p class="nota">Primeras palabras, elige una:</p><div class="ganchos">${s.ganchos.map((g, i) => `<button class="gancho" data-gancho="${s.id}" data-n="${i}" aria-pressed="${(D.gancho?.[s.id] || 0) === i}">${esc(g)}</button>`).join("")}</div>
       <p class="guion">${esc(guionDe(s))}</p>${s.muestra ? `<p class="nota"><b>Qué mostrar.</b> ${esc(s.muestra)}</p>` : ""}${s.fuentes.length ? `<p class="nota"><b>Datos tomados de:</b> ${s.fuentes.map(([a, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a)}</a>`).join(" · ")}</p>` : ""}</details>
-    <div class="btns"><button class="btn fuerte" data-tele-idea="${s.id}">Al teleprompter</button><button class="btn" data-tanda="${s.id}" data-v="grabado">Ya lo grabé</button></div></article>`;
+    <div class="btns"><button class="btn fuerte" data-tele-idea="${s.id}">Al teleprompter</button><button class="btn" data-portada="${s.id}">Hacer portada</button><button class="btn" data-tanda="${s.id}" data-v="grabado">Ya lo grabé</button></div></article>`;
 }
 async function sinFecha() {
   const d = await atemporales(), de = e => d.videos.filter(s => tanda[s.id] === e), libres = d.videos.filter(s => !tanda[s.id]), grabados = de("grabado"), subidos = de("subido");
   const base = d.videos.filter(s => s.orden).sort((a, b) => a.orden - b.orden), faltan = base.filter(s => !tanda[s.id]), hay = base.length - faltan.length;
   const grupos = d.grupos.map(g => [g, libres.filter(s => s.grupo === g.id && !s.orden)]).filter(x => x[1].length);
   return `${pestañas(1, d.videos.length)}<header class="cabS"><div><h1>Videos sin fecha</h1><p>Sirven cualquier día. Grábalos en tanda para llenar el perfil antes de comentar looks. Lo que va entre [corchetes] lo pones tú.</p></div></header>
-    ${grabados.length ? `<h2 class="bloque" style="margin-top:0">Grabados, listos para subir (${grabados.length})</h2><div class="lineas">${grabados.map(s => `<div class="linea"><div><b>${esc(s.titulo)}</b><small>${esc(s.g.nombre)}</small></div><div class="btns" style="flex:0 1 auto"><button class="btn" data-texto-idea="${s.id}">Copiar texto</button><button class="btn fuerte" data-tanda="${s.id}" data-v="subido">Ya lo subí</button><button class="btn" data-tanda="${s.id}" data-v="">Volver a grabar</button></div></div>`).join("")}</div>` : ""}
+    ${grabados.length ? `<h2 class="bloque" style="margin-top:0">Grabados, listos para subir (${grabados.length})</h2><div class="lineas">${grabados.map(s => `<div class="linea"><div><b>${esc(s.titulo)}</b><small>${esc(s.g.nombre)}</small></div><div class="btns" style="flex:0 1 auto"><button class="btn" data-texto-idea="${s.id}">Copiar texto</button><button class="btn" data-portada="${s.id}">Hacer portada</button><button class="btn fuerte" data-tanda="${s.id}" data-v="subido">Ya lo subí</button><button class="btn" data-tanda="${s.id}" data-v="">Volver a grabar</button></div></div>`).join("")}</div>` : ""}
     ${faltan.length ? `<h2 class="bloque">Empieza por estos nueve</h2><p class="nota">Llenan la primera pantalla de tu perfil y mezclan todos los temas. ${hay ? `Llevas ${hay} de 9.` : "Súbelos en este orden y deja fijado el primero."}</p><p><button class="btn" data-tele-tanda>Llevar ${faltan.length > 1 ? `los ${faltan.length} guiones` : "el que falta"} al teleprompter</button></p><div class="ideas">${faltan.map(video).join("")}</div>` : ""}
     ${grupos.length > 1 ? `<h2 class="bloque">Todos los demás, por tema</h2><nav class="fila envuelve" aria-label="Ir a un tema">${grupos.map(([g, xs]) => `<button class="chip" data-ir="sf-g-${g.id}"><i style="--c:${g.color}"></i>${esc(g.nombre)} (${xs.length})</button>`).join("")}</nav>` : ""}
     ${grupos.map(([g, xs]) => `<h2 class="bloque ancla" id="sf-g-${g.id}">${esc(g.nombre)} (${xs.length})</h2><div class="ideas">${xs.map(video).join("")}</div>`).join("")}
@@ -565,6 +567,13 @@ V.chile = async () => {
     <h2 class="bloque">Chile en el mundo</h2><p class="nota">La representante más reciente en cada concurso internacional.</p><div class="lineas">${d.bandas.map(b => { const c = b.id && D.cand[b.id]; return `<${c ? `a href="#/c/${b.id}"` : "div"} class="linea">${c?.foto ? img(foto(c.foto)) : ""}<div><b>${esc(b.nombre)}</b><small>${esc([b.ed, b.ciudad].filter(Boolean).join(" · "))}</small></div><span>${esc(b.lugar || (b.final && b.final >= diaDe(new Date()) ? "En competencia" : "Sin puesto registrado"))}</span></${c ? "a" : "div"}>`; }).join("")}</div>
     ${d.posts.length ? `<h2 class="bloque">Publicado por los nacionales</h2><div class="tira ancha">${d.posts.slice(0, 24).map(mini).join("")}</div>` : ""}
     <h2 class="bloque">Titulares</h2>${d.noticias.length ? `<div class="lineas">${d.noticias.slice(0, 25 * pagina).map(x => `<a class="linea" href="${esc(x.url)}" target="_blank" rel="noopener"><div><b>${esc(x.titulo)}</b><small>${esc([x.medio, hace(x.fecha)].join(" · "))}</small></div></a>`).join("")}</div>${d.noticias.length > 25 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}` : '<p class="nota">Sin titulares todavía.</p>'}`;
+};
+
+/* marca: la pantalla vive en marca.js y se carga al abrirla */
+V.marca = async () => {
+  D.marca = await import("./marca.js");
+  const proxima = () => { const e = vigentes().filter(e => dias(e) >= 0 && e.final).sort((a, b) => a.final.localeCompare(b.final))[0]; return e && `${D.conc[e.concurso].nombre}, final ${fecha(e.final, { day: "numeric", month: "long" })}`; };
+  return D.marca.vista({ esc, copiar, avisar, guardar, guardado, entregar, proxima });
 };
 
 /* teleprompter y estudio del nicho */
@@ -635,6 +644,7 @@ async function pintar(h = fondo) {
   if (mio !== turno) return;               // llegó tarde: ya se pidió otra vista
   $("#vista").innerHTML = html;
   if (v === "grabar") pintarTele();
+  if (v === "marca") D.marca.montar();
   $(".dias [aria-current], .eleg [aria-current]") && $$(".dias [aria-current], .eleg [aria-current]").forEach(a => a.parentElement.scrollLeft = a.offsetLeft - a.parentElement.offsetLeft - a.parentElement.clientWidth / 2 + a.clientWidth / 2);
 }
 addEventListener("hashchange", ir);
@@ -677,7 +687,8 @@ document.addEventListener("click", e => {
     open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent(`cuenta ${c.id} instagram ${u}`)}&body=${encodeURIComponent("Toca «Create» y el robot la tomará en la próxima vuelta.")}`, "_blank", "noopener");
     return;
   }
-  const s = [...D.sug?.sugerencias || [], ...D.atemp?.videos || []].find(y => y.id === (x.teleIdea || x.textoIdea || x.gancho));
+  const s = [...D.sug?.sugerencias || [], ...D.atemp?.videos || []].find(y => y.id === (x.teleIdea || x.textoIdea || x.gancho || x.portada));
+  if (x.portada) { import("./marca.js").then(m => { m.preparar(guardar, guardado, s); location.hash = "#/marca"; }); return; }
   if (x.tanda) { if (x.v) tanda[x.tanda] = x.v; else delete tanda[x.tanda]; guardar("tanda", tanda); avisar(x.v === "grabado" ? "Grabado. Quedó arriba, listo para subir" : x.v === "subido" ? "Bien. Uno más en tu perfil" : "Vuelve a la lista"); return pintar(); }
   if ("teleTanda" in x) { guardar("guion", D.atemp.videos.filter(y => y.orden && !tanda[y.id]).sort((a, c) => a.orden - c.orden).map(y => `${y.orden}. ${y.titulo.toUpperCase()}\n\n${guionDe(y)}`).join("\n\n\n———\n\n\n")); location.hash = "#/grabar"; return; }
   if (x.gancho) { (D.gancho ??= {})[x.gancho] = +x.n; const a = b.closest(".idea"); $$(".gancho", a).forEach(g => g.setAttribute("aria-pressed", g === b)); $(".guion", a).textContent = guionDe(s); return; }

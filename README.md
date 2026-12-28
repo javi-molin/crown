@@ -65,6 +65,8 @@ Dónde queda cada cosa:
 
 **Sumar cuentas de referencia o ideas propias.** Las cuentas que el robot mide están en `config/referentes.json`. Las ideas trabajadas a mano, con su fecha de inicio y de caducidad, en `config/banco.json`. Los videos que no dependen de la fecha están en `assets/atemporales.json`: el panel los lee directo, sin esperar al robot, y `orden` marca los nueve de la primera tanda.
 
+**Marca y portadas.** La pestaña Marca vive en `assets/marca.js`: series, colores, textos y el generador de portadas. El nombre de usuario no está en el código: se escribe en la pantalla y queda solo en ese dispositivo.
+
 **Guardar historias automáticamente.** La API oficial no entrega historias de otras cuentas. El robot puede leerlas con [HikerAPI](https://hikerapi.com), un servicio externo de pago por uso que Instagram no autoriza. Agrega tu clave como secreto `HIKER_KEY` en Settings → Secrets → Actions. Solo lee las concentraciones en curso, cada 8 horas y con tope mensual (`config/ajustes.json`). Sin ese secreto, esta parte queda apagada.
 
 **Cambiar límites** (días que se guarda un video, tamaño máximo, frecuencia): `config/ajustes.json`.

@@ -214,3 +214,25 @@ a.chip{display:inline-flex;align-items:center;text-decoration:none}.quieta{color
 .idea .btns{display:grid;grid-template-columns:1fr 1fr}
 .pest{margin-bottom:18px}.pest .chip{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.abre{color:var(--suave)}.ancla{scroll-margin-top:72px}
 @media (min-width:1000px){.cls{display:block;columns:2;column-gap:16px}.cl{break-inside:avoid;margin-bottom:16px}.cl .gente{grid-template-columns:minmax(0,1fr)}}
+
+/* marca */
+@font-face{font-family:"Archivo Ancha";src:url(fonts/archivo-ancha.woff2) format("woff2");font-weight:900;font-display:swap}
+.mk{margin-top:36px;scroll-margin-top:72px}.mk>h2{font-size:1.35rem;margin-bottom:12px}.mk h3{margin:0 0 8px}.mk p{max-width:70ch}.mk svg{display:block;width:100%;height:auto}.mk ul,.mk ol{margin:0;padding-left:20px}.mk li{margin:6px 0}
+.mkEditor{display:grid;grid-template-columns:minmax(0,300px) minmax(0,560px);gap:24px;align-items:start}
+.mkVista{border-radius:var(--r);overflow:hidden;background:repeating-conic-gradient(var(--panel2) 0 25%,var(--panel) 0 50%) 0 0/24px 24px}.mkVista canvas{display:block;width:100%;aspect-ratio:9/16}
+.mkCampos{display:grid;gap:14px}.mkCampos label:not(.btn,.mkCheck),.mkDatos label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
+.mk input:not([type]),.mkCampos textarea{width:100%;min-height:44px;background:var(--panel);border:1px solid var(--linea);border-radius:var(--r);padding:10px 12px;font-size:16px;font-weight:400}.mkCampos textarea{min-height:0;height:auto;resize:vertical}
+.mkCampos input[type=range]{width:100%;min-height:36px;accent-color:var(--acento)}#mkAjuste{display:grid;gap:10px}
+.mkFoto{position:relative;justify-self:start}.mkFoto input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.mkFoto:focus-within{outline:2px solid var(--acento);outline-offset:2px}
+.mkCheck{display:flex;gap:10px;align-items:center;min-height:44px}.mkCheck input{width:20px;height:20px;flex:none;accent-color:var(--acento)}
+.mkDatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:14px;max-width:720px;margin-bottom:10px}#mkRevisar{margin-bottom:14px}#mkRevisar:empty{display:none}
+.mkTextos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:14px;margin-bottom:24px}.mkTexto{background:var(--panel);border-radius:var(--r);padding:16px}.mkTexto p{white-space:pre-line;overflow-wrap:anywhere;margin:0 0 12px}.mkTexto>div{display:flex;gap:12px;align-items:center}.mkTexto small{margin:0}.mkTexto>small{display:block;margin-top:8px}
+.mkSim{display:grid;grid-template-columns:repeat(3,minmax(0,200px));gap:12px;margin-bottom:12px}.mkSim>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mkSim>div>div{width:100%;padding:18%;border-radius:var(--r)}.mkSim b{width:100%}
+.mkCol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:10px}.mkCol button{border:1px solid var(--linea);border-radius:var(--r);min-height:130px;padding:12px;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;cursor:pointer}
+.mkLetra{font:900 clamp(1.7rem,6vw,3rem)/1.05 "Archivo Ancha","Arial Black",sans-serif;letter-spacing:-.02em;margin:20px 0 8px}
+.mkDest{display:flex;gap:16px;flex-wrap:wrap}.mkDest button{background:none;border:0;padding:0;width:92px;cursor:pointer;display:grid;gap:3px;justify-items:center;text-align:center}.mkDest span{width:84px;height:84px;border-radius:50%;padding:14px;display:grid;place-items:center;border:1px solid var(--linea)}.mkDest b{font-size:.85rem;line-height:1.2}.mkDest small{color:var(--suave);text-decoration:underline}
+.mkVoz{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-bottom:20px}.mkVoz p{margin:0;padding:10px 0;border-top:1px solid var(--linea)}.mkVoz p:nth-child(odd) b{color:var(--bien)}.mkVoz p:nth-child(even){color:var(--suave)}.mkVoz p:nth-child(even) b{color:var(--mal)}
+.mkOjos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(160px,45%),1fr));gap:12px}.mkOjos>div>div{border-radius:var(--r);overflow:hidden;margin-bottom:6px}
+.idea .btns>:last-child:nth-child(odd){grid-column:1/-1}
+@media (max-width:760px){.mkEditor{grid-template-columns:minmax(0,1fr)}.mkVista{width:min(64vw,260px);margin:auto}.mkCol{grid-template-columns:1fr 1fr}.mkCol button{min-height:100px}}
+.mk .dosCol{row-gap:22px}.mkPasos{display:grid;gap:8px}.mkCampos .chip i{box-shadow:0 0 0 1px var(--linea)}
