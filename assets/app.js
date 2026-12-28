@@ -43,7 +43,7 @@ async function cargar() {
   D.ed = Object.fromEntries(idx.ediciones.map(e => [e.id, e]));
   D.conc = Object.fromEntries(idx.concursos.map(c => [c.id, c]));
   for (const p of D.rec) D.post[p.id] = p;
-  if (nuevo) D.ficha = {}, D.looks = {}, D.det = {}, D.hist = {}, D.formatos = null, D.sug = null, D.venc = null, D.cal = null, D.avs = null, D.chile = null;
+  if (nuevo) D.ficha = {}, D.looks = {}, D.det = {}, D.hist = {}, D.formatos = null, D.sug = null, D.venc = null, D.cal = null, D.colaT = null, D.avs = null, D.chile = null;
   pulso();
   return nuevo;
 }
@@ -327,6 +327,7 @@ V.candidatas = () => {
 V.c = async id => {
   const c = await ficha(id);
   if (!c) return '<p class="vacio">No se pudo cargar esta ficha. Revisa tu conexión e inténtalo de nuevo.</p>';
+  D.colaT ??= await traer("tomas.json") || {};
   const e = D.ed[c.edicion], ig = c.redes.instagram, cats = D.idx.categorias.filter(k => c.posts.some(p => p.cats?.includes(k.id)));
   const ps = c.posts.filter(p => (!F.cat || p.cats?.includes(F.cat)) && (!F.tipo || (F.tipo === "video" ? esVideo(p) : F.tipo === "descarga" ? conVideo(p) : !esVideo(p))));
   const datos = [["Concurso", e.nombre], ["Edad", c.edad && c.edad + " años"], ["Ciudad", c.ciudad], ["Estatura", c.alto && c.alto + " cm"], ["Ocupación", c.ocupacion], ["Idiomas", c.idiomas], ["Seguidores", num(ig?.seg)], ["Organización", c.org && `<a href="${URL_RED.instagram(c.org)}" target="_blank" rel="noopener">@${esc(c.org)}</a>`, 1]].filter(x => x[1]);
@@ -337,7 +338,7 @@ V.c = async id => {
     <div class="btns">${Object.entries(c.redes).map(([k, r]) => `<a class="btn" href="${esc(URL_RED[k](r.u))}" target="_blank" rel="noopener">${NOM_RED[k]}${k === "youtube" ? "" : " @" + esc(r.u)}</a>`).join("")}
       ${ig ? `<a class="btn" data-historia="${esc(ig.u)}" href="${urlHistoria(ig.u)}" target="_blank" rel="noopener">Ver historias</a>` : ""}
       ${c.foto ? `<button class="btn fuerte" data-retrato="${c.id}">Descargar foto ${c.foto.tipo === "oficial" ? "oficial" : ""}</button>` : ""}
-      <button class="btn" data-copiarficha="${c.id}">Copiar ficha</button>${c.pagina_oficial ? `<a class="btn" href="${esc(c.pagina_oficial)}" target="_blank" rel="noopener">Página oficial</a>` : ""}
+      ${D.colaT.eds?.[c.edicion] ? `<a class="btn" href="#/tomas/${c.id}">Tomas de video</a>` : ""}<button class="btn" data-copiarficha="${c.id}">Copiar ficha</button>${c.pagina_oficial ? `<a class="btn" href="${esc(c.pagina_oficial)}" target="_blank" rel="noopener">Página oficial</a>` : ""}
       <button class="btn" data-corregir="${c.id}">${ig ? "Corregir Instagram" : "Agregar Instagram"}</button></div>
     ${ig?.oculta ? '<p class="nota" style="margin-top:12px">Su cuenta es personal: Instagram solo permite archivar cuentas de creador o empresa. Ábrela desde el botón.</p>' : ""}
     ${c.foto?.tipo === "wikimedia" ? '<p class="nota" style="margin-top:12px">Foto de Wikimedia Commons: al publicarla, cita a su autor.</p>' : ""}
@@ -608,6 +609,10 @@ V.calendario = async () => {
   D.agenda = mod;
   return mod.vista({ esc, fecha, plural, ed: D.ed, conc: D.conc, repo: REPO, dia: diaDe, hoy: () => diaDe(new Date()) }, d, vivasDe(D.sug));
 };
+V.tomas = async ruta => {
+  const mod = D.tomas = await import("./tomas.js");
+  return mod.vista({ esc, norm, fecha, plural, orden, bandera, color, traer, guardado, guardar, avisar, copiar, ed: D.ed, conc: D.conc, cand: D.cand, cands: D.idx.candidatas, base: D.idx.base_foto, video: D.idx.base_video, repo: REPO }, ruta);
+};
 V.avisos = async id => {
   const [mod, d] = await Promise.all([import("./avisos.js"), traer("avisos.json")]);
   D.avisos = mod;
@@ -692,6 +697,7 @@ async function pintar(h = fondo) {
   if (v === "miperfil") D.miperfil?.montar();
   if (v === "calendario") D.agenda?.montar();
   if (v === "avisos") D.avisos?.montar(pintar);
+  if (v === "tomas") D.tomas?.montar();
   $(".dias [aria-current], .eleg [aria-current]") && $$(".dias [aria-current], .eleg [aria-current]").forEach(a => a.parentElement.scrollLeft = a.offsetLeft - a.parentElement.offsetLeft - a.parentElement.clientWidth / 2 + a.clientWidth / 2);
 }
 addEventListener("hashchange", ir);

@@ -18,8 +18,9 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -q -r requirements.txt
-      - run: sudo apt-get install -y -q tesseract-ocr || (sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr)
+          cache-dependency-path: "requirements*.txt"
+      - run: pip install -q -r requirements.txt -r requirements-tomas.txt
+      - run: sudo apt-get install -y -q tesseract-ocr ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr ffmpeg)
       - run: python -m unittest
       - name: Revisar cada fuente (solo lectura)
         env:

@@ -105,7 +105,8 @@ def _firma(im):
 def _cambio(a, b):
     """0 = igual, 1 = nada que ver. Busca el mejor calce al mover la cámara, para no confundir un paneo con un corte."""
     g, k = a[0], b[0][6:-6, 6:-6]
-    calce = cv2.matchTemplate(g, k, cv2.TM_CCOEFF_NORMED).max() if k.std() > 2 and g.std() > 2 else 0
+    lisa, lisb = g.std() <= 2, k.std() <= 2   # un fondo de un solo color no tiene nada que calzar
+    calce = float(lisa and lisb) if lisa or lisb else cv2.matchTemplate(g, k, cv2.TM_CCOEFF_NORMED).max()
     color = 1 - np.minimum(a[1], b[1]).sum()
     return float((1 - max(0, calce)) * .5 + color * .5)
 

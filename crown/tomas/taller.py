@@ -12,14 +12,13 @@ import argparse
 import json
 import os
 import re
-import sys
 import tempfile
 import time
 from concurrent.futures import ProcessPoolExecutor, as_completed
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 
-from .. import almacen, archivo, github, looks, red
-from ..texto import norm, slug
+from .. import github, looks, red
+from ..texto import slug
 from . import fuentes
 
 PROCESOS = max(1, (os.cpu_count() or 2) - 1)
@@ -66,9 +65,20 @@ def bajar(url, carpeta, nombre="fuente"):
 
 # ------------------------------------------------------------------ recortar
 def recortar(ruta, m, planos, suyas, fps, carpeta, base, por_tipo=1):
-    """Elige, exporta y numera. Si en una toma aparece un corte de cámara escondido, se descarta y se busca otra."""
-    from . import corte
-    listas, vetos = [], []
+    """Elige, comprueba, exporta y numera. Si en una toma aparece otra persona o un corte de cámara escondido, se descarta y se busca otra."""
+    from . import corte, quien, ver
+    listas, vetos, ref = [], [], quien.misma(suyas) if suyas else None
+
+    def es_ella(v):
+        """Última comprobación, sobre los cuadros que se van a publicar: que al centro esté ella de principio a fin."""
+        lin = [(t, c) for t, c, _, _ in corte.linea(suyas, m) if v["a"] - .6 <= t <= v["b"] + .6]
+        s = []
+        for f in (.08, .35, .65, .92):
+            t = v["a"] + f * (v["b"] - v["a"])
+            im, (_, c) = ver.cuadro(ruta, m, t), min(lin, key=lambda x: abs(x[0] - t))
+            s.append(quien.comprobar(ojo(), im, *c[1:3], c[4], ref) if im is not None else None)
+        s = [x for x in s if x is not None]
+        return len(s) >= 2 and sum(s) / len(s) >= quien.PARECE and sum(x < .15 for x in s) == 0
     for _ in range(3):
         faltan = [v for v in corte.ventanas(planos, suyas, m, fps, [*vetos, *((t["a"], t["b"]) for t in listas)], por_tipo) if sum(t["tipo"] == v["tipo"] for t in listas) < por_tipo]
         if not faltan:
@@ -76,7 +86,7 @@ def recortar(ruta, m, planos, suyas, fps, carpeta, base, por_tipo=1):
         for v in faltan:
             n = sum(t["tipo"] == v["tipo"] for t in listas) + 1
             f = os.path.join(carpeta, f"{base}_{v['tipo']}{n if n > 1 else ''}.mp4")
-            if corte.exportar(ruta, m, planos, suyas, v, f, f[:-3] + "jpg"):
+            if es_ella(v) and corte.exportar(ruta, m, planos, suyas, v, f, f[:-3] + "jpg"):
                 listas.append({**v, "ruta": f, "mini": f[:-3] + "jpg", "dur": round(v["b"] - v["a"], 1)})
             else:
                 vetos.append((v["a"], v["b"]))
@@ -105,7 +115,7 @@ def leer_textos(o, paises, ruta, m, pistas, tope=3):
 def confirmar(cand, propia, otra, banda, pantalla):
     """¿Es quien dice el título? → (certeza, motivo, sugerida). Con certeza None queda por revisar."""
     from .quien import IGUAL, PARECE, VENTAJA
-    texto = "la banda" if cand in banda else "la pantalla" if cand in pantalla else None
+    texto = "banda" if cand in banda else "pantalla" if cand in pantalla else None
     distinta = next((x for x in banda if x != cand and banda.count(x) > 1 and cand not in banda), None)
     if distinta and propia < IGUAL:
         return None, "La banda dice otro país", distinta
@@ -160,7 +170,7 @@ def galerias(ex, rb, ed):
 # ------------------------------------------------------------------ transmisión completa
 def _tramo(ruta, m, ini, dur, alto):
     """Un tramo de la transmisión: planos con sus caras, y lo que se lee en la banda y la pantalla de cada una."""
-    from . import quien, ver
+    from . import ver
     planos = ver.mirar(ojo(), ruta, m, FPS_TRANS, alto, ini, dur)
     for p in planos:
         p["pistas"] = [q for q in p["pistas"] if len(q["puntos"]) >= 1.5 * FPS_TRANS and max(c[4] for c in q["puntos"]) >= .035 * m["h"]]
@@ -294,7 +304,7 @@ def piezas(rb, mesa, ex, tope, fin):
             gals = galerias(ex, rb, ed)
             xs = [x for x in cola if x["ed"] == ed]
             fut = {}
-            for n, x in enumerate(xs):
+            for x in xs:
                 d = os.path.join(raiz, x["id"])
                 os.makedirs(d, exist_ok=True)
                 fut[ex.submit(_pieza, x, rb.por_id[x["cand"]], rb.cands[ed], gals, d)] = (x, d)
@@ -322,8 +332,8 @@ def piezas(rb, mesa, ex, tope, fin):
                 if mesa.publicar and time.monotonic() - ultima > 150:
                     mesa.subir()
                     ultima = time.monotonic()
-                if not mesa.minis:   # lo ya subido no ocupa disco
-                    for a in os.listdir(d):
+                for a in os.listdir(d):   # lo ya subido no ocupa disco; las miniaturas esperan a la próxima tanda
+                    if os.path.join(d, a) not in mesa.minis.values():
                         os.remove(os.path.join(d, a))
         if mesa.publicar and (hechas or mesa.est["fallas"]):
             mesa.subir()
@@ -363,9 +373,10 @@ def pedidos(rb, mesa, ex):
 def una_transmision(rb, mesa, ex, url, ed, prueba, carpeta, ident="tr"):
     ps = {x["id"]: x for x in looks.pruebas(rb.eds[ed])}
     ruta = bajar(url, carpeta, "transmision")
-    ahora = datetime.now(timezone.utc)
-    x = {"id": ident, "ed": ed, "prueba": prueba if prueba in ps else "programa", "nombre": ps[prueba]["nombre"] if prueba in ps else "Programa completo", "dia": looks.dia_local(ahora.isoformat(), looks.zona(rb.eds[ed])).isoformat(), "fecha": ahora.isoformat(),
-         "url": url if url.startswith("http") else None}
+    ahora = datetime.now(timezone.utc).isoformat()
+    oficial = next((t for t in fuentes.transmisiones(rb) if t["ed"] == ed and t["prueba"] == prueba), {})
+    x = {"id": ident, "ed": ed, "prueba": prueba if prueba in ps else "programa", "nombre": ps[prueba]["nombre"] if prueba in ps else "Programa completo",
+         "dia": oficial.get("dia") or looks.dia_local(ahora, looks.zona(rb.eds[ed])).isoformat(), "fecha": oficial.get("fecha") or ahora, "url": oficial.get("url")}
     gals = galerias(ex, rb, ed)
     rs = transmision(ex, ruta, x, rb.cands[ed], gals, carpeta)
     if mesa.publicar:

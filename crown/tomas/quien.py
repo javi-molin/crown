@@ -1,6 +1,7 @@
 """De quién es cada toma. Tres pruebas independientes, y ninguna decide sola si las otras la contradicen:
 la cara contra la foto oficial, el país escrito en la banda o en la pantalla, y lo que se vio segundos antes y después."""
 import re
+from collections import Counter
 from difflib import SequenceMatcher
 
 import cv2
@@ -9,9 +10,10 @@ import numpy as np
 from .. import red
 from ..texto import norm
 
-IGUAL, PARECE, VENTAJA = 0.42, 0.33, 0.07   # similitud de coseno: la misma persona, probable, y cuánto debe ganarle a la segunda
+IGUAL, PARECE, VENTAJA, JUNTA = 0.5, 0.33, 0.07, 0.6   # similitud de coseno: la misma persona, probable, cuánto debe ganarle a la segunda, y misma persona la misma noche
 OTROS = {"united-states": ["usa", "united states of america"], "united-states-virgin-islands": ["us virgin islands", "u.s. virgin islands", "virgin islands", "us virgin island", "us virgin"], "great-britain": ["great britain", "united kingdom"], "turkey": ["turkiye"],
          "czech-republic": ["czechia", "czech"], "cote-d-ivoire": ["ivory coast", "cote divoire"], "south-korea": ["korea"], "macau": ["macao"], "netherlands": ["holland"], "united-arab-emirates": ["uae"], "myanmar": ["burma"], "bosnia-and-herzegovina": ["bosnia"], "dominican-republic": ["dominican rep", "dominicana"]}
+SUYA = 0.45   # dentro de una pieza ya se sabe cómo se ve esa noche
 _letras = lambda s: re.sub(r"[^a-z]", "", norm(s))
 
 
@@ -107,39 +109,100 @@ def protagonista(planos, gal=None):
     fuertes = [g for g in grupos if g["peso"] >= .12 * tope]
     el = max(fuertes, key=lambda g: (g["sim"] if gal is not None and g["sim"] >= PARECE else 0, g["peso"]))
     ref = el["h"]
-    suyas = [(p, q) for p, q in ps if q["huella"] @ ref >= .36 or parecido(q["huella"], gal) >= IGUAL]
+    suyas = [(p, q) for p, q in ps if q["huella"] @ ref >= SUYA or parecido(q["huella"], gal) >= IGUAL]
     return suyas, el["sim"]
 
 
-def asignar(pistas, gals, lecturas, cerca=25):
-    """Para una transmisión. pistas: [{t, huella}]; gals: {id: huellas | None}; lecturas: [(id en su banda, id en la pantalla)], None si no se leyó.
-    → [(id | None, certeza 0..1, motivo o a quién se parece)]. Dos rondas: lo seguro enseña cómo se ve cada una esa noche, y con eso se resuelve lo demás.
-    La pantalla nunca basta sola: detrás de quien anima también se lee el país que viene."""
-    ids = list(gals)
-    vistas = {i: [] for i in ids}
+def misma(suyas):
+    """Cómo se ve ella en este video: promedio de sus apariciones, según cuánto se la ve."""
+    h = sum(q["huella"] * len(q["puntos"]) * q["puntos"][len(q["puntos"]) // 2][4] for _, q in suyas)
+    return h / np.linalg.norm(h)
 
-    def ronda(ya):
-        out = []
-        for k, (p, (banda, pantalla)) in enumerate(zip(pistas, lecturas)):
-            sims = {i: max(parecido(p["huella"], gals[i]), .97 * max((float(p["huella"] @ h) for j, h in vistas[i] if j != k), default=0)) for i in ids}
-            orden = sorted(ids, key=lambda i: -sims[i])[:2]
-            a, sa = orden[0], sims[orden[0]]
-            ventaja = sa - (sims[orden[1]] if len(orden) > 1 else 0)
-            if banda and (sims[banda] >= PARECE - .08 or gals[banda] is None):
-                out.append((banda, .99 if sims[banda] >= PARECE else .9, "banda y cara" if sims[banda] >= PARECE else "banda"))
-            elif sa >= IGUAL and ventaja >= VENTAJA:
-                out.append((a, .75 if banda else min(.97, .8 + sa / 4), "cara"))
-            elif banda and sa < PARECE:
-                out.append((banda, .8, "banda"))
-            elif pantalla and sims[pantalla] >= PARECE - .04 and sims[pantalla] >= sa - VENTAJA:
-                out.append((pantalla, .9, "pantalla y cara"))
-            elif ya and sa >= PARECE and any(o[0] == a and o[1] >= .8 and abs(q["t"] - p["t"]) <= cerca for q, o in zip(pistas, ya) if q is not p):
-                out.append((a, .75, "cara y continuidad"))
-            else:
-                out.append((None, round(sa, 2), banda or (a if sa >= PARECE - .05 else pantalla)))
-        return out
-    primera = ronda(None)
-    for k, (p, (i, c, _)) in enumerate(zip(pistas, primera)):
-        if i and c >= .85:
-            vistas[i].append((k, p["huella"]))
-    return ronda(primera)
+
+def comprobar(ojo, im, x, y, h, ref):
+    """¿La cara que está en (x, y) es la suya? → similitud, o None si ahí no se ve una cara (perfil, pelo, movimiento)."""
+    e = min(1, 1280 / im.shape[0])
+    c = min(ojo.caras(cv2.resize(im, None, fx=e, fy=e, interpolation=cv2.INTER_AREA) if e < 1 else im), key=lambda c: np.hypot(c[0] + c[2] / 2 - x * e, c[1] + c[3] / 2 - y * e), default=None)
+    if c is None or np.hypot(c[0] + c[2] / 2 - x * e, c[1] + c[3] / 2 - y * e) > 1.2 * h * e:
+        return None
+    return float(ojo.huella(cv2.resize(im, None, fx=e, fy=e, interpolation=cv2.INTER_AREA) if e < 1 else im, c) @ ref)
+
+
+def _grupos(H, marcas, junta=JUNTA):
+    """Reúne las apariciones de una misma persona a lo largo de la noche, por parecido promedio entre todas ellas. → [[índices]].
+    Dos apariciones con países distintos en la banda no se juntan nunca. Es exigente a propósito: separar de más se arregla después; mezclar, no."""
+    S, n = (H @ H.T).astype(np.float32), len(H)
+    np.fill_diagonal(S, -9)
+    gs, peso, marca = [[k] for k in range(n)], np.ones(n), list(marcas)
+    while n > 1:
+        a, b = np.unravel_index(int(S.argmax()), S.shape)
+        if S[a, b] < junta:
+            break
+        if marca[a] and marca[b] and marca[a] != marca[b]:
+            S[a, b] = S[b, a] = -5
+            continue
+        S[a] = (S[a] * peso[a] + S[b] * peso[b]) / (peso[a] + peso[b])
+        S[:, a] = S[a]
+        S[a, a] = S[b] = S[:, b] = -9
+        peso[a] += peso[b]
+        marca[a] = marca[a] or marca[b]
+        gs[a] += gs[b]
+        gs[b] = []
+    return [g for g in gs if g]
+
+
+def asignar(pistas, gals, lecturas, cerca=25):
+    """Para una transmisión. pistas: [{t, huella, peso}]; gals: {id: huellas | None}; lecturas: [(id en su banda, id en la pantalla)], None si no se leyó.
+    → [(id | None, certeza 0..1, motivo o a quién se parece)].
+
+    Primero se agrupa a cada persona y recién después se decide quién es, con todo lo que se vio de ella: así una mala toma no engaña,
+    y quien anima o entrega las bandas queda fuera, porque a su lado se leen muchos países distintos."""
+    if not pistas:
+        return []
+    H, W, ids, gs = np.array([p["huella"] for p in pistas]), np.array([float(p.get("peso", 1)) for p in pistas]), list(gals), []
+    for xs in _grupos(H, [l[0] for l in lecturas]):
+        c = (H[xs] * W[xs, None]).sum(0)
+        gs.append({"xs": xs, "c": c / np.linalg.norm(c)})
+    for g in gs:
+        bandas, pantallas = (Counter(lecturas[k][j] for k in g["xs"] if lecturas[k][j]) for j in (0, 1))
+        sims = {i: parecido(g["c"], gals[i]) for i in ids}
+        orden = sorted(ids, key=lambda i: -sims[i])[:2]
+        a, sa = orden[0], sims[orden[0]]
+        ventaja = sa - (sims[orden[1]] if len(orden) > 1 else 0)
+        clara = lambda c: next((i for i, n in c.most_common(1) if n >= .6 * sum(c.values())), None)
+        b, s = clara(bandas), clara(pantallas)
+        g["sims"], g["de"] = sims, None
+        if len(bandas) >= 3 and not b:
+            g["duda"] = (None, 0.0)                       # anima, acompaña o entrega
+        elif b and (sims[b] >= PARECE or (sims[b] >= PARECE - .08 and a == b)):
+            g["de"] = (b, .99, "banda y cara")
+        elif b and gals[b] is None and sa < IGUAL + .1:
+            g["de"] = (b, .9 if bandas[b] > 1 else .8, "banda")
+        elif sa >= IGUAL and ventaja >= VENTAJA and b in (None, a):
+            g["de"] = (a, min(.97, .75 + sa / 3), "cara")
+        elif s and sims[s] >= PARECE and sims[s] >= sa - VENTAJA and b in (None, s):
+            g["de"] = (s, .9, "pantalla y cara")
+        else:
+            g["duda"] = (b or (a if sa >= PARECE else None), round(sa, 2))
+    # una candidata es una sola persona: si dos grupos la reclaman y no se parecen entre sí, vale el de mejor prueba
+    for i in ids:
+        suyos = sorted((g for g in gs if g["de"] and g["de"][0] == i), key=lambda g: (g["de"][2] != "banda y cara", -g["sims"][i], -len(g["xs"])))
+        for g in suyos[1:]:
+            if g["c"] @ suyos[0]["c"] < PARECE:
+                g["de"], g["duda"] = None, (i, round(g["sims"][i], 2))
+    out = [None] * len(pistas)
+    seguros = [g for g in gs if g["de"]]
+    for g in gs:
+        for k in g["xs"]:
+            if g["de"]:
+                out[k] = g["de"]
+                continue
+            out[k] = (None, g["duda"][1], g["duda"][0])
+            if len(g["xs"]) > 2 or not seguros:
+                continue
+            # una toma suelta y difícil (perfil, movimiento), segundos antes o después de una segura
+            v = sorted(((float(H[k] @ o["c"]), n) for n, o in enumerate(seguros)), reverse=True)[:2]
+            o = seguros[v[0][1]]
+            if v[0][0] >= PARECE + .03 and v[0][0] - (v[1][0] if len(v) > 1 else 0) >= VENTAJA and any(abs(pistas[j]["t"] - pistas[k]["t"]) <= cerca for j in o["xs"]):
+                out[k] = (o["de"][0], .75, "cara y continuidad")
+    return out

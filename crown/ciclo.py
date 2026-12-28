@@ -14,6 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
 from . import agenda, almacen, archivo, avisos, chile, github, historias, instagram, looks, marketing, mio, oficial, otras, panel, wiki, wikidata
+from .tomas import fuentes as tomas
 from .red import limpiar
 from .texto import BELLEZA, PROMO, categorias, norm, paises_por_bandera, patron_nombre, patron_titulo
 
@@ -45,6 +46,9 @@ class Robot:
         self.indexar()
 
     # -------------------------------------------------------------- utilidades
+    def en_concentracion(self, ed):
+        return -2 <= self.dias(ed) <= looks.DURACION.get(self.eds[ed]["concurso"], 18) + 2
+
     def indexar(self):
         self.por_id = {c["id"]: c for l in self.cands.values() for c in l}
         for e in self.eds.values():
@@ -507,13 +511,15 @@ class Robot:
                 if r.get("tiktok"):
                     cuentas.setdefault(r["tiktok"]["u"], ("candidata", [], k["id"]))[1].append(c["id"])
         leidas = self.est.setdefault("tiktok", {})
-        cola = sorted((u for u in cuentas if self.toca("tt:" + u, 3)), key=lambda u: leidas.get(u, ""))[:8]
+        # en plena concentración la cuenta oficial publica decenas de videos por noche: se lee seguido y hasta el fondo
+        vivos = {self.conc[self.eds[e]["concurso"]].get("tiktok") for e in self.vigentes() if self.en_concentracion(e)}
+        cola = sorted((u for u in cuentas if self.toca("tt:" + u, .4 if u in vivos else 3)), key=lambda u: (u not in vivos, leidas.get(u, "")))[:8]
         n, mal = 0, []
         for u in cola:
             leidas[u] = self.ahora.isoformat()
             tipo, ids, conc = cuentas[u]
             try:
-                nombre, posts = otras.tiktok(u)
+                nombre, posts = otras.tiktok(u, 150 if u in vivos else 12)
             except Exception:
                 mal.append("@" + u)
                 continue
@@ -680,7 +686,7 @@ class Robot:
     def vuelta(self):
         for nombre, f in (("Mi perfil", lambda: mio.etapa(self)), ("Candidatas", self.candidatas), ("Fichas oficiales", self.oficiales), ("Wikidata", self.redes_wikidata), ("Correcciones", self.redes_a_mano),
                           ("Quién sale", self.reatribuir), ("Etiquetas", self.etiquetas), ("Cuentas", self.cuentas), ("Chile", lambda: chile.etapa(self)), ("Referentes", lambda: marketing.leer(self)), ("Instagram", self.instagram), ("Historias", self.historias), ("TikTok", self.tiktok), ("YouTube", self.youtube), ("Noticias", self.prensa),
-                          ("Fotos", self.fotos), ("Afiches", self.afiches), ("Limpieza", self.limpieza)):
+                          ("Fotos", self.fotos), ("Afiches", self.afiches), ("Tomas", lambda: tomas.etapa(self)), ("Limpieza", self.limpieza)):
             self.etapa(nombre, f)
         self.guardar()  # el panel ya muestra lo nuevo mientras suben los videos
         subidos = []

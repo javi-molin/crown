@@ -14,6 +14,7 @@ Panel y robot para publicar rápido sobre certámenes de belleza. El robot busca
 | Avisos | Lo importante que pasó, y la activación de las notificaciones en el teléfono. |
 | Chile | Nacionales y regionales: candidatas, nombres que suenan con su fuente, fechas y titulares. |
 | Looks | Los looks de cada concentración, una tarjeta por candidata: por día o por prueba (traje típico, gala, entrevista…). |
+| Tomas | Los videos oficiales recortados en vertical por candidata (cuerpo entero, medio cuerpo, primer plano, pasarela), tu ranking en orden y la descarga. |
 | Historias | Ronda diaria: abre una por una las historias de las candidatas y recuerda cuáles ya viste. Con HikerAPI activado, también las guarda. |
 | Candidatas | Ficha de cada una: foto oficial, edad, ciudad, estatura, ocupación, redes y todas sus publicaciones. |
 | Concursos | Calendario día a día, etapas, pases directos y puntajes de cada concurso, con sus fuentes. |
@@ -43,6 +44,12 @@ crown/       el robot
   github.py      publica los datos y los archivos
   panel.py       prepara los archivos que lee el panel
   ciclo.py       una vuelta completa, en orden
+  tomas/         recorta los videos oficiales y los asigna a cada candidata (flujo aparte: tomas.yml)
+    fuentes.py     qué falta por recortar: piezas de una sola candidata y transmisiones completas
+    ver.py         cortes de cámara, caras seguidas en el tiempo y texto de bandas y pantallas
+    quien.py       de quién es cada toma
+    corte.py       qué momentos valen, encuadre y exportación
+    taller.py      la cola, las correcciones y lo que se publica
 assets/      el panel (index.html, app.js, styles.css)
 datos/       datos iniciales; el panel los usa solo si el robot aún no publicó
 data/        datos del sistema anterior; ya no se usan
@@ -54,6 +61,7 @@ Dónde queda cada cosa:
 - **Rama `data`**: los datos. Es un solo commit que se reemplaza, así el repositorio no crece.
 - **Rama `media`**: las fotos.
 - **Releases `videos-AAAA-MM`**: los videos. Se borran a los 60 días.
+- **Releases `videos-tomas-<edición>`**: las tomas recortadas. Su índice está en `tomas/<edición>.json`, en la rama `media`.
 
 ## Tareas comunes
 
@@ -73,6 +81,17 @@ Dónde queda cada cosa:
 
 **Notificaciones.** Se activan en la pestaña Avisos, desde el teléfono (en iPhone, primero hay que guardar CROWN en la pantalla de inicio). El panel crea una clave que se pega una vez en el secreto `AVISOS`: contiene la dirección del teléfono, así que no va al repositorio. El robot decide en `crown/avisos.py` y el flujo `avisos.yml` envía. De 23:00 a 8:00 solo suenan finales y ganadoras.
 
+**Tomas de video.** El robot detecta los videos oficiales de una sola candidata en una prueba y despierta el flujo `tomas.yml`, que los baja, confirma quién es, recorta y publica por tandas. Cada toma se confirma con al menos una prueba además del título: la cara contra su foto oficial, o el país leído en la banda o en la pantalla. Lo que no se puede confirmar queda en "Por revisar"; al corregirlo se abre un aviso de GitHub ya escrito (`toma …`).
+
+Para una transmisión completa, pega en la pestaña Tomas un enlace al archivo (Google Drive abierto a cualquiera con el enlace, o un enlace directo). También se puede hacer en un computador con Python, git y ffmpeg, sin publicar nada:
+
+```bash
+pip install -r requirements.txt -r requirements-tomas.txt
+python -m crown.tomas archivo "transmision.mp4" mcosmo-2026 bano --en Tomas
+```
+
+Los umbrales de `quien.py` se midieron con 69 videos oficiales de Miss Cosmo 2026 mezclados como si fueran una sola transmisión: 323 de 337 apariciones bien asignadas, 13 sin asignar y 1 equivocada.
+
 **Marca y portadas.** La pestaña Marca vive en `assets/marca.js`: series, textos y el generador de portadas. Los distintivos de cada concurso y los colores están en `assets/coronas.js`; para sumar un concurso se agrega su dibujo en `FORMAS` y su ficha en `DISTINTIVOS`.
 
 **Guardar historias automáticamente.** La API oficial no entrega historias de otras cuentas. El robot puede leerlas con [HikerAPI](https://hikerapi.com), un servicio externo de pago por uso que Instagram no autoriza. Agrega tu clave como secreto `HIKER_KEY` en Settings → Secrets → Actions. Solo lee las concentraciones en curso, cada 8 horas y con tope mensual (`config/ajustes.json`). Sin ese secreto, esta parte queda apagada.
@@ -83,7 +102,8 @@ Dónde queda cada cosa:
 
 - La API de Instagram solo deja leer cuentas de creador o empresa. Las personales aparecen en la ficha, pero hay que abrirlas a mano.
 - No entrega historias de otras cuentas, ni el archivo de los reels con música protegida. Esos quedan con portada, texto y enlace.
-- De TikTok y YouTube se guarda la ficha y el enlace, no el video.
+- De TikTok y YouTube se guarda la ficha y el enlace, no el video. La excepción son las tomas: los videos oficiales de TikTok de cada candidata.
+- YouTube pide iniciar sesión para bajar un video desde GitHub. Por eso las transmisiones completas necesitan que alguien aporte el archivo.
 - El repositorio es público: lo archivado también. El material es de sus autoras; "Copiar texto con crédito" agrega la mención.
 
 ## Desarrollo

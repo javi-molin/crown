@@ -1,6 +1,6 @@
 /* CROWN · abre al instante y trae siempre datos frescos. */
-const V = "crown-v28", FOTOS = "crown-fotos-1", AVISOS = "crown-avisos", TOPE = 1500;
-const APP = ["./", "index.html", "assets/styles.css", "assets/app.js", "assets/atemporales.json", "assets/marca.js", "assets/coronas.js", "assets/miperfil.js", "assets/agenda.js", "assets/avisos.js", "assets/fonts/gloock.woff2", "assets/fonts/instrument-sans.woff2", "manifest.webmanifest", "assets/icons/icon-192.png"];
+const V = "crown-v29", FOTOS = "crown-fotos-1", AVISOS = "crown-avisos", TOPE = 1500;
+const APP = ["./", "index.html", "assets/styles.css", "assets/app.js", "assets/atemporales.json", "assets/marca.js", "assets/coronas.js", "assets/miperfil.js", "assets/agenda.js", "assets/avisos.js", "assets/tomas.js", "assets/fonts/gloock.woff2", "assets/fonts/instrument-sans.woff2", "manifest.webmanifest", "assets/icons/icon-192.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(V).then(c => c.addAll(APP)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V && k !== FOTOS && k !== AVISOS).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 const redPrimero = async (req, clave) => {
@@ -11,7 +11,7 @@ const redPrimero = async (req, clave) => {
 self.addEventListener("fetch", e => {
   const u = new URL(e.request.url);
   if (e.request.method !== "GET") return;
-  const datos = u.pathname.includes("/crown/data/") || u.pathname.includes("/datos/");
+  const datos = u.pathname.endsWith(".json") && u.pathname.includes("/crown/media/") || u.pathname.includes("/crown/data/") || u.pathname.includes("/datos/");
   if (datos) return e.respondWith(redPrimero(e.request, u.origin + u.pathname));
   if (u.host === "raw.githubusercontent.com" && u.pathname.includes("/media/")) {   // las fotos archivadas nunca cambian
     return e.respondWith(caches.open(FOTOS).then(async c => {
