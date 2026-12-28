@@ -85,6 +85,8 @@ def recortar(ruta, m, planos, suyas, fps, carpeta, base, por_tipo=1):
             break
         for v in faltan:
             n = sum(t["tipo"] == v["tipo"] for t in listas) + 1
+            if n > por_tipo:
+                continue
             f = os.path.join(carpeta, f"{base}_{v['tipo']}{n if n > 1 else ''}.mp4")
             if es_ella(v) and corte.exportar(ruta, m, planos, suyas, v, f, f[:-3] + "jpg"):
                 listas.append({**v, "ruta": f, "mini": f[:-3] + "jpg", "dur": round(v["b"] - v["a"], 1)})
