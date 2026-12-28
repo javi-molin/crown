@@ -17,7 +17,7 @@ from datetime import date, datetime, timedelta, timezone
 from . import agenda, almacen, archivo, avisos, chile, espacio, github, historias, instagram, looks, marketing, mio, oficial, otras, panel, wiki, wikidata
 from .tomas import fuentes as tomas
 from .red import limpiar
-from .texto import BELLEZA, PROMO, categorias, norm, paises_por_bandera, patron_nombre, patron_titulo
+from .texto import PROMO, categorias, de_certamen, norm, paises_por_bandera, patron_nombre, patron_titulo
 
 CONFIANZA = {"mano": 5, "oficial": 4, "wikidata": 3, "etiquetada": 3, "api": 2, "mencionada": 1}
 
@@ -565,7 +565,7 @@ class Robot:
             except Exception:
                 mal += 1
         corte = (self.ahora - timedelta(days=21)).isoformat()
-        self.noticias = sorted((x for x in ya.values() if x["fecha"] >= corte and (x["quien"] or BELLEZA.search(x["titulo"]))), key=lambda x: x["fecha"], reverse=True)[:800]
+        self.noticias = sorted((x for x in ya.values() if x["fecha"] >= corte and (x["quien"] or de_certamen(x["titulo"]))), key=lambda x: x["fecha"], reverse=True)[:800]
         if consultas:
             self.nota("Google Noticias", mal < min(4, len(consultas)), n, f"{len(consultas)} búsquedas en rotación" + (f" · {mal} rechazadas" if mal else ""))
 

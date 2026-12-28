@@ -50,7 +50,7 @@ function cuenta([r, nombre], ultima) {
   return `<section class="mpCuenta"><h2><i style="background:var(--${r})"></i>${nombre}<a class="btn" href="${url(r)}" target="_blank" rel="noopener">Abrir</a></h2>
     <p class="mpNum">${entero(x.seg)}</p><p class="mpSub">${x.seg === 1 ? "seguidor" : "seguidores"}${sem ? ` · <b>${sem.n ? signo(sem.n) : "sin cambios"}</b> ${sem.desde ? `desde el ${X.fecha(new Date(sem.desde).toISOString(), { day: "numeric", month: "short" })}` : "en 7 días"}` : ""}</p>
     ${dif ? `<p class="mpDif">${signo(dif)} desde tu última visita</p>` : ""}
-    ${grafico("seg-" + r, base ? [[Date.now() - rango * H, base[1]], ...v] : v, r, `Seguidores en ${nombre}`, cuandoT)}
+    ${!x.seg && !x.total ? "" : grafico("seg-" + r, base ? [[Date.now() - rango * H, base[1]], ...v] : v, r, `Seguidores en ${nombre}`, cuandoT)}
     <p class="nota">${[X.plural(x.total ?? 0, "publicación", "publicaciones"), x.likes != null && `${entero(x.likes)} me gusta en total`, x.dia?.reach != null && `alcance de hoy ${entero(x.dia.reach)}`, x.dia?.profile_views != null && `${entero(x.dia.profile_views)} visitas al perfil hoy`].filter(Boolean).join(" · ")}<br>${x.ok ? `Leído ${X.hace(x.leida)}` : `<b class="no">No respondió en la última vuelta.</b> ${x.leida ? `Datos de ${X.hace(x.leida)}` : ""}`}${x.ok && x.nota ? ` · ${X.esc(x.nota)}` : ""}</p>
     ${x.bio ? `<details class="mpBio"><summary>Biografía actual</summary><p>${X.esc(x.bio)}</p></details>` : ""}</section>`;
 }
@@ -77,12 +77,30 @@ function semana() {
 }
 const cuentas = ultima => REDES.map(r => cuenta(r, ultima)).join("");
 
+/* antes del primer video: lo que hay que dejar listo para que quien entre al perfil se quede */
+const BIO = "Chilena que se cree missóloga 👑 Looks, rankings y predicciones de certámenes";
+export function lanzamiento(x, m, at, tanda, entera) {
+  if (m.grupos.length >= 9) return "";
+  const l = x.guardado("lanza", {}), cs = Object.values(m.redes), base = at.videos.filter(s => s.orden), hechos = base.filter(s => tanda[s.id]).length, n = m.grupos.length;
+  const pasos = [
+    ["nombre", "Nombre con palabra clave", "«Certámenes» en el nombre hace que te encuentren al buscar.", cs.length > 1 && cs.every(c => /cert[aá]men|miss/i.test(c.nombre || ""))],
+    ["bio", "Biografía que diga qué entrega el perfil", "Que diga qué va a encontrar quien te siga. Esta conserva tu frase y cabe en las dos redes: «" + BIO + "»", cs.length > 1 && cs.every(c => /look|ranking|predicci|an[aá]lisis/i.test(c.bio || "")) || null, "", "Copiar biografía"],
+    ["foto", "Misma foto en las dos redes", "Cara grande y fondo de tu color: se tiene que reconocer en miniatura.", null, "#/marca", "Ver marca"],
+    ["base", `Grabar los nueve videos base (${hechos} de 9)`, "Llenan la primera pantalla del perfil, que es lo que se mira antes de seguir.", hechos >= 9, "#/sugerencias/sin-fecha", "Ver guiones"],
+    ["primero", "Subir los tres primeros y fijarlos", "Que se entienda el perfil aunque lleguen por un solo video.", null],
+  ].map(([id, t, por, solo, u, tu]) => ({ id, t, por, solo, u, tu, ok: solo ?? !!l[id] }));
+  const van = pasos.filter(p => p.ok).length; if (van === pasos.length) return "";
+  const ver = entera ? pasos : pasos.filter(p => !p.ok).slice(0, 2);
+  return `<section class="lanza" id="lanza"><div class="hCab"><h2>${n ? "Termina de armar tu perfil" : "Antes de tu primer video"}</h2><span>${van} de ${pasos.length}</span></div><div class="barra"><i style="width:${van / pasos.length * 100}%"></i></div>
+    <ul>${ver.map(p => `<li class="${p.ok ? "ok" : ""}"><label><input type="checkbox" value="${p.id}" ${p.ok ? "checked" : ""} ${p.solo == null ? "" : "disabled"}><span><b>${x.esc(p.t)}</b><small>${x.esc(p.por)}</small></span></label>${p.ok || !p.tu ? "" : p.u ? `<a class="btn chico" href="${p.u}">${p.tu}</a>` : `<button class="btn chico" data-copia="${x.esc(BIO)}">${p.tu}</button>`}</li>`).join("")}</ul>${entera || pasos.length - van <= 2 ? "" : '<a class="enlace" href="#/miperfil">Ver los pasos que faltan</a>'}</section>`;
+}
+
 export async function vista(x, m) {
   X = x; M = m;
   return `<div id="miperfil"><div class="cabS"><h1>${X.esc(M.nombre)}</h1><p>@${X.esc(M.usuario)} en Instagram y TikTok</p></div><button class="btn mpIr" data-ir="mpVivo">Ver en vivo</button>
     ${M.avisos.length ? `<div class="lineas mpAvisos">${M.avisos.map(a => { const v = M.videos.find(v => v.id === a.id); return `<div class="linea"><div><b>${a.tipo === "sube" ? "↑ Está despegando" : a.tipo === "falta" ? "Falta subirlo" : "Pausa"}</b> ${v ? `«${X.esc(corto(v.texto, 70))}»` : ""}<small>${X.esc(a.texto)}</small></div>${v ? `<a class="btn" href="${X.esc(v.url)}" target="_blank" rel="noopener">Abrir video</a>` : '<a class="btn" href="#/sugerencias">Ver sugerencias</a>'}</div>`; }).join("")}</div>` : ""}
-    ${semana()}
-    <div class="fila" role="group" aria-label="Período">${RANGOS.map(([h, t]) => `<button class="chip" data-mp="rango" data-v="${h}" aria-pressed="${h === rango}">${t}</button>`).join("")}</div>
+    ${X.lanza}${semana()}
+    <div class="fila" role="group" aria-label="Período" ${M.grupos.length ? "" : "hidden"}>${RANGOS.map(([h, t]) => `<button class="chip" data-mp="rango" data-v="${h}" aria-pressed="${h === rango}">${t}</button>`).join("")}</div>
     <div class="mpCuentas" id="mpCuentas">${cuentas(X.ultima)}</div>
     <h2 class="bloque">Tus videos</h2>${M.grupos.length > 1 ? `<div class="fila mpOrden" role="group" aria-label="Orden">${[["nuevo", "Más nuevos"], ["mejor", "Más vistos"]].map(([k, t]) => `<button class="chip" data-mp="orden" data-v="${k}" aria-pressed="${k === orden}">${t}</button>`).join("")}</div>` : ""}<div id="mpVideos">${videos()}</div>
     <div class="mpVivoCab" id="mpVivo"><h2 class="bloque">En vivo</h2><button class="btn" data-mp="recargar">Actualizar</button></div><p class="nota">Esto viene directo de cada red, en el momento.</p>

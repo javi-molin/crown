@@ -18,7 +18,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import almacen, github, red
-from .texto import BELLEZA, norm
+from .texto import de_certamen, norm
 
 TZ = ZoneInfo("America/Santiago")
 # hechos que cambian algo: basta un medio
@@ -55,7 +55,7 @@ def candidatos(rb, ideas, fechas, mio, delicado, horas=30):
     grupos, xs_, veces = {}, [], Counter()
     for x in [*rb.noticias, *rb.chile]:
         t = norm(x["titulo"])
-        if x["fecha"] < reciente or OPINION.search(x["titulo"]) or not (GRAVE.search(t) or SUAVE.search(t)) or not (x.get("quien") or x.get("nombra") or BELLEZA.search(x["titulo"])):
+        if x["fecha"] < reciente or OPINION.search(x["titulo"]) or not (GRAVE.search(t) or SUAVE.search(t)) or not (x.get("quien") or x.get("nombra") or de_certamen(x["titulo"])):
             continue
         xs_.append(x)
         veces.update(_nombres(x["titulo"]))

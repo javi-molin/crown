@@ -65,6 +65,7 @@ def redes(c, cuentas):
 
 
 def armar(rb):
+    apodo = {k["reina"]["id"]: k["reina"]["nombre"] for k in chile.conf()["concursos"] if k.get("reina", {}).get("id")}   # como la nombran en Chile
     cuentas, por_c = rb.est["cuentas"], {}
     orden = sorted(rb.posts.values(), key=lambda p: p["fecha"], reverse=True)
     for p in orden:
@@ -102,6 +103,7 @@ def armar(rb):
             r = redes(c, cuentas)
             propios = [p for p in mios if p["rol"] == "candidata"]
             corta = {k: c.get(k) for k in ("id", "edicion", "slug", "pais", "es", "iso", "region", "nombre", "edad", "ciudad", "puesto", "lugar", "alto", "ocupacion") if c.get(k)}
+            corta["nombre"] = apodo.get(c["id"], corta["nombre"])
             corta.update(foto=foto(rb, c), redes=r, pub=len(mios), videos=sum(any(m.get("v") for m in p["media"]) for p in mios), ultimo=propios[0]["fecha"] if propios else None)
             cortas.append(corta)
             of = c.get("oficial") or {}

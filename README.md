@@ -6,8 +6,11 @@ Panel y robot para publicar rápido sobre certámenes de belleza. El robot busca
 
 ## Qué hay en el panel
 
-| Sección | Para qué sirve |
+Cinco secciones, abajo en el teléfono y arriba en el computador: **Hoy** (resumen, calendario, avisos), **Ideas** (sugerencias, teleprompter, mi lista), **Material** (novedades, looks, tomas, historias), **Concursos** (fechas, candidatas, Chile, noticias) y **Perfil** (mis cuentas, marca, estado).
+
+| Pantalla | Para qué sirve |
 |---|---|
+| Hoy | La portada: qué grabar primero y cuánto tiempo queda, la agenda, el material nuevo y la meta de la semana. |
 | Novedades | Lo último, ordenado por día, luego por concurso y luego por persona. La concentración en curso va siempre arriba. |
 | Sugerencias | Cuatro listas: grabar hoy, con más tiempo, expirados (con hasta cuándo se rescatan y cómo) y sin fecha. Cada idea trae guion, primeras palabras, material y motivo. |
 | Calendario | Todo lo que tiene fecha en los concursos seguidos y en Chile, en hora chilena. También se puede suscribir desde el teléfono (`calendario.ics`). |
@@ -20,7 +23,7 @@ Panel y robot para publicar rápido sobre certámenes de belleza. El robot busca
 | Concursos | Calendario día a día, etapas, pases directos y puntajes de cada concurso, con sus fuentes. |
 | Mi lista | Lo que marcaste con la estrella: por editar → listo → publicado. Se guarda solo en ese teléfono. |
 | Noticias | Titulares de certámenes por concurso. |
-| Grabar | Teleprompter y estudio del nicho. |
+| Teleprompter | Tu guion en pantalla y el estudio del nicho. |
 | Estado | Qué fuente funciona y cuál falló en la última vuelta. |
 
 ## Cómo está armado
@@ -41,6 +44,7 @@ crown/       el robot
   calendario.py  fechas de todos los concursos en hora de Chile
   avisos.py      qué merece una notificación, y su envío cifrado al teléfono
   archivo.py     guarda fotos y videos
+  espacio.py     pasa a zip las fotos antiguas y mantiene liviana la rama de fotos
   github.py      publica los datos y los archivos
   panel.py       prepara los archivos que lee el panel
   ciclo.py       una vuelta completa, en orden

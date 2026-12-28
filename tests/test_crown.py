@@ -437,6 +437,20 @@ class Git(unittest.TestCase):
             self.assertEqual(sh("git", "-C", "o.git", "show", "media:f/1.jpg"), "foto1")
 
 
+class Prensa(unittest.TestCase):
+    def test_solo_entran_titulares_de_certamenes(self):
+        from crown.texto import de_certamen
+        for t in ("Vietnam's representative to bring fireworks-inspired costume to Miss Cosmo 2026", "Ex-Rockette crowned Miss America 2027 says faith saved her",
+                  "Miss Universo Ecuador 2027 abre inscripciones", "Belem, Para’s Ian Aguiar wins Mister Brasil Universo 2026", "MISS EARTH 2026-CORONATION NIGHT",
+                  "Miss Paraguay Celeste Cibils competirá próximamente", "Thailand beauty pageant makes contestants remove makeup on stage"):
+            self.assertTrue(de_certamen(t), t)
+        for t in ("Super Falcons at the World Cup: all 30 results before they miss out in 2027", "Nico Schlotterbeck Expected to Miss Rest of World Cup",
+                  "Who is Mack Leftwich? Ole Miss reportedly set to hire Texas Tech offensive coordinator", "Swedish skiing standout could miss world champs",
+                  "K's Queen Camilla to miss Christmas service due to flu", "20 must-see concerts not to miss in 2027",
+                  "Joven de Vicuña representará al Valle del Elqui en Miss 17 2027", "Nine-year-old to represent Zimbabwe at Mini International pageant"):
+            self.assertFalse(de_certamen(t), t)
+
+
 class Espacio(unittest.TestCase):
     """Las fotos antiguas pasan a zip sin perder ninguna y la rama queda liviana."""
     setUp, robot = Vuelta.setUp, Vuelta.robot

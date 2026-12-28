@@ -13,14 +13,19 @@
 </head>
 <body>
 <header class="top">
-  <a class="marca" href="#/novedades">CROWN</a>
+  <a class="marca" href="#/hoy">CROWN</a>
+  <nav class="tabs" aria-label="Secciones">
+    <a href="#/hoy" data-sec="hoy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg><span>Hoy</span><b id="nAvisos"></b></a>
+    <a href="#/sugerencias" data-sec="ideas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5.9 1.2.9 2V16h5.4v-.2c0-.8.3-1.5.9-2A6 6 0 0 0 12 3z"/></svg><span>Ideas</span></a>
+    <a href="#/novedades" data-sec="material"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 15l4-4 4 4 3-3 5 5"/><circle cx="15.5" cy="9" r="1.3"/></svg><span>Material</span></a>
+    <a href="#/concursos" data-sec="concursos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h16M4 15 3 7l5 4 4-6 4 6 5-4-1 8z"/></svg><span>Concursos</span></a>
+    <a href="#/miperfil" data-sec="perfil"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span>Perfil</span></a>
+  </nav>
   <label class="busca"><span class="sr">Buscar candidata, país o texto</span>
-    <input id="q" type="search" placeholder="Candidata, país o texto" autocomplete="off"></label>
+    <input id="q" type="search" placeholder="Buscar candidata o país" autocomplete="off"></label>
   <a id="pulso" class="pulso" href="#/estado">Cargando</a>
 </header>
-<nav class="nav" aria-label="Secciones">
-  <a href="#/novedades">Novedades</a><a href="#/sugerencias">Sugerencias</a><a href="#/calendario">Calendario</a><a href="#/avisos">Avisos <b id="nAvisos"></b></a><a href="#/miperfil">Mi perfil</a><a href="#/chile">Chile</a><a href="#/looks">Looks</a><a href="#/tomas">Tomas</a><a href="#/marca">Marca</a><a href="#/historias">Historias</a><a href="#/candidatas">Candidatas</a><a href="#/concursos">Concursos</a><a href="#/lista">Mi lista <b id="nLista"></b></a><a href="#/noticias">Noticias</a><a href="#/grabar">Grabar</a><a href="#/estado">Estado</a>
-</nav>
+<nav class="nav" id="sub" aria-label="Dentro de la sección"></nav>
 <main id="vista" tabindex="-1"></main>
 <dialog id="ficha" aria-label="Detalle"></dialog>
 <div id="aviso" role="status" hidden></div>

@@ -82,10 +82,10 @@ function hace(iso) {
 const fecha = (iso, o = { day: "numeric", month: "short", year: "numeric" }) => new Intl.DateTimeFormat("es-CL", { timeZone: iso.length > 10 ? TZ : "UTC", ...o }).format(new Date(iso));
 function bandera(c) {
   if (/^gb[a-z]{3}$/.test(c?.iso || "")) return String.fromCodePoint(0x1F3F4, ...[...c.iso].map(x => 0xE0000 + x.charCodeAt()), 0xE007F);
-  return /^[A-Z]{2}$/.test(c?.iso || "") ? String.fromCodePoint(...[...c.iso].map(x => 127397 + x.charCodeAt())) : "🏳️";
+  return /^[A-Z]{2}$/.test(c?.iso || "") ? String.fromCodePoint(...[...c.iso].map(x => 127397 + x.charCodeAt())) : "👑";
 }
 const color = ed => D.conc[D.ed[ed]?.concurso]?.color || "var(--linea)";
-const foto = (x, g) => x?.web || x?.mini_web || (x && (g ? x.f : x.m) ? D.idx.base_foto + (g ? x.f : x.m) : "");
+const foto = (x, g) => x?.web || x?.mini_web || (x?.m || g && x?.f ? D.idx.base_foto + (g && x.f || x.m) : "");   // en alta si todavía está; si ya pasó al zip, la miniatura
 const conVideo = p => p.media.some(m => m.v);
 const esVideo = p => p.media.some(m => m.t === "video");
 const cubierta = p => foto(p.media.find(m => m.m || m.mini_web));
@@ -110,7 +110,8 @@ function enLista(p, etapa) {
   else lista[p.id] = { p: lista[p.id]?.p || p, etapa: etapa || "editar", cuando: new Date().toISOString() };
   guardar("lista", lista); contarLista();
 }
-function contarLista() { const n = Object.values(lista).filter(x => x.etapa !== "publicado").length; $("#nLista").textContent = n || ""; }
+const pendientes = () => Object.values(lista).filter(x => x.etapa !== "publicado").length;
+function contarLista() { const n = $("#nLista"); if (n) n.textContent = pendientes() || ""; }
 function descartar(id) { vistos.add(id); guardar("vistos", [...vistos].slice(-3000)); }
 
 /* ------------------------------------------------------------ descargas */
@@ -196,27 +197,29 @@ function persona(ps) {
   return `<section class="persona">${cab}<div class="tira">${ps.map(mini).join("")}</div></section>`;
 }
 const agrupar = (xs, f) => { const m = new Map(); for (const x of xs) { const k = f(x); m.has(k) ? m.get(k).push(x) : m.set(k, [x]); } return m; };
-const TOPE_PERSONAS = 4;
+const TOPE_PERSONAS = 3;
 function porDias(ps) {
   const dias = [...agrupar(ps, p => diaDe(p.fecha))], lugar = i => !D.ed[i] ? 9999 : enCurso(D.ed[i]) ? -1 : orden(D.ed[i]);
-  const n = pagina * 3;
+  let n = pagina, m = 0;   // de a un día; si el día viene flojo, se suma el anterior
+  while (n < dias.length && (m = dias.slice(0, n).reduce((a, x) => a + x[1].length, 0)) < 12) n++;
   return dias.slice(0, n).map(([d, xs]) => `<section class="dia"><h2 class="diaT">${esc(tituloDia(d))}</h2>${[...agrupar(xs, p => p.ed || "")].sort((a, b) => lugar(a[0]) - lugar(b[0])).map(([ed, ys]) => {
     const e = D.ed[ed], k = `${d}|${ed}`;
     // primero ellas y después las cuentas oficiales; quien publicó más recién, arriba
     const gs = [...agrupar(ys, p => p.quien?.length === 1 ? p.quien[0] : "@" + p.de)].map(x => x[1]).sort((a, b) => (a[0].quien?.length === 1 ? 0 : 1) - (b[0].quien?.length === 1 ? 0 : 1));
-    const ver = abiertos.has(k) ? gs : gs.slice(0, TOPE_PERSONAS);
+    const tope = TOPE_PERSONAS * (e && enCurso(e) ? 2 : 1), ver = abiertos.has(k) || gs.length === tope + 1 ? gs : gs.slice(0, tope);
     return `<section class="concurso" style="--c:${color(ed)}"><h3>${esc(e?.nombre || "Otras cuentas")}<small>${plural(ys.length, "publicación", "publicaciones")}</small></h3><div class="personas">${ver.map(persona).join("")}</div>${gs.length > ver.length ? `<button class="btn" data-abrir="${esc(k)}">Ver ${gs.length - ver.length} más de ${esc(D.conc[e?.concurso]?.corto || "otras cuentas")}</button>` : ""}</section>`;
-  }).join("")}</section>`).join("") + (dias.length > n ? '<button class="btn mas" data-mas>Ver días anteriores</button>' : "");
+  }).join("")}</section>`).join("") + (dias.length > n ? '<button class="btn mas" data-mas>Ver el día anterior</button>' : "");
 }
-function avisoConcentracion() {
-  return vigentes().filter(enCurso).filter(e => !F.conc || e.concurso === F.conc).map(e => {
+function avisoConcentracion(todas) {
+  return vigentes().filter(enCurso).filter(e => todas || !F.conc || e.concurso === F.conc).map(e => {
     const c = e.conc, hoy = hoyEn(c), f = dias(e), ag = (e.prox || []).filter(x => x.h >= hoy), ya = ag.filter(x => x.d <= hoy), sig = ag.find(x => x.d > hoy);
     return `<section class="encurso" style="--c:${color(e.id)}"><div><b>${esc(e.nombre)}: día ${entre(c.inicio, hoy) + 1} de la concentración</b><small>${f > 1 ? `Faltan ${f} días para la final` : f === 1 ? "La final es mañana" : "La final es hoy"}</small>
-      ${ya.length ? `<p><b>Hoy:</b> ${esc(ya.map(x => x.titulo).join(", "))}</p>` : ""}${sig ? `<p><b>${entre(hoy, sig.d) === 1 ? "Mañana" : mayus(diaCorto(sig.d))}:</b> ${esc(sig.titulo)}</p>` : ""}</div>
-      <div class="btns"><a class="btn fuerte" href="#/looks/${e.id}">Looks por día</a><a class="btn" href="#/historias/${e.id}">Historias</a><a class="btn" href="#/concursos/${e.id}">Calendario</a></div></section>`;
+      ${!todas && ya.length ? `<p><b>Hoy:</b> ${esc(ya.map(x => x.titulo).join(", "))}</p>` : ""}${!todas && sig ? `<p><b>${entre(hoy, sig.d) === 1 ? "Mañana" : mayus(diaCorto(sig.d))}:</b> ${esc(sig.titulo)}</p>` : ""}</div>
+      <div class="btns"><a class="btn fuerte" href="#/looks/${e.id}">Looks por día</a><a class="btn" href="#/historias/${e.id}">Historias</a>${todas ? "" : `<a class="btn" href="#/concursos/${e.id}">Calendario</a>`}</div></section>`;
   }).join("");
 }
-V.novedades = () => {
+V.novedades = que => {
+  if (que === "bajar") { F.tipo = "descarga"; F.conc = F.cat = F.rol = ""; location.replace("#/novedades"); return ""; }
   const q = consulta(), extra = [F.cat, F.rol, F.usadas, F.orden !== "nuevo"].filter(Boolean).length;
   let ps = D.rec.filter(p => (!F.conc || D.ed[p.ed]?.concurso === F.conc) && (!F.tipo || (F.tipo === "video" ? esVideo(p) : F.tipo === "descarga" ? conVideo(p) : !esVideo(p)))
     && (!F.cat || p.cats?.includes(F.cat)) && (!F.rol || (F.rol === "candidata" ? p.rol === "candidata" : p.rol !== "candidata"))
@@ -313,16 +316,18 @@ V.looks = async ruta => {
 };
 V.candidatas = () => {
   const q = consulta(), eds = vigentes();
-  if (!eds.some(e => e.id === F.edicion)) F.edicion = "";
-  let cs = D.idx.candidatas.filter(c => (!F.edicion || c.edicion === F.edicion) && (!F.region || c.region === F.region) && (!q || buscarEn(q, c.nombre, c.es, c.pais, c.ciudad, c.redes.instagram?.u)));
+  // sin elegir nada se abre el concurso que está en curso; al buscar, se busca en todos
+  if (F.edicion !== "todas" && !eds.some(e => e.id === F.edicion)) F.edicion = "";
+  const cual = F.edicion || (q ? "todas" : (eds.find(enCurso) || eds.find(e => e.n) || eds[0])?.id);
+  let cs = D.idx.candidatas.filter(c => (cual === "todas" || c.edicion === cual) && (!F.region || c.region === F.region) && (!q || buscarEn(q, c.nombre, c.es, c.pais, c.ciudad, c.redes.instagram?.u)));
   const por = { pais: (a, b) => a.es.localeCompare(b.es, "es"), seg: (a, b) => (b.redes.instagram?.seg || 0) - (a.redes.instagram?.seg || 0), puesto: (a, b) => (a.puesto || 99) - (b.puesto || 99), ultimo: (a, b) => (b.ultimo || "").localeCompare(a.ultimo || "") };
-  cs.sort(por[F.ordenC] || por.pais);
+  cs.sort((a, b) => !a.foto - !b.foto || (por[F.ordenC] || por.pais)(a, b));
   const n = POR_PAGINA * pagina;
-  return `<h1 class="sr">Candidatas</h1><div class="filtros"><div class="fila">${chip("edicion", "", "Todas")}${eds.map(e => chip("edicion", e.id, `${D.conc[e.concurso].corto} ${e.anio}`, D.conc[e.concurso].color)).join("")}</div>
+  return `<h1 class="sr">Candidatas</h1><div class="filtros"><div class="fila">${[...eds.filter(e => e.n).map(e => [e.id, `${D.conc[e.concurso].corto} ${e.anio}`, D.conc[e.concurso].color]), ["todas", "Todas"]].map(([v, t, c]) => `<button class="chip" data-f="edicion" data-v="${v}" aria-pressed="${v === cual}">${c ? `<i style="--c:${c}"></i>` : ""}${esc(t)}</button>`).join("")}</div>
     <div class="fila">${opciones("region", [["", "Todas las regiones"], ...[...new Set(D.idx.candidatas.map(c => c.region).filter(Boolean))].sort().map(r => [r, r])])}
     ${opciones("ordenC", [["pais", "Por país"], ["puesto", "Por resultado"], ["seg", "Por seguidores"], ["ultimo", "Publicó más recién"]])}</div></div>
     <p class="nota">${cs.length} candidatas</p><div class="grilla">${cs.slice(0, n).map(c => `<a class="carta" href="#/c/${c.id}"><div class="img" style="--c:${color(c.edicion)}">${bandera(c)}${img(foto(c.foto), c.nombre)}<div class="sello">${c.lugar ? `<span class="sube">${esc(c.lugar)}</span>` : ""}</div></div>
-    <b>${bandera(c)} ${esc(c.es)}</b><small>${esc(c.nombre)}</small><small>${esc([c.redes.instagram ? "@" + c.redes.instagram.u : "Sin Instagram", num(c.redes.instagram?.seg)].filter(Boolean).join(" · "))}</small></a>`).join("")}</div>${cs.length > n ? '<button class="btn mas" data-mas>Ver más</button>' : ""}${cs.length ? "" : '<p class="vacio">Ninguna candidata coincide con la búsqueda.</p>'}`;
+    <b>${bandera(c)} ${esc(c.es)}</b><small>${esc(c.nombre)}</small><small>${esc([c.redes.instagram && "@" + c.redes.instagram.u, num(c.redes.instagram?.seg)].filter(Boolean).join(" · "))}</small></a>`).join("")}</div>${cs.length > n ? '<button class="btn mas" data-mas>Ver más</button>' : ""}${cs.length ? "" : '<p class="vacio">Ninguna candidata coincide con la búsqueda.</p>'}`;
 };
 V.c = async id => {
   const c = await ficha(id);
@@ -411,14 +416,13 @@ V.concursos = async ruta => {
   if (D.ed[ruta]) return concurso(ruta);
   const una = e => {
     const k = D.conc[e.concurso], cs = D.idx.candidatas.filter(c => c.edicion === e.id), d = dias(e), con = f => cs.filter(f).length;
-    const barra = (t, n) => `<div>${t}: ${n} de ${cs.length}<div class="barra"><i style="width:${cs.length ? n / cs.length * 100 : 0}%"></i></div></div>`;
     const podio = cs.filter(c => c.puesto).sort((a, b) => a.puesto - b.puesto).slice(0, 5);
     return `<article class="ed" style="--c:${k.color}"><h2>${esc(e.nombre)}</h2>
-      <div class="cuenta">${d == null ? "Fecha por confirmar" : d > 1 ? `Faltan ${d} días` : d === 1 ? "Mañana" : d === 0 ? "Es hoy" : `Terminó hace ${-d} días`}</div>
+      <div class="cuenta ${d == null ? "sinf" : ""}">${d == null ? "Fecha por confirmar" : d > 1 ? `Faltan ${d} días` : d === 1 ? "Mañana" : d === 0 ? "Es hoy" : `Terminó hace ${-d} días`}</div>
       <div>${esc([e.final && fecha(e.final, { weekday: "long", day: "numeric", month: "long", year: "numeric" }), e.sede].filter(Boolean).join(" · "))}</div>
       ${podio.length ? `<ol class="podio">${podio.map(c => `<li>${bandera(c)} <a href="#/c/${c.id}">${esc(c.nombre)}</a>, ${esc(c.lugar)}</li>`).join("")}</ol>` : ""}
       ${d >= 0 && e.prox?.length > 1 ? `<ul class="podio">${e.prox.filter(x => !e.conc || x.h >= hoyEn(e.conc)).slice(0, 3).map(x => `<li><b>${esc(mayus(diaCorto(x.d)))}</b> ${esc(x.titulo)}</li>`).join("")}</ul>` : ""}
-      <div class="cob">${barra("Con foto", con(c => c.foto))}${barra("Con Instagram", con(c => c.redes.instagram))}</div>
+      ${cs.length ? `<small class="nota">${plural(cs.length, "candidata", "candidatas")} · ${con(c => c.foto)} con foto · ${con(c => c.redes.instagram)} con Instagram</small>` : ""}
       <div class="btns"><a class="btn fuerte" href="#/concursos/${e.id}">Fechas y formato</a>${e.n ? `<button class="btn" data-ver="${e.id}">Candidatas</button>` : ""}</div></article>`;
   };
   const v = vigentes(), prox = v.filter(e => (dias(e) ?? 1) >= 0), pas = v.filter(e => (dias(e) ?? 1) < 0);
@@ -446,7 +450,7 @@ V.noticias = async () => {
   const xs = (D.prensa?.noticias || []).filter(x => (!F.tema || x.temas.includes(F.tema)) && (!F.conc || D.ed[x.ed]?.concurso === F.conc) && (!q || buscarEn(q, x.titulo, x.medio)));
   return `<h1 class="sr">Noticias</h1><div class="filtros"><div class="fila">${chip("conc", "", "Todos")}${concursosVivos().map(c => chip("conc", c.id, c.corto, c.color)).join("")}</div>
     <div class="fila">${T.map(([v, t]) => `<button class="chip" data-f="tema" data-v="${v}" aria-pressed="${(F.tema || "") === v}">${t}</button>`).join("")}</div></div>
-    ${xs.length ? `<div class="lineas">${xs.slice(0, 60 * pagina).map(x => `<a class="linea" href="${esc(x.url)}" target="_blank" rel="noopener"><div><b>${esc(x.titulo)}</b><small>${esc([x.medio, hace(x.fecha), D.ed[x.ed]?.nombre].filter(Boolean).join(" · "))}</small></div></a>`).join("")}</div>${xs.length > 60 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}` : '<p class="vacio">No hay noticias con estos filtros.</p>'}`;
+    ${xs.length ? `<div class="lineas">${xs.slice(0, 25 * pagina).map(x => `<a class="linea" href="${esc(x.url)}" target="_blank" rel="noopener"><div><b>${esc(x.titulo)}</b><small>${esc([x.medio, hace(x.fecha), D.ed[x.ed]?.nombre].filter(Boolean).join(" · "))}</small></div></a>`).join("")}</div>${xs.length > 25 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}` : '<p class="vacio">No hay noticias con estos filtros.</p>'}`;
 };
 const gb = n => `${n.toLocaleString("es-CL", { maximumFractionDigits: n < 10 ? 1 : 0 })} GB`;
 function espacio(x) {   // cuánto ocupa el archivo y qué tan lejos está del límite de GitHub
@@ -457,10 +461,12 @@ function espacio(x) {   // cuánto ocupa el archivo y qué tan lejos está del l
 }
 V.estado = () => {
   const falta = vigentes().flatMap(e => D.idx.candidatas.filter(c => c.edicion === e.id && (!c.redes.instagram)));
-  return `<h1>Estado del robot</h1><p class="nota">Última vuelta: ${fecha(D.idx.actualizado, { dateStyle: "medium", timeStyle: "short" }).replace(/\.$/, "")}. ${D.base === "datos/" ? "Mostrando los datos iniciales: el robot nuevo todavía no ha publicado." : ""}</p>
-    ${espacio(D.idx.espacio)}<div class="lineas">${D.idx.informe.map(x => `<div class="linea"><div><b class="${x.ok ? "ok" : "no"}">${x.ok ? "Funciona" : "Falla"}</b> ${esc(x.fuente)}<small>${esc([x.detalle, x.cuando && hace(x.cuando)].filter(Boolean).join(" · "))}</small></div><b>${x.n}</b></div>`).join("")}</div>
+  const mal = D.idx.informe.filter(x => !x.ok), bien = D.idx.informe.filter(x => x.ok), fuente = x => `<div class="linea"><div><b class="${x.ok ? "ok" : "no"}">${x.ok ? "Funciona" : "Falla"}</b> ${esc(x.fuente)}<small>${esc([x.detalle, x.cuando && hace(x.cuando)].filter(Boolean).join(" · "))}</small></div><b>${x.n}</b></div>`;
+  return `<h1>Estado del robot</h1><p class="resumen"><b class="${mal.length ? "no" : "ok"}">${mal.length ? `${plural(mal.length, "fuente", "fuentes")} con problemas` : "Todo funciona"}</b></p><p class="nota">Última vuelta: ${fecha(D.idx.actualizado, { dateStyle: "medium", timeStyle: "short" }).replace(/\.$/, "")}. ${D.base === "datos/" ? "Mostrando los datos iniciales: el robot nuevo todavía no ha publicado." : ""}</p>
+    ${mal.length ? `<div class="lineas">${mal.map(fuente).join("")}</div>` : ""}${espacio(D.idx.espacio)}
+    <details><summary>Fuentes que funcionan (${bien.length})</summary><div class="lineas">${bien.map(fuente).join("")}</div></details>
     <h2 class="bloque">Sin Instagram (${falta.length})</h2><p class="nota">El robot sigue probando solo. Si ya sabes la cuenta, agrégala y la leerá en la próxima vuelta.</p>
-    <div class="lineas">${falta.slice(0, 60 * pagina).map(c => `<div class="linea"><div><a href="#/c/${c.id}">${bandera(c)} ${esc(c.nombre)}</a><small>${esc(D.ed[c.edicion].nombre)} · ${esc(c.es)}</small></div><div class="btns" style="flex:0 1 auto"><a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(`${c.nombre} ${D.ed[c.edicion].nombre} ${c.pais} instagram`)}" target="_blank" rel="noopener">Buscar</a><button class="btn" data-corregir="${c.id}">Agregar</button></div></div>`).join("")}</div>${falta.length > 60 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}`;
+    <div class="lineas">${falta.slice(0, 12 * pagina).map(c => `<div class="linea"><div><a href="#/c/${c.id}">${bandera(c)} ${esc(c.nombre)}</a><small>${esc(D.ed[c.edicion].nombre)} · ${esc(c.es)}</small></div><div class="btns" style="flex:0 1 auto"><a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(`${c.nombre} ${D.ed[c.edicion].nombre} ${c.pais} instagram`)}" target="_blank" rel="noopener">Buscar</a><button class="btn" data-corregir="${c.id}">Agregar</button></div></div>`).join("")}</div>${falta.length > 12 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}`;
 };
 
 /* ------------------------------------------------------------ sugerencias: qué grabar y hasta cuándo sirve */
@@ -483,11 +489,12 @@ function idea(s, grande) {
   const [t, c] = PUESTOS[s.puesto], fin = s.tarde || s.hasta, ps = s.posts.map(i => D.post[i]).filter(Boolean);
   return `<article class="idea ${apuro(fin)}" style="--c:${c}"><div class="ideaT"><span class="tag">${t}</span><b class="plazo" data-hasta="${fin}">${falta(fin)}</b></div>
     <h3>${esc(s.titulo)}</h3><p class="limite">${limite(fin)}. ${esc(s.formato)}.</p>${s.tarde ? `<p class="giro"><b>Venció ${hace(s.hasta)}.</b> ${esc(s.giro)}</p>` : ""}
-    <ul class="por">${s.por.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+    ${s.por.length ? `<p class="por">${esc(s.por[0])}</p>` : ""}
     ${ps.length ? `<div class="tira">${ps.map(mini).join("")}</div>` : ""}
-    <details ${grande ? "open" : ""}><summary>Guion</summary><p class="nota">Primeras palabras, elige una:</p><div class="ganchos">${s.ganchos.map((g, i) => `<button class="gancho" data-gancho="${s.id}" data-n="${i}" aria-pressed="${(D.gancho?.[s.id] || 0) === i}">${esc(g)}</button>`).join("")}</div>
+    <details ${grande ? "open" : ""}><summary>Guion y por qué ahora</summary>${s.por.length > 1 ? `<ul class="por">${s.por.slice(1).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<p class="nota">Primeras palabras, elige una:</p><div class="ganchos">${s.ganchos.map((g, i) => `<button class="gancho" data-gancho="${s.id}" data-n="${i}" aria-pressed="${(D.gancho?.[s.id] || 0) === i}">${esc(g)}</button>`).join("")}</div>
       <p class="guion">${esc(guionDe(s))}</p>${s.maquillaje ? `<p class="nota"><b>Maquillaje.</b> ${esc(s.maquillaje)}</p>` : ""}${s.fuentes.length ? `<p class="nota"><b>Verifica en:</b> ${s.fuentes.map(([a, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a)}</a>`).join(" · ")}</p>` : ""}</details>
-    <div class="btns"><button class="btn fuerte" data-tele-idea="${s.id}">Al teleprompter</button><button class="btn" data-texto-idea="${s.id}">Copiar texto</button><button class="btn" data-hecha="${s.id}" data-v="subi">Ya lo subí</button><button class="btn" data-hecha="${s.id}" data-v="no">No me sirve</button><button class="btn" data-portada="${s.id}">Hacer portada</button></div></article>`;
+    <div class="btns"><button class="btn fuerte" data-tele-idea="${s.id}">Grabar con el guion</button><button class="btn" data-hecha="${s.id}" data-v="subi">Ya lo subí</button></div>
+    <div class="menores"><button data-texto-idea="${s.id}">Copiar texto</button><button data-portada="${s.id}">Hacer portada</button><button data-hecha="${s.id}" data-v="no">No me sirve</button></div></article>`;
 }
 const guionDe = s => s.guion.replace(s.ganchos[0], s.ganchos[D.gancho?.[s.id] || 0]);
 
@@ -507,7 +514,8 @@ function video(s) {
     <h3>${esc(s.titulo)}</h3><p class="limite">${esc(s.dur)} · ${esc(s.modo)}</p><p class="abre">«${esc(s.ganchos[0])}»</p>
     <details><summary>Guion</summary><p class="nota">Primeras palabras, elige una:</p><div class="ganchos">${s.ganchos.map((g, i) => `<button class="gancho" data-gancho="${s.id}" data-n="${i}" aria-pressed="${(D.gancho?.[s.id] || 0) === i}">${esc(g)}</button>`).join("")}</div>
       <p class="guion">${esc(guionDe(s))}</p>${s.muestra ? `<p class="nota"><b>Qué mostrar.</b> ${esc(s.muestra)}</p>` : ""}${s.fuentes.length ? `<p class="nota"><b>Datos tomados de:</b> ${s.fuentes.map(([a, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a)}</a>`).join(" · ")}</p>` : ""}</details>
-    <div class="btns"><button class="btn fuerte" data-tele-idea="${s.id}">Al teleprompter</button><button class="btn" data-portada="${s.id}">Hacer portada</button><button class="btn" data-tanda="${s.id}" data-v="grabado">Ya lo grabé</button></div></article>`;
+    <div class="btns"><button class="btn fuerte" data-tele-idea="${s.id}">Grabar con el guion</button><button class="btn" data-tanda="${s.id}" data-v="grabado">Ya lo grabé</button></div>
+    <div class="menores"><button data-texto-idea="${s.id}">Copiar texto</button><button data-portada="${s.id}">Hacer portada</button></div></article>`;
 }
 async function sinFecha() {
   const d = await atemporales(), de = e => d.videos.filter(s => tanda[s.id] === e), libres = d.videos.filter(s => !tanda[s.id]), grabados = de("grabado"), subidos = de("subido");
@@ -566,11 +574,12 @@ const NIVEL = { confirmada: "Confirmada", abierta: "Lo dejó abierto", mencionad
 const mesDe = f => f.length === 7 ? mayus(fecha(f + "-15", { month: "long", year: "numeric" })) : fecha(f, { day: "numeric", month: "long", year: "numeric" });
 function concursoCl(k) {
   const c = D.conc[k.conc], r = k.reina, cand = r?.id && D.cand[r.id], hoy = diaDe(new Date());
-  const gente = Object.keys(NIVEL).map(n => [n, k.gente.filter(g => g.nivel === n)]).filter(x => x[1].length);
+  const gente = Object.keys(NIVEL).map(n => [n, k.gente.filter(g => g.nivel === n)]).filter(x => x[1].length), plegado = n => n === "finalista" || n === "descartada";
+  const tit = n => n === "confirmada" ? "Candidatas confirmadas" : n === "abierta" ? "Suenan, y ellas no lo descartan" : n === "mencionada" ? "Rumores: las nombran, sin confirmar" : n === "finalista" ? "Finalistas que podrían repetir" : "Descartadas";
   return `<article class="cl" id="cl-${k.id}" style="--c:${c?.color || "#ff8b7e"}"><header><div><h2>${esc(k.nombre)}</h2><p class="${k.abierto ? "vivo" : "nota"}">${esc(k.estado)}</p></div>${k.ig ? `<a class="btn" href="${URL_RED.instagram(k.ig)}" target="_blank" rel="noopener">@${esc(k.ig)}</a>` : ""}</header>
     <p>${esc(k.resumen)}</p>
     ${r ? `<${cand ? `a href="#/c/${r.id}"` : "div"} class="reina"><span class="ava">👑${img(foto(cand?.foto))}</span><span><small>${k.id === "mcchile" ? "Representante" : "Corona actual"}</small><b>${esc(r.nombre)}</b><small>${esc(r.de)} · ${esc(r.logro)}</small></span></${cand ? "a" : "div"}>` : ""}
-    ${gente.map(([n, xs]) => `<h3>${n === "confirmada" ? "Candidatas confirmadas" : n === "abierta" ? "Suenan, y ellas no lo descartan" : n === "mencionada" ? "Rumores: las nombran, sin confirmar" : n === "finalista" ? "Finalistas que podrían repetir" : "Descartadas"}</h3><ul class="gente">${xs.map(g => `<li><b>${esc(g.nombre)}</b> <span class="niv ${n}" title="${esc(D.chile.niveles[n])}">${NIVEL[n]}</span>${g.titulares ? `<span class="niv">${plural(g.titulares, "titular", "titulares")} en 14 días</span>` : ""}<p>${esc(g.por)}</p><small><a href="${esc(g.url)}" target="_blank" rel="noopener">Fuente</a>, ${mesDe(g.fecha.slice(0, 10))} · <a href="https://www.google.com/search?q=${encodeURIComponent(`${g.nombre} ${k.nombre} instagram`)}" target="_blank" rel="noopener">Buscar su Instagram</a></small></li>`).join("")}</ul>`).join("")}
+    ${gente.map(([n, xs]) => `${plegado(n) ? `<details><summary>${tit(n)} (${xs.length})</summary>` : `<h3>${tit(n)}</h3>`}<ul class="gente">${xs.map(g => `<li><b>${esc(g.nombre)}</b> <span class="niv ${n}" title="${esc(D.chile.niveles[n])}">${NIVEL[n]}</span>${g.titulares ? `<span class="niv">${plural(g.titulares, "titular", "titulares")} en 14 días</span>` : ""}<p>${esc(g.por)}</p><small><a href="${esc(g.url)}" target="_blank" rel="noopener">Fuente</a>, ${mesDe(g.fecha.slice(0, 10))} · <a href="https://www.google.com/search?q=${encodeURIComponent(`${g.nombre} ${k.nombre} instagram`)}" target="_blank" rel="noopener">Buscar su Instagram</a></small></li>`).join("")}</ul>${plegado(n) ? "</details>" : ""}`).join("")}
     ${k.fechas.length ? `<h3>Fechas</h3><ul class="fechas">${k.fechas.map(f => `<li class="${f.f < hoy.slice(0, f.f.length) ? "paso" : ""}"><b>${mesDe(f.f)}</b> ${esc(f.que)}${f.tipo === "estimado" ? ' <span class="niv">Estimado</span>' : ""}${f.url ? ` <a href="${esc(f.url)}" target="_blank" rel="noopener">Fuente</a>` : ""}</li>`).join("")}</ul>` : ""}
     ${k.pista ? `<p class="pista"><b>Para tu contenido.</b> ${esc(k.pista)}</p>` : ""}
     <details><summary>Cómo se elige${k.finalistas ? `, finalistas ${k.finalistas.anio}` : ""}${k.historia ? " e historial" : ""}</summary><ul>${k.como.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
@@ -590,7 +599,7 @@ V.chile = async () => {
     ${d.nuevos.length ? `<h2 class="bloque">Nombres nuevos que detectó el robot</h2><p class="nota">Dos o más medios los asocian a una candidatura. Sin revisar: lee la nota antes de usarlos.</p><div class="lineas">${d.nuevos.map(x => `<a class="linea" href="${esc(x.url)}" target="_blank" rel="noopener"><div><b>${esc(x.nombre)}</b><small>${esc(x.titulo)} · ${plural(x.medios, "medio", "medios")}, ${hace(x.fecha)}</small></div></a>`).join("")}</div>` : ""}
     <h2 class="bloque">Chile en el mundo</h2><p class="nota">La representante más reciente en cada concurso internacional.</p><div class="lineas">${d.bandas.map(b => { const c = b.id && D.cand[b.id]; return `<${c ? `a href="#/c/${b.id}"` : "div"} class="linea">${c?.foto ? img(foto(c.foto)) : ""}<div><b>${esc(b.nombre)}</b><small>${esc([b.ed, b.ciudad].filter(Boolean).join(" · "))}</small></div><span>${esc(b.lugar || (b.final && b.final >= diaDe(new Date()) ? "En competencia" : "Sin puesto registrado"))}</span></${c ? "a" : "div"}>`; }).join("")}</div>
     ${d.posts.length ? `<h2 class="bloque">Publicado por los nacionales</h2><div class="tira ancha">${d.posts.slice(0, 24).map(mini).join("")}</div>` : ""}
-    <h2 class="bloque">Titulares</h2>${d.noticias.length ? `<div class="lineas">${d.noticias.slice(0, 25 * pagina).map(x => `<a class="linea" href="${esc(x.url)}" target="_blank" rel="noopener"><div><b>${esc(x.titulo)}</b><small>${esc([x.medio, hace(x.fecha)].join(" · "))}</small></div></a>`).join("")}</div>${d.noticias.length > 25 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}` : '<p class="nota">Sin titulares todavía.</p>'}`;
+    <h2 class="bloque">Titulares</h2>${d.noticias.length ? `<div class="lineas">${d.noticias.slice(0, 10 * pagina).map(x => `<a class="linea" href="${esc(x.url)}" target="_blank" rel="noopener"><div><b>${esc(x.titulo)}</b><small>${esc([x.medio, hace(x.fecha)].join(" · "))}</small></div></a>`).join("")}</div>${d.noticias.length > 10 * pagina ? '<button class="btn mas" data-mas>Ver más</button>' : ""}` : '<p class="nota">Sin titulares todavía.</p>'}`;
 };
 
 /* marca: la pantalla vive en marca.js y se carga al abrirla */
@@ -600,13 +609,22 @@ V.marca = async () => {
   return D.marca.vista({ esc, copiar, avisar, guardar, guardado, entregar, proxima });
 };
 
+/* hoy: la portada, en hoy.js */
+V.hoy = async () => {
+  const [mod, mp, d, at, cal, mio, avs, cola] = await Promise.all([import("./hoy.js"), import("./miperfil.js"), sugerencias(), atemporales(), D.cal ??= traer("calendario.json"), traer("mio.json"), traer("avisos.json"), D.colaT ??= traer("tomas.json")]);
+  const e = vigentes().find(enCurso), L = e && await looksDe(e.id), v = guardado("avisosVistos", ""), porDia = L && agrupar(L.items.filter(sola), p => p.dia), dl = porDia && [...porDia.keys()].filter(x => x <= hoyEn(e.conc)).sort().at(-1);
+  return mod.vista({ esc, fecha, hace, mayus, mini, idea, falta, conVideo, dia: diaDe, hoy: () => diaDe(new Date()), ed: D.ed, conc: D.conc, rec: D.rec, ideas: repartir(d), cal, mio, cola, enCurso: e,
+    looks: dl && { d: dl, n: new Set(porDia.get(dl).map(p => p.quien[0])).size }, avisos: (avs?.lista || []).filter(x => x.cuando > v && x.tipo !== "agenda" && Date.now() - new Date(x.cuando) < 3 * 864e5),
+    curso: avisoConcentracion(true), lanza: mio ? mp.lanzamiento({ esc, guardado, guardar }, mio, at, tanda) : "" });
+};
+
 /* mi perfil: la pantalla vive en miperfil.js */
 V.miperfil = async () => {
-  const [m, mod] = await Promise.all([traer("mio.json"), import("./miperfil.js")]);
+  const [m, mod, at] = await Promise.all([traer("mio.json"), import("./miperfil.js"), atemporales()]);
   if (!m) return '<h1>Mi perfil</h1><p class="vacio">El robot todavía no ha leído tu cuenta. Vuelve en unos 20 minutos.</p>';
   D.miperfil = mod;
   D.miVisita ??= guardado("miVisita", {});   // lo que cambió se sigue mostrando mientras no cierres el panel
-  return mod.vista({ esc, num, fecha, hace, plural, guardar, dia: diaDe, hoy: () => diaDe(new Date()), base: D.idx.base_foto, repo: REPO, ultima: D.miVisita }, m);
+  return mod.vista({ esc, num, fecha, hace, plural, guardar, dia: diaDe, hoy: () => diaDe(new Date()), base: D.idx.base_foto, repo: REPO, ultima: D.miVisita, guardado, lanza: mod.lanzamiento({ esc, guardado, guardar }, m, at, tanda, true) }, m);
 };
 
 /* calendario y avisos: agenda.js y avisos.js */
@@ -624,12 +642,13 @@ V.avisos = async id => {
   const [mod, d] = await Promise.all([import("./avisos.js"), traer("avisos.json")]);
   D.avisos = mod;
   const html = await mod.vista({ esc, hace, guardado, guardar, copiar, avisar, repo: REPO }, d, id);
-  $("#nAvisos").textContent = "";
+  D.nAvisos = $("#nAvisos").textContent = "";
   return html;
 };
 async function contarAvisos() {
   const xs = (await traer("avisos.json"))?.lista || [], v = guardado("avisosVistos", "");
-  $("#nAvisos").textContent = xs.filter(x => x.cuando > v).length || "";
+  D.nAvisos = $("#nAvisos").textContent = xs.filter(x => x.cuando > v).length || "";
+  navegar(fondo.split("/")[1]);
 }
 
 /* teleprompter y estudio del nicho */
@@ -654,7 +673,7 @@ function andarTele(t) {
 }
 
 /* ------------------------------------------------------------ detalle de una publicación */
-const deZip = z => { const m = z.match(/_(\d{4}-\d\d-\d\d)_a_(\d{4}-\d\d-\d\d)_/); return m ? `Fotos en alta, ${m[1] === m[2] ? diaCorto(m[1]) : `${diaCorto(m[1])} a ${diaCorto(m[2])}`} (zip)` : "Fotos en alta (zip)"; };
+const deZip = z => { const m = z.match(/_(\d{4}-\d\d-\d\d)_a_(\d{4}-\d\d-\d\d)_/); return m ? `Fotos en alta, ${m[1] === m[2] ? diaMes(m[1]) : `del ${diaMes(m[1])} al ${diaMes(m[2])}`} (zip)` : "Fotos en alta (zip)"; };
 function descarga(p) {
   const v = p.media.filter(m => m.v), f = fotosDe(p);
   return v.map((m, i) => `<a class="btn fuerte" href="${esc(D.idx.base_video + m.v)}" download>Descargar video${v.length > 1 ? " " + (i + 1) : ""}${m.mb ? ` (${String(m.mb).replace(".", ",")} MB)` : ""}</a>`).join("")
@@ -685,9 +704,22 @@ function abrirPost(id) {
 }
 
 /* ------------------------------------------------------------ navegación */
-let fondo = "#/novedades", turno = 0;
+const SECCIONES = {
+  hoy: [["hoy", "Resumen"], ["calendario", "Calendario"], ["avisos", "Avisos"]],
+  ideas: [["sugerencias", "Sugerencias"], ["grabar", "Teleprompter"], ["lista", "Mi lista"]],
+  material: [["novedades", "Novedades"], ["looks", "Looks"], ["tomas", "Tomas"], ["historias", "Historias"]],
+  concursos: [["concursos", "Fechas"], ["candidatas", "Candidatas"], ["chile", "Chile"], ["noticias", "Noticias"]],
+  perfil: [["miperfil", "Mis cuentas"], ["marca", "Marca"], ["estado", "Estado"]],
+};
+function navegar(v) {
+  if (v === "c") v = "candidatas";
+  const s = Object.keys(SECCIONES).find(k => SECCIONES[k].some(x => x[0] === v)) || "hoy";
+  $$(".tabs a").forEach(a => a.dataset.sec === s ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
+  $("#sub").innerHTML = SECCIONES[s].map(([k, t]) => `<a href="#/${k}" ${k === v ? 'aria-current="page"' : ""}>${t}${k === "lista" ? ` <b id="nLista">${pendientes() || ""}</b>` : k === "avisos" && D.nAvisos ? ` <b class="cta">${D.nAvisos}</b>` : ""}</a>`).join("");
+}
+let fondo = "#/hoy", turno = 0;
 async function ir() {
-  const h = location.hash || "#/novedades", d = $("#ficha");
+  const h = location.hash || "#/hoy", d = $("#ficha");
   if (h.startsWith("#/p/")) { if (!$("#vista").innerHTML) await pintar(fondo); return abrirPost(decodeURIComponent(h.slice(4))); }
   if (d.open) d.close();
   const misma = h === fondo && $("#vista").innerHTML;
@@ -695,15 +727,15 @@ async function ir() {
   fondo = h; pagina = 1; await pintar(h); scrollTo(0, 0);
 }
 async function pintar(h = fondo) {
-  const [, v, ...r] = h.split("/"), mio = ++turno, f = V[v] || V.novedades;
-  $$(".nav a").forEach(a => { const on = a.hash === "#/" + v || v === "c" && a.hash === "#/candidatas"; on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
-  $(".nav [aria-current]")?.scrollIntoView({ inline: "center", block: "nearest" });
+  const [, v_, ...r] = h.split("/"), v = V[v_] ? v_ : "hoy", mio = ++turno, f = V[v];
+  navegar(v);
   const html = await f(r.join("/"));
   if (mio !== turno) return;               // llegó tarde: ya se pidió otra vista
   $("#vista").innerHTML = html;
   if (v === "grabar") pintarTele();
   if (v === "marca") D.marca.montar();
   if (v === "miperfil") D.miperfil?.montar();
+  if (v === "hoy" || v === "miperfil") $("#lanza")?.addEventListener("change", e => { const l = guardado("lanza", {}); l[e.target.value] = e.target.checked; guardar("lanza", l); pintar(); });
   if (v === "calendario") D.agenda?.montar();
   if (v === "avisos") D.avisos?.montar(pintar);
   if (v === "tomas") D.tomas?.montar();
@@ -734,6 +766,7 @@ document.addEventListener("click", e => {
     return avisar(on ? "Guardada en tu lista" : "Quitada de tu lista");
   }
   if (x.descartar) { descartar(x.descartar); $(`[data-p="${CSS.escape(x.descartar)}"]`)?.closest("article").classList.add("usada"); $("#ficha").close(); return avisar("No volverá a aparecer en Novedades"); }
+  if (x.copia) return copiar(x.copia);
   if (x.credito) return copiar(credito(p(x.credito)), "Texto copiado con crédito");
   if (x.fotos) return bajarFotos(fotosDe(p(x.fotos)));
   if (x.retrato) { const c = D.cand[x.retrato]; return bajarFotos([{ url: foto(c.foto, true), nombre: `${c.edicion}_${c.slug}_${slug(c.nombre)}_ficha.jpg` }]); }
@@ -783,7 +816,7 @@ setInterval(async () => {
   const hay = await cargar(); D.prensa = hay ? null : D.prensa; pulso();
   // solo se redibuja si no estás en medio de algo
   if (hay && !fondo.startsWith("#/avisos")) contarAvisos();
-  if (hay && !$("#ficha").open && scrollY < 200 && /^#\/(novedades|estado|concursos|sugerencias(?!\/sin)|calendario|avisos$|chile|miperfil)/.test(fondo) && pagina === 1) pintar();
+  if (hay && !$("#ficha").open && scrollY < 200 && /^#\/(hoy|novedades|estado|concursos|sugerencias(?!\/sin)|calendario|avisos$|chile|miperfil)/.test(fondo) && pagina === 1) pintar();
 }, 120000);
 setInterval(() => $$("[data-hasta]").forEach(b => { b.textContent = falta(b.dataset.hasta); if (new Date(b.dataset.hasta) < Date.now()) b.closest(".idea")?.remove(); }), 30000);
 navigator.serviceWorker?.register("sw.js");

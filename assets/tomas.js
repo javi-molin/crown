@@ -60,7 +60,8 @@ function cuerpo() {
   return `<div class="fila" role="group" aria-label="Prueba">${ps.map(p => `<button class="chip" data-pr="${e(p.id)}" aria-pressed="${p.id === T.prueba}">${e(p.nombre)} (${p.n.size})</button>`).join("")}</div>
     <div class="fila tmodo" role="group" aria-label="Qué ver">${modo("todas", "Candidatas")}${modo("ranking", `Mi ranking${rank.length ? ` (${rank.length})` : ""}`)}${dd.length ? modo("dudas", `Por revisar (${dd.length})`) : ""}</div>
     ${T.modo === "ranking" ? ranking() : T.modo === "dudas" ? `<p class="nota">El robot no está seguro de quién es. Abre cada una y dile el nombre correcto, o descártala.</p><div class="tomas">${dd.map(dudosa).join("")}</div>`
-      : `<input id="tq" type="search" placeholder="Filtrar por país o nombre" aria-label="Filtrar por país o nombre" value="${e(T.pais)}"><div class="tomas">${ver.map(carta).join("") || '<p class="vacio">Ninguna candidata coincide.</p>'}</div>`}`;
+      : `<input id="tq" type="search" placeholder="Filtrar por país o nombre" aria-label="Filtrar por país o nombre" value="${e(T.pais)}"><div class="tomas">${ver.map(carta).join("") || '<p class="vacio">Ninguna candidata coincide.</p>'}</div>`}
+    ${T.modo === "todas" && rank.length ? `<div class="flota"><span><b>${rank.length}</b> en tu ranking</span><button class="btn fuerte" data-modo="ranking">Ver ranking</button></div>` : ""}`;
 }
 
 /* ------------------------------------------------------------ detalle */
@@ -127,7 +128,7 @@ export function montar() {
     const b = ev.target.closest("button"); if (!b) return;
     const x = b.dataset;
     if (x.pr) { T.prueba = x.pr; repintar(); }
-    else if (x.modo) { T.modo = x.modo; repintar(); }
+    else if (x.modo) { T.modo = x.modo; repintar(); if (b.closest(".flota")) scrollTo(0, 0); }
     else if (x.toma) abrir(porCandidata().find(g => g.id === x.toma).xs, x.toma);
     else if (x.duda) abrir([d.items.find(y => y.id === x.duda)], null);
     else if (x.rank) { alterna(x.rank); if (f.open) f.close(); else document.querySelector(`#tomas [data-rank="${CSS.escape(x.rank)}"]`)?.focus({ preventScroll: true }); }
