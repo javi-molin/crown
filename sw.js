@@ -1,8 +1,8 @@
 /* CROWN · abre al instante y trae siempre datos frescos. */
-const V = "crown-v26", FOTOS = "crown-fotos-1", TOPE = 1500;
-const APP = ["./", "index.html", "assets/styles.css", "assets/app.js", "assets/atemporales.json", "assets/marca.js", "assets/miperfil.js", "assets/fonts/archivo-ancha.woff2", "manifest.webmanifest", "assets/icons/icon-192.png"];
+const V = "crown-v27", FOTOS = "crown-fotos-1", AVISOS = "crown-avisos", TOPE = 1500;
+const APP = ["./", "index.html", "assets/styles.css", "assets/app.js", "assets/atemporales.json", "assets/marca.js", "assets/miperfil.js", "assets/agenda.js", "assets/avisos.js", "assets/fonts/archivo-ancha.woff2", "manifest.webmanifest", "assets/icons/icon-192.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(V).then(c => c.addAll(APP)).then(() => self.skipWaiting())));
-self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V && k !== FOTOS).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V && k !== FOTOS && k !== AVISOS).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 const redPrimero = async (req, clave) => {
   const c = await caches.open(V);
   try { const r = await fetch(req); if (r.ok) c.put(clave, r.clone()); return r; }
@@ -22,4 +22,24 @@ self.addEventListener("fetch", e => {
     }));
   }
   if (u.origin === location.origin) e.respondWith(redPrimero(e.request, e.request));
+});
+
+/* avisos: el robot los envía cifrados; aquí se muestran y, al tocarlos, se abre el panel donde corresponde */
+self.addEventListener("push", e => {
+  let x = {}; try { x = e.data.json(); } catch { /* sin contenido legible igual hay que mostrar algo */ }
+  e.waitUntil(Promise.all([
+    self.registration.showNotification(x.t || "CROWN", { body: x.b || "Hay novedades en el panel.", icon: "assets/icons/icon-192.png", tag: x.id, lang: "es", data: { u: !x.u ? "#/avisos" : x.u.startsWith("#") ? x.u : `#/avisos/${x.id}` } }),
+    caches.open(AVISOS).then(c => c.put("ultimo", new Response(JSON.stringify({ id: x.id, cuando: Date.now() })))),
+    self.navigator.setAppBadge?.().catch(() => {}),
+    self.clients.matchAll({ type: "window" }).then(cs => cs.forEach(c => c.postMessage({ llego: x.id }))),
+  ]));
+});
+self.addEventListener("notificationclick", e => {
+  e.notification.close();
+  const u = e.notification.data?.u || "#/avisos";
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(async cs => {
+    const c = cs.find(x => x.url.startsWith(self.registration.scope));
+    if (!c) return self.clients.openWindow(self.registration.scope + "?app=1" + u);
+    await c.focus(); c.postMessage({ ir: u });
+  }));
 });

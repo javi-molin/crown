@@ -9,7 +9,9 @@ Panel y robot para publicar rápido sobre certámenes de belleza. El robot busca
 | Sección | Para qué sirve |
 |---|---|
 | Novedades | Lo último, ordenado por día, luego por concurso y luego por persona. La concentración en curso va siempre arriba. |
-| Sugerencias | Qué grabar hoy y hasta qué hora sirve: guion, primeras palabras, material y motivo. Sale de los looks, el calendario, la prensa, las redes, Chile y las cuentas de referencia. |
+| Sugerencias | Cuatro listas: grabar hoy, con más tiempo, expirados (con hasta cuándo se rescatan y cómo) y sin fecha. Cada idea trae guion, primeras palabras, material y motivo. |
+| Calendario | Todo lo que tiene fecha en los concursos seguidos y en Chile, en hora chilena. También se puede suscribir desde el teléfono (`calendario.ics`). |
+| Avisos | Lo importante que pasó, y la activación de las notificaciones en el teléfono. |
 | Chile | Nacionales y regionales: candidatas, nombres que suenan con su fuente, fechas y titulares. |
 | Looks | Los looks de cada concentración, una tarjeta por candidata: por día o por prueba (traje típico, gala, entrevista…). |
 | Historias | Ronda diaria: abre una por una las historias de las candidatas y recuerda cuáles ya viste. Con HikerAPI activado, también las guarda. |
@@ -35,6 +37,8 @@ crown/       el robot
   otras.py       TikTok, YouTube y Google Noticias
   chile.py       nacionales chilenos: titulares, cuentas y nombres nuevos
   marketing.py   sugerencias con hora límite y medición de cuentas de referencia
+  calendario.py  fechas de todos los concursos en hora de Chile
+  avisos.py      qué merece una notificación, y su envío cifrado al teléfono
   archivo.py     guarda fotos y videos
   github.py      publica los datos y los archivos
   panel.py       prepara los archivos que lee el panel
@@ -66,6 +70,8 @@ Dónde queda cada cosa:
 **Sumar cuentas de referencia o ideas propias.** Las cuentas que el robot mide están en `config/referentes.json`. Las ideas trabajadas a mano, con su fecha de inicio y de caducidad, en `config/banco.json`. Los videos que no dependen de la fecha están en `assets/atemporales.json`: el panel los lee directo, sin esperar al robot, y `orden` marca los nueve de la primera tanda.
 
 **Mi perfil.** `config/perfil.json` dice qué cuenta es la propia y cuántos videos por semana son la meta. `crown/mio.py` la mide en cada vuelta y guarda la historia en `mio.json` (rama `data`); la pantalla está en `assets/miperfil.js`. Las vistas, el alcance, los guardados y el tiempo de visualización de Instagram aparecen solos cuando `IG_TOKEN` incluye la página de Facebook de esa cuenta: se genera de nuevo la llave marcando las dos páginas. `IG_USER_ID` no cambia.
+
+**Notificaciones.** Se activan en la pestaña Avisos, desde el teléfono (en iPhone, primero hay que guardar CROWN en la pantalla de inicio). El panel crea una clave que se pega una vez en el secreto `AVISOS`: contiene la dirección del teléfono, así que no va al repositorio. El robot decide en `crown/avisos.py` y el flujo `avisos.yml` envía. De 23:00 a 8:00 solo suenan finales y ganadoras.
 
 **Marca y portadas.** La pestaña Marca vive en `assets/marca.js`: series, colores, textos y el generador de portadas.
 

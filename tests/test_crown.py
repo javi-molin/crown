@@ -1,6 +1,7 @@
 """Pruebas sin internet: python -m unittest"""
 import json
 import os
+import re
 import subprocess
 import tempfile
 import unittest
@@ -8,7 +9,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
-from crown import agenda, almacen, archivo, chile, github, historias, instagram, looks, marketing, mio, oficial, panel, red, wiki, texto
+from crown import agenda, almacen, archivo, avisos, calendario, chile, github, historias, instagram, looks, marketing, mio, oficial, panel, red, wiki, texto
 from crown.ciclo import Robot
 from crown.texto import categorias, pais, patron_nombre, patron_titulo, norm
 
@@ -599,6 +600,129 @@ class MiPerfil(unittest.TestCase):
             self.assertEqual(mio.privadas(None, "9", [m], {}, AHORA)["ig_A"], {"vistas": 50, "retencion": 8.2, "priv": AHORA.isoformat()})
         with mock.patch.object(mio, "_graph", return_value={"data": [{"id": "p"}, {"instagram_business_account": {"id": "7", "username": "SegunJavi"}}]}):
             self.assertEqual((mio.llave(None, "segunjavi"), mio.llave(None, "otra")), ("7", None))
+
+
+class Avisos(unittest.TestCase):
+    """Qué interrumpe, cuándo suena y que el cifrado sea el del estándar."""
+    def robot(self, ahora=datetime(2026, 12, 28, 18, 0, tzinfo=timezone.utc), **k):
+        rb = mock.Mock(ahora=ahora, hoy=ahora.date(), noticias=[], chile=[], posts={}, cands={}, eds={}, conc={"mcosmo": {"nombre": "Miss Cosmo"}}, est={"avisos": {"vistos": {}, "pend": [], "listo": True}}, publicar=True)
+        for a, b in k.items():
+            setattr(rb, a, b)
+        return rb
+
+    def nota(self, t, medio="A", h=1, quien=()):
+        return {"titulo": t, "medio": medio, "fecha": (datetime(2026, 12, 28, 18, tzinfo=timezone.utc) - timedelta(hours=h)).isoformat(), "url": "https://x.y/" + medio, "quien": list(quien)}
+
+    def claves(self, rb, ideas=None, fechas=(), mio=None):
+        return avisos.candidatos(rb, {"temas": [], "sugerencias": [], **(ideas or {})}, list(fechas), mio or {}, marketing.SENSIBLE.search)
+
+    def test_un_hecho_grave_basta_y_una_critica_no(self):
+        xs = [self.nota("Yariela García fue destituida, Honduras queda fuera de Miss Cosmo International 2027"), self.nota("Retiran a la representante de Honduras y el país queda fuera de Miss Cosmo 2027", "B", 3), self.nota("Miss Universe: critics question the pageant", "C")]
+        out = self.claves(self.robot(noticias=xs))
+        self.assertEqual([(x[1], x[4]) for x in out], [("polemica", "https://x.y/A")])
+        self.assertIn("A y 1 más", out[0][3])
+        self.assertEqual(self.claves(self.robot(noticias=[self.nota("Ecuador queda fuera de las semifinalistas de Miss Earth 2026"), self.nota("Opinión | Renuncia en Miss Universe"), self.nota("Miss Cosmo: destituida", h=40)])), [])
+        self.assertEqual(len(self.claves(self.robot(noticias=[self.nota("Polémica en Miss Universe Perú", "A"), self.nota("Controversia por Miss Universe Perú", "B")]))), 1)
+
+    def test_la_misma_polemica_se_avisa_una_vez(self):
+        a, b = self.nota("Yariela García fue destituida como Miss Cosmo Honduras", "A"), self.nota("Yariela García queda fuera de Miss Cosmo International 2027", "B")
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(almacen, "DATA", d):
+            rb = self.robot(noticias=[a])
+            avisa = lambda: len(avisos.armar(rb, {"temas": [], "sugerencias": []}, [], {}, marketing.SENSIBLE.search))
+            self.assertEqual(avisa(), 1)
+            rb.noticias = [a, b]                # otro medio, mismo hecho
+            self.assertEqual(avisa(), 1)
+            rb.ahora += timedelta(days=4)       # días después, un hecho nuevo
+            rb.noticias = [a, b, {**self.nota("Yariela García renuncia a Miss Cosmo Honduras", "D"), "fecha": rb.ahora.isoformat()}]
+            self.assertEqual(avisa(), 2)
+
+    def test_una_hora_antes_o_la_noche_anterior(self):
+        ev = lambda c, tipo="evento": {"id": "e", "t": "Gala", "tipo": tipo, "conc": "mcosmo", "via": "mano", "d": c[:10], "h": c[:10], "cuando": c}
+        self.assertEqual([x[2] for x in self.claves(self.robot(), fechas=[ev("2026-12-28T18:50:00+00:00")])], ["Gala de Miss Cosmo a las 15:50"])
+        self.assertEqual(self.claves(self.robot(), fechas=[ev("2026-12-28T19:30:00+00:00")]), [])
+        madrugada = ev("2026-12-29T08:00:00+00:00")     # 5:00 en Chile
+        self.assertEqual(self.claves(self.robot(), fechas=[madrugada]), [])
+        self.assertEqual(len(self.claves(self.robot(datetime(2026, 12, 29, 1, 10, tzinfo=timezone.utc)), fechas=[madrugada])), 1)
+
+    def test_no_se_repite_y_de_noche_espera(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(almacen, "DATA", d), mock.patch.object(avisos.github, "api") as api:
+            rb = self.robot(datetime(2026, 12, 29, 4, 0, tzinfo=timezone.utc), noticias=[self.nota("Destituida la reina de Miss Cosmo Perú", h=0)])
+            nada = {"temas": [], "sugerencias": []}
+            for _ in range(2):
+                self.assertEqual(len(avisos.armar(rb, nada, [], {}, marketing.SENSIBLE.search)), 1)
+            avisos.despachar(rb)
+            api.assert_not_called()
+            rb.ahora = datetime(2026, 12, 29, 11, 5, tzinfo=timezone.utc)
+            avisos.despachar(rb)
+            avisos.despachar(rb)
+            self.assertEqual(api.call_count, 1)
+            self.assertEqual(rb.est["avisos"]["pend"], [])
+
+    def test_al_estrenar_no_suena_lo_viejo(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(almacen, "DATA", d):
+            rb = self.robot(noticias=[self.nota("Destituida la reina de Miss Cosmo Perú")], est={})
+            avisos.armar(rb, {"temas": [], "sugerencias": []}, [], {}, marketing.SENSIBLE.search)
+            self.assertEqual(rb.est["avisos"]["pend"], [])
+            rb.noticias.append(self.nota("Renuncia Miss Universe Colombia", "B"))
+            avisos.armar(rb, {"temas": [], "sugerencias": []}, [], {}, marketing.SENSIBLE.search)
+            self.assertEqual(len(rb.est["avisos"]["pend"]), 1)
+
+    def test_cifrado_del_estandar(self):
+        """Ejemplo del RFC 8291, sección 5."""
+        c = avisos.cifrar(b"When I grow up, I want to be a watermelon", "BCVxsr7N_eNgVRqvHtD0zTZsEc6-VV-JvLexhqUzORcxaOzi6-AYWXvTBHm4bjyPjs7Vd8pZGH6SRpkNtoIAiw4", "BTBZMqHH6r4Tts7J_aSIgg",
+                          avisos._b("DGv6ra1nlYgDCS1FRnbzlw"), avisos._privada("yfWPiYE-n46HLnH0KqZOF1fJJU3MYrct3AELtAQ-oRw"))
+        self.assertEqual(c[:86], avisos._b("DGv6ra1nlYgDCS1FRnbzlwAAEABBBP4z9KsN6nGRTbVYI_c7VJSPQTBtkgcy27mlmlMoZIIgDll6e3vCYLocInmYWAmS6TlzAC8wEqKK6PBru3jl7A8"))
+        self.assertEqual(c[86:], avisos._b("8pfeW0KbunFT06SuDKoJH9Ql87S1QUrdirN6GcG7sFz1y1sqLgVi1VhjVkHsUoEsbI_0LpXMuGvnzQ"))
+
+    def test_sin_clave_no_falla_y_nunca_la_muestra(self):
+        with mock.patch.dict(os.environ, {"AVISOS": ""}):
+            self.assertEqual((avisos.main("a"), avisos.main("prueba")), (0, 1))
+        with mock.patch.dict(os.environ, {"AVISOS": "no-es-una-clave"}), mock.patch("builtins.print") as p:
+            self.assertEqual(avisos.main("prueba"), 1)
+            self.assertNotIn("no-es-una-clave", str(p.call_args_list))
+
+
+class Vencidas(unittest.TestCase):
+    AHORA = datetime(2026, 12, 28, 18, 0, tzinfo=timezone.utc)
+
+    def idea(self, i, tipo, horas, titulo=None, puesto="looks", ed="mcosmo-2026"):
+        return {"id": i, "tipo": tipo, "puesto": puesto, "titulo": titulo or i, "hasta": (self.AHORA - timedelta(hours=horas)).isoformat(), "guion": "Hola. Sigue.", "ganchos": ["Hola.", "Otro"], "ed": ed, "puntos": 1, "posts": []}
+
+    def test_dice_hasta_cuando_se_rescata(self):
+        rb = mock.Mock(ahora=self.AHORA, eds={"mcosmo-2026": {"final": "2027-01-16"}, "x": {"final": "2026-12-27"}})
+        v = {s["id"]: s for s in marketing.vencidas(rb, [self.idea("a", "looks", 5), self.idea("b", "previa", 5, puesto="calendario"), self.idea("c", "looks", 5, ed="x"), self.idea("viva", "looks", -3), self.idea("vieja", "ref", 24 * 9)], [], [])}
+        self.assertEqual(set(v), {"a", "b", "c"})
+        self.assertEqual(v["a"]["tarde"], (self.AHORA + timedelta(hours=37)).isoformat())
+        self.assertTrue(v["a"]["guion"].startswith(v["a"]["ganchos"][0]))
+        self.assertNotEqual(v["a"]["ganchos"][0], "Hola.")
+        self.assertNotIn("tarde", v["b"])
+        self.assertNotIn("tarde", v["c"])      # el concurso ya terminó
+        otra = marketing.vencidas(rb, [], [self.idea("n", "looks", -9, "a")], list(v.values()))
+        self.assertEqual({s["id"] for s in otra}, {"b", "c"})   # la misma idea volvió a estar vigente
+
+    def test_cada_tipo_de_idea_tiene_su_criterio(self):
+        fuente = Path(marketing.__file__).read_text("utf-8")
+        claves = set(re.findall(r'self\.sumar\([^\n]*?f?"(\w+)\|', fuente))
+        self.assertGreater(len(claves), 6)
+        self.assertEqual(claves - set(marketing.RESCATE), set())
+
+
+class Calendario(unittest.TestCase):
+    def test_hora_de_chile(self):
+        rb = mock.Mock(hoy=date(2026, 12, 28), ahora=datetime(2026, 12, 28, 18, tzinfo=timezone.utc), eds={"mcosmo-2026": {"concurso": "mcosmo", "nombre": "Miss Cosmo 2026", "sede": "Nha Trang, Vietnam", "final": "2027-01-16"}})
+        ag = {"mcosmo-2026": {"zona": "Asia/Ho_Chi_Minh", "sin_fecha": ["Traje típico"], "agenda": [{"d": "2027-01-16", "h": "2027-01-16", "titulo": "Final", "tipo": "evento", "prueba": "final", "cuando": "2027-01-17T01:00:00+00:00", "via": "mano"}, {"d": "2027-01-05", "h": "2027-01-06", "titulo": "Desfile, gala; y más", "tipo": "evento", "via": "afiche"}]}}
+        f = calendario.armar(rb, ag)
+        x = {y["t"]: y for y in f}
+        self.assertEqual((x["Final"]["d"], x["Final"]["tipo"]), ("2027-01-16", "final"))      # 22:00 en Chile
+        d = x["Desfile, gala; y más"]
+        self.assertEqual((d["d"], d["h"], d["noche"], "cuando" in d), ("2027-01-05", "2027-01-06", "10:00", False))
+        self.assertFalse([y for y in f if y["t"].startswith("Final de Miss Cosmo")])      # no se repite por Chile
+        t = calendario.ics(rb, f)
+        self.assertIn("DTSTART:20270117T010000Z", t)
+        self.assertIn("SUMMARY:Desfile\\, gala\\; y más", t)
+        self.assertIn("DTEND;VALUE=DATE:20270107", t)
+        self.assertLessEqual(max(len(l.encode()) for l in t.split("\r\n")), 75)
+        self.assertEqual(calendario.pendientes(rb, ag)[0]["que"], ["Traje típico"])
 
 
 if __name__ == "__main__":

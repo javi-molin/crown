@@ -263,3 +263,35 @@ a.chip{display:inline-flex;align-items:center;text-decoration:none}.quieta{color
 .mpVivoCab{display:flex;align-items:center;gap:16px;margin-top:12px}.mpVivo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px;max-width:860px}.mpVivo iframe{width:100%;height:480px;border:1px solid var(--linea);border-radius:var(--r);background:#fff;color-scheme:light}
 .mpActivar{margin-top:20px}.mpActivar p,.mpActivar li{max-width:70ch}.mpActivar li{margin:8px 0}
 #miperfil #mpVivo{scroll-margin-top:72px}#miperfil .mpActivar{margin-top:12px}.mpVivoCab .bloque{margin:0}.mpVivoCab{margin:28px 0 8px}
+
+/* expirados, calendario y avisos */
+.giro{background:var(--panel2);border-radius:8px;padding:10px 12px}
+.calT{display:flex;align-items:center;gap:8px;margin-bottom:12px}.calT h2{min-width:9.5em;text-align:center;font-size:1.25rem}.calT .btn{min-width:44px}
+.calG{display:grid;gap:20px}
+.rejilla{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;align-content:start}
+.dsem{text-align:center;color:var(--suave);font-size:.8rem;font-weight:600}
+.celda{position:relative;min-height:54px;padding:6px 4px;border:1px solid transparent;border-radius:8px;background:var(--panel);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0}
+.celda .num{font-weight:600;font-variant-numeric:tabular-nums;line-height:1.5;min-width:1.7em;border-radius:99px;text-align:center}
+.celda.fue{background:none;color:var(--suave)}.celda.hoy .num{background:var(--acento);color:var(--sobre)}
+.celda[aria-pressed=true]{border-color:var(--tinta);box-shadow:inset 0 0 0 1px var(--tinta)}
+.cor{position:absolute;top:1px;right:3px;font-size:.72rem}
+.puntos{display:flex;gap:3px;min-height:8px}.puntos i,.calD i,.aviso i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c)}
+.textos{display:none}
+.calS h2 small,.calDia small{color:var(--suave);font-weight:400;font-size:.9rem}.calS h3{margin-top:20px}
+.calDia{margin:18px 0 0}
+.calE,.calV{list-style:none;padding:0;margin:8px 0 0}
+.calE>li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--linea)}
+.calE p{margin:4px 0 0}.calE .paso{color:var(--suave)}
+.calH b{display:block;font-size:1.2rem;font-variant-numeric:tabular-nums;line-height:1.3}.calH small{color:var(--suave)}
+.calD{color:var(--suave);font-size:.92rem}.calD i{margin-right:7px}
+.calL{display:flex;flex-wrap:wrap;gap:0 18px}.calL a{display:inline-flex;align-items:center;min-height:40px;font-size:.9rem;color:var(--suave)}
+.calV li{padding:6px 0;font-size:.94rem}.calV b{font-variant-numeric:tabular-nums;margin-right:6px}
+@media(min-width:900px){.calG{grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr)}.celda{min-height:104px;align-items:stretch;text-align:left}.celda .num{align-self:flex-start}.puntos{display:none}
+.textos{display:grid;gap:3px;font-size:.78rem;line-height:1.3}.textos span{border-left:3px solid var(--c);padding-left:5px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
+.avisar{background:var(--panel);border-radius:var(--r);padding:18px;margin-top:14px;max-width:760px}.avisar>p{margin:8px 0 14px}.avisar ol{padding-left:22px;margin:0}.avisar li{padding:6px 0 10px}.avisar li p{margin:0 0 8px}.avisar details{background:var(--panel2)}
+.casillas{border:0;padding:0;margin:0 0 16px;display:grid;gap:2px}.casillas legend{font-weight:600;padding:0;margin-bottom:6px}
+.casillas label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;cursor:pointer}.casillas input{width:22px;height:22px;margin:0;flex:none;accent-color:var(--acento)}.casillas small{display:block;color:var(--suave)}
+.enlace{background:none;border:0;padding:10px 0;text-decoration:underline;cursor:pointer;color:var(--suave)}
+.aviso i{margin-right:7px}.aviso .nuevo{color:var(--acento)}.aviso.este{box-shadow:inset 3px 0 0 var(--c)}
+#nAvisos:not(:empty){display:inline-block;min-width:1.5em;text-align:center;border-radius:99px;background:var(--acento);color:var(--sobre);font-size:.8rem;padding:0 5px}
+@media(max-width:600px){.pest{display:grid;grid-template-columns:1fr 1fr}.pest .chip{justify-content:center;padding:8px}}

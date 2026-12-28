@@ -13,7 +13,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
-from . import agenda, almacen, archivo, chile, github, historias, instagram, looks, marketing, mio, oficial, otras, panel, wiki, wikidata
+from . import agenda, almacen, archivo, avisos, chile, github, historias, instagram, looks, marketing, mio, oficial, otras, panel, wiki, wikidata
 from .red import limpiar
 from .texto import BELLEZA, PROMO, categorias, norm, paises_por_bandera, patron_nombre, patron_titulo
 
@@ -541,7 +541,11 @@ class Robot:
         ult = self.est.setdefault("prensa", {})
         consultas.sort(key=lambda x: ult.get(f"{x[1]}|{x[2]}", ""))
         ya, n, mal = {x["id"]: x for x in self.noticias}, 0, 0
-        for e, q, idi in consultas[:4]:
+        # aparte, una búsqueda de polémicas por vuelta: son las que valen un aviso y no pueden esperar a la rotación
+        ult_c = {self.eds[e]["concurso"]: e for e in reversed(self.vigentes())}
+        graves = [(e, f'"{self.conc[k]["nombre"]}" {w}', i) for k, e in ult_c.items() for w, i in (("(renuncia OR destituida OR descalificada OR polémica)", "es"), ("(resigns OR dethroned OR disqualified OR controversy)", "en"))]
+        graves.sort(key=lambda x: (ult.get(f"{x[1]}|{x[2]}", ""), self.conc[self.eds[x[0]]["concurso"]]["prioridad"]))
+        for e, q, idi in consultas[:4] + graves[:1]:
             ult[f"{q}|{idi}"] = self.ahora.isoformat()
             try:
                 for x in otras.noticias(q, idi):
@@ -661,6 +665,7 @@ class Robot:
         almacen.guardar("estado.json", self.est)
         if self.publicar:
             github.publicar_datos(f"datos {self.ahora:%Y-%m-%d %H:%M}Z")
+            self.etapa("Avisos", lambda: avisos.despachar(self))
 
     def fuentes(self):
         """Último resultado de cada fuente (varias se consultan solo cada 12-24 h). Primero lo que falla."""

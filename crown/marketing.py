@@ -7,7 +7,8 @@ Cada «puesto» mira una cosa distinta y firma sus propuestas:
   chile       titulares locales y chilenas en competencia
   referentes  videos de cuentas parecidas muy sobre su promedio    → vence a los 3 días
   banco       ideas trabajadas a mano, con fecha de caducidad (config/banco.json)
-Nada queda publicado después de vencer. Los guiones se arman con datos reales; lo que es opinión va entre [corchetes]."""
+Lo que vence sale de la lista y pasa a `vencidas`, que dice si todavía se puede rescatar y cómo. Los guiones se arman con datos reales; lo que es opinión va entre [corchetes]."""
+import copy
 import hashlib
 import re
 import statistics
@@ -64,7 +65,7 @@ class Equipo:
         if hasta <= self.ahora or desde > self.ahora:
             return
         falta = (hasta - self.ahora).total_seconds() / 3600
-        self.out.append({"id": hashlib.sha1(clave.encode()).hexdigest()[:10], "puesto": puesto, "titulo": titulo, "ganchos": ganchos, "guion": guion.replace("{gancho}", ganchos[0]), "formato": formato,
+        self.out.append({"id": hashlib.sha1(clave.encode()).hexdigest()[:10], "puesto": puesto, "tipo": clave.split("|")[0], "titulo": titulo, "ganchos": ganchos, "guion": guion.replace("{gancho}", ganchos[0]), "formato": formato,
                          "hasta": hasta.isoformat(), "plazo": plazo, "por": [x for x in por if x], "etiquetas": etiquetas, "maquillaje": maquillaje, "fuentes": [list(f) for f in fuentes], "posts": [p["id"] for p in posts],
                          "ed": ed, "puntos": round(base + (12 if falta <= 6 else 8 if falta <= 24 else 3 if falta <= 72 else 0), 1)})
 
@@ -286,6 +287,69 @@ class Equipo:
         redes = [p["id"] for p in self.en_redes()]
         ids = {i for s in self.out for i in s["posts"]} | set(redes)
         return {"sugerencias": self.out, "temas": temas, "redes": redes, "referentes": [{**r, "videos": [x for x in sorted(r["videos"], key=lambda x: -(x["x"] or 0)) if x["x"] and not PUBLI.search(x["t"])][:3]} for r in self.refs], "formato": formato(self.refs)}, ids
+
+
+# -------------------------------------------------------------------- lo que se pasó
+# tipo → (horas extra, cómo contarlo tarde, primeras palabras nuevas). None: ya no conviene, y por qué
+RESCATE = {
+    "looks": (42, "Ya no es noticia: preséntalo como tu ranking, no como lo que pasó hoy.", "Me tomé un día para mirar bien estos looks, y cambié de opinión."),
+    "gano": (72, "El resultado ya se sabe: ve directo a tu análisis.", "Ya pasó la euforia. Ahora sí, hablemos de este resultado."),
+    "explota": (24, "Ya la vieron: suma algo que no esté en la publicación.", "Todos vieron esta publicación. Casi nadie notó esto."),
+    "tema": (36, "Revisa si hubo novedades y parte por lo último.", "Lo que se sabe hasta ahora, sin rumores."),
+    "ref": (72, "El tema sigue sirviendo si tu ángulo es distinto.", None),
+    "banco": (96, "Quita del guion las frases que digan «hoy», «esta semana» o «este año».", None),
+    "chilena": (None, "Era el reporte de ese día. Lo que pasó entra en el siguiente.", None),
+    "previa": (None, "El evento ya empezó. Comenta lo que pasó, no lo que viene.", None),
+    "voto": (None, "La votación ya cerró.", None),
+    "top": (None, "La final ya fue: un top hecho después no se cree.", None),
+    "plantilla": (None, "Era preparación para la final.", None),
+}
+
+
+def vencidas(rb, antes, ahora, guardadas, dias=7):
+    """Ideas de la última semana que ya vencieron, con `tarde` (hasta cuándo se rescatan) y `giro` (cómo contarlas)."""
+    vivas, t = {s["id"] for s in ahora}, rb.ahora
+    todas = {s["id"]: s for s in guardadas}
+    for s in antes:
+        if s["id"] not in vivas and _f(s["hasta"]) <= t and s["id"] not in todas:
+            horas, giro, gancho = RESCATE[s.get("tipo") or _tipo(s)]
+            tarde = _f(s["hasta"]) + timedelta(hours=horas) if horas else None
+            fin = rb.eds.get(s.get("ed"), {}).get("final")
+            if tarde and s["puesto"] == "looks" and fin and t.date() > datetime.fromisoformat(fin).date():
+                tarde, giro = None, "El concurso ya terminó."
+            x = {k: v for k, v in s.items() if k not in ("puntos", "plazo")}
+            if gancho and tarde:
+                x.update(guion=s["guion"].replace(s["ganchos"][0], gancho), ganchos=[gancho, *s["ganchos"][1:]])
+            todas[s["id"]] = {**x, "giro": giro, **({"tarde": tarde.isoformat()} if tarde else {})}
+    # la misma idea con otra fecha u otra cifra se muestra una vez: la vigente o, si no hay, la más nueva
+    igual = lambda s: re.sub(r"\d[\d,]*", "", s["titulo"])
+    out, ya = [], {igual(s) for s in ahora}
+    for s in sorted(todas.values(), key=lambda s: s["hasta"], reverse=True):
+        if s["id"] not in vivas and _f(s["hasta"]) > t - timedelta(days=dias) and igual(s) not in ya:
+            ya.add(igual(s))
+            out.append(s)
+    return out[:40]
+
+
+def recordar(rb, imp, lks, agendas, dias=3):
+    """Lo que se habría sugerido en los últimos días. Se usa una vez, cuando todavía no hay memoria de vencidas."""
+    out = {}
+    for h in range(dias * 24, 0, -6):
+        x = copy.copy(rb)
+        x.ahora = rb.ahora - timedelta(hours=h)
+        x.hoy, corte = x.ahora.date(), x.ahora.isoformat()
+        x.posts = {i: p for i, p in rb.posts.items() if p["fecha"] <= corte}
+        x.noticias, x.chile = [n for n in rb.noticias if n["fecha"] <= corte], [n for n in rb.chile if n["fecha"] <= corte]
+        d, _ = Equipo(x, imp, {e: {**l, "items": [i for i in l["items"] if i[0]["fecha"] <= corte]} for e, l in lks.items()}, agendas).armar()
+        out.update({s["id"]: s for s in d["sugerencias"]})
+    return list(out.values())
+
+
+def _tipo(s):
+    """Para lo publicado antes de que cada idea guardara su tipo."""
+    p, t = s["puesto"], s["titulo"]
+    return "looks" if p == "looks" else "ref" if p == "referentes" else "banco" if p == "banco" else "chilena" if re.match(r"Día \d+:", t) else "tema" if t.startswith("Qué pasa con") else \
+        "gano" if t.startswith("Ganó") else "explota" if "explotando" in t else "voto" if t.startswith("Cómo votar") else "top" if t.startswith("Mi top") else "plantilla" if t.startswith("Deja lista") else "previa" if p == "calendario" else "banco"
 
 
 def _corto(t, n):

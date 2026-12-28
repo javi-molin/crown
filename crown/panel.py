@@ -4,6 +4,9 @@
   prensa.json            noticias
   chile.json             nacionales chilenos: fechas, candidatas, nombres que suenan y titulares
   sugerencias.json       ideas para grabar con guion y hora límite, temas del momento y cuentas de referencia
+  vencidas.json          ideas de la última semana que ya vencieron, y hasta cuándo se pueden rescatar
+  calendario.json        todo lo que tiene fecha, en hora de Chile (y calendario.ics, para suscribirlo en el teléfono)
+  avisos.json            lo que se avisó al teléfono
   formatos.json          etapas, criterios y pases directos de cada concurso
   looks/<edición>.json   publicaciones de la concentración con su día y su prueba (se carga al abrir Looks)
   concursos/<edición>.json calendario, etapas y criterios (se carga al abrir el concurso)
@@ -12,7 +15,7 @@
 import shutil
 import statistics
 
-from . import agenda, almacen, chile, github, historias, looks, marketing
+from . import agenda, almacen, avisos, calendario, chile, github, historias, looks, marketing
 from .texto import CATEGORIAS
 
 RECIENTES = 900
@@ -108,8 +111,24 @@ def armar(rb):
                                                   "posts": [post(p, imp) for p in mios[:400]]})
     almacen.guardar("recientes.json", {"posts": [{**post(p, imp, 600), **({"prueba": prueba[p["id"]]} if p["id"] in prueba else {})} for p in [p for p in orden if p["tipo"] != "historia" and p["rol"] != "nacional"][:RECIENTES]]})
     almacen.guardar("chile.json", chile.armar(rb, lambda p: post(p, imp, 400)))
+    antes = almacen.leer("sugerencias.json", {}).get("sugerencias", [])
     ideas, ids = marketing.Equipo(rb, imp, lks, agendas).armar()
+    memoria = almacen.leer("vencidas.json")
+    if memoria is None:
+        try:
+            antes = [*marketing.recordar(rb, imp, lks, agendas), *antes]
+        except Exception as e:   # sin recuerdos igual se parte de hoy
+            rb.nota("Ideas vencidas", False, detalle=f"{type(e).__name__}: {e}")
+    pasadas = marketing.vencidas(rb, antes, ideas["sugerencias"], (memoria or {}).get("ideas", []))
+    almacen.guardar("vencidas.json", {"ideas": pasadas, "posts": [post(rb.posts[i], imp, 300) for i in sorted({i for s in pasadas for i in s["posts"]}) if i in rb.posts]})
+    fechas = calendario.armar(rb, agendas)
+    almacen.guardar("calendario.json", {"fechas": fechas, "sin_fecha": calendario.pendientes(rb, agendas)})
+    almacen.escribir("calendario.ics", calendario.ics(rb, fechas))
     almacen.guardar("sugerencias.json", {"hecho": rb.ahora.isoformat(), **ideas, "posts": [post(rb.posts[i], imp, 300) for i in sorted(ids) if i in rb.posts]})
+    try:
+        avisos.armar(rb, ideas, fechas, almacen.leer("mio.json", {}), marketing.SENSIBLE.search)
+    except Exception as e:   # un aviso que falla no puede dejar al panel sin datos
+        rb.nota("Avisos al teléfono", False, detalle=f"{type(e).__name__}: {e}")
     shutil.rmtree(almacen._ruta("historias"), ignore_errors=True)  # las vencidas no quedan publicadas
     for e, ds in por_hist.items():
         for d, ps in ds.items():

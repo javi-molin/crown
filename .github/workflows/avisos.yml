@@ -1,0 +1,43 @@
+name: Avisos
+
+# Envía al teléfono lo que el robot decidió avisar. Va aparte para leer siempre la clave más nueva y porque es el único que la necesita.
+# También envía una prueba cuando la dueña del repositorio abre un issue titulado «probar avisos» (botón del panel).
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: Avisos por enviar, separados por coma, o «prueba»
+        default: prueba
+  issues:
+    types: [opened]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  enviar:
+    if: github.event_name == 'workflow_dispatch' || (github.event.issue.title == 'probar avisos' && github.event.issue.author_association == 'OWNER')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: datos-vivos
+          sparse-checkout: avisos.json
+          sparse-checkout-cone-mode: false
+      - run: pip install -q cryptography
+      - name: Enviar
+        env:
+          AVISOS: ${{ secrets.AVISOS }}
+          CROWN_DATA: ${{ github.workspace }}/datos-vivos
+          IDS: ${{ inputs.ids || 'prueba' }}
+        run: python -m crown.avisos "$IDS"
+      - name: Cerrar la prueba
+        if: always() && github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$N" -f state=closed > /dev/null

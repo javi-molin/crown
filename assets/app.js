@@ -43,7 +43,7 @@ async function cargar() {
   D.ed = Object.fromEntries(idx.ediciones.map(e => [e.id, e]));
   D.conc = Object.fromEntries(idx.concursos.map(c => [c.id, c]));
   for (const p of D.rec) D.post[p.id] = p;
-  if (nuevo) D.ficha = {}, D.looks = {}, D.det = {}, D.hist = {}, D.formatos = null, D.sug = null, D.chile = null;
+  if (nuevo) D.ficha = {}, D.looks = {}, D.det = {}, D.hist = {}, D.formatos = null, D.sug = null, D.venc = null, D.cal = null, D.avs = null, D.chile = null;
   pulso();
   return nuevo;
 }
@@ -472,9 +472,9 @@ function limite(iso) {
   return `Súbelo ${n === 0 ? "hoy" : n === 1 ? "a más tardar mañana" : "a más tardar el " + fecha(iso, { weekday: "long", day: "numeric", month: "long" })}, antes de las ${hora}`;
 }
 function idea(s, grande) {
-  const [t, c] = PUESTOS[s.puesto], ps = s.posts.map(i => D.post[i]).filter(Boolean);
-  return `<article class="idea ${apuro(s.hasta)}" style="--c:${c}"><div class="ideaT"><span class="tag">${t}</span><b class="plazo" data-hasta="${s.hasta}">${falta(s.hasta)}</b></div>
-    <h3>${esc(s.titulo)}</h3><p class="limite">${limite(s.hasta)}. ${esc(s.formato)}.</p>
+  const [t, c] = PUESTOS[s.puesto], fin = s.tarde || s.hasta, ps = s.posts.map(i => D.post[i]).filter(Boolean);
+  return `<article class="idea ${apuro(fin)}" style="--c:${c}"><div class="ideaT"><span class="tag">${t}</span><b class="plazo" data-hasta="${fin}">${falta(fin)}</b></div>
+    <h3>${esc(s.titulo)}</h3><p class="limite">${limite(fin)}. ${esc(s.formato)}.</p>${s.tarde ? `<p class="giro"><b>Venció ${hace(s.hasta)}.</b> ${esc(s.giro)}</p>` : ""}
     <ul class="por">${s.por.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
     ${ps.length ? `<div class="tira">${ps.map(mini).join("")}</div>` : ""}
     <details ${grande ? "open" : ""}><summary>Guion</summary><p class="nota">Primeras palabras, elige una:</p><div class="ganchos">${s.ganchos.map((g, i) => `<button class="gancho" data-gancho="${s.id}" data-n="${i}" aria-pressed="${(D.gancho?.[s.id] || 0) === i}">${esc(g)}</button>`).join("")}</div>
@@ -493,7 +493,7 @@ async function atemporales() {
   }
   return D.atemp;
 }
-const pestañas = (cual, n) => `<nav class="fila pest" aria-label="Tipo de sugerencia"><a class="chip" href="#/sugerencias" ${cual ? "" : 'aria-current="page"'}>Con fecha límite</a><a class="chip" href="#/sugerencias/sin-fecha" ${cual ? 'aria-current="page"' : ""}>Sin fecha (${n})</a></nav>`;
+const pestañas = (cual, n) => `<nav class="fila pest" aria-label="Tipo de sugerencia">${[["", "Grabar hoy"], ["tiempo", "Con más tiempo"], ["expirados", "Expirados"], ["sin-fecha", "Sin fecha"]].map(([r, t], i) => `<a class="chip" href="#/sugerencias${r && "/" + r}" ${(cual || "") === r ? 'aria-current="page"' : ""}>${t} (${n[i]})</a>`).join("")}</nav>`;
 function video(s) {
   return `<article class="idea" style="--c:${s.g.color}"><div class="ideaT"><span class="tag">${esc(s.g.nombre)}</span>${s.orden ? `<b class="plazo">${s.orden} de 9</b>` : ""}</div>
     <h3>${esc(s.titulo)}</h3><p class="limite">${esc(s.dur)} · ${esc(s.modo)}</p><p class="abre">«${esc(s.ganchos[0])}»</p>
@@ -505,7 +505,7 @@ async function sinFecha() {
   const d = await atemporales(), de = e => d.videos.filter(s => tanda[s.id] === e), libres = d.videos.filter(s => !tanda[s.id]), grabados = de("grabado"), subidos = de("subido");
   const base = d.videos.filter(s => s.orden).sort((a, b) => a.orden - b.orden), faltan = base.filter(s => !tanda[s.id]), hay = base.length - faltan.length;
   const grupos = d.grupos.map(g => [g, libres.filter(s => s.grupo === g.id && !s.orden)]).filter(x => x[1].length);
-  return `${pestañas(1, d.videos.length)}<header class="cabS"><div><h1>Videos sin fecha</h1><p>Sirven cualquier día. Grábalos en tanda para llenar el perfil antes de comentar looks. Lo que va entre [corchetes] lo pones tú.</p></div></header>
+  return `<header class="cabS"><div><h1>Videos sin fecha</h1><p>Sirven cualquier día. Grábalos en tanda para llenar el perfil antes de comentar looks. Lo que va entre [corchetes] lo pones tú.</p></div></header>
     ${grabados.length ? `<h2 class="bloque" style="margin-top:0">Grabados, listos para subir (${grabados.length})</h2><div class="lineas">${grabados.map(s => `<div class="linea"><div><b>${esc(s.titulo)}</b><small>${esc(s.g.nombre)}</small></div><div class="btns" style="flex:0 1 auto"><button class="btn" data-texto-idea="${s.id}">Copiar texto</button><button class="btn" data-portada="${s.id}">Hacer portada</button><button class="btn fuerte" data-tanda="${s.id}" data-v="subido">Ya lo subí</button><button class="btn" data-tanda="${s.id}" data-v="">Volver a grabar</button></div></div>`).join("")}</div>` : ""}
     ${faltan.length ? `<h2 class="bloque">Empieza por estos nueve</h2><p class="nota">Llenan la primera pantalla de tu perfil y mezclan todos los temas. ${hay ? `Llevas ${hay} de 9.` : "Súbelos en este orden y deja fijado el primero."}</p><p><button class="btn" data-tele-tanda>Llevar ${faltan.length > 1 ? `los ${faltan.length} guiones` : "el que falta"} al teleprompter</button></p><div class="ideas">${faltan.map(video).join("")}</div>` : ""}
     ${grupos.length > 1 ? `<h2 class="bloque">Todos los demás, por tema</h2><nav class="fila envuelve" aria-label="Ir a un tema">${grupos.map(([g, xs]) => `<button class="chip" data-ir="sf-g-${g.id}"><i style="--c:${g.color}"></i>${esc(g.nombre)} (${xs.length})</button>`).join("")}</nav>` : ""}
@@ -514,26 +514,42 @@ async function sinFecha() {
     <p class="nota" style="margin-top:24px">Datos revisados el ${fecha(d.revisado, { day: "numeric", month: "long", year: "numeric" })}. Los conteos de coronas y las reglas cambian con cada edición: si grabas mucho después, confírmalos en las fuentes de cada guion.</p>
     ${subidos.length ? `<details><summary>Ya subidos (${subidos.length})</summary><div class="lineas">${subidos.map(s => `<div class="linea"><div><b>${esc(s.titulo)}</b></div><button class="btn" data-tanda="${s.id}" data-v="">Mostrar de nuevo</button></div>`).join("")}</div></details>` : ""}`;
 }
+const vivasDe = d => (d?.sugerencias || []).filter(s => new Date(s.hasta) - Date.now() > 6e4 && !hechas[s.id]);
+/* Hoy: las tres más importantes y todo lo que vence antes de mañana a esta hora. El resto tiene más tiempo. */
+function repartir(d) {
+  const vivas = vivasDe(d), top = [];
+  for (const s of vivas) if (top.length < 3 && !top.some(x => x.puesto === s.puesto)) top.push(s);
+  const resto = vivas.filter(s => !top.includes(s));
+  return { top, pronto: resto.filter(s => apuro(s.hasta)), luego: resto.filter(s => !apuro(s.hasta)).sort((a, b) => a.hasta.localeCompare(b.hasta)) };
+}
+async function vencidas() {
+  if (!D.venc) { D.venc = await traer("vencidas.json") || { ideas: [], posts: [] }; for (const p of D.venc.posts) D.post[p.id] ??= p; }
+  const xs = D.venc.ideas.filter(s => !hechas[s.id]), a = s => s.tarde && new Date(s.tarde) - Date.now() > 6e4;
+  return { aun: xs.filter(a).sort((x, y) => x.tarde.localeCompare(y.tarde)), no: xs.filter(s => !a(s)) };
+}
 V.sugerencias = async cual => {
-  if (cual === "sin-fecha") return sinFecha();
-  const [d, at] = await Promise.all([sugerencias(), atemporales()]), quedan = at.videos.filter(s => !tanda[s.id]).length;
-  if (!d) return pestañas(0, at.videos.length) + '<h1>Sugerencias</h1><p class="vacio">El robot todavía no publica sugerencias. Aparecen después de su próxima vuelta.</p>';
-  const vivas = d.sugerencias.filter(s => new Date(s.hasta) - Date.now() > 6e4 && !hechas[s.id]), hoy = [];
-  for (const s of vivas) if (hoy.length < 3 && !hoy.some(x => x.puesto === s.puesto)) hoy.push(s);
-  const resto = vivas.filter(s => !hoy.includes(s)), pronto = resto.filter(s => apuro(s.hasta)), luego = resto.filter(s => !apuro(s.hasta)).sort((a, b) => a.hasta.localeCompare(b.hasta)), n = Object.values(hechas).length;
-  const grupo = (t, xs) => xs.length ? `<h2 class="bloque">${t} (${xs.length})</h2><div class="ideas">${xs.map(s => idea(s)).join("")}</div>` : "";
+  const [d, at, ve] = await Promise.all([sugerencias(), atemporales(), vencidas()]), { top, pronto, luego } = repartir(d), libres = at.videos.filter(s => !tanda[s.id]).length;
+  const pest = pestañas(cual, [top.length + pronto.length, luego.length, ve.aun.length, libres]);
+  if (cual === "sin-fecha") return pest + await sinFecha();
+  if (!d) return pest + '<h1>Sugerencias</h1><p class="vacio">El robot todavía no publica sugerencias. Aparecen después de su próxima vuelta.</p>';
+  const grupo = (t, xs) => xs.length ? `<h2 class="bloque">${t} (${xs.length})</h2><div class="ideas">${xs.map(s => idea(s)).join("")}</div>` : "", n = Object.values(hechas).length;
+  const marcadas = n ? `<p style="margin-top:24px"><button class="btn" data-hecha="todas">Volver a mostrar las ${n} que marqué</button></p>` : "";
+  const cab = (t, p) => `${pest}<header class="cabS"><div><h1>${t}</h1><p>${p}</p></div></header>`;
+  if (cual === "expirados") return `${cab("Se te pasó la fecha", "Lo de los últimos siete días que no marcaste como subido. Algunas ideas todavía sirven si las cuentas de otra forma.")}
+    ${ve.aun.length ? `<h2 class="bloque" style="margin-top:0">Todavía alcanzas (${ve.aun.length})</h2><div class="ideas">${ve.aun.map(s => idea(s)).join("")}</div>` : `<p class="vacio">${ve.no.length ? "No queda nada que rescatar." : "No se te ha pasado nada."}</p>`}
+    ${ve.no.length ? `<h2 class="bloque">Ya no conviene (${ve.no.length})</h2><div class="lineas">${ve.no.map(s => `<div class="linea"><div><b>${esc(s.titulo)}</b><small>Venció ${hace(s.hasta)}. ${esc(s.tarde ? "Ya pasó demasiado tiempo." : s.giro)}</small></div><button class="btn" data-hecha="${s.id}" data-v="subi">Sí lo subí</button></div>`).join("")}</div>` : ""}${marcadas}`;
   const F_ = d.formato, dur = Object.entries(F_.duracion).sort((a, b) => b[1].x - a[1].x), redes = (d.redes || []).map(i => D.post[i]).filter(Boolean);
-  return `${pestañas(0, at.videos.length)}<header class="cabS"><div><h1>Qué grabar hoy</h1><p>Tres ideas en orden de importancia. El resto está más abajo, por fecha límite.</p></div></header>
-    ${hoy.length ? `<div class="ideas hoy">${hoy.map(s => idea(s)).join("")}</div>` : '<p class="vacio">No queda nada pendiente. El robot revisa cada diez minutos.</p>'}
-    ${grupo("También vencen pronto", pronto)}
-    ${quedan ? `<div class="lineas" style="margin-top:20px"><a class="linea" href="#/sugerencias/sin-fecha"><div><b>¿Nada de esto te sirve hoy?</b><small>${plural(quedan, "video", "videos")} sin fecha con guion listo, para llenar el perfil</small></div><span>Ver videos</span></a></div>` : ""}
-    <h2 class="bloque">Lo que suena ahora</h2><div class="dosCol"><section><h3>En la prensa</h3>${d.temas.length ? `<div class="lineas">${d.temas.map(t => `<details class="tema"><summary>${esc(t.tema)} ${t.chile ? "🇨🇱" : ""}<small>${plural(t.medios, "medio", "medios")} en cuatro días${t.hoy ? ` · ${t.hoy} hoy` : ""}${t.delicado ? " · tema delicado: no lo uses como contenido" : ""}</small></summary>${t.xs.map(x => `<p><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a><small>${esc(x.medio)} · ${hace(x.fecha)}</small></p>`).join("")}</details>`).join("")}</div>` : '<p class="nota">Nadie acumula titulares en varios medios estos días.</p>'}</section>
-      <section><h3>En redes, sobre su propio promedio</h3>${redes.length ? `<div class="tira">${redes.map(mini).join("")}</div>` : '<p class="nota">Nada fuera de lo común en 48 horas.</p>'}</section></div>
-    ${grupo("Con más tiempo", luego)}
+  if (cual === "tiempo") return `${cab("Con más tiempo", "Vencen después de mañana. Sirven para adelantar trabajo.")}
+    ${luego.length ? `<div class="ideas">${luego.map(s => idea(s)).join("")}</div>` : '<p class="vacio">Nada con plazo más largo por ahora.</p>'}
     <h2 class="bloque">Lo que funciona en cuentas parecidas</h2>
     ${dur.length ? `<p class="resumen">Medido en ${F_.n} videos de TikTok de concursos y farándula chilena. Rinden mejor los de <b>${dur[0][0]}</b>: ${coma(dur[0][1].x)} veces lo habitual de cada cuenta. Los de ${dur.at(-1)[0]} quedan en ${coma(dur.at(-1)[1].x)}.${F_.horas.length ? ` Los que despegan se suben sobre todo entre las ${F_.horas[0].desde} y las ${F_.horas[0].hasta} h de Chile.` : ""}</p>` : ""}
-    <div class="tabla"><table><tr><th>Cuenta</th><th>Seguidores</th><th>Video típico</th><th>Ritmo</th><th>Qué tomar</th><th>Lo mejor de ahora</th></tr>${d.referentes.map(r => `<tr><td><a href="${URL_RED[r.red](r.u)}" target="_blank" rel="noopener">${esc(r.nombre)}</a><br><small>${NOM_RED[r.red]}</small></td><td>${num(r.seg)}</td><td>${num(Math.round(r.mediana))} ${r.mide === "vistas" ? "vistas" : "me gusta"}</td><td>${coma(r.semana)} por semana</td><td>${esc(r.copiar)}</td><td>${r.videos.slice(0, 2).map(v => `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.t.replace(/#\S+/g, "").trim().slice(0, 60) || "Ver video")}</a> <small>(${coma(v.x)}×)</small>`).join("<br>")}</td></tr>`).join("")}</table></div>
-    ${n ? `<p style="margin-top:24px"><button class="btn" data-hecha="todas">Volver a mostrar las ${n} que marqué</button></p>` : ""}`;
+    <div class="tabla"><table><tr><th>Cuenta</th><th>Seguidores</th><th>Video típico</th><th>Ritmo</th><th>Qué tomar</th><th>Lo mejor de ahora</th></tr>${d.referentes.map(r => `<tr><td><a href="${URL_RED[r.red](r.u)}" target="_blank" rel="noopener">${esc(r.nombre)}</a><br><small>${NOM_RED[r.red]}</small></td><td>${num(r.seg)}</td><td>${num(Math.round(r.mediana))} ${r.mide === "vistas" ? "vistas" : "me gusta"}</td><td>${coma(r.semana)} por semana</td><td>${esc(r.copiar)}</td><td>${r.videos.slice(0, 2).map(v => `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.t.replace(/#\S+/g, "").trim().slice(0, 60) || "Ver video")}</a> <small>(${coma(v.x)}×)</small>`).join("<br>")}</td></tr>`).join("")}</table></div>${marcadas}`;
+  return `${cab("Qué grabar hoy", "Primero lo más importante, después lo que vence antes de mañana a esta hora.")}
+    ${top.length ? `<div class="ideas hoy">${top.map(s => idea(s)).join("")}</div>` : '<p class="vacio">No queda nada pendiente. El robot revisa cada diez minutos.</p>'}
+    ${grupo("También vencen pronto", pronto)}
+    ${ve.aun.length || libres ? `<div class="lineas" style="margin-top:20px">${ve.aun.length ? `<a class="linea" href="#/sugerencias/expirados"><div><b>${ve.aun.length > 1 ? `Se te pasaron ${ve.aun.length} ideas que todavía sirven` : "Se te pasó una idea que todavía sirve"}</b><small>Con otro ángulo aún puedes subirlas</small></div><span>Rescatar</span></a>` : ""}${libres ? `<a class="linea" href="#/sugerencias/sin-fecha"><div><b>¿Nada de esto te sirve hoy?</b><small>${plural(libres, "video", "videos")} sin fecha con guion listo, para llenar el perfil</small></div><span>Ver videos</span></a>` : ""}</div>` : ""}
+    <h2 class="bloque">Lo que suena ahora</h2><div class="dosCol"><section><h3>En la prensa</h3>${d.temas.length ? `<div class="lineas">${d.temas.map(t => `<details class="tema"><summary>${esc(t.tema)} ${t.chile ? "🇨🇱" : ""}<small>${plural(t.medios, "medio", "medios")} en cuatro días${t.hoy ? ` · ${t.hoy} hoy` : ""}${t.delicado ? " · tema delicado: no lo uses como contenido" : ""}</small></summary>${t.xs.map(x => `<p><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a><small>${esc(x.medio)} · ${hace(x.fecha)}</small></p>`).join("")}</details>`).join("")}</div>` : '<p class="nota">Nadie acumula titulares en varios medios estos días.</p>'}</section>
+      <section><h3>En redes, sobre su propio promedio</h3>${redes.length ? `<div class="tira">${redes.map(mini).join("")}</div>` : '<p class="nota">Nada fuera de lo común en 48 horas.</p>'}</section></div>${marcadas}`;
 };
 const coma = x => String(x).replace(".", ",");
 
@@ -584,6 +600,25 @@ V.miperfil = async () => {
   D.miVisita ??= guardado("miVisita", {});   // lo que cambió se sigue mostrando mientras no cierres el panel
   return mod.vista({ esc, num, fecha, hace, plural, guardar, dia: diaDe, hoy: () => diaDe(new Date()), base: D.idx.base_foto, repo: REPO, ultima: D.miVisita }, m);
 };
+
+/* calendario y avisos: agenda.js y avisos.js */
+V.calendario = async () => {
+  const [mod, d] = await Promise.all([import("./agenda.js"), D.cal ??= traer("calendario.json"), sugerencias()]);
+  if (!d) return '<h1>Calendario</h1><p class="vacio">El robot todavía no publica el calendario. Aparece después de su próxima vuelta.</p>';
+  D.agenda = mod;
+  return mod.vista({ esc, fecha, plural, ed: D.ed, conc: D.conc, repo: REPO, dia: diaDe, hoy: () => diaDe(new Date()) }, d, vivasDe(D.sug));
+};
+V.avisos = async id => {
+  const [mod, d] = await Promise.all([import("./avisos.js"), traer("avisos.json")]);
+  D.avisos = mod;
+  const html = await mod.vista({ esc, hace, guardado, guardar, copiar, avisar, repo: REPO }, d, id);
+  $("#nAvisos").textContent = "";
+  return html;
+};
+async function contarAvisos() {
+  const xs = (await traer("avisos.json"))?.lista || [], v = guardado("avisosVistos", "");
+  $("#nAvisos").textContent = xs.filter(x => x.cuando > v).length || "";
+}
 
 /* teleprompter y estudio del nicho */
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\n/g, "<br>");
@@ -655,6 +690,8 @@ async function pintar(h = fondo) {
   if (v === "grabar") pintarTele();
   if (v === "marca") D.marca.montar();
   if (v === "miperfil") D.miperfil?.montar();
+  if (v === "calendario") D.agenda?.montar();
+  if (v === "avisos") D.avisos?.montar(pintar);
   $(".dias [aria-current], .eleg [aria-current]") && $$(".dias [aria-current], .eleg [aria-current]").forEach(a => a.parentElement.scrollLeft = a.offsetLeft - a.parentElement.offsetLeft - a.parentElement.clientWidth / 2 + a.clientWidth / 2);
 }
 addEventListener("hashchange", ir);
@@ -697,7 +734,7 @@ document.addEventListener("click", e => {
     open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent(`cuenta ${c.id} instagram ${u}`)}&body=${encodeURIComponent("Toca «Create» y el robot la tomará en la próxima vuelta.")}`, "_blank", "noopener");
     return;
   }
-  const s = [...D.sug?.sugerencias || [], ...D.atemp?.videos || []].find(y => y.id === (x.teleIdea || x.textoIdea || x.gancho || x.portada));
+  const s = [...D.sug?.sugerencias || [], ...D.venc?.ideas || [], ...D.atemp?.videos || []].find(y => y.id === (x.teleIdea || x.textoIdea || x.gancho || x.portada));
   if (x.portada) { import("./marca.js").then(m => { m.preparar(guardar, guardado, s); location.hash = "#/marca"; }); return; }
   if (x.tanda) { if (x.v) tanda[x.tanda] = x.v; else delete tanda[x.tanda]; guardar("tanda", tanda); avisar(x.v === "grabado" ? "Grabado. Quedó arriba, listo para subir" : x.v === "subido" ? "Bien. Uno más en tu perfil" : "Vuelve a la lista"); return pintar(); }
   if ("teleTanda" in x) { guardar("guion", D.atemp.videos.filter(y => y.orden && !tanda[y.id]).sort((a, c) => a.orden - c.orden).map(y => `${y.orden}. ${y.titulo.toUpperCase()}\n\n${guionDe(y)}`).join("\n\n\n———\n\n\n")); location.hash = "#/grabar"; return; }
@@ -724,13 +761,19 @@ document.addEventListener("input", e => {
 
 /* ------------------------------------------------------------ inicio */
 contarLista();
-if (await cargar()) await ir();
+if (await cargar()) { await ir(); if (!fondo.startsWith("#/avisos")) contarAvisos(); }
 else $("#vista").innerHTML = '<p class="vacio">No se pudieron cargar los datos. Revisa tu conexión y vuelve a abrir el panel.</p>';
 setInterval(async () => {
   if (document.hidden || !D.idx) return;
   const hay = await cargar(); D.prensa = hay ? null : D.prensa; pulso();
   // solo se redibuja si no estás en medio de algo
-  if (hay && !$("#ficha").open && scrollY < 200 && /^#\/(novedades|estado|concursos|sugerencias$|chile|miperfil)/.test(fondo) && pagina === 1) pintar();
+  if (hay && !fondo.startsWith("#/avisos")) contarAvisos();
+  if (hay && !$("#ficha").open && scrollY < 200 && /^#\/(novedades|estado|concursos|sugerencias(?!\/sin)|calendario|avisos$|chile|miperfil)/.test(fondo) && pagina === 1) pintar();
 }, 120000);
 setInterval(() => $$("[data-hasta]").forEach(b => { b.textContent = falta(b.dataset.hasta); if (new Date(b.dataset.hasta) < Date.now()) b.closest(".idea")?.remove(); }), 30000);
 navigator.serviceWorker?.register("sw.js");
+navigator.serviceWorker?.addEventListener("message", e => {   // tocaste un aviso, o acaba de llegar uno
+  if (e.data?.ir) location.hash = e.data.ir;
+  else if (e.data?.llego && fondo.startsWith("#/avisos")) pintar();
+  else if (e.data?.llego) contarAvisos();
+});
