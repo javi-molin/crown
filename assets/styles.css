@@ -411,3 +411,8 @@ body:has(.flota) #aviso{bottom:calc(var(--pie) + 84px)}
 .proc .linea{flex-wrap:nowrap}.proc .linea>div{min-width:0}.mPor{flex:none;width:45px;height:80px;border-radius:6px;overflow:hidden;background:var(--panel2)}.linea .mPor img{width:100%;height:100%}
 @media(min-width:900px){.prop{grid-template-columns:minmax(0,1fr) 380px;gap:28px 40px;align-items:start}.prop>header{grid-column:1/-1}.punteo{grid-column:1}.mat{grid-column:2;grid-row:2/6}.gui,.ipMas{grid-column:1}.prop .flota{grid-column:1;width:100%}}
 @media(max-width:560px){.pest .chip:last-child:nth-child(odd){grid-column:1/-1}}
+/* Google Drive */
+.esta{font-size:.9rem;color:var(--suave)}.esta b{color:var(--tinta)}.esta .ok{font-weight:600}.avance{display:block;height:5px;border-radius:9px;background:var(--panel2);overflow:hidden;margin-top:6px}.avance i{display:block;height:100%;background:var(--acento)}
+.ve.lejos{background:var(--panel2);color:var(--suave);font-weight:600;text-align:center;padding:12px}.drAviso{background:var(--panel2);border-radius:var(--r);padding:12px;margin:0 0 4px}.drAviso p{margin:0 0 10px}
+.drive{background:var(--panel);border-radius:var(--r);padding:16px 18px;margin-bottom:22px;max-width:760px}.drive h2{margin:0 0 6px;font-size:1.2rem}.drive>p{margin:0 0 10px}.drive .menores{margin:6px 0 -8px;justify-content:flex-start;gap:0 20px}.drive .menores a{display:inline-flex;align-items:center;min-height:44px;color:var(--suave);font-size:.9rem;font-weight:600}
+.drive details{background:var(--panel2);margin:0}.drive ol{padding-left:22px;margin:12px 0;display:grid;gap:12px}.drive code{overflow-wrap:anywhere}

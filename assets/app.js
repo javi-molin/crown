@@ -487,7 +487,14 @@ function limite(iso) {
 }
 /* propuestas: cada tarjeta abre su página (idea.js), con el guion, el video y la portada */
 let ajustes = guardado("ideas", {});   // {id: {g: comienzo elegido, no: partes que quitaste, partes: guion que editaste}}
-async function propuestas() { D.mIdea ??= await import("./idea.js"); D.arch ??= await D.mIdea.archivos(); return D.mIdea; }
+async function propuestas() { D.mIdea ??= await import("./idea.js"); D.arch ??= await D.mIdea.archivos(); await nube(); return D.mIdea; }
+async function nube() {   // Google Drive: comprime y respalda en segundo plano (nube.js)
+  if (D.nube) return D.nube;
+  D.nube = await import("./nube.js");
+  D.nube.iniciar({ esc, avisar, guardado, guardar, arch: () => D.arch, avance: d => D.mIdea?.avance(d), cambio: d => { if (fondo === "#/sugerencias/proceso") pintar(); else if (fondo.startsWith("#/idea/")) D.mIdea.cambio(d); },
+    idea: async id => { await Promise.all([sugerencias(), atemporales(), vencidas()]); return todas().find(x => x.id === id) || (await D.mIdea.recordadas()).find(x => x.id === id); } });
+  return D.nube;
+}
 const estado = (s, solo) => hechas[s.id] === "subi" || tanda[s.id] === "subido" ? "subido" : tanda[s.id] === "grabado" || !solo && D.arch?.[s.id]?.video ? "grabado" : "";
 function paso(s, v) {
   if (v) tanda[s.id] = v; else delete tanda[s.id];
@@ -625,7 +632,7 @@ V.chile = async () => {
 V.marca = async () => {
   D.marca = await import("./marca.js");
   const proxima = () => { const e = vigentes().filter(e => dias(e) >= 0 && e.final).sort((a, b) => a.final.localeCompare(b.final))[0]; return e && `${D.conc[e.concurso].nombre}, final ${fecha(e.final, { day: "numeric", month: "long" })}`; };
-  return D.marca.vista({ dejar: async (id, f) => { const m = await propuestas(), s = todas().find(x => x.id === id) || (await m.recordadas()).find(x => x.id === id); (D.arch[id] ??= {}).portada = await m.dejar(s, "portada", f); location.hash = `#/idea/${id}`; }, esc, copiar, avisar, guardar, guardado, entregar, proxima });
+  return D.marca.vista({ dejar: async (id, f) => { const m = await propuestas(), s = todas().find(x => x.id === id) || (await m.recordadas()).find(x => x.id === id); (D.arch[id] ??= {}).portada = await m.dejar(s, "portada", f, D.arch[id].portada); D.nube.trabajar(); location.hash = `#/idea/${id}`; }, esc, copiar, avisar, guardar, guardado, entregar, proxima });
 };
 
 /* hoy: la portada, en hoy.js */
@@ -792,6 +799,7 @@ document.addEventListener("click", e => {
   }
   if (x.descartar) { descartar(x.descartar); $(`[data-p="${CSS.escape(x.descartar)}"]`)?.closest("article").classList.add("usada"); $("#ficha").close(); return avisar("No volverá a aparecer en Novedades"); }
   if (x.copia) return copiar(x.copia);
+  if (x.dr) return D.nube.accion(x.dr);
   if (x.credito) return copiar(credito(p(x.credito)), "Texto copiado con crédito");
   if (x.fotos) return bajarFotos(fotosDe(p(x.fotos)));
   if (x.retrato) { const c = D.cand[x.retrato]; return bajarFotos([{ url: foto(c.foto, true), nombre: `${c.edicion}_${c.slug}_${slug(c.nombre)}_ficha.jpg` }]); }
@@ -829,7 +837,8 @@ document.addEventListener("input", e => {
 
 /* ------------------------------------------------------------ inicio */
 contarLista();
-if (await cargar()) { await ir(); if (!fondo.startsWith("#/avisos")) contarAvisos(); }
+if (/^#(?!\/)(.*&)?(access_token|error|state)=/.test(location.hash)) await nube().then(m => m.volver());   // vuelve de pedir permiso a Google
+if (await cargar()) { await ir(); propuestas().then(() => { if (D.nube.usado() || Object.keys(D.arch).length) D.nube.trabajar(); }); if (!fondo.startsWith("#/avisos")) contarAvisos(); }
 else $("#vista").innerHTML = '<p class="vacio">No se pudieron cargar los datos. Revisa tu conexión y vuelve a abrir el panel.</p>';
 setInterval(async () => {
   if (document.hidden || !D.idx) return;

@@ -13,7 +13,7 @@ Cinco secciones, abajo en el teléfono y arriba en el computador: **Hoy** (resum
 | Hoy | La portada: qué grabar primero y cuánto tiempo queda, la agenda, el material nuevo y la meta de la semana. |
 | Novedades | Lo último, ordenado por día, luego por concurso y luego por persona. La concentración en curso va siempre arriba. |
 | Sugerencias | Cinco listas: grabar hoy, con más tiempo, expirados (con hasta cuándo se rescatan y cómo), sin fecha y en proceso. Cada tarjeta abre la página de esa propuesta. |
-| Propuesta | Punteo, guion completo por partes (se pueden quitar y editar; calcula la duración), qué mostrar, fuentes, y un lugar para guardar su video y su portada. Los archivos quedan en IndexedDB, solo en ese teléfono. |
+| Propuesta | Punteo, guion completo por partes (se pueden quitar y editar; calcula la duración), qué mostrar, fuentes, y un lugar para guardar su video y su portada. Los archivos se comprimen en el teléfono y se respaldan en Google Drive. |
 | Calendario | Todo lo que tiene fecha en los concursos seguidos y en Chile, en hora chilena. También se puede suscribir desde el teléfono (`calendario.ics`). |
 | Avisos | Lo importante que pasó, y la activación de las notificaciones en el teléfono. |
 | Chile | Nacionales y regionales: candidatas, nombres que suenan con su fuente, fechas y titulares. |
@@ -96,6 +96,8 @@ En el teléfono se guardan como máximo 900 miniaturas y 60 fotos en alta, unos 
 **Actualizar Chile.** Las fichas (fechas, candidatas, nombres que suenan) están en `config/chile.json`. Cada persona lleva un nivel (`confirmada`, `abierta`, `mencionada`, `finalista`, `descartada`), la fecha y el enlace a su fuente. Los titulares y las publicaciones de las cuentas nacionales llegan solos, y el robot avisa cuando dos medios asocian un nombre nuevo a una candidatura.
 
 **Sumar cuentas de referencia o ideas propias.** Las cuentas que el robot mide están en `config/referentes.json`. Las ideas trabajadas a mano, con su fecha de inicio y de caducidad, en `config/banco.json`. Los videos que no dependen de la fecha están en `assets/atemporales.json`: el panel los lee directo, sin esperar al robot, y `orden` marca los nueve de la primera tanda. En ambos, `resumen` es el punteo y `partes` el guion: `t` título, `m` qué mostrar, `x` lo que se dice (entre [corchetes], lo que completa quien graba).
+
+**Google Drive.** `assets/comprimir.js` deja cada video en 1080 de ancho (HEVC a 6 Mbps, o H.264 a 8 Mbps si el navegador no codifica HEVC) y copia el audio tal cual; si no baja al menos un 25%, guarda el original. `assets/nube.js` lo sube a la carpeta CROWN con el permiso `drive.file`, que solo da acceso a lo que crea el panel. Necesita un ID de cliente web de Google Cloud (es público, va en `CLIENTE`); el secreto no se usa y no debe guardarse aquí. `assets/vendor/mediabunny.js` es una compilación de esa biblioteca (MPL 2.0) con esbuild.
 
 **Mi perfil.** `config/perfil.json` dice qué cuenta es la propia y cuántos videos por semana son la meta. `crown/mio.py` la mide en cada vuelta y guarda la historia en `mio.json` (rama `data`); la pantalla está en `assets/miperfil.js`. Las vistas, el alcance, los guardados y el tiempo de visualización de Instagram aparecen solos cuando `IG_TOKEN` incluye la página de Facebook de esa cuenta: se genera de nuevo la llave marcando las dos páginas. `IG_USER_ID` no cambia.
 

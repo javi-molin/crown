@@ -1,5 +1,6 @@
 /* Página de una propuesta: punteo, guion por partes y el lugar para dejar su video y su portada.
-   Los archivos se guardan en este teléfono (IndexedDB): el panel es público, así que nada de esto se sube a internet. */
+   Los archivos se guardan en este teléfono (IndexedDB) y, si conectas tu cuenta, en tu Google Drive (nube.js). Nunca en el repositorio, que es público. */
+import * as N from "./nube.js";
 const RITMO = 2.6, REEL = 180;   // palabras por segundo a cámara; un Reel dura como máximo tres minutos
 export const TIPOS = { video: ["Video", "video/*"], portada: ["Portada", "image/*"] };
 
@@ -18,14 +19,16 @@ export async function archivos() {   // {id: {video: {nombre, mb, cuando}, porta
   try { const out = {}; for (const d of await con(["datos"], "readonly", s => s.getAll())) (out[d.id] ??= {})[d.tipo] = d; return out; }
   catch { return {}; }
 }
-export async function dejar(s, tipo, archivo) {
+export async function dejar(s, tipo, archivo, antes) {
   navigator.storage?.persist?.().catch(() => {});   // pide que el teléfono no lo borre para hacer espacio
-  const d = { id: s.id, tipo, nombre: archivo.name, mime: archivo.type, mb: archivo.size / 1e6, cuando: Date.now() };
+  const d = { id: s.id, tipo, nombre: archivo.name, mime: archivo.type, mb: archivo.size / 1e6, cuando: Date.now(), crudo: true, local: true, ...(antes?.nube ? { nube: antes.nube, subir: true } : {}) };   // crudo: falta comprimirlo
   await con(["datos", "blobs", "ideas"], "readwrite", (a, b, c) => { a.put(d, `${s.id}|${tipo}`); b.put(archivo, `${s.id}|${tipo}`); c.put(limpia(s), s.id); });
   return d;
 }
 export const leer = async (id, tipo) => { const b = await con(["blobs"], "readonly", s => s.get(`${id}|${tipo}`)); return b; };
-export const quitar = (id, tipo) => con(["datos", "blobs"], "readwrite", (a, b) => { a.delete(`${id}|${tipo}`); b.delete(`${id}|${tipo}`); });
+export const anotar = d => con(["datos"], "readwrite", a => { a.put(limpia(d), `${d.id}|${d.tipo}`); });
+export const cambiar = (d, blob) => con(["datos", "blobs"], "readwrite", (a, b) => { a.put(limpia(d), `${d.id}|${d.tipo}`); b.put(blob, `${d.id}|${d.tipo}`); });
+export const soltar = (id, tipo, todo) => con(["datos", "blobs"], "readwrite", (a, b) => { if (todo) a.delete(`${id}|${tipo}`); b.delete(`${id}|${tipo}`); });
 const limpia = s => JSON.parse(JSON.stringify(s));
 export const recordar = s => con(["ideas"], "readwrite", c => { c.put(limpia(s), s.id); }).catch(() => {});   // para que siga abriendo cuando el robot la retire
 export const recordadas = () => con(["ideas"], "readonly", c => c.getAll()).catch(() => []);
@@ -67,22 +70,31 @@ const guion = () => {
     <h3 class="ipH">Primeras palabras, elige una</h3><div class="ganchos">${S.ganchos.map((g, i) => `<button class="gancho" data-id="gancho" data-n="${i}" aria-pressed="${(A.g || 0) === i}">${marcar(g)}</button>`).join("")}</div>
     <ol class="ipPartes">${partesDe(S, A).map(parte).join("")}</ol>`;
 };
+function esta(d) {   // en qué va: comprimiendo, subiendo o dónde quedó
+  const v = N.vivo[`${d.id}|${d.tipo}`]; if (v) return `<b>${v.que}${v.p ? ` ${Math.round(v.p * 100)}%` : ""}</b><i class="avance"><i style="width:${Math.round((v.p || 0) * 100)}%"></i></i>`;
+  const c = d.crudo !== false ? "Falta comprimirlo" : d.antes ? `Bajó de ${mega(d.antes)}` : d.nota || "", n = d.nube && !d.subir ? '<span class="ok">✓ En tu Drive</span>' : d.subir === false ? "Solo en este teléfono" : N.usado() ? "Falta subirlo a Drive" : "Solo en este teléfono";
+  return `${n}${c ? `<small>${K.esc(c)}</small>` : ""}`;
+}
 function hueco(t, d) {
   const [n] = TIPOS[t];
   if (!d) return `<div class="hueco"><button class="carga" data-t="${t}" data-id="elegir"><b>Agregar ${n.toLowerCase()}</b><small>${t === "video" ? "Desde tus fotos o archivos" : "Vertical, 1080 × 1920"}</small></button>${t === "portada" ? boton("crear", "Crear portada") : ""}</div>`;
-  return `<div class="hueco"><div class="ve" data-ve="${t}"></div><p><b>${n}</b><small data-dato="${t}">${mega(d.mb)}</small></p><div class="btns">${boton("sacar", "Guardar o compartir", "fuerte").replace("data-id", `data-t="${t}" data-id`)}${boton("elegir", "Cambiar").replace("data-id", `data-t="${t}" data-id`)}${boton("borrar", "Quitar").replace("data-id", `data-t="${t}" data-id`)}</div></div>`;
+  const T = x => x.replace("data-id", `data-t="${t}" data-id`), aqui = d.local !== false;
+  return `<div class="hueco"><div class="ve ${aqui ? "" : "lejos"}" ${aqui ? `data-ve="${t}"` : ""}>${aqui ? "" : "Está en tu Drive"}</div><p><b>${n}</b><small data-dato="${t}">${mega(d.mb)}</small></p><p class="esta" data-esta="${t}">${esta(d)}</p>
+    <div class="btns">${aqui ? T(boton("sacar", "Guardar o compartir", "fuerte")) + (d.nube && !d.subir ? T(boton("liberar", "Liberar espacio")) : d.subir === false ? T(boton("respaldar", "Subir a Drive")) : "") : T(boton("traer", "Traer al teléfono", "fuerte")) + `<a class="btn" href="${K.esc(d.nube.link)}" target="_blank" rel="noopener">Ver en Drive</a>`}${T(boton("elegir", "Cambiar"))}${T(boton("borrar", "Borrar"))}</div></div>`;
 }
 const PASOS = [["", "Por grabar"], ["grabado", "Grabado"], ["subido", "Subido"]];
 function material() {
-  const f = K.arch()[S.id] || {}, e = K.estado(S), listo = f.video && f.portada && e !== "subido", kb = (f.video?.mb || 0) + (f.portada?.mb || 0);
+  const f = K.arch()[S.id] || {}, e = K.estado(S), listo = f.video && f.portada && e !== "subido", enTel = Object.values(f).reduce((t, d) => t + (d.local === false ? 0 : d.mb), 0);
   return `<h2>Tu video y tu portada</h2><div class="seg pasos" role="group" aria-label="Estado">${PASOS.map(([v, t]) => `<button data-id="paso" data-v="${v}" aria-pressed="${e === v}">${t}</button>`).join("")}</div>
-    ${listo ? '<p class="ok"><b>Listo para subir.</b> Tienes el video y la portada.</p>' : e === "subido" && kb ? `<p class="nota">Ya lo subiste. Si quitas los archivos liberas ${mega(kb)}.</p>` : ""}
+    ${listo ? '<p class="ok"><b>Listo para subir.</b> Tienes el video y la portada.</p>' : e === "subido" && enTel ? `<p class="nota">Ya lo subiste a tus redes.${enTel ? ` Estos archivos ocupan ${mega(enTel)} en el teléfono.` : ""}</p>` : ""}
     <div class="huecos">${hueco("video", f.video)}${hueco("portada", f.portada)}</div>
-    <p class="nota">Se guardan solo en este teléfono y no se suben a internet. Conserva el original en tu galería: si borras la app o los datos del navegador, esta copia se pierde.</p>
+    ${N.conectado() ? '<p class="nota">Se comprimen y se respaldan solos en tu Drive. Deja el panel abierto hasta que aparezca «En tu Drive».</p>' : `<div class="drAviso"><p>${N.usado() ? "Google Drive está en pausa: lo nuevo no se está respaldando." : "Por ahora se guardan solo en este teléfono. Conecta tu Drive para no perderlos."}</p>${N.cliente() ? `<button class="btn" data-dr="conectar">${N.usado() ? "Reconectar" : "Conectar con Google Drive"}</button>` : '<a class="btn" href="#/sugerencias/proceso">Conectar mi Drive</a>'}</div>`}
     <h3 class="ipH">Texto para publicar</h3><p class="guion pub">${K.esc(texto())}</p>${boton("texto", "Copiar texto")}`;
 }
 const texto = () => `${gancho(S, A).replace(/\[([^\]]+)\]/g, "$1")}\n\n${S.etiquetas || ""}`.trim();
 
+export function avance(d) { const e = S?.id === d.id && $(`[data-esta=${d.tipo}]`); if (e) e.innerHTML = esta(d); }
+export function cambio(d) { if ($("#ipMat") && (!d || S.id === d.id)) redMat(); }
 export function vista(k, s) {
   K = k; S = s; A = k.ajuste(s.id);
   const fin = s.tarde || s.hasta, r = s.resumen || [], volver = s.grupo ? ["sugerencias/sin-fecha", "Sin fecha"] : ["sugerencias", "Sugerencias"];
@@ -134,11 +146,12 @@ export function montar() {
       const f = e.target.files[0], t = x.sube, s = S; e.target.value = "";   // los selectores no se redibujan: se puede elegir la portada mientras se guarda el video
       if (!f.type.startsWith(TIPOS[t][1].slice(0, -1))) return K.avisar(t === "video" ? "Ese archivo no es un video" : "Ese archivo no es una imagen");
       K.avisar(`Guardando ${t === "video" ? "el video" : "la portada"}`);
-      try { (K.arch()[s.id] ??= {})[t] = await dejar(s, t, f); }
+      try { (K.arch()[s.id] ??= {})[t] = await dejar(s, t, f, K.arch()[s.id]?.[t]); }
       catch (y) { if (!Object.keys(K.arch()[s.id] || {}).length) delete K.arch()[s.id]; return K.avisar(/quota/i.test(y?.name) ? "No queda espacio en el teléfono para guardarlo" : "Este navegador no deja guardar archivos"); }
       if (t === "video" && !K.estado(s, true)) K.paso(s, "grabado");
       K.avisar(t === "video" ? "Video guardado" : "Portada guardada");
       if (S === s && $("#ipMat")) redMat();
+      N.trabajar();
     }
   });
   r.addEventListener("input", e => {
@@ -166,9 +179,15 @@ export function montar() {
       const f = await leer(S.id, t).catch(() => null), d = K.arch()[S.id][t]; if (!f) return K.avisar("No se pudo abrir el archivo");
       return K.entregar([new File([f], d.nombre || `${t}.${t === "video" ? "mp4" : "png"}`, { type: d.mime })], "Descargado");
     }
+    const d = t && K.arch()[S.id]?.[t], s = S; if (!d) return;
+    const esto = t === "video" ? "El video" : "La portada", sinRed = e => K.avisar(e.codigo === "permiso" || !N.conectado() ? "Reconecta Google Drive primero" : e.codigo === "distinto" ? "La copia de Drive no coincide: no se borró nada" : "Google Drive no respondió. Inténtalo otra vez");
+    if (k === "respaldar") { d.subir = undefined; d.nota = ""; await anotar(d); redMat(); return N.trabajar(); }
+    if (k === "traer") { b.disabled = true; try { await N.traer(d); K.avisar(`${esto} ya está en este teléfono`); } catch (e) { sinRed(e); } return S === s && redMat(); }
+    if (k === "liberar") { b.disabled = true; try { await N.liberar(d); K.avisar(`${esto} queda solo en tu Drive`); } catch (e) { sinRed(e); } return S === s && redMat(); }
     if (k === "borrar") {
-      if (!confirm(`Se borra la copia guardada en el panel. ${t === "video" ? "El video" : "La imagen"} original de tu galería no se toca. ¿Quitar?`)) return;
-      await quitar(S.id, t); delete K.arch()[S.id][t]; if (!Object.keys(K.arch()[S.id]).length) delete K.arch()[S.id]; K.avisar("Archivo quitado"); return redMat();
+      if (!confirm(d.nube ? `${esto} se borra de este teléfono y pasa a la papelera de tu Drive, donde dura 30 días. ¿Borrar?` : `${esto} se borra del panel, y no hay otra copia en tu Drive. El original de tu galería no se toca. ¿Borrar?`)) return;
+      if (d.nube) try { await N.papelera(d); } catch (e) { return sinRed(e); }
+      delete K.arch()[s.id][t]; if (!Object.keys(K.arch()[s.id]).length) delete K.arch()[s.id]; await soltar(s.id, t, true); K.avisar("Borrado"); return S === s && redMat();
     }
   });
 }
@@ -176,16 +195,17 @@ const alto = a => { a.style.height = "auto"; a.style.height = a.scrollHeight + 2
 
 /* todo lo que ya empezó: qué falta para poder subir cada video */
 export function proceso(k, ideas) {
-  const ar = k.arch(), xs = ideas.map(s => ({ s, f: ar[s.id] || {}, e: k.estado(s) })), mb = Object.values(ar).flatMap(f => Object.values(f)).reduce((t, d) => t + d.mb, 0);
+  const ar = k.arch(), xs = ideas.map(s => ({ s, f: ar[s.id] || {}, e: k.estado(s) })), mb = Object.values(ar).flatMap(f => Object.values(f)).reduce((t, d) => t + (d.local === false ? 0 : d.mb), 0);
   const viva = xs.filter(x => x.e !== "subido"), G = [
     ["Listos para subir", "Tienen video y portada.", viva.filter(x => x.f.video && x.f.portada)],
     ["Falta la portada", "El video ya está guardado.", viva.filter(x => x.f.video && !x.f.portada)],
     ["Falta guardar el video", "Los marcaste como grabados o ya tienen portada.", viva.filter(x => !x.f.video)],
-    ["Subidos que todavía ocupan espacio", "Quita los archivos cuando compruebes que quedaron publicados.", xs.filter(x => x.e === "subido" && (x.f.video || x.f.portada))]];
-  const fila = ({ s, f }) => `<a class="linea" href="#/idea/${k.esc(s.id)}"><span class="mPor" ${f.portada ? `data-mpor="${k.esc(s.id)}"` : ""}></span><div><b>${k.esc(s.titulo)}</b><small>${[f.video && `Video, ${mega(f.video.mb)}`, f.portada && "Portada"].filter(Boolean).join(" · ") || "Sin archivos"}</small>${s.hasta && new Date(s.tarde || s.hasta) > Date.now() ? `<small><b>${k.falta(s.tarde || s.hasta)}</b></small>` : ""}</div></a>`;
+    ["Subidos que todavía ocupan espacio", "Cuando estén en tu Drive, abre cada uno y toca «Liberar espacio».", xs.filter(x => x.e === "subido" && Object.values(x.f).some(d => d.local !== false))]];
+  const nube = f => { const x = Object.values(f); return !x.length ? "" : x.every(d => d.nube && !d.subir) ? "En tu Drive" : N.usado() ? "Falta respaldar" : ""; };
+  const fila = ({ s, f }) => `<a class="linea" href="#/idea/${k.esc(s.id)}"><span class="mPor" ${f.portada && f.portada.local !== false ? `data-mpor="${k.esc(s.id)}"` : ""}></span><div><b>${k.esc(s.titulo)}</b><small>${[f.video && `Video, ${mega(f.video.mb)}`, f.portada && "Portada", nube(f)].filter(Boolean).join(" · ") || "Sin archivos"}</small>${s.hasta && new Date(s.tarde || s.hasta) > Date.now() ? `<small><b>${k.falta(s.tarde || s.hasta)}</b></small>` : ""}</div></a>`;
   const hay = G.some(g => g[2].length);
-  return `${G.map(([t, n, g]) => g.length ? `<h2 class="bloque">${t} (${g.length})</h2><p class="nota">${n}</p><div class="lineas proc">${g.map(fila).join("")}</div>` : "").join("")}
-    ${hay ? `<p class="nota" style="margin-top:20px">${mb ? `Tus archivos ocupan ${mega(mb)} en este teléfono. ` : ""}Solo se ven desde aquí: no se suben a internet ni aparecen en otro dispositivo.</p>` : '<p class="vacio">Todavía no hay nada en proceso. Abre una propuesta, grábala y agrega ahí su video: aparecerá aquí con lo que le falta.</p>'}`;
+  return `${N.cuadro()}${G.map(([t, n, g]) => g.length ? `<h2 class="bloque">${t} (${g.length})</h2><p class="nota">${n}</p><div class="lineas proc">${g.map(fila).join("")}</div>` : "").join("")}
+    ${hay ? `<p class="nota" style="margin-top:20px">${mb ? `Tus archivos ocupan ${mega(mb)} en este teléfono.` : "No ocupan espacio en este teléfono."}</p>` : '<p class="vacio">Todavía no hay nada en proceso. Abre una propuesta, grábala y agrega ahí su video: aparecerá aquí con lo que le falta.</p>'}`;
 }
 export async function montarProceso() {
   urls.forEach(URL.revokeObjectURL); urls = [];
