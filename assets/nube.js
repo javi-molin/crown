@@ -2,7 +2,7 @@
    Permiso `drive.file`: el panel solo ve los archivos que él mismo creó. El identificador de cliente es público; no hay ninguna clave.
    Se entra redirigiendo la página completa y no con una ventana emergente, porque en el iPhone las apps guardadas en la pantalla de inicio las bloquean. El permiso dura una hora. */
 import { leer, anotar, cambiar, soltar, recordar, recordadas } from "./idea.js";
-const CLIENTE = "";   // Google Cloud → Clientes → ID de cliente web
+const CLIENTE = "320147706975-c734bocotagj6u6bfs7kmp1nponvlpef.apps.googleusercontent.com";   // Google Cloud → Clientes → ID de cliente web
 const API = "https://www.googleapis.com/drive/v3", SUBE = "https://www.googleapis.com/upload/drive/v3/files";
 const CAMPOS = "id,name,size,mimeType,webViewLink,createdTime,trashed,appProperties";
 const espera = ms => new Promise(r => setTimeout(r, ms));
@@ -15,6 +15,7 @@ export const cliente = () => CLIENTE || D().cliente || "";
 export const conectado = () => !!D().token && D().vence > Date.now() + 60000;
 export const usado = () => !!D().cuenta;
 export const datos = D;
+const huella = c => [...c || ""].reduce((h, x) => (h * 31 + x.charCodeAt()) | 0, 7);   // reconoce si cambiaste de cuenta sin dejar el correo guardado al desconectar
 export function conectar(otraCuenta) {
   const estado = crypto.randomUUID(), d = D(); poner({ estado, vuelve: location.hash });
   location.assign("https://accounts.google.com/o/oauth2/v2/auth?" + new URLSearchParams({ client_id: cliente(), redirect_uri: location.origin + location.pathname.replace(/index\.html$/, ""), response_type: "token",
@@ -58,10 +59,10 @@ export async function mirar() {
   const xs = []; let pag = "";
   do { const r = await api(`/files?${new URLSearchParams({ q: "trashed=false and appProperties has { key='crown' and value='si' }", fields: `nextPageToken,files(${CAMPOS})`, pageSize: "1000", ...(pag ? { pageToken: pag } : {}) })}`); xs.push(...r.files); pag = r.nextPageToken || ""; } while (pag);
   const arch = K.arch();
-  if (D().mirada && D().mirada !== D().cuenta) for (const f of Object.values(arch)) for (const [t, d] of Object.entries(f)) if (d.nube) {   // cambiaste de cuenta: todo se sube a la nueva
+  if (D().mirada && D().mirada !== huella(D().cuenta)) for (const f of Object.values(arch)) for (const [t, d] of Object.entries(f)) if (d.nube) {   // cambiaste de cuenta: todo se sube a la nueva
     if (d.local === false) { delete f[t]; await soltar(d.id, t, true); if (!Object.keys(f).length) delete arch[d.id]; } else { delete d.nube; delete d.subir; await anotar(d); }
   }
-  poner({ mirada: D().cuenta });
+  poner({ mirada: huella(D().cuenta) });
   const m = { raiz: null, carpetas: {}, fichas: {} }, vistos = new Set(), conocidas = new Set((await recordadas()).map(s => s.id));
   for (const x of xs) {
     const { tipo, idea } = x.appProperties || {};
@@ -126,7 +127,7 @@ async function subir(d, blob, s, avance) {
 
 /* ------------------------------------------------------------ cola: comprimir y después subir */
 const todos = () => Object.values(K.arch()).flatMap(f => Object.values(f));
-export const porSubir = () => todos().filter(d => d.local !== false && d.subir !== false && (!d.nube || d.subir || D().mirada && D().mirada !== D().cuenta));
+export const porSubir = () => todos().filter(d => d.local !== false && d.subir !== false && (!d.nube || d.subir || D().mirada && D().mirada !== huella(D().cuenta)));
 const decir = (d, que, p) => { vivo[`${d.id}|${d.tipo}`] = que ? { que, p } : undefined; K.avance(d); };
 async function comprimirlo(d) {
   const b = await leer(d.id, d.tipo); if (!b) return;
@@ -197,7 +198,7 @@ export function cuadro() {
     <li>En <a href="https://console.cloud.google.com/auth/clients/create" target="_blank" rel="noopener">Clientes</a> crea uno de tipo «Aplicación web» con estos dos datos:<br><b>Orígenes autorizados de JavaScript</b><br><code>${e(location.origin)}</code> <button class="btn chico" data-copia="${e(location.origin)}">Copiar</button><br><b>URI de redireccionamiento autorizados</b><br><code>${e(location.origin + location.pathname)}</code> <button class="btn chico" data-copia="${e(location.origin + location.pathname)}">Copiar</button></li>
     <li>Copia el «ID de cliente» (termina en apps.googleusercontent.com) y pégalo aquí. No necesitas el «secreto».</li></ol>
     <div class="pega"><input id="drId" aria-label="ID de cliente" placeholder="ID de cliente" autocomplete="off" spellcheck="false"><button class="btn fuerte" data-dr="cliente">Guardar</button></div></details></section>`;
-  if (!d.cuenta) return `<section class="drive"><h2>Respalda en tu Google Drive</h2><p>Todo lo que agregues se guardará en la carpeta CROWN de tu cuenta. El panel no puede ver ningún otro archivo tuyo.</p>${pend}<button class="btn fuerte" data-dr="conectar">Conectar con Google Drive</button></section>`;
+  if (!d.cuenta) return `<section class="drive"><h2>Respalda en tu Google Drive</h2><p>Todo lo que agregues se guardará en la carpeta CROWN de tu cuenta. El panel no puede ver ningún otro archivo tuyo.</p>${pend}<button class="btn fuerte" data-dr="conectar">Conectar con Google Drive</button><p class="nota" style="margin:12px 0 0"><a href="privacidad.html">Qué hace el panel con tus datos</a></p></section>`;
   const cta = `<p class="nota">Cuenta: <b>${e(d.cuenta)}</b>${d.tope ? `. Usas ${gb(d.usado)} de ${gb(d.tope)}` : ""}.</p>`, menos = `<div class="menores">${d.raiz ? `<a href="https://drive.google.com/drive/folders/${e(d.raiz)}" target="_blank" rel="noopener">Abrir la carpeta</a>` : ""}<button data-dr="otra">Usar otra cuenta</button><button data-dr="salir">Desconectar</button></div>`;
   if (!conectado()) return `<section class="drive"><h2>Google Drive en pausa</h2>${pend || "<p>No hay nada pendiente: todo está respaldado.</p>"}${cta}<button class="btn ${n ? "fuerte" : ""}" data-dr="conectar">Reconectar</button><p class="nota">Google cierra el permiso después de una hora. Reconectar es un toque.</p>${menos}</section>`;
   return `<section class="drive"><h2>Google Drive conectado</h2>${d.error ? `<p class="no"><b>${e(d.error)}.</b></p><button class="btn" data-dr="reintentar">Reintentar</button>` : n ? `<p>${n > 1 ? `Quedan ${n} archivos` : "Queda un archivo"} por subir. Deja el panel abierto.</p>` : '<p class="ok"><b>Todo está respaldado.</b></p>'}${cta}${menos}</section>`;
