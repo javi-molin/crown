@@ -27,20 +27,27 @@ function dibujo(s) {
 }
 const letras = () => Promise.all([`700 90px ${TITULO}`, `600 40px ${TEXTO}`].map(f => document.fonts.load(f))).catch(() => {});   // sin esperarlas, el lienzo dibuja con otra letra
 
+function parejas(g, xs) {   // con dos líneas, corta donde queden más parecidas: nada de una palabra sola abajo
+  if (xs.length !== 2) return xs.slice(0, 4);
+  const ws = xs.join(" ").split(" "), largo = c => Math.max(...c.map(x => g.measureText(x).width));
+  return ws.slice(1).map((_, i) => [ws.slice(0, i + 1).join(" "), ws.slice(i + 1).join(" ")]).reduce((a, b) => largo(b) < largo(a) ? b : a);
+}
 function lineas(g, texto, ancho) {   // la letra más grande que quepa: hasta dos líneas, o tres más chicas
-  for (let t = 106; ; t -= 2) {
+  for (let t = 92; ; t -= 2) {
     g.font = `700 ${t}px ${TITULO}`;
     const xs = [""];
     for (const w of texto.trim().split(/\s+/)) { const u = xs.at(-1) ? xs.at(-1) + " " + w : w; g.measureText(u).width <= ancho || !xs.at(-1) ? xs[xs.length - 1] = u : xs.push(w); }
-    if (t <= 56 || xs.length <= (t > 70 ? 2 : 3) && xs.every(x => g.measureText(x).width <= ancho)) return [t, xs.slice(0, 4)];
+    if (t <= 56 || xs.length <= (t > 66 ? 2 : 3) && xs.every(x => g.measureText(x).width <= ancho)) return [t, parejas(g, xs)];
   }
 }
-/* la foto manda: ocupa 1080 × 1350 (4:5) y el banner, con la curva de la corona, solo lo de abajo.
+/* sin un concurso en particular, la portada lleva el dibujo de su serie */
+const DE_SERIE = { coronometro: "puntaje", "asi-se-gana": "gana", "tenemos-reina": "gana" };
+/* la foto manda: ocupa 1080 × 1310 y el banner, con la curva de la corona, solo lo de abajo.
    Sin foto, la descarga deja ese espacio transparente. En pantalla, «ejemplo» dibuja una silueta para mostrar dónde va. */
-const FOTO = 1350, SUBE = 84;
+const FOTO = 1310, SUBE = 84, M = 96;   // M: el mismo margen a los cuatro lados, también para el dibujo
 async function pintar(lienzo, p, foto, ejemplo) {
   const s = serie(p.serie), d = distintivo(p.concurso), [fondo, figura] = tonos(d), fam = COLORES[d.color[0]];
-  const [sello, firma] = await Promise.all([dibujo(svg(400, 400, corona(d.id, fondo))), dibujo(svg(300, 300, corona("marca", fondo))), letras()]);
+  const [sello] = await Promise.all([dibujo(svg(400, 400, corona(d.id === "marca" ? DE_SERIE[s.id] || "opinion" : d.id, fondo))), letras()]);
   const g = lienzo.getContext("2d"); lienzo.width = AN; lienzo.height = AL;
   if (foto) {
     const e = Math.max(AN / foto.width, FOTO / foto.height) * p.zoom / 100, w = foto.width * e, h = foto.height * e;
@@ -52,11 +59,12 @@ async function pintar(lienzo, p, foto, ejemplo) {
   }
   const y = FOTO - 10, borde = y - SUBE;
   g.fillStyle = figura; g.beginPath(); g.moveTo(0, borde); g.quadraticCurveTo(540, 2 * y - borde, AN, borde); g.lineTo(AN, AL); g.lineTo(0, AL); g.fill();
-  g.fillStyle = fondo; g.textAlign = "left"; g.font = `600 46px ${TITULO}`; g.fillText(p.banda.trim() || s.serie, 80, 1418, 700);
-  g.drawImage(sello, 846, 1288, 156, 156);
-  const [t, xs] = lineas(g, p.titulo || " ", 920), y0 = 1426 + t * .85;
-  g.font = `700 ${t}px ${TITULO}`; xs.forEach((x, i) => g.fillText(x, 80, y0 + i * t * 1.03));
-  g.font = `500 38px ${TITULO}`; g.fillText(p.pie, 80, 1806, 760); if (d.id !== "marca") g.drawImage(firma, 900, 1730, 104, 104);
+  g.fillStyle = fondo; g.textAlign = "left"; g.font = `600 42px ${TITULO}`; g.fillText(p.banda.trim() || s.serie, M, 1380, AN - 2 * M);
+  const [t, xs] = lineas(g, p.titulo || " ", AN - 2 * M), y0 = 1431 + t * .7;
+  g.font = `700 ${t}px ${TITULO}`; xs.forEach((x, i) => g.fillText(x, M, y0 + i * t * 1.04));
+  const lado = 156, k = lado / 120;   // la banda de la corona termina en x 107, y 110: ahí se apoya en el margen
+  g.drawImage(sello, AN - M - 107 * k, AL - M - 110 * k, lado, lado);
+  g.font = `500 36px ${TITULO}`; g.fillText(p.pie, M, AL - M, 640);
 }
 const archivo = (lienzo, nombre) => new Promise(ok => lienzo.toBlob(b => ok(new File([b], nombre, { type: "image/png" })), "image/png"));
 async function plana(w, h, fondo, dib, lado, nombre) {   // un dibujo centrado sobre un color
@@ -109,8 +117,8 @@ export async function vista(x) {
     <label>Línea de abajo<input data-mkp="pie" value="${x.esc(P.pie)}" placeholder="Miss Cosmo 2026"></label>
     <label class="btn mkFoto">Poner una foto<input type="file" accept="image/*" id="mkFoto"></label>
     <div id="mkAjuste" ${imagen ? "" : "hidden"}><label>Acercar<input type="range" min="100" max="260" data-mkp="zoom" value="${P.zoom}"></label><label>Mover hacia los lados<input type="range" min="0" max="100" data-mkp="x" value="${P.x}"></label><label>Mover hacia arriba o abajo<input type="range" min="0" max="100" data-mkp="y" value="${P.y}"></label><button class="btn" data-mk="sinfoto">Quitar foto</button></div>
-    <div class="btns">${P.para ? '<button class="btn fuerte" data-mk="aPropuesta">Guardar en la propuesta</button>' : ""}<button class="btn ${P.para ? "" : "fuerte"}" data-mk="bajar">Descargar portada</button></div><p class="nota">1080 × 1920. La foto ocupa 1080 × 1350 y el título queda dentro de lo que muestra la grilla de Instagram. Sin foto, ese espacio se descarga transparente, para ponerla sobre un video. Tu foto no sale de este dispositivo.</p></div></div>`)}
-  ${sec("uso", "En el perfil", `<p>Toda portada lleva foto: es lo más grande. El banner ocupa menos de un tercio, con la corona y el color del concurso.</p><div class="mkGrilla">${MUESTRA.map(([, c, t], i) => `<canvas data-muestra="${i}" role="img" aria-label="Portada de ejemplo: ${t}, ${distintivo(c).nombre}"></canvas>`).join("")}</div><p class="nota">Títulos de ejemplo. La silueta marca dónde va tu foto.</p>`)}
+    <div class="btns">${P.para ? '<button class="btn fuerte" data-mk="aPropuesta">Guardar en la propuesta</button>' : ""}<button class="btn ${P.para ? "" : "fuerte"}" data-mk="bajar">Descargar portada</button></div><p class="nota">1080 × 1920. La foto ocupa 1080 × 1310 y el título queda dentro de lo que muestra la grilla de Instagram. Sin foto, ese espacio se descarga transparente, para ponerla sobre un video. Tu foto no sale de este dispositivo.</p></div></div>`)}
+  ${sec("uso", "En el perfil", `<p>Toda portada lleva foto: es lo más grande. El banner ocupa menos de un tercio, con el color del concurso y su distintivo abajo a la derecha. Tu logo no va: ya está en el perfil.</p><div class="mkGrilla">${MUESTRA.map(([, c, t], i) => `<canvas data-muestra="${i}" role="img" aria-label="Portada de ejemplo: ${t}, ${distintivo(c).nombre}"></canvas>`).join("")}</div><p class="nota">Títulos de ejemplo. La silueta marca dónde va tu foto.</p>`)}
   ${sec("simbolo", "Símbolo", `<p>Cuatro comillas, dos que abren y dos que cierran, paradas sobre una banda. Se leen como cita y como corona.</p><div class="mkSim">${SIMBOLOS.map(([n, c, f], i) => `<div><div style="background:${f};color:${c}">${vivo("marca")}</div><b>${n[0].toUpperCase() + n.slice(1)}</b><button class="btn" data-mk="png" data-i="${i}">PNG</button><button class="btn" data-mk="svg" data-i="${i}">SVG</button></div>`).join("")}</div>
     <div class="mkTam" aria-label="El símbolo en cuatro tamaños">${[96, 48, 32, 24].map(t => `<span><i style="width:${t}px">${vivo("marca")}</i><small>${t} px</small></span>`).join("")}</div>
     <h3>Cuatro reglas para dibujar una corona nueva</h3><dl class="mkCrit">${CRITERIOS.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl><button class="btn" data-mk="perfil">Foto de perfil provisoria</button>`)}
@@ -180,7 +188,7 @@ export function montar() {
     if (k[0] === "d" && k !== "destacada") {
       const d = distintivo(elegido), [f, c] = tonos(d), nombre = `corona-${slug(d.nombre)}`;
       if (k === "dSvg") return X.entregar([new File([svg(1200, 1200, corona(d.id, c))], `${nombre}.svg`, { type: "image/svg+xml" })], "Distintivo descargado");
-      return X.entregar([k === "dPng" ? await plana(1200, 1200, "", svg(1200, 1200, corona(d.id, c)), 1200, `${nombre}.png`) : await plana(AN, AL, f, svg(620, 620, corona(d.id, c)), 620, `destacada-${slug(d.nombre)}.png`)], "Distintivo descargado");
+      return X.entregar([k === "dPng" ? await plana(1200, 1200, "", svg(1200, 1200, corona(d.id, c)), 1200, `${nombre}.png`) : await plana(AN, AL, f, svg(560, 560, corona(d.id, c)), 560, `destacada-${slug(d.nombre)}.png`)], "Distintivo descargado");
     }
     if (k === "copiar") return X.copiar(textos()[i][1], "Texto copiado");
     if (k === "color") return X.copiar(b.dataset.v, `${b.dataset.v} copiado`);
@@ -191,6 +199,6 @@ export function montar() {
     if (k === "png") return X.entregar([await plana(1200, 1200, "", svg(1200, 1200, corona("marca", SIMBOLOS[i][1])), 1200, `simbolo-${SIMBOLOS[i][0]}.png`)], "Símbolo descargado");
     if (k === "svg") return X.entregar([new File([svg(1200, 1200, corona("marca", SIMBOLOS[i][1]))], `simbolo-${SIMBOLOS[i][0]}.svg`, { type: "image/svg+xml" })], "Símbolo descargado");
     if (k === "perfil") return X.entregar([await plana(1080, 1080, R.claro, svg(680, 680, corona("marca", R.oscuro)), 680, "perfil-provisorio.png")], "Imagen descargada");
-    if (k === "destacada") { const [n, id, f, c] = TEMAS[i]; return X.entregar([await plana(AN, AL, f, svg(620, 620, corona(id, c)), 620, `destacada-${slug(n)}.png`)], "Destacada descargada"); }
+    if (k === "destacada") { const [n, id, f, c] = TEMAS[i]; return X.entregar([await plana(AN, AL, f, svg(560, 560, corona(id, c)), 560, `destacada-${slug(n)}.png`)], "Destacada descargada"); }
   });
 }

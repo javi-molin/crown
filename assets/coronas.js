@@ -19,7 +19,7 @@ export const FORMAS = {
   mu: { lleno: abanico(hoja(60, 73, 8.500, 47), ALAS, 92) + '<path d="M42 88.500A18.500 18.500 0 0 1 78 88.500Q60 93 42 88.500Z"/>', hueco: abanico(bola(60, 40, 2.900), ALAS, 92) },
   mw: { lleno: espejo(rombo(50.500, 56, 8.500, 32) + rombo(32, 62, 8.500, 23) + rombo(14.500, 68, 7.500, 15)) },
   mi: { lleno: "" },
-  me: { lleno: "" }, mgi: { lleno: "" }, ms: { lleno: "" }, mcosmo: { lleno: "" }, mcharm: { lleno: "" }, rh: { lleno: "" }, meco: { lleno: "" }, mglobal: { lleno: "" }, mglobe: { lleno: "" }, chile: { lleno: "" }, vina: { lleno: "" }, looks: { lleno: "" }, puntaje: { lleno: "" }, gana: { lleno: "" },
+  me: { lleno: "" }, mgi: { lleno: "" }, ms: { lleno: "" }, mcosmo: { lleno: "" }, mcharm: { lleno: "" }, rh: { lleno: "" }, meco: { lleno: "" }, mglobal: { lleno: "" }, mglobe: { lleno: "" }, chile: { lleno: "" }, vina: { lleno: "" }, looks: { lleno: "" }, puntaje: { lleno: "" }, gana: { lleno: "" }, opinion: { lleno: "" },
 };
 {
   const F = FORMAS, arcos = (x, y) => [22.500, 14, 5.500].map(r => linea(`M${x - r} ${y}A${r} ${r} 0 0 1 ${x + r} ${y}`, 5)).join("");
@@ -45,6 +45,8 @@ export const FORMAS = {
   F.looks.hueco = linea("M50 48.500H70", 3) + espejo(linea("M55 60Q50 76 43 90", 2.600));
   F.puntaje.lleno = abanico('<path d="M56 26H64L62.500 42H57.500Z"/>', [-66, -44, -22, 0, 22, 44, 66], 84) + gira('<path d="M60 48L65 84H55Z"/>', 33, 60, 84) + bola(60, 82, 9);
   F.gana.lleno = '<path d="M45 45H75V91Q60 93.500 45 91Z"/><path d="M14 66H40V90Q26 88 14 84.500Z"/><path d="M80 56H106V84.500Q94 88 80 90Z"/>' + bola(60, 31, 8.500) + bola(27, 55, 6) + bola(93, 45, 6);
+  F.opinion.lleno = '<path d="M44 32A16 16 0 0 1 76 32V46A16 16 0 0 1 44 46Z"/>' + linea("M33 44V46A27 27 0 0 0 87 46V44M60 73V88", 5);
+  F.opinion.hueco = linea("M44 39H76", 3);
   F.vina.lleno = espejo('<path d="M60 66C54 50 42 41 6 45C18 32 46 24 60 46Z"/>') + '<path d="M60 40C68 44 67 58 60 72C53 58 52 44 60 40Z"/>' + espejo(linea("M20 78Q26.500 86 33.500 80Q40 89 47 82.500Q53 90 60 83", 4));
 }
 
