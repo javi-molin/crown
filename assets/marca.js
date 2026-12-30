@@ -1,7 +1,7 @@
 /* Marca: todo lo necesario para que el perfil se vea y suene igual siempre, y un generador de portadas.
    Los dibujos y los colores están en coronas.js. El usuario y el nombre parten con los de la cuenta y se pueden cambiar en la pantalla. */
-import { COLORES, DISTINTIVOS, corona, cresta, distintivo, tonos } from "./coronas.js";
-const TITULO = '"Gloock","Didot",Georgia,serif', TEXTO = '"Instrument Sans",system-ui,sans-serif', AN = 1080, AL = 1920;
+import { COLORES, DISTINTIVOS, corona, distintivo, tonos } from "./coronas.js";
+const TITULO = '"Gabarito",system-ui,sans-serif', TEXTO = '"Instrument Sans",system-ui,sans-serif', AN = 1080, AL = 1920;
 const svg = (w, h, cuerpo) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 120 120">${cuerpo}</svg>`;
 const vivo = (id, color = "currentColor") => `<svg viewBox="0 0 120 120" aria-hidden="true">${corona(id, color)}</svg>`;
 const R = COLORES.rosa;
@@ -25,35 +25,38 @@ function dibujo(s) {
   if (!imagenes.has(s)) imagenes.set(s, new Promise((ok, mal) => { const i = new Image(); i.onload = () => ok(i); i.onerror = mal; i.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(s); }));
   return imagenes.get(s);
 }
-const letras = () => Promise.all([`90px ${TITULO}`, `600 40px ${TEXTO}`].map(f => document.fonts.load(f))).catch(() => {});   // sin esperarlas, el lienzo dibuja con otra letra
+const letras = () => Promise.all([`700 90px ${TITULO}`, `600 40px ${TEXTO}`].map(f => document.fonts.load(f))).catch(() => {});   // sin esperarlas, el lienzo dibuja con otra letra
 
-function lineas(g, texto, ancho) {   // la letra más grande que quepa en tres líneas
-  for (let t = 138; ; t -= 4) {
-    g.font = `${t}px ${TITULO}`;
+function lineas(g, texto, ancho) {   // la letra más grande que quepa: hasta dos líneas, o tres más chicas
+  for (let t = 106; ; t -= 2) {
+    g.font = `700 ${t}px ${TITULO}`;
     const xs = [""];
     for (const w of texto.trim().split(/\s+/)) { const u = xs.at(-1) ? xs.at(-1) + " " + w : w; g.measureText(u).width <= ancho || !xs.at(-1) ? xs[xs.length - 1] = u : xs.push(w); }
-    if (t <= 68 || (xs.length < 3 || xs.length === 3 && t <= 114) && xs.every(x => g.measureText(x).width <= ancho)) return [t, xs.slice(0, 4)];
+    if (t <= 56 || xs.length <= (t > 70 ? 2 : 3) && xs.every(x => g.measureText(x).width <= ancho)) return [t, xs.slice(0, 4)];
   }
 }
-/* la portada es una corona gigante: el campo de abajo es su banda, y lo de arriba se apoya en la misma curva */
-async function pintar(lienzo, p, foto) {
-  const s = serie(p.serie), d = distintivo(p.concurso), [fondo, figura] = tonos(d), k = 7.6, y = 1120, borde = y - 8 * (71.05 / 47) ** 2 * k;
-  const [arriba, sello, firma] = await Promise.all([dibujo(svg(912, 912, cresta(d.id, figura))), dibujo(svg(400, 400, corona(d.id, fondo))), dibujo(svg(300, 300, corona("marca", fondo))), letras()]);
+/* la foto manda: ocupa 1080 × 1350 (4:5) y el banner, con la curva de la corona, solo lo de abajo.
+   Sin foto, la descarga deja ese espacio transparente. En pantalla, «ejemplo» dibuja una silueta para mostrar dónde va. */
+const FOTO = 1350, SUBE = 84;
+async function pintar(lienzo, p, foto, ejemplo) {
+  const s = serie(p.serie), d = distintivo(p.concurso), [fondo, figura] = tonos(d), fam = COLORES[d.color[0]];
+  const [sello, firma] = await Promise.all([dibujo(svg(400, 400, corona(d.id, fondo))), dibujo(svg(300, 300, corona("marca", fondo))), letras()]);
   const g = lienzo.getContext("2d"); lienzo.width = AN; lienzo.height = AL;
-  if (!p.hueca) {
-    g.fillStyle = fondo; g.fillRect(0, 0, AN, AL);
-    if (foto) {
-      const alto = y + 10, e = Math.max(AN / foto.width, alto / foto.height) * p.zoom / 100, w = foto.width * e, h = foto.height * e;
-      g.save(); g.beginPath(); g.rect(0, 0, AN, alto); g.clip(); g.drawImage(foto, (AN - w) * p.x / 100, (alto - h) * p.y / 100, w, h); g.restore();
-    } else g.drawImage(arriba, 540 - 60 * k, y - 98 * k, 120 * k, 120 * k);
+  if (foto) {
+    const e = Math.max(AN / foto.width, FOTO / foto.height) * p.zoom / 100, w = foto.width * e, h = foto.height * e;
+    g.save(); g.beginPath(); g.rect(0, 0, AN, FOTO); g.clip(); g.drawImage(foto, (AN - w) * p.x / 100, (FOTO - h) * p.y / 100, w, h); g.restore();
+  } else if (ejemplo) {
+    g.fillStyle = [fam.medio, fam.claro, fam.oscuro].find(c => c !== fondo && c !== figura); g.fillRect(0, 0, AN, FOTO);
+    g.fillStyle = "rgb(255 255 255/.34)"; g.beginPath(); g.ellipse(540, 620, 190, 240, 0, 0, 7); g.fill();
+    g.beginPath(); g.moveTo(110, FOTO); g.bezierCurveTo(130, 1010, 330, 960, 450, 920); g.quadraticCurveTo(540, 1000, 630, 920); g.bezierCurveTo(750, 960, 950, 1010, 970, FOTO); g.fill();
   }
+  const y = FOTO - 10, borde = y - SUBE;
   g.fillStyle = figura; g.beginPath(); g.moveTo(0, borde); g.quadraticCurveTo(540, 2 * y - borde, AN, borde); g.lineTo(AN, AL); g.lineTo(0, AL); g.fill();
-  const conSello = foto || p.hueca;
-  g.fillStyle = fondo; g.textAlign = "left"; g.font = `600 48px ${TEXTO}`; g.fillText(p.banda.trim() || s.serie, 80, 1248, conSello ? 660 : 920);
-  if (conSello) g.drawImage(sello, 806, 1106, 200, 200);
-  const [t, xs] = lineas(g, p.titulo || " ", 920), y0 = 1330 + t * .66;
-  g.font = `${t}px ${TITULO}`; xs.forEach((x, i) => g.fillText(x, 80, y0 + i * t * 1.04));
-  g.font = `500 36px ${TEXTO}`; g.fillText(p.pie, 80, 1800, 760); g.drawImage(firma, 890, 1712, 120, 120);
+  g.fillStyle = fondo; g.textAlign = "left"; g.font = `600 46px ${TITULO}`; g.fillText(p.banda.trim() || s.serie, 80, 1418, 700);
+  g.drawImage(sello, 846, 1288, 156, 156);
+  const [t, xs] = lineas(g, p.titulo || " ", 920), y0 = 1426 + t * .85;
+  g.font = `700 ${t}px ${TITULO}`; xs.forEach((x, i) => g.fillText(x, 80, y0 + i * t * 1.03));
+  g.font = `500 38px ${TITULO}`; g.fillText(p.pie, 80, 1806, 760); if (d.id !== "marca") g.drawImage(firma, 900, 1730, 104, 104);
 }
 const archivo = (lienzo, nombre) => new Promise(ok => lienzo.toBlob(b => ok(new File([b], nombre, { type: "image/png" })), "image/png"));
 async function plana(w, h, fondo, dib, lado, nombre) {   // un dibujo centrado sobre un color
@@ -91,7 +94,7 @@ const baldosa = d => { const [f, c] = tonos(d); return `<button data-mk="distint
 
 export async function vista(x) {
   X = x;
-  P = { serie: "coronometro", concurso: "mcosmo", banda: "", titulo: SERIES[0].titulo, pie: "", x: 50, y: 30, zoom: 100, hueca: false, usuario: "", nombre: "", ...x.guardado("marca", {}) };
+  P = { serie: "coronometro", concurso: "mcosmo", banda: "", titulo: SERIES[0].titulo, pie: "", x: 50, y: 30, zoom: 100, usuario: "", nombre: "", ...x.guardado("marca", {}) };
   P.usuario ||= "segunjavi"; P.nombre ||= "Según Javi";
   const pasos = x.guardado("marcaTareas", []);
   const S = [["distintivos", "Distintivos"], ["portada", "Crear portada"], ["uso", "En el perfil"], ["simbolo", "Símbolo"], ["color", "Color"], ["letra", "Letra"], ["destacadas", "Destacadas"], ["perfil", "Textos del perfil"], ["series", "Series"], ["voz", "Voz"], ["puntaje", "Puntaje"], ["reglas", "Reglas"], ["maquillaje", "Maquillaje"]];
@@ -106,14 +109,13 @@ export async function vista(x) {
     <label>Línea de abajo<input data-mkp="pie" value="${x.esc(P.pie)}" placeholder="Miss Cosmo 2026"></label>
     <label class="btn mkFoto">Poner una foto<input type="file" accept="image/*" id="mkFoto"></label>
     <div id="mkAjuste" ${imagen ? "" : "hidden"}><label>Acercar<input type="range" min="100" max="260" data-mkp="zoom" value="${P.zoom}"></label><label>Mover hacia los lados<input type="range" min="0" max="100" data-mkp="x" value="${P.x}"></label><label>Mover hacia arriba o abajo<input type="range" min="0" max="100" data-mkp="y" value="${P.y}"></label><button class="btn" data-mk="sinfoto">Quitar foto</button></div>
-    <label class="mkCheck"><input type="checkbox" data-mkp="hueca" ${P.hueca ? "checked" : ""}> Dejar transparente la parte de arriba, para ponerla sobre un video</label>
-    <div class="btns">${P.para ? '<button class="btn fuerte" data-mk="aPropuesta">Guardar en la propuesta</button>' : ""}<button class="btn ${P.para ? "" : "fuerte"}" data-mk="bajar">Descargar portada</button></div><p class="nota">1080 × 1920. El título queda dentro de lo que muestra la grilla de Instagram. Tu foto no sale de este dispositivo.</p></div></div>`)}
-  ${sec("uso", "En el perfil", `<p>El concurso pone la corona y el color. La serie pone el nombre. Con foto, la corona baja a la esquina.</p><div class="mkGrilla">${MUESTRA.map(([, c, t], i) => `<canvas data-muestra="${i}" role="img" aria-label="Portada de ejemplo: ${t}, ${distintivo(c).nombre}"></canvas>`).join("")}</div><p class="nota">Títulos de ejemplo.</p>`)}
+    <div class="btns">${P.para ? '<button class="btn fuerte" data-mk="aPropuesta">Guardar en la propuesta</button>' : ""}<button class="btn ${P.para ? "" : "fuerte"}" data-mk="bajar">Descargar portada</button></div><p class="nota">1080 × 1920. La foto ocupa 1080 × 1350 y el título queda dentro de lo que muestra la grilla de Instagram. Sin foto, ese espacio se descarga transparente, para ponerla sobre un video. Tu foto no sale de este dispositivo.</p></div></div>`)}
+  ${sec("uso", "En el perfil", `<p>Toda portada lleva foto: es lo más grande. El banner ocupa menos de un tercio, con la corona y el color del concurso.</p><div class="mkGrilla">${MUESTRA.map(([, c, t], i) => `<canvas data-muestra="${i}" role="img" aria-label="Portada de ejemplo: ${t}, ${distintivo(c).nombre}"></canvas>`).join("")}</div><p class="nota">Títulos de ejemplo. La silueta marca dónde va tu foto.</p>`)}
   ${sec("simbolo", "Símbolo", `<p>Cuatro comillas, dos que abren y dos que cierran, paradas sobre una banda. Se leen como cita y como corona.</p><div class="mkSim">${SIMBOLOS.map(([n, c, f], i) => `<div><div style="background:${f};color:${c}">${vivo("marca")}</div><b>${n[0].toUpperCase() + n.slice(1)}</b><button class="btn" data-mk="png" data-i="${i}">PNG</button><button class="btn" data-mk="svg" data-i="${i}">SVG</button></div>`).join("")}</div>
     <div class="mkTam" aria-label="El símbolo en cuatro tamaños">${[96, 48, 32, 24].map(t => `<span><i style="width:${t}px">${vivo("marca")}</i><small>${t} px</small></span>`).join("")}</div>
     <h3>Cuatro reglas para dibujar una corona nueva</h3><dl class="mkCrit">${CRITERIOS.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl><button class="btn" data-mk="perfil">Foto de perfil provisoria</button>`)}
   ${sec("color", "Color", `<p>Rosa y burdeo son los de la marca. Cada concurso toma una de las seis familias. Toca un color para copiarlo.</p><div class="mkFam">${Object.values(COLORES).map(f => `<div><b>${f.nombre}</b>${[["claro", f.oscuro], ["medio", f === R ? "#fff" : f.oscuro], ["oscuro", f.claro]].map(([t, l]) => `<button data-mk="color" data-v="${f[t]}" style="background:${f[t]};color:${l}">${f[t]}</button>`).join("")}</div>`).join("")}</div><p class="nota">Una sola familia por pieza: claro con oscuro, o al revés. Los claros comparten luminosidad y los oscuros también, por eso combinan entre sí.</p>`)}
-  ${sec("letra", "Letra", `<div class="mkLetras"><div><p class="mkLetra">Le doy un siete</p><p><b>Gloock</b> para títulos. Tiene contraste de revista de moda, y sus puntos redondos son las perlas de la corona. Nunca en mayúsculas ni bajo 28 px.</p><a href="https://fonts.google.com/specimen/Gloock" target="_blank" rel="noopener">Descargar Gloock</a></div><div><p class="mkLetra sans">y te explico los tres que perdió</p><p><b>Instrument Sans</b> para todo lo demás: subtítulos, series, fechas y puntajes. En 500 o 600.</p><a href="https://fonts.google.com/specimen/Instrument+Sans" target="_blank" rel="noopener">Descargar Instrument Sans</a></div></div>`)}
+  ${sec("letra", "Letra", `<div class="mkLetras"><div><p class="mkLetra">Le doy un siete</p><p><b>Gabarito</b> para títulos, en 700. Letras abiertas y trazo parejo: se lee en la grilla del teléfono, y sus curvas redondas van con las comillas de la corona. Nunca bajo 56 px en una portada.</p><a href="https://fonts.google.com/specimen/Gabarito" target="_blank" rel="noopener">Descargar Gabarito</a></div><div><p class="mkLetra sans">y te explico los tres que perdió</p><p><b>Instrument Sans</b> para todo lo demás: subtítulos, series, fechas y puntajes. En 500 o 600.</p><a href="https://fonts.google.com/specimen/Instrument+Sans" target="_blank" rel="noopener">Descargar Instrument Sans</a></div></div>`)}
   ${sec("destacadas", "Destacadas", `<p>Estas son por tema. Las de cada concurso se descargan desde su distintivo.</p><div class="mkDest">${TEMAS.map(([n, id, f, c], i) => `<button data-mk="destacada" data-i="${i}"><span style="background:${f};color:${c}">${vivo(id)}</span><b>${n}</b><small>Descargar</small></button>`).join("")}</div>`)}
   ${sec("perfil", "Textos del perfil", `<div class="mkDatos"><label>Tu usuario, sin @<input data-mkp="usuario" value="${x.esc(P.usuario)}" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="tuusuario"></label><label>Nombre que se muestra<input data-mkp="nombre" value="${x.esc(P.nombre)}" placeholder="Tu nombre o tu marca"></label></div><div class="btns" id="mkRevisar">${revisar()}</div>
     <div id="mkPerfil">${perfil()}</div><h3>Lo que falta</h3><div class="mkPasos">${PASOS.map((t, i) => `<label class="mkCheck"><input type="checkbox" data-paso="${i}" ${pasos.includes(i) ? "checked" : ""}> ${t}</label>`).join("")}</div>`)}
@@ -133,7 +135,7 @@ export function preparar(guardar, guardado, s) {   // deja lista la portada de u
 }
 async function refrescar() {
   const yo = ++cola, c = document.createElement("canvas");
-  await pintar(c, P, imagen);
+  await pintar(c, P, imagen, true);
   const l = document.querySelector("#mkLienzo"); if (yo !== cola || !l) return;   // llegó otro cambio
   l.width = AN; l.height = AL; l.getContext("2d").drawImage(c, 0, 0);
 }
@@ -142,7 +144,7 @@ export function montar() {
   refrescar();
   r.querySelectorAll("[data-muestra]").forEach(async l => {   // chicas, para no gastar memoria en el teléfono
     const [s, c, titulo] = MUESTRA[l.dataset.muestra], t = document.createElement("canvas");
-    await pintar(t, { serie: s, concurso: c, titulo, banda: "", pie: "" }, null);
+    await pintar(t, { serie: s, concurso: c, titulo, banda: "", pie: "" }, null, true);
     l.width = 540; l.height = 720; l.getContext("2d").drawImage(t, 0, 240, AN, 1440, 0, 0, 540, 720); t.width = 0;
   });
   if (llega) { llega = false; requestAnimationFrame(() => q("#mk-portada").scrollIntoView()); }
@@ -183,8 +185,9 @@ export function montar() {
     if (k === "copiar") return X.copiar(textos()[i][1], "Texto copiado");
     if (k === "color") return X.copiar(b.dataset.v, `${b.dataset.v} copiado`);
     if (k === "sinfoto") { imagen = null; q("#mkAjuste").hidden = true; return refrescar(); }
+    if (k === "aPropuesta" && !imagen) return X.avisar("Falta la foto. Agrégala y la guardo");
     if (k === "aPropuesta") { const c = document.createElement("canvas"); await pintar(c, P, imagen); return X.dejar(P.para, await archivo(c, `portada-${slug(P.titulo)}.png`)).then(() => { delete P.para; X.guardar("marca", P); X.avisar("Portada guardada en la propuesta"); }, () => X.avisar("No se pudo guardar. Descárgala y agrégala desde la propuesta")); }
-    if (k === "bajar") { const c = document.createElement("canvas"); await pintar(c, P, imagen); return X.entregar([await archivo(c, `portada-${slug(P.titulo)}.png`)], "Portada descargada"); }
+    if (k === "bajar") { const c = document.createElement("canvas"); await pintar(c, P, imagen); return X.entregar([await archivo(c, `portada-${slug(P.titulo)}.png`)], imagen ? "Portada descargada" : "Descargada con el espacio de la foto transparente"); }
     if (k === "png") return X.entregar([await plana(1200, 1200, "", svg(1200, 1200, corona("marca", SIMBOLOS[i][1])), 1200, `simbolo-${SIMBOLOS[i][0]}.png`)], "Símbolo descargado");
     if (k === "svg") return X.entregar([new File([svg(1200, 1200, corona("marca", SIMBOLOS[i][1]))], `simbolo-${SIMBOLOS[i][0]}.svg`, { type: "image/svg+xml" })], "Símbolo descargado");
     if (k === "perfil") return X.entregar([await plana(1080, 1080, R.claro, svg(680, 680, corona("marca", R.oscuro)), 680, "perfil-provisorio.png")], "Imagen descargada");

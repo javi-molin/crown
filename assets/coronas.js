@@ -83,4 +83,3 @@ export function corona(id, color, extra = "") {   // el dibujo, sin <svg>
   const f = FORMAS[id] || FORMAS.marca, k = "co" + cuenta++;
   return `${f.hueco ? `<defs><mask id="${k}" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120"><path fill="#fff" d="M0 0H120V120H0Z"/><g fill="#000" color="#000">${f.hueco}</g></mask></defs>` : ""}<g fill="${color}" color="${color}"${extra}>${BANDA}<g${f.hueco ? ` mask="url(#${k})"` : ""}>${f.lleno}</g></g>`;
 }
-export const cresta = (id, color) => { const x = corona(id, color); return x.replace(BANDA, ""); };   // sin la banda: en las portadas, la banda es el campo de abajo
