@@ -1,20 +1,20 @@
 /* Marca: todo lo necesario para que el perfil se vea y suene igual siempre, y un generador de portadas.
    Los dibujos y los colores están en coronas.js. El usuario y el nombre parten con los de la cuenta y se pueden cambiar en la pantalla. */
 import { COLORES, DISTINTIVOS, corona, distintivo, tonos } from "./coronas.js";
-const TITULO = '"Gabarito",system-ui,sans-serif', TEXTO = '"Instrument Sans",system-ui,sans-serif', AN = 1080, AL = 1920;
+const TITULO = '"Literata",Georgia,serif', TEXTO = '"Instrument Sans",system-ui,sans-serif', AN = 1080, AL = 1920;
 const svg = (w, h, cuerpo) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 120 120">${cuerpo}</svg>`;
 const vivo = (id, color = "currentColor") => `<svg viewBox="0 0 120 120" aria-hidden="true">${corona(id, color)}</svg>`;
 const R = COLORES.rosa;
 
 /* la serie pone el nombre; el concurso pone la corona y el color */
 const SERIES = [
-  { id: "coronometro", serie: "Coronómetro", cuando: "Looks de una prueba con puntaje de 0 a 10.", plazo: "Mismo día · 40–60 s", titulo: "Cena de gala: ¿quién ganó?", con: "mcosmo" },
-  { id: "chile", serie: "Chile en carrera", cuando: "Reporte de la chilena que compite.", plazo: "Mismo día · 36–45 s", titulo: "Día 4: así va Chile", con: "chile" },
-  { id: "asi-se-gana", serie: "Así se gana", cuando: "Reglas, pruebas y puntajes explicados.", plazo: "Sirve semanas · 60–90 s", titulo: "Pase directo al top", con: "mw" },
-  { id: "tenemos-reina", serie: "Tenemos reina", cuando: "El resultado y tu lectura.", plazo: "Primeras horas · 45–60 s", titulo: "¿Fue justo?", con: "mgi" },
-  { id: "quien-va", serie: "¿Quién va?", cuando: "Nombres que suenan para una corona chilena, con fuente.", plazo: "24–30 h · 45 s", titulo: "Tres nombres para Miss Universo Chile", con: "chile" },
-  { id: "reinas", serie: "Reinas con historia", cuando: "Una reina y el momento que lo cambió todo.", plazo: "Sin apuro · 45–75 s", titulo: "La reina que duró 119 días", con: "mu" },
-  { id: "opinion", serie: "Mi opinión", cuando: "Una postura clara y una pregunta para discutir.", plazo: "Sin apuro · 40–60 s", titulo: "¿Debería votar el público?", con: "marca" }];
+  { id: "coronometro", serie: "Coronómetro", cuando: "Looks de una prueba con puntaje de 0 a 10.", plazo: "Mismo día · 40–60 s", titulo: "Cena de gala: *¿quién ganó?*", con: "mcosmo" },
+  { id: "chile", serie: "Chile en carrera", cuando: "Reporte de la chilena que compite.", plazo: "Mismo día · 36–45 s", titulo: "Día 4: *así va Chile*", con: "chile" },
+  { id: "asi-se-gana", serie: "Así se gana", cuando: "Reglas, pruebas y puntajes explicados.", plazo: "Sirve semanas · 60–90 s", titulo: "*Pase directo* al top", con: "mw" },
+  { id: "tenemos-reina", serie: "Tenemos reina", cuando: "El resultado y tu lectura.", plazo: "Primeras horas · 45–60 s", titulo: "¿Fue *justo?*", con: "mgi" },
+  { id: "quien-va", serie: "¿Quién va?", cuando: "Nombres que suenan para una corona chilena, con fuente.", plazo: "24–30 h · 45 s", titulo: "*Tres nombres* para Miss Universo Chile", con: "chile" },
+  { id: "reinas", serie: "Reinas con historia", cuando: "Una reina y el momento que lo cambió todo.", plazo: "Sin apuro · 45–75 s", titulo: "La reina que duró *119 días*", con: "mu" },
+  { id: "opinion", serie: "Mi opinión", cuando: "Una postura clara y una pregunta para discutir.", plazo: "Sin apuro · 40–60 s", titulo: "¿Debería votar *el público?*", con: "marca" }];
 const serie = id => SERIES.find(s => s.id === id) || SERIES[0];
 /* de una sugerencia a su portada: [serie, texto sobre el título] */
 const PARA = { looks: ["coronometro"], calendario: ["asi-se-gana", "Lo que viene"], tendencias: ["opinion", "Se comenta hoy"], referentes: ["opinion", "Se comenta hoy"], banco: ["asi-se-gana"], chile: ["chile"], perfil: ["opinion", "Empieza aquí"], entender: ["asi-se-gana", "Para entender"], historias: ["reinas"], "sf-chile": ["chile", "Chile y sus coronas"], diseno: ["coronometro", "Por dentro"], opinion: ["opinion"] };
@@ -25,19 +25,38 @@ function dibujo(s) {
   if (!imagenes.has(s)) imagenes.set(s, new Promise((ok, mal) => { const i = new Image(); i.onload = () => ok(i); i.onerror = mal; i.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(s); }));
   return imagenes.get(s);
 }
-const letras = () => Promise.all([`700 90px ${TITULO}`, `600 40px ${TEXTO}`].map(f => document.fonts.load(f))).catch(() => {});   // sin esperarlas, el lienzo dibuja con otra letra
+const letras = () => Promise.all([`700 90px ${TITULO}`, `italic 300 90px ${TITULO}`, `600 40px ${TEXTO}`].map(f => document.fonts.load(f))).catch(() => {});   // sin esperarlas, el lienzo dibuja con otra letra
 
-function parejas(g, xs) {   // con dos líneas, corta donde queden más parecidas: nada de una palabra sola abajo
-  if (xs.length !== 2) return xs.slice(0, 4);
-  const ws = xs.join(" ").split(" "), largo = c => Math.max(...c.map(x => g.measureText(x).width));
-  return ws.slice(1).map((_, i) => [ws.slice(0, i + 1).join(" "), ws.slice(i + 1).join(" ")]).reduce((a, b) => largo(b) < largo(a) ? b : a);
+const limpio = t => t.replaceAll("*", "");
+/* un título tiene dos voces: lo importante en grueso y lo demás en fino. Se marca con *asteriscos*; si no hay, se elige solo:
+   un nombre propio de dos palabras o más, lo que va después de dos puntos, o la segunda mitad */
+function voces(titulo) {
+  let t = titulo.trim();
+  if (!t.includes("*")) {
+    const nombre = t.match(/\p{Lu}[\p{L}’'-]+(?: \p{Lu}[\p{L}’'-]+)+/u)?.[0], ws = t.split(/\s+/), medio = Math.ceil(ws.length / 2);
+    if (nombre) t = t.replace(nombre, `*${nombre}*`);
+    else if (/: ./.test(t)) t = t.replace(/: (.+)$/, ": *$1*");
+    else t = ws.length < 3 ? `*${t}*` : `${ws.slice(0, medio).join(" ")} *${ws.slice(medio).join(" ")}*`;
+  }
+  return t.split("*").map((x, i) => [x.trim(), i % 2 === 1]).filter(([x]) => x);
 }
-function lineas(g, texto, ancho) {   // la letra más grande que quepa: hasta dos líneas, o tres más chicas
-  for (let t = 92; ; t -= 2) {
-    g.font = `700 ${t}px ${TITULO}`;
-    const xs = [""];
-    for (const w of texto.trim().split(/\s+/)) { const u = xs.at(-1) ? xs.at(-1) + " " + w : w; g.measureText(u).width <= ancho || !xs.at(-1) ? xs[xs.length - 1] = u : xs.push(w); }
-    if (t <= 56 || xs.length <= (t > 66 ? 2 : 3) && xs.every(x => g.measureText(x).width <= ancho)) return [t, parejas(g, xs)];
+const letra = (t, fuerte, fino = .76) => fuerte ? `700 ${t}px ${TITULO}` : `italic 300 ${Math.round(t * fino)}px ${TITULO}`;
+function componer(g, titulo, ancho, alto) {   // [texto, fuerte, alto de línea] con la letra más grande que quepa
+  const partes = voces(titulo);
+  for (let t = 164; ; t -= 2) {
+    const xs = [];
+    for (const [x, f] of partes) {
+      g.font = letra(t, f); let l = "";
+      for (const w of x.split(/\s+/)) { const u = l ? l + " " + w : w; if (l && g.measureText(u).width > ancho) { xs.push([l, f]); l = w; } else l = u; }
+      xs.push([l, f]);
+    }
+    const talla = f => f ? t : t * .76, cabe = xs.every(([x, f]) => (g.font = letra(t, f), g.measureText(x).width <= ancho));
+    const total = talla(xs[0][1]) * .7 + xs.slice(1).reduce((a, [, f]) => a + talla(f) * 1.04, 0);
+    if (t > 60 && !(cabe && total <= alto && xs.length <= Math.max(partes.length, t > 96 ? 2 : 3))) continue;
+    let fino = .76;   // si sobra lugar, lo fino crece para que también se lea en la grilla
+    const medir = r => xs.reduce((a, [, f], i) => a + (f ? t : t * r) * (i ? 1.04 : .7), 0);
+    while (fino < .94 && medir(fino + .02) <= alto && xs.every(([x, f]) => f || (g.font = letra(t, f, fino + .02), g.measureText(x).width <= ancho * .9))) fino += .02;
+    return { t, xs, fino, total: medir(fino), talla: f => f ? t : t * fino };
   }
 }
 /* sin un concurso en particular, la portada lleva el dibujo de su serie */
@@ -59,12 +78,17 @@ async function pintar(lienzo, p, foto, ejemplo) {
   }
   const y = FOTO - 10, borde = y - SUBE;
   g.fillStyle = figura; g.beginPath(); g.moveTo(0, borde); g.quadraticCurveTo(540, 2 * y - borde, AN, borde); g.lineTo(AN, AL); g.lineTo(0, AL); g.fill();
-  g.fillStyle = fondo; g.textAlign = "left"; g.font = `600 42px ${TITULO}`; g.fillText(p.banda.trim() || s.serie, M, 1380, AN - 2 * M);
-  const [t, xs] = lineas(g, p.titulo || " ", AN - 2 * M), y0 = 1431 + t * .7;
-  g.font = `700 ${t}px ${TITULO}`; xs.forEach((x, i) => g.fillText(x, M, y0 + i * t * 1.04));
-  const lado = 156, k = lado / 120;   // la banda de la corona termina en x 107, y 110: ahí se apoya en el margen
+  g.strokeStyle = figura; g.lineWidth = 3; g.beginPath(); g.moveTo(0, borde - 18); g.quadraticCurveTo(540, 2 * y - borde - 18, AN, borde - 18); g.stroke();   // el ribete de la banda
+  g.fillStyle = fondo; g.textAlign = "left";
+  const alto = 256, { t, xs, total, talla, fino } = componer(g, p.titulo || " ", AN - 2 * M, alto);
+  g.letterSpacing = "-1.5px";
+  let by = 1368 + (alto - total) / 2 + talla(xs[0][1]) * .7;
+  xs.forEach(([x, f], i) => { if (i) by += talla(f) * 1.04; g.font = letra(t, f, fino); g.fillText(x, M - (f ? t * .03 : 0), by); });
+  g.letterSpacing = "0px";
+  const lado = 160, k = lado / 120, pie = p.pie.trim();   // la banda de la corona termina en x 107, y 110: ahí se apoya en el margen
   g.drawImage(sello, AN - M - 107 * k, AL - M - 110 * k, lado, lado);
-  g.font = `500 36px ${TITULO}`; g.fillText(p.pie, M, AL - M, 640);
+  g.font = `600 54px ${TEXTO}`; g.fillText(p.banda.trim() || s.serie, M, AL - M - (pie ? 60 : 0), 620);
+  if (pie) { g.font = `500 44px ${TEXTO}`; g.fillText(pie, M, AL - M, 620); }
 }
 const archivo = (lienzo, nombre) => new Promise(ok => lienzo.toBlob(b => ok(new File([b], nombre, { type: "image/png" })), "image/png"));
 async function plana(w, h, fondo, dib, lado, nombre) {   // un dibujo centrado sobre un color
@@ -75,7 +99,7 @@ async function plana(w, h, fondo, dib, lado, nombre) {   // un dibujo centrado s
 }
 const SIMBOLOS = [["burdeo", R.oscuro, R.claro], ["rosa", R.claro, R.oscuro], ["blanco", "#ffffff", R.medio]];
 const TEMAS = [["Empieza aquí", "marca", R.claro, R.oscuro], ["Chile", "chile", R.medio, R.claro], ["Looks", "looks", COLORES.lila.claro, COLORES.lila.oscuro], ["Coronómetro", "puntaje", COLORES.oro.claro, COLORES.oro.oscuro], ["Así se gana", "gana", COLORES.azul.claro, COLORES.azul.oscuro]];
-const MUESTRA = [["coronometro", "mcosmo", "Cena de gala: ¿quién ganó?"], ["asi-se-gana", "mu", "La corona, pluma por pluma"], ["chile", "chile", "Día 4: así va Chile"], ["tenemos-reina", "ms", "¿Fue justo?"], ["opinion", "marca", "Me creo missóloga"], ["coronometro", "rh", "Mi top 5 de la noche"]];
+const MUESTRA = [["coronometro", "mcosmo", "Cena de gala: *¿quién ganó?*"], ["asi-se-gana", "mu", "*La corona,* pluma por pluma"], ["chile", "chile", "Día 4: *así va Chile*"], ["tenemos-reina", "ms", "¿Fue *justo?*"], ["opinion", "marca", "Me creo *missóloga*"], ["coronometro", "rh", "*Mi top 5* de la noche"]];
 const CRITERIOS = [["Una sola idea", "Cada corona cuenta algo propio de su concurso. Si hay que explicar dos cosas, sobra una."], ["Se reconoce chica", "Tiene que entenderse a 24 píxeles, como marca de agua o en una destacada."], ["Funciona en un color", "Sin degradados, brillos ni contornos. Si no sirve en un color, el dibujo está mal."], ["Todas son familia", "La misma banda curva, la misma cuadrícula y las mismas perlas. Cambia solo lo de arriba."]];
 const PASOS = ["Subir la misma foto de perfil en las dos: tu cara muy de cerca, fondo rosa", "Subir las portadas de las destacadas", "Subir los primeros nueve videos y fijar el de presentación", "Reservar @segunjavi en YouTube", "Buscar el nombre en INAPI antes de vender algo"];
 
@@ -106,24 +130,25 @@ export async function vista(x) {
   P.usuario ||= "segunjavi"; P.nombre ||= "Según Javi";
   const pasos = x.guardado("marcaTareas", []);
   const S = [["distintivos", "Distintivos"], ["portada", "Crear portada"], ["uso", "En el perfil"], ["simbolo", "Símbolo"], ["color", "Color"], ["letra", "Letra"], ["destacadas", "Destacadas"], ["perfil", "Textos del perfil"], ["series", "Series"], ["voz", "Voz"], ["puntaje", "Puntaje"], ["reglas", "Reglas"], ["maquillaje", "Maquillaje"]];
-  return `<div id="marca"><header class="mkHero"><div><h1>Según Javi</h1><p>Una corona hecha de comillas: lo que pasó en el certamen, según Javi.</p></div>${vivo("marca")}</header>
+  return `<div id="marca"><header class="mkHero"><div><h1><i>Según</i> Javi</h1><p>Una corona hecha de comillas: lo que pasó en el certamen, según Javi.</p></div>${vivo("marca")}</header>
   <nav class="fila mkNav" aria-label="Ir a una parte de la marca">${S.map(([i, t]) => `<button class="chip" data-ir="mk-${i}">${t}</button>`).join("")}</nav>
   ${sec("distintivos", "Un distintivo por concurso", `<p>Todas las coronas comparten la misma banda. Lo de arriba cuenta algo propio de cada concurso.</p><div class="mkDist"><div class="mkDetalle" id="mkDetalle" aria-live="polite">${detalle()}</div><div class="mkMuro">${DISTINTIVOS.map(baldosa).join("")}</div></div><p class="nota">Son dibujos propios, no logos oficiales. Úsalos para ordenar tu contenido, no para hablar en nombre de un concurso.</p>`)}
   ${sec("portada", "Crear portada", `<div class="mkEditor"><div class="mkVista"><canvas id="mkLienzo" role="img" aria-label="Vista previa de la portada"></canvas></div><div class="mkCampos">
     <div class="fila envuelve" role="group" aria-label="Serie">${SERIES.map(s => `<button class="chip" data-mk="serie" data-v="${s.id}" aria-pressed="${s.id === P.serie}">${s.serie}</button>`).join("")}</div>
     <label>Concurso<select id="mkConcurso">${DISTINTIVOS.map(d => `<option value="${d.id}" ${d.id === P.concurso ? "selected" : ""}>${d.id === "marca" ? "Ninguno en particular" : d.nombre}</option>`).join("")}</select></label>
     <label>Título<textarea id="mkTitulo" data-mkp="titulo" rows="2">${x.esc(P.titulo)}</textarea></label>
-    <label>Texto sobre el título<input data-mkp="banda" value="${x.esc(P.banda)}" placeholder="${x.esc(serie(P.serie).serie)}"></label>
-    <label>Línea de abajo<input data-mkp="pie" value="${x.esc(P.pie)}" placeholder="Miss Cosmo 2026"></label>
+    <p class="nota">Pon *asteriscos* alrededor de lo que quieras en grueso. El resto va en fino. Sin asteriscos, lo elijo por ti.</p>
+    <label>Texto de abajo<input data-mkp="banda" value="${x.esc(P.banda)}" placeholder="${x.esc(serie(P.serie).serie)}"></label>
+    <label>Segunda línea de abajo<input data-mkp="pie" value="${x.esc(P.pie)}" placeholder="Miss Cosmo 2026"></label>
     <label class="btn mkFoto">Poner una foto<input type="file" accept="image/*" id="mkFoto"></label>
     <div id="mkAjuste" ${imagen ? "" : "hidden"}><label>Acercar<input type="range" min="100" max="260" data-mkp="zoom" value="${P.zoom}"></label><label>Mover hacia los lados<input type="range" min="0" max="100" data-mkp="x" value="${P.x}"></label><label>Mover hacia arriba o abajo<input type="range" min="0" max="100" data-mkp="y" value="${P.y}"></label><button class="btn" data-mk="sinfoto">Quitar foto</button></div>
     <div class="btns">${P.para ? '<button class="btn fuerte" data-mk="aPropuesta">Guardar en la propuesta</button>' : ""}<button class="btn ${P.para ? "" : "fuerte"}" data-mk="bajar">Descargar portada</button></div><p class="nota">1080 × 1920. La foto ocupa 1080 × 1310 y el título queda dentro de lo que muestra la grilla de Instagram. Sin foto, ese espacio se descarga transparente, para ponerla sobre un video. Tu foto no sale de este dispositivo.</p></div></div>`)}
-  ${sec("uso", "En el perfil", `<p>Toda portada lleva foto: es lo más grande. El banner ocupa menos de un tercio, con el color del concurso y su distintivo abajo a la derecha. Tu logo no va: ya está en el perfil.</p><div class="mkGrilla">${MUESTRA.map(([, c, t], i) => `<canvas data-muestra="${i}" role="img" aria-label="Portada de ejemplo: ${t}, ${distintivo(c).nombre}"></canvas>`).join("")}</div><p class="nota">Títulos de ejemplo. La silueta marca dónde va tu foto.</p>`)}
+  ${sec("uso", "En el perfil", `<p>Toda portada lleva foto: es lo más grande. El banner ocupa menos de un tercio, con el color del concurso y su distintivo abajo a la derecha. Tu logo no va: ya está en el perfil.</p><div class="mkGrilla">${MUESTRA.map(([, c, t], i) => `<canvas data-muestra="${i}" role="img" aria-label="Portada de ejemplo: ${limpio(t)}, ${distintivo(c).nombre}"></canvas>`).join("")}</div><p class="nota">Títulos de ejemplo. La silueta marca dónde va tu foto.</p>`)}
   ${sec("simbolo", "Símbolo", `<p>Cuatro comillas, dos que abren y dos que cierran, paradas sobre una banda. Se leen como cita y como corona.</p><div class="mkSim">${SIMBOLOS.map(([n, c, f], i) => `<div><div style="background:${f};color:${c}">${vivo("marca")}</div><b>${n[0].toUpperCase() + n.slice(1)}</b><button class="btn" data-mk="png" data-i="${i}">PNG</button><button class="btn" data-mk="svg" data-i="${i}">SVG</button></div>`).join("")}</div>
     <div class="mkTam" aria-label="El símbolo en cuatro tamaños">${[96, 48, 32, 24].map(t => `<span><i style="width:${t}px">${vivo("marca")}</i><small>${t} px</small></span>`).join("")}</div>
     <h3>Cuatro reglas para dibujar una corona nueva</h3><dl class="mkCrit">${CRITERIOS.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl><button class="btn" data-mk="perfil">Foto de perfil provisoria</button>`)}
   ${sec("color", "Color", `<p>Rosa y burdeo son los de la marca. Cada concurso toma una de las seis familias. Toca un color para copiarlo.</p><div class="mkFam">${Object.values(COLORES).map(f => `<div><b>${f.nombre}</b>${[["claro", f.oscuro], ["medio", f === R ? "#fff" : f.oscuro], ["oscuro", f.claro]].map(([t, l]) => `<button data-mk="color" data-v="${f[t]}" style="background:${f[t]};color:${l}">${f[t]}</button>`).join("")}</div>`).join("")}</div><p class="nota">Una sola familia por pieza: claro con oscuro, o al revés. Los claros comparten luminosidad y los oscuros también, por eso combinan entre sí.</p>`)}
-  ${sec("letra", "Letra", `<div class="mkLetras"><div><p class="mkLetra">Le doy un siete</p><p><b>Gabarito</b> para títulos, en 700. Letras abiertas y trazo parejo: se lee en la grilla del teléfono, y sus curvas redondas van con las comillas de la corona. Nunca bajo 56 px en una portada.</p><a href="https://fonts.google.com/specimen/Gabarito" target="_blank" rel="noopener">Descargar Gabarito</a></div><div><p class="mkLetra sans">y te explico los tres que perdió</p><p><b>Instrument Sans</b> para todo lo demás: subtítulos, series, fechas y puntajes. En 500 o 600.</p><a href="https://fonts.google.com/specimen/Instrument+Sans" target="_blank" rel="noopener">Descargar Instrument Sans</a></div></div>`)}
+  ${sec("letra", "Letra", `<div class="mkLetras"><div><p class="mkLetra"><i>Le doy</i> un siete</p><p><b>Literata</b> para títulos, con dos voces: en grueso lo que importa, en cursiva fina lo que acompaña. Una sola idea en grueso por título. Tiene remates de revista, pero el trazo aguanta en chico.</p><a href="https://fonts.google.com/specimen/Literata" target="_blank" rel="noopener">Descargar Literata</a></div><div><p class="mkLetra sans">y te explico los tres que perdió</p><p><b>Instrument Sans</b> para todo lo demás: subtítulos, series, fechas y puntajes. En 500 o 600.</p><a href="https://fonts.google.com/specimen/Instrument+Sans" target="_blank" rel="noopener">Descargar Instrument Sans</a></div></div>`)}
   ${sec("destacadas", "Destacadas", `<p>Estas son por tema. Las de cada concurso se descargan desde su distintivo.</p><div class="mkDest">${TEMAS.map(([n, id, f, c], i) => `<button data-mk="destacada" data-i="${i}"><span style="background:${f};color:${c}">${vivo(id)}</span><b>${n}</b><small>Descargar</small></button>`).join("")}</div>`)}
   ${sec("perfil", "Textos del perfil", `<div class="mkDatos"><label>Tu usuario, sin @<input data-mkp="usuario" value="${x.esc(P.usuario)}" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="tuusuario"></label><label>Nombre que se muestra<input data-mkp="nombre" value="${x.esc(P.nombre)}" placeholder="Tu nombre o tu marca"></label></div><div class="btns" id="mkRevisar">${revisar()}</div>
     <div id="mkPerfil">${perfil()}</div><h3>Lo que falta</h3><div class="mkPasos">${PASOS.map((t, i) => `<label class="mkCheck"><input type="checkbox" data-paso="${i}" ${pasos.includes(i) ? "checked" : ""}> ${t}</label>`).join("")}</div>`)}
