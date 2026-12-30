@@ -218,6 +218,14 @@ a.chip{display:inline-flex;align-items:center;text-decoration:none}.quieta{color
 /* marca */
 @font-face{font-family:"Literata";src:url(fonts/literata-700.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Literata";src:url(fonts/literata-fina.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Playfair";src:url(fonts/playfair-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Playfair";src:url(fonts/playfair-fina.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(fonts/bodoni-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(fonts/bodoni-fina.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-fina.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Outfit";src:url(fonts/outfit-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Outfit";src:url(fonts/outfit-fina.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
 .mkHero i,.mkLetra i{font-weight:300}
 @font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
 #marca{font-family:"Instrument Sans",system-ui,sans-serif;max-width:1240px;margin:auto;--r:14px}#marca svg{display:block;width:100%;height:auto}
@@ -231,9 +239,10 @@ a.chip{display:inline-flex;align-items:center;text-decoration:none}.quieta{color
 .mkMuro{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px 12px}.mkMuro button{background:none;border:0;padding:0;cursor:pointer;text-align:left;min-width:0;display:flex;flex-direction:column;gap:7px}.mkMuro span{display:block;border-radius:12px;padding:19%;transition:transform .18s}.mkMuro b{font-size:.84rem;font-weight:600;line-height:1.2}.mkMuro button[aria-pressed=true] span{box-shadow:0 0 0 3px var(--fondo),0 0 0 5px var(--tinta)}
 @media (hover:hover) and (prefers-reduced-motion:no-preference){.mkMuro button:hover span{transform:translateY(-3px)}}
 .mkEditor{display:grid;grid-template-columns:minmax(0,340px) minmax(0,560px);gap:32px;align-items:start}
-.mkVista{border-radius:var(--r);overflow:hidden;background:repeating-conic-gradient(var(--panel2) 0 25%,var(--panel) 0 50%) 0 0/24px 24px}.mkVista canvas{display:block;width:100%;aspect-ratio:9/16}
+.mkVista{position:sticky;top:130px;border-radius:var(--r);overflow:hidden;background:repeating-conic-gradient(var(--panel2) 0 25%,var(--panel) 0 50%) 0 0/24px 24px}.mkVista canvas{display:block;width:100%;aspect-ratio:9/16}
 .mkCampos{display:grid;gap:14px}.mkCampos label:not(.btn,.mkCheck),.mkDatos label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
 .mk input:not([type]),.mkCampos textarea,.mkCampos select{width:100%;min-height:44px;background:var(--panel);border:1px solid var(--linea);border-radius:var(--r);padding:10px 12px;font-size:16px;font-weight:400}.mkCampos textarea{min-height:0;height:auto;resize:vertical}
+#mkMini{display:none;position:sticky;top:122px;z-index:2;box-sizing:border-box;width:100%;height:auto;padding:0 calc(50% - 115px) 12px;background:var(--fondo)}.mkTipo{border:1px solid var(--linea);border-radius:var(--r);padding:16px;margin:0;min-width:0;display:grid;gap:14px}.mkTipo legend{font-weight:700;padding:0 6px}.mkTipo .btn{justify-self:start}.mkTipo output{font-weight:400;opacity:.7}.mkDos{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
 .mkCampos input[type=range]{width:100%;min-height:36px;accent-color:#b81e5d}#mkAjuste{display:grid;gap:10px}
 .mkFoto{position:relative;justify-self:start}.mkFoto input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.mkFoto:focus-within{outline:2px solid var(--acento);outline-offset:2px}
 .mkCheck{display:flex;gap:10px;align-items:center;min-height:44px}.mkCheck input{width:20px;height:20px;flex:none;accent-color:#b81e5d}
@@ -252,7 +261,7 @@ a.chip{display:inline-flex;align-items:center;text-decoration:none}.quieta{color
 .idea .btns>:last-child:nth-child(odd){grid-column:1/-1}
 .mk .dosCol{row-gap:22px}.mkPasos{display:grid;gap:4px}
 @media (max-width:860px){.mkDist{grid-template-columns:minmax(0,1fr)}.mkDetalle{position:static;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px;align-items:center}.mkInfo{padding:0}.mkFam{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:20px}.mkLetras{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:760px){.mk{margin-top:52px}.mkEditor{grid-template-columns:minmax(0,1fr)}.mkVista{width:min(68vw,280px);margin:auto}}
+@media (max-width:760px){.mk{margin-top:52px}.mkEditor{grid-template-columns:minmax(0,1fr)}#mkMini{display:block}.mkVista{position:static;width:min(68vw,280px);margin:auto}}
 @media (max-width:560px){.mkHero{grid-template-columns:minmax(0,1fr);padding:4px 22px 28px}.mkHero svg{order:-1;max-width:220px;margin:18px auto 6px}.mkDetalle{grid-template-columns:minmax(0,1fr)}.mkGrande{padding:7% 24%}.mkMuro{grid-template-columns:repeat(3,minmax(0,1fr))}.mkSim>div>div{padding:12% 18%}.mkSim .btn{padding:9px 12px}}
 
 

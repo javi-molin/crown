@@ -1,7 +1,6 @@
 /* Marca: todo lo necesario para que el perfil se vea y suene igual siempre, y un generador de portadas.
    Los dibujos y los colores están en coronas.js. El usuario y el nombre parten con los de la cuenta y se pueden cambiar en la pantalla. */
 import { COLORES, DISTINTIVOS, corona, distintivo, tonos } from "./coronas.js";
-const TITULO = '"Literata",Georgia,serif', TEXTO = '"Instrument Sans",system-ui,sans-serif', AN = 1080, AL = 1920;
 const svg = (w, h, cuerpo) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 120 120">${cuerpo}</svg>`;
 const vivo = (id, color = "currentColor") => `<svg viewBox="0 0 120 120" aria-hidden="true">${corona(id, color)}</svg>`;
 const R = COLORES.rosa;
@@ -25,7 +24,13 @@ function dibujo(s) {
   if (!imagenes.has(s)) imagenes.set(s, new Promise((ok, mal) => { const i = new Image(); i.onload = () => ok(i); i.onerror = mal; i.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(s); }));
   return imagenes.get(s);
 }
-const letras = () => Promise.all([`700 90px ${TITULO}`, `italic 300 90px ${TITULO}`, `600 40px ${TEXTO}`].map(f => document.fonts.load(f))).catch(() => {});   // sin esperarlas, el lienzo dibuja con otra letra
+const TEXTO = '"Instrument Sans",system-ui,sans-serif', AN = 1080, AL = 1920;
+/* letras para elegir en el título: [nombre, familia, estilo de la fina] */
+const LETRAS = { literata: ["Literata, de revista", '"Literata",Georgia,serif', "italic 300"], playfair: ["Playfair, clásica", '"Playfair",Georgia,serif', "italic 300"], bodoni: ["Bodoni, de moda", '"Bodoni Moda",Georgia,serif', "italic 300"],
+  fraunces: ["Fraunces, con curvas", '"Fraunces",Georgia,serif', "italic 300"], outfit: ["Outfit, geométrica", '"Outfit",system-ui,sans-serif', "300"], instrument: ["Instrument, sencilla", '"Instrument Sans",system-ui,sans-serif', "400"] };
+const AUTO = { lGrueso: "literata", lFino: "literata", tGrueso: 100, tFino: 100, tAbajo: 100 };
+const letra = (p, px, fuerte) => { const l = LETRAS[fuerte ? p.lGrueso : p.lFino] || LETRAS.literata; return `${fuerte ? "700" : l[2]} ${Math.round(px)}px ${l[1]}`; };
+const letras = p => Promise.all([letra(p, 90, true), letra(p, 90, false), `600 40px ${TEXTO}`].map(f => document.fonts.load(f))).catch(() => {});   // sin esperarlas, el lienzo dibuja con otra letra
 
 const limpio = t => t.replaceAll("*", "");
 /* un título tiene dos voces: lo importante en grueso y lo demás en fino. Se marca con *asteriscos*; si no hay, se elige solo:
@@ -40,24 +45,27 @@ function voces(titulo) {
   }
   return t.split("*").map((x, i) => [x.trim(), i % 2 === 1]).filter(([x]) => x);
 }
-const letra = (t, fuerte, fino = .76) => fuerte ? `700 ${t}px ${TITULO}` : `italic 300 ${Math.round(t * fino)}px ${TITULO}`;
-function componer(g, titulo, ancho, alto) {   // [texto, fuerte, alto de línea] con la letra más grande que quepa
-  const partes = voces(titulo);
-  for (let t = 164; ; t -= 2) {
-    const xs = [];
+const avance = f => f ? 1.03 : .97;   // alto de línea de cada voz
+const CRECE = 240;   // lo más que sube el banner si agrandas el título a mano
+function componer(g, p, ancho, alto) {   // primero la letra más grande que quepa; después, los tamaños elegidos a mano
+  const partes = voces(p.titulo || " "), mide = (x, px, f) => (g.font = letra(p, px, f), g.measureText(x).width);
+  const armar = (G, F) => {
+    const xs = [], px = f => f ? G : F;
     for (const [x, f] of partes) {
-      g.font = letra(t, f); let l = "";
-      for (const w of x.split(/\s+/)) { const u = l ? l + " " + w : w; if (l && g.measureText(u).width > ancho) { xs.push([l, f]); l = w; } else l = u; }
+      let l = "";
+      for (const w of x.split(/\s+/)) { const u = l ? l + " " + w : w; if (l && mide(u, px(f), f) > ancho) { xs.push([l, f]); l = w; } else l = u; }
       xs.push([l, f]);
     }
-    const talla = f => f ? t : t * .76, cabe = xs.every(([x, f]) => (g.font = letra(t, f), g.measureText(x).width <= ancho));
-    const total = talla(xs[0][1]) * .7 + xs.slice(1).reduce((a, [, f]) => a + talla(f) * (f ? 1.03 : .97), 0);
-    if (t > 60 && !(cabe && total <= alto && xs.length <= Math.max(partes.length, t > 96 ? 2 : 3))) continue;
-    let fino = .76;   // si sobra lugar, lo fino crece para que también se lea en la grilla
-    const medir = r => xs.reduce((a, [, f], i) => a + (f ? t : t * r) * (i ? (f ? 1.03 : .97) : .7), 0);
-    while (fino < .94 && medir(fino + .02) <= alto && xs.every(([x, f]) => f || (g.font = letra(t, f, fino + .02), g.measureText(x).width <= ancho * .9))) fino += .02;
-    return { t, xs, fino, total: medir(fino), talla: f => f ? t : t * fino };
-  }
+    return { xs, px, total: xs.reduce((a, [, f], i) => a + px(f) * (i ? avance(f) : .7), 0), cabe: xs.every(([x, f]) => mide(x, px(f), f) <= ancho) };
+  };
+  let t = 164, a;
+  while (a = armar(t, t * .76), t > 60 && !(a.cabe && a.total <= alto && a.xs.length <= Math.max(partes.length, t > 96 ? 2 : 3))) t -= 2;
+  let fino = .76;   // si sobra lugar, lo fino crece para que también se lea en la grilla
+  for (let b; fino < .94 && (b = armar(t, t * (fino + .02)), b.total <= alto && b.xs.length === a.xs.length && b.xs.every(([x, f]) => f || mide(x, b.px(f), f) <= ancho * .9)); fino += .02) a = b;
+  if (p.tGrueso === 100 && p.tFino === 100) return a;
+  let G = t * p.tGrueso / 100, F = t * fino * p.tFino / 100;
+  while (a = armar(G, F), !(a.cabe && a.total <= alto + CRECE) && Math.max(G, F) > 40) { G *= .98; F *= .98; }
+  return a;
 }
 /* sin un concurso en particular, la portada lleva el dibujo de su serie */
 const DE_SERIE = { coronometro: "puntaje", "asi-se-gana": "gana", "tenemos-reina": "gana" };
@@ -65,8 +73,9 @@ const DE_SERIE = { coronometro: "puntaje", "asi-se-gana": "gana", "tenemos-reina
    Sin foto, la descarga deja ese espacio transparente. En pantalla, «ejemplo» dibuja una silueta para mostrar dónde va. */
 const FOTO = 1310, SUBE = 84, M = 96;   // M: el mismo margen a los cuatro lados, también para el dibujo
 async function pintar(lienzo, p, foto, ejemplo) {
+  p = { ...AUTO, ...p };
   const s = serie(p.serie), d = distintivo(p.concurso), [fondo, figura] = tonos(d), fam = COLORES[d.color[0]];
-  const [sello] = await Promise.all([dibujo(svg(400, 400, corona(d.id === "marca" ? DE_SERIE[s.id] || "opinion" : d.id, fondo))), letras()]);
+  const [sello] = await Promise.all([dibujo(svg(400, 400, corona(d.id === "marca" ? DE_SERIE[s.id] || "opinion" : d.id, fondo))), letras(p)]);
   const g = lienzo.getContext("2d"); lienzo.width = AN; lienzo.height = AL;
   if (foto) {
     const e = Math.max(AN / foto.width, FOTO / foto.height) * p.zoom / 100, w = foto.width * e, h = foto.height * e;
@@ -76,19 +85,19 @@ async function pintar(lienzo, p, foto, ejemplo) {
     g.fillStyle = "rgb(255 255 255/.34)"; g.beginPath(); g.ellipse(540, 620, 190, 240, 0, 0, 7); g.fill();
     g.beginPath(); g.moveTo(110, FOTO); g.bezierCurveTo(130, 1010, 330, 960, 450, 920); g.quadraticCurveTo(540, 1000, 630, 920); g.bezierCurveTo(750, 960, 950, 1010, 970, FOTO); g.fill();
   }
-  const y = FOTO - 10, borde = y - SUBE;
+  const alto = 240, { xs, px, total } = componer(g, p, AN - 2 * M, alto), sube = Math.max(0, total - alto + (p.pie.trim() ? Math.max(0, p.tAbajo - 100) * 1.2 : 0));
+  const y = FOTO - 10 - sube, borde = y - SUBE;
   g.fillStyle = figura; g.beginPath(); g.moveTo(0, borde); g.quadraticCurveTo(540, 2 * y - borde, AN, borde); g.lineTo(AN, AL); g.lineTo(0, AL); g.fill();
   g.strokeStyle = figura; g.lineWidth = 3; g.beginPath(); g.moveTo(0, borde - 18); g.quadraticCurveTo(540, 2 * y - borde - 18, AN, borde - 18); g.stroke();   // el ribete de la banda
   g.fillStyle = fondo; g.textAlign = "left";
-  const alto = 240, { t, xs, total, talla, fino } = componer(g, p.titulo || " ", AN - 2 * M, alto);
-  g.letterSpacing = "-1.5px";
-  let by = 1352 + (alto - total) / 2 + talla(xs[0][1]) * .7;
-  xs.forEach(([x, f], i) => { if (i) by += talla(f) * (f ? 1.03 : .97); g.font = letra(t, f, fino); g.fillText(x, M - (f ? t * .03 : 0), by); });
+  let by = 1352 - sube + Math.max(0, alto - total) / 2 + px(xs[0][1]) * .7;
+  xs.forEach(([x, f], i) => { if (i) by += px(f) * avance(f); g.font = letra(p, px(f), f); g.letterSpacing = `${-px(f) * .01}px`; g.fillText(x, M + g.measureText(x).actualBoundingBoxLeft, by); });
   g.letterSpacing = "0px";
   const lado = 160, k = lado / 120, pie = p.pie.trim();   // la banda de la corona termina en x 107, y 110: ahí se apoya en el margen
   g.drawImage(sello, AN - M - 107 * k, AL - M - 110 * k, lado, lado);
-  g.font = `600 54px ${TEXTO}`; g.fillText(p.banda.trim() || s.serie, M, AL - M - (pie ? 60 : 0), 620);
-  if (pie) { g.font = `500 44px ${TEXTO}`; g.fillText(pie, M, AL - M, 620); }
+  const abajo = (x, peso, base, by) => { let n = base * p.tAbajo / 100; while (g.font = `${peso} ${n}px ${TEXTO}`, g.measureText(x).width > 690 && n > 24) n -= 1; g.fillText(x, M, by); };
+  abajo(p.banda.trim() || s.serie, 600, 54, AL - M - (pie ? 60 * p.tAbajo / 100 : 0));
+  if (pie) abajo(pie, 500, 44, AL - M);
 }
 const archivo = (lienzo, nombre) => new Promise(ok => lienzo.toBlob(b => ok(new File([b], nombre, { type: "image/png" })), "image/png"));
 async function plana(w, h, fondo, dib, lado, nombre) {   // un dibujo centrado sobre un color
@@ -126,7 +135,7 @@ const baldosa = d => { const [f, c] = tonos(d); return `<button data-mk="distint
 
 export async function vista(x) {
   X = x;
-  P = { serie: "coronometro", concurso: "mcosmo", banda: "", titulo: SERIES[0].titulo, pie: "", x: 50, y: 30, zoom: 100, usuario: "", nombre: "", ...x.guardado("marca", {}) };
+  P = { serie: "coronometro", concurso: "mcosmo", banda: "", titulo: SERIES[0].titulo, pie: "", x: 50, y: 30, zoom: 100, usuario: "", nombre: "", ...AUTO, ...x.guardado("marca", {}) };
   P.usuario ||= "segunjavi"; P.nombre ||= "Según Javi";
   const pasos = x.guardado("marcaTareas", []);
   const S = [["distintivos", "Distintivos"], ["portada", "Crear portada"], ["uso", "En el perfil"], ["simbolo", "Símbolo"], ["color", "Color"], ["letra", "Letra"], ["destacadas", "Destacadas"], ["perfil", "Textos del perfil"], ["series", "Series"], ["voz", "Voz"], ["puntaje", "Puntaje"], ["reglas", "Reglas"], ["maquillaje", "Maquillaje"]];
@@ -138,6 +147,11 @@ export async function vista(x) {
     <label>Concurso<select id="mkConcurso">${DISTINTIVOS.map(d => `<option value="${d.id}" ${d.id === P.concurso ? "selected" : ""}>${d.id === "marca" ? "Ninguno en particular" : d.nombre}</option>`).join("")}</select></label>
     <label>Título<textarea id="mkTitulo" data-mkp="titulo" rows="2">${x.esc(P.titulo)}</textarea></label>
     <p class="nota">Pon *asteriscos* alrededor de lo que quieras en grueso. El resto va en fino. Sin asteriscos, lo elijo por ti.</p>
+    <fieldset class="mkTipo"><legend>Letra y tamaño</legend>
+      <canvas id="mkMini" width="540" height="480" aria-hidden="true"></canvas>
+      <div class="mkDos">${[["lGrueso", "Letra gruesa"], ["lFino", "Letra fina"]].map(([k, t]) => `<label>${t}<select data-mkp="${k}">${Object.entries(LETRAS).map(([id, [n]]) => `<option value="${id}" ${id === P[k] ? "selected" : ""}>${n}</option>`).join("")}</select></label>`).join("")}</div>
+      ${[["tGrueso", "Tamaño de lo grueso"], ["tFino", "Tamaño de lo fino"], ["tAbajo", "Tamaño de los textos de abajo"]].map(([k, t]) => `<label><span>${t} <output data-de="${k}">${P[k]} %</output></span><input type="range" min="50" max="${k === "tAbajo" ? 140 : 170}" step="5" data-mkp="${k}" value="${P[k]}"></label>`).join("")}
+      <button class="btn" data-mk="auto">Volver a la letra original</button><p class="nota">100 % es el tamaño que mejor calza. Si agrandas mucho el título, el banner sube un poco sobre la foto. Lo que elijas queda guardado para tus próximas portadas.</p></fieldset>
     <label>Texto de abajo<input data-mkp="banda" value="${x.esc(P.banda)}" placeholder="${x.esc(serie(P.serie).serie)}"></label>
     <label>Segunda línea de abajo<input data-mkp="pie" value="${x.esc(P.pie)}" placeholder="Miss Cosmo 2026"></label>
     <label class="btn mkFoto">Poner una foto<input type="file" accept="image/*" id="mkFoto"></label>
@@ -171,6 +185,7 @@ async function refrescar() {
   await pintar(c, P, imagen, true);
   const l = document.querySelector("#mkLienzo"); if (yo !== cola || !l) return;   // llegó otro cambio
   l.width = AN; l.height = AL; l.getContext("2d").drawImage(c, 0, 0);
+  const m = document.querySelector("#mkMini").getContext("2d"); m.clearRect(0, 0, 540, 480); m.drawImage(c, 0, 960, AN, 960, 0, 0, 540, 480);   // en el teléfono, la vista grande queda lejos de los controles
 }
 export function montar() {
   const r = document.querySelector("#marca"), q = s => r.querySelector(s), slug = t => t.normalize("NFKD").replace(/[^\w ]/g, "").trim().toLowerCase().replace(/\s+/g, "-").slice(0, 50) || "portada";
@@ -192,6 +207,7 @@ export function montar() {
   r.addEventListener("input", e => {
     const k = e.target.dataset.mkp; if (!k) return;
     P[k] = e.target.type === "checkbox" ? e.target.checked : e.target.type === "range" ? +e.target.value : k === "usuario" ? e.target.value.trim().replace(/^@/, "").replace(/[^\w.]/g, "") : e.target.value;
+    if (e.target.type === "range") { const o = q(`[data-de=${k}]`); if (o) o.textContent = `${P[k]} %`; }
     X.guardar("marca", P);
     if (k === "usuario" || k === "nombre") { q("#mkPerfil").innerHTML = perfil(); q("#mkRevisar").innerHTML = revisar(); } else refrescar();
   });
@@ -217,6 +233,7 @@ export function montar() {
     }
     if (k === "copiar") return X.copiar(textos()[i][1], "Texto copiado");
     if (k === "color") return X.copiar(b.dataset.v, `${b.dataset.v} copiado`);
+    if (k === "auto") { Object.assign(P, AUTO); X.guardar("marca", P); for (const [n, v] of Object.entries(AUTO)) { q(`[data-mkp=${n}]`).value = v; const o = q(`[data-de=${n}]`); if (o) o.textContent = `${v} %`; } return refrescar(); }
     if (k === "sinfoto") { imagen = null; q("#mkAjuste").hidden = true; return refrescar(); }
     if (k === "aPropuesta" && !imagen) return X.avisar("Falta la foto. Agrégala y la guardo");
     if (k === "aPropuesta") { const c = document.createElement("canvas"); await pintar(c, P, imagen); return X.dejar(P.para, await archivo(c, `portada-${slug(P.titulo)}.png`)).then(() => { delete P.para; X.guardar("marca", P); X.avisar("Portada guardada en la propuesta"); }, () => X.avisar("No se pudo guardar. Descárgala y agrégala desde la propuesta")); }
