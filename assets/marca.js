@@ -51,10 +51,10 @@ function componer(g, titulo, ancho, alto) {   // [texto, fuerte, alto de línea]
       xs.push([l, f]);
     }
     const talla = f => f ? t : t * .76, cabe = xs.every(([x, f]) => (g.font = letra(t, f), g.measureText(x).width <= ancho));
-    const total = talla(xs[0][1]) * .7 + xs.slice(1).reduce((a, [, f]) => a + talla(f) * 1.04, 0);
+    const total = talla(xs[0][1]) * .7 + xs.slice(1).reduce((a, [, f]) => a + talla(f) * (f ? 1.03 : .97), 0);
     if (t > 60 && !(cabe && total <= alto && xs.length <= Math.max(partes.length, t > 96 ? 2 : 3))) continue;
     let fino = .76;   // si sobra lugar, lo fino crece para que también se lea en la grilla
-    const medir = r => xs.reduce((a, [, f], i) => a + (f ? t : t * r) * (i ? 1.04 : .7), 0);
+    const medir = r => xs.reduce((a, [, f], i) => a + (f ? t : t * r) * (i ? (f ? 1.03 : .97) : .7), 0);
     while (fino < .94 && medir(fino + .02) <= alto && xs.every(([x, f]) => f || (g.font = letra(t, f, fino + .02), g.measureText(x).width <= ancho * .9))) fino += .02;
     return { t, xs, fino, total: medir(fino), talla: f => f ? t : t * fino };
   }
@@ -80,10 +80,10 @@ async function pintar(lienzo, p, foto, ejemplo) {
   g.fillStyle = figura; g.beginPath(); g.moveTo(0, borde); g.quadraticCurveTo(540, 2 * y - borde, AN, borde); g.lineTo(AN, AL); g.lineTo(0, AL); g.fill();
   g.strokeStyle = figura; g.lineWidth = 3; g.beginPath(); g.moveTo(0, borde - 18); g.quadraticCurveTo(540, 2 * y - borde - 18, AN, borde - 18); g.stroke();   // el ribete de la banda
   g.fillStyle = fondo; g.textAlign = "left";
-  const alto = 256, { t, xs, total, talla, fino } = componer(g, p.titulo || " ", AN - 2 * M, alto);
+  const alto = 240, { t, xs, total, talla, fino } = componer(g, p.titulo || " ", AN - 2 * M, alto);
   g.letterSpacing = "-1.5px";
-  let by = 1368 + (alto - total) / 2 + talla(xs[0][1]) * .7;
-  xs.forEach(([x, f], i) => { if (i) by += talla(f) * 1.04; g.font = letra(t, f, fino); g.fillText(x, M - (f ? t * .03 : 0), by); });
+  let by = 1352 + (alto - total) / 2 + talla(xs[0][1]) * .7;
+  xs.forEach(([x, f], i) => { if (i) by += talla(f) * (f ? 1.03 : .97); g.font = letra(t, f, fino); g.fillText(x, M - (f ? t * .03 : 0), by); });
   g.letterSpacing = "0px";
   const lado = 160, k = lado / 120, pie = p.pie.trim();   // la banda de la corona termina en x 107, y 110: ahí se apoya en el margen
   g.drawImage(sello, AN - M - 107 * k, AL - M - 110 * k, lado, lado);
